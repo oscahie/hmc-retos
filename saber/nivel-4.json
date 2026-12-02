@@ -420,6 +420,226 @@
       ],
       "explicacion": "Según la especie tienen entre 30 y más de 300, pero casi nunca 100 justas.",
       "dibujo": "🐛"
+    },
+    {
+      "pregunta": "¿Qué planeta está más lejos del Sol?",
+      "correcta": "Neptuno",
+      "incorrectas": [
+        "Marte",
+        "Saturno",
+        "Mercurio"
+      ],
+      "explicacion": "Neptuno es el octavo planeta.",
+      "dibujo": "🔵"
+    },
+    {
+      "pregunta": "¿Qué órgano bombea la sangre?",
+      "correcta": "El corazón",
+      "incorrectas": [
+        "El estómago",
+        "El pulmón",
+        "El hígado"
+      ],
+      "explicacion": "El corazón es una bomba muscular.",
+      "dibujo": "❤️"
+    },
+    {
+      "pregunta": "¿Qué órgano usamos para respirar?",
+      "correcta": "Los pulmones",
+      "incorrectas": [
+        "El corazón",
+        "Los riñones",
+        "El estómago"
+      ],
+      "explicacion": "Los pulmones toman el aire.",
+      "dibujo": "🫁"
+    },
+    {
+      "pregunta": "¿Qué es la Vía Láctea?",
+      "correcta": "Nuestra galaxia",
+      "incorrectas": [
+        "Un río",
+        "Una marca de leche",
+        "Un planeta"
+      ],
+      "explicacion": "Es la galaxia donde está el Sol.",
+      "dibujo": "🌌"
+    },
+    {
+      "pregunta": "¿Cuántos lados tiene un hexágono?",
+      "correcta": "6",
+      "incorrectas": [
+        "5",
+        "8",
+        "4"
+      ],
+      "explicacion": "Hexa- significa seis, como las celdas de las abejas.",
+      "dibujo": "⬡"
+    },
+    {
+      "pregunta": "¿Qué animal es el más rápido en el aire?",
+      "correcta": "El halcón peregrino",
+      "incorrectas": [
+        "El colibrí",
+        "La gaviota",
+        "El murciélago"
+      ],
+      "explicacion": "En picado supera los 300 km/h.",
+      "dibujo": "🦅"
+    },
+    {
+      "pregunta": "¿Qué inventó Alexander Graham Bell?",
+      "correcta": "El teléfono",
+      "incorrectas": [
+        "La bombilla",
+        "El coche",
+        "La radio"
+      ],
+      "explicacion": "Patentó el teléfono en 1876.",
+      "dibujo": "☎️"
+    },
+    {
+      "pregunta": "¿Quién descubrió que las cosas caen por la gravedad (según la historia de la manzana)?",
+      "correcta": "Isaac Newton",
+      "incorrectas": [
+        "Galileo",
+        "Einstein",
+        "Colón"
+      ],
+      "explicacion": "Cuenta la historia que le cayó una manzana.",
+      "dibujo": "🍎"
+    },
+    {
+      "pregunta": "¿Cuál es el río más largo de España?",
+      "correcta": "El Tajo",
+      "incorrectas": [
+        "El Ebro",
+        "El Guadalquivir",
+        "El Duero"
+      ],
+      "explicacion": "El Tajo pasa por Toledo y llega a Lisboa.",
+      "dibujo": "🏞️"
+    },
+    {
+      "pregunta": "¿Cuál es el metal que atraen los imanes?",
+      "correcta": "El hierro",
+      "incorrectas": [
+        "El oro",
+        "La plata",
+        "El cobre"
+      ],
+      "explicacion": "El hierro y el acero.",
+      "dibujo": "🧲"
+    },
+    {
+      "pregunta": "¿Qué estudia un biólogo?",
+      "correcta": "Los seres vivos",
+      "incorrectas": [
+        "Las estrellas",
+        "Las rocas",
+        "Los números"
+      ],
+      "explicacion": "Bio- significa vida.",
+      "dibujo": "🔬"
+    },
+    {
+      "pregunta": "¿Qué escribió Gloria Fuertes?",
+      "correcta": "Poesías para niños",
+      "incorrectas": [
+        "Recetas",
+        "Mapas",
+        "Canciones de rock"
+      ],
+      "explicacion": "Fue una poeta muy querida por los niños.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "¿Qué es un mamífero?",
+      "correcta": "Un animal cuyas crías toman leche",
+      "incorrectas": [
+        "Un animal con plumas",
+        "Un animal que vive en el agua",
+        "Un animal con escamas"
+      ],
+      "explicacion": "Las mamás mamíferas dan leche a sus crías.",
+      "dibujo": "🐄"
+    },
+    {
+      "pregunta": "¿Cómo se llama la capa de aire que rodea la Tierra?",
+      "correcta": "La atmósfera",
+      "incorrectas": [
+        "La corteza",
+        "El océano",
+        "La órbita"
+      ],
+      "explicacion": "Nos protege y tiene el aire que respiramos.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "¿Qué se mide con un termómetro?",
+      "correcta": "La temperatura",
+      "incorrectas": [
+        "El peso",
+        "La altura",
+        "El tiempo"
+      ],
+      "explicacion": "Mide el calor y el frío.",
+      "dibujo": "🌡️"
+    },
+    {
+      "pregunta": "¿Cuántos centímetros tiene un metro?",
+      "correcta": "100",
+      "incorrectas": [
+        "10",
+        "1000",
+        "60"
+      ],
+      "explicacion": "Un metro son 100 centímetros.",
+      "dibujo": "📏"
+    },
+    {
+      "pregunta": "¿Cuántos gramos tiene un kilo?",
+      "correcta": "1000",
+      "incorrectas": [
+        "100",
+        "10",
+        "500"
+      ],
+      "explicacion": "Un kilo son 1000 gramos.",
+      "dibujo": "⚖️"
+    },
+    {
+      "pregunta": "¿Qué escritor creó a Harry Potter?",
+      "correcta": "J. K. Rowling",
+      "incorrectas": [
+        "Roald Dahl",
+        "Gloria Fuertes",
+        "Cervantes"
+      ],
+      "explicacion": "Es una escritora británica.",
+      "dibujo": "⚡"
+    },
+    {
+      "pregunta": "¿Qué famoso científico tenía el pelo alborotado y habló de la relatividad?",
+      "correcta": "Albert Einstein",
+      "incorrectas": [
+        "Isaac Newton",
+        "Charles Darwin",
+        "Marie Curie"
+      ],
+      "explicacion": "Einstein cambió nuestra idea del tiempo y el espacio.",
+      "dibujo": "🧑‍🔬"
+    },
+    {
+      "pregunta": "¿Qué científica ganó dos premios Nobel?",
+      "correcta": "Marie Curie",
+      "incorrectas": [
+        "Frida Kahlo",
+        "Ada Lovelace",
+        "Rosalía"
+      ],
+      "explicacion": "Estudió la radiactividad.",
+      "dibujo": "🧪"
     }
   ]
 }

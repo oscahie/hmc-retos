@@ -1,0 +1,232 @@
+{
+  "nivel": 3,
+  "nombre": "Ciencia y mundo",
+  "edad": "8-10",
+  "preguntas": [
+    {
+      "pregunta": "La Tierra gira alrededor del Sol.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Da una vuelta cada año.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "El Sol gira alrededor de la Tierra.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es al revés: la Tierra gira alrededor del Sol.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "En la Luna no hay aire para respirar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los astronautas llevan trajes con aire.",
+      "dibujo": "🧑‍🚀"
+    },
+    {
+      "pregunta": "Marte es el planeta más grande.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El más grande es Júpiter.",
+      "dibujo": "🪐"
+    },
+    {
+      "pregunta": "El sonido viaja más rápido que la luz.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La luz es muchísimo más rápida: por eso ves el rayo antes de oír el trueno.",
+      "dibujo": "⚡"
+    },
+    {
+      "pregunta": "Los dinosaurios vivieron a la vez que las personas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Desaparecieron millones de años antes.",
+      "dibujo": "🦖"
+    },
+    {
+      "pregunta": "Las aves descienden de los dinosaurios.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las gallinas son primas lejanas del T-rex.",
+      "dibujo": "🐔"
+    },
+    {
+      "pregunta": "El océano Pacífico es el más grande.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Ocupa casi un tercio del planeta.",
+      "dibujo": "🌊"
+    },
+    {
+      "pregunta": "Madrid tiene playa.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Madrid está en el centro de España, lejos del mar.",
+      "dibujo": "🏖️"
+    },
+    {
+      "pregunta": "El Teide es un volcán.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Está en Tenerife y es la montaña más alta de España.",
+      "dibujo": "🌋"
+    },
+    {
+      "pregunta": "Un año tiene 365 días (366 en bisiesto).",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cada cuatro años hay un 29 de febrero.",
+      "dibujo": "📅"
+    },
+    {
+      "pregunta": "Los imanes atraen la madera.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Atraen el hierro, no la madera.",
+      "dibujo": "🧲"
+    },
+    {
+      "pregunta": "El agua del mar es dulce.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es salada.",
+      "dibujo": "🌊"
+    },
+    {
+      "pregunta": "Las plantas comen por las raíces.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Toman agua y minerales, y fabrican su comida con la luz.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "El cerebro manda en todo el cuerpo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Envía mensajes por los nervios.",
+      "dibujo": "🧠"
+    },
+    {
+      "pregunta": "Las arañas son insectos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Son arácnidos: tienen 8 patas, no 6.",
+      "dibujo": "🕷️"
+    },
+    {
+      "pregunta": "El planeta Saturno tiene anillos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hechos de hielo y roca.",
+      "dibujo": "🪐"
+    },
+    {
+      "pregunta": "Cristóbal Colón llegó a América en 1492.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Viajó con tres barcos.",
+      "dibujo": "⛵"
+    },
+    {
+      "pregunta": "Los murciélagos son ciegos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Ven, y además se orientan con ecos.",
+      "dibujo": "🦇"
+    },
+    {
+      "pregunta": "El agua puede ser sólida, líquida y gas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hielo, agua y vapor.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "Las ballenas azules son más grandes que los dinosaurios más grandes.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La ballena azul es el animal más grande que ha existido.",
+      "dibujo": "🐋"
+    },
+    {
+      "pregunta": "En el Polo Sur viven osos polares.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los osos polares viven en el Polo Norte; en el Sur hay pingüinos.",
+      "dibujo": "🐻‍❄️"
+    },
+    {
+      "pregunta": "Las bombillas LED gastan menos que las antiguas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Gastan mucha menos electricidad.",
+      "dibujo": "💡"
+    },
+    {
+      "pregunta": "Picasso fue un pintor español.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Nació en Málaga.",
+      "dibujo": "🎨"
+    },
+    {
+      "pregunta": "El corazón late más deprisa cuando corres.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Así lleva más sangre a los músculos.",
+      "dibujo": "🏃"
+    }
+  ]
+}

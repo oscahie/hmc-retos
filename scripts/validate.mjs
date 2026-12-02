@@ -6,28 +6,40 @@ const read = (p) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch 
 const str = (v) => typeof v === 'string' && v.trim() !== '';
 const need = (ok, msg) => { if (!ok) errors.push(msg); };
 
-// Saber: saber/nivel-N.json
-const levels = readdirSync('saber').filter((f) => /^nivel-\d+\.json$/.test(f)).sort();
-need(levels.length > 0, 'saber/: no hay ningún nivel-N.json');
-levels.forEach((f, i) => {
-  const p = `saber/${f}`, d = read(p);
-  if (!d) return;
-  need(f === `nivel-${i + 1}.json`, `${p}: los niveles deben ir seguidos desde nivel-1`);
-  need(d.nivel === i + 1, `${p}: "nivel" debe ser ${i + 1}`);
-  need(str(d.nombre), `${p}: falta "nombre"`);
-  need(Array.isArray(d.preguntas) && d.preguntas.length >= 7, `${p}: hacen falta al menos 7 preguntas`);
-  const seen = new Set();
-  (d.preguntas ?? []).forEach((q, j) => {
-    const at = `${p} pregunta ${j + 1} («${q.pregunta ?? '?'}»)`;
-    need(str(q.pregunta), `${at}: falta "pregunta"`);
-    need(str(q.correcta), `${at}: falta "correcta"`);
-    need(Array.isArray(q.incorrectas) && q.incorrectas.length === 3 && q.incorrectas.every(str), `${at}: "incorrectas" debe tener 3 textos`);
-    need(new Set([q.correcta, ...(q.incorrectas ?? [])]).size === 4, `${at}: hay opciones repetidas`);
-    need(str(q.explicacion), `${at}: falta "explicacion"`);
-    need(!seen.has(q.pregunta), `${at}: pregunta repetida`);
-    seen.add(q.pregunta);
-  });
-});
+// Bancos de preguntas: retos.json lista las carpetas; cada una tiene nivel-1.json … nivel-N.json
+const retos = read('retos.json');
+const ids = new Set();
+need(Array.isArray(retos?.bancos) && retos.bancos.length > 0, 'retos.json: falta la lista "bancos"');
+let total = 0;
+for (const b of retos?.bancos ?? []) {
+  const at = `retos.json banco «${b.id ?? '?'}»`;
+  need(str(b.id) && /^[a-z0-9-]+$/.test(b.id), `${at}: "id" en minúsculas y guiones (es el nombre de la carpeta)`);
+  need(!ids.has(b.id), `${at}: id repetido`); ids.add(b.id);
+  need(str(b.nombre) && str(b.icono), `${at}: faltan "nombre" o "icono"`);
+  need(Number.isInteger(b.niveles) && b.niveles > 0, `${at}: "niveles" debe ser un número`);
+  let files = [];
+  try { files = readdirSync(b.id).filter((f) => /^nivel-\d+\.json$/.test(f)); } catch { errors.push(`${at}: no existe la carpeta ${b.id}/`); }
+  need(files.length === b.niveles, `${at}: dice ${b.niveles} niveles pero hay ${files.length} ficheros nivel-N.json`);
+  for (let n = 1; n <= b.niveles; n++) {
+    const p = `${b.id}/nivel-${n}.json`, d = read(p);
+    if (!d) continue;
+    need(d.nivel === n, `${p}: "nivel" debe ser ${n}`);
+    need(str(d.nombre), `${p}: falta "nombre"`);
+    need(Array.isArray(d.preguntas) && d.preguntas.length >= 7, `${p}: hacen falta al menos 7 preguntas`);
+    const seen = new Set();
+    (d.preguntas ?? []).forEach((q, j) => {
+      const at = `${p} pregunta ${j + 1} («${q.pregunta ?? '?'}»)`;
+      need(str(q.pregunta), `${at}: falta "pregunta"`);
+      need(str(q.correcta), `${at}: falta "correcta"`);
+      need(Array.isArray(q.incorrectas) && q.incorrectas.length >= 1 && q.incorrectas.length <= 3 && q.incorrectas.every(str), `${at}: "incorrectas" debe tener de 1 a 3 textos`);
+      need(new Set([q.correcta, ...(q.incorrectas ?? [])]).size === 1 + (q.incorrectas ?? []).length, `${at}: hay opciones repetidas`);
+      need(str(q.explicacion), `${at}: falta "explicacion"`);
+      need(!seen.has(q.pregunta), `${at}: pregunta repetida`);
+      seen.add(q.pregunta);
+    });
+    total += d.preguntas?.length ?? 0;
+  }
+}
 
 // Inglés
 const en = read('ingles.json');
@@ -51,8 +63,8 @@ if (lo) {
 const cu = read('curiosidades.json');
 if (cu) {
   need(Array.isArray(cu.curiosidades) && cu.curiosidades.length >= 4, 'curiosidades.json: hacen falta al menos 4');
-  (cu.curiosidades ?? []).forEach((c, j) => need(str(c.dibujo) && str(c.texto), `curiosidades.json [${j}]: faltan dibujo/texto`));
+  (cu.curiosidades ?? []).forEach((c, j) => need(str(c.dibujo) && str(c.texto) && (c.edad === undefined || Number.isInteger(c.edad)), `curiosidades.json [${j}]: faltan dibujo/texto (edad, si está, es un número)`));
 }
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(`OK: ${levels.length} niveles de Saber, inglés, lógica y curiosidades.`);
+console.log(`OK: ${retos.bancos.length} bancos con ${total} preguntas, ${cu.curiosidades.length} curiosidades, inglés y lógica.`);

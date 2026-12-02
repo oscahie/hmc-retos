@@ -1,0 +1,257 @@
+{
+  "nivel": 1,
+  "nombre": "Adivinanzas con dibujos",
+  "edad": "4-6",
+  "preguntas": [
+    {
+      "pregunta": "Tengo orejas largas, salto mucho y como zanahorias. ¿Quién soy?",
+      "correcta": "🐰",
+      "incorrectas": [
+        "🐶",
+        "🐱",
+        "🐸"
+      ],
+      "explicacion": "¡El conejo!"
+    },
+    {
+      "pregunta": "Soy amarillo, alumbro el día y me escondo por la noche. ¿Quién soy?",
+      "correcta": "☀️",
+      "incorrectas": [
+        "🌙",
+        "⭐",
+        "💡"
+      ],
+      "explicacion": "¡El sol!"
+    },
+    {
+      "pregunta": "Tengo cuatro patas, digo «guau» y muevo la cola cuando estoy contento. ¿Quién soy?",
+      "correcta": "🐶",
+      "incorrectas": [
+        "🐱",
+        "🐮",
+        "🐷"
+      ],
+      "explicacion": "¡El perro!"
+    },
+    {
+      "pregunta": "Vivo en el agua, no tengo patas y nado con aletas. ¿Quién soy?",
+      "correcta": "🐟",
+      "incorrectas": [
+        "🐦",
+        "🐢",
+        "🐸"
+      ],
+      "explicacion": "¡El pez!"
+    },
+    {
+      "pregunta": "Soy blanco, frío y en invierno caigo del cielo. ¿Qué soy?",
+      "correcta": "❄️",
+      "incorrectas": [
+        "🌧️",
+        "☀️",
+        "🍦"
+      ],
+      "explicacion": "¡La nieve!"
+    },
+    {
+      "pregunta": "Tengo teclas blancas y negras y sueno cuando me tocas. ¿Qué soy?",
+      "correcta": "🎹",
+      "incorrectas": [
+        "🎸",
+        "🥁",
+        "📺"
+      ],
+      "explicacion": "¡El piano!"
+    },
+    {
+      "pregunta": "Tengo dos ruedas y pedales. ¿Qué soy?",
+      "correcta": "🚲",
+      "incorrectas": [
+        "🚗",
+        "🛴",
+        "🚂"
+      ],
+      "explicacion": "¡La bicicleta!"
+    },
+    {
+      "pregunta": "Me abres cuando llueve y te tapo la cabeza. ¿Qué soy?",
+      "correcta": "☂️",
+      "incorrectas": [
+        "🧢",
+        "🧤",
+        "👟"
+      ],
+      "explicacion": "¡El paraguas!"
+    },
+    {
+      "pregunta": "Soy redonda, salto y me das patadas en el parque. ¿Qué soy?",
+      "correcta": "⚽",
+      "incorrectas": [
+        "🍎",
+        "🎈",
+        "🧸"
+      ],
+      "explicacion": "¡La pelota!"
+    },
+    {
+      "pregunta": "Tengo trompa y orejas enormes. ¿Quién soy?",
+      "correcta": "🐘",
+      "incorrectas": [
+        "🦒",
+        "🦁",
+        "🐻"
+      ],
+      "explicacion": "¡El elefante!"
+    },
+    {
+      "pregunta": "Pongo huevos y digo «cocoroco». ¿Quién soy?",
+      "correcta": "🐔",
+      "incorrectas": [
+        "🐦",
+        "🦆",
+        "🐧"
+      ],
+      "explicacion": "¡La gallina!"
+    },
+    {
+      "pregunta": "Soy dulce, frío y me derrito si hace calor. ¿Qué soy?",
+      "correcta": "🍦",
+      "incorrectas": [
+        "🍰",
+        "🍫",
+        "🧊"
+      ],
+      "explicacion": "¡El helado!"
+    },
+    {
+      "pregunta": "Salgo después de la lluvia y tengo muchos colores. ¿Qué soy?",
+      "correcta": "🌈",
+      "incorrectas": [
+        "☀️",
+        "⭐",
+        "🌸"
+      ],
+      "explicacion": "¡El arcoíris!"
+    },
+    {
+      "pregunta": "Duermes en mí todas las noches. ¿Qué soy?",
+      "correcta": "🛏️",
+      "incorrectas": [
+        "🪑",
+        "🛁",
+        "🚪"
+      ],
+      "explicacion": "¡La cama!"
+    },
+    {
+      "pregunta": "Tengo agujas que no pinchan y te digo la hora. ¿Qué soy?",
+      "correcta": "⏰",
+      "incorrectas": [
+        "📅",
+        "🧭",
+        "📱"
+      ],
+      "explicacion": "¡El reloj!"
+    },
+    {
+      "pregunta": "Soy naranja, larga y crezco bajo tierra. ¿Qué soy?",
+      "correcta": "🥕",
+      "incorrectas": [
+        "🍌",
+        "🍊",
+        "🌽"
+      ],
+      "explicacion": "¡La zanahoria!"
+    },
+    {
+      "pregunta": "Tengo caparazón y ando muy despacito. ¿Quién soy?",
+      "correcta": "🐢",
+      "incorrectas": [
+        "🐌",
+        "🐇",
+        "🐟"
+      ],
+      "explicacion": "¡La tortuga!"
+    },
+    {
+      "pregunta": "Vuelo de flor en flor y hago miel. ¿Quién soy?",
+      "correcta": "🐝",
+      "incorrectas": [
+        "🦋",
+        "🐞",
+        "🐦"
+      ],
+      "explicacion": "¡La abeja!"
+    },
+    {
+      "pregunta": "Brillo de noche en el cielo y a veces estoy redonda. ¿Quién soy?",
+      "correcta": "🌙",
+      "incorrectas": [
+        "☀️",
+        "☁️",
+        "🌈"
+      ],
+      "explicacion": "¡La luna!"
+    },
+    {
+      "pregunta": "Tengo cuello muy largo y manchas. ¿Quién soy?",
+      "correcta": "🦒",
+      "incorrectas": [
+        "🐘",
+        "🦓",
+        "🐴"
+      ],
+      "explicacion": "¡La jirafa!"
+    },
+    {
+      "pregunta": "Me hinchas con aire y si me sueltas, ¡vuelo! ¿Qué soy?",
+      "correcta": "🎈",
+      "incorrectas": [
+        "⚽",
+        "🪁",
+        "🫧"
+      ],
+      "explicacion": "¡El globo!"
+    },
+    {
+      "pregunta": "Tengo pinchos en la espalda y me hago una bola. ¿Quién soy?",
+      "correcta": "🦔",
+      "incorrectas": [
+        "🐭",
+        "🐰",
+        "🐱"
+      ],
+      "explicacion": "¡El erizo!"
+    },
+    {
+      "pregunta": "Hago «muuu» y doy leche. ¿Quién soy?",
+      "correcta": "🐮",
+      "incorrectas": [
+        "🐷",
+        "🐑",
+        "🐴"
+      ],
+      "explicacion": "¡La vaca!"
+    },
+    {
+      "pregunta": "Vivo en el Polo, soy blanco y muy grande. ¿Quién soy?",
+      "correcta": "🐻‍❄️",
+      "incorrectas": [
+        "🐧",
+        "🐻",
+        "🦭"
+      ],
+      "explicacion": "¡El oso polar!"
+    },
+    {
+      "pregunta": "Me pones en los pies cuando hace frío, debajo de los zapatos. ¿Qué soy?",
+      "correcta": "🧦",
+      "incorrectas": [
+        "🧤",
+        "🧣",
+        "🧢"
+      ],
+      "explicacion": "¡Los calcetines!"
+    }
+  ]
+}

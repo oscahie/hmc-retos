@@ -1,0 +1,260 @@
+{
+  "nivel": 2,
+  "nombre": "Adivinanzas",
+  "edad": "6-7",
+  "preguntas": [
+    {
+      "pregunta": "Blanca por dentro, verde por fuera; si quieres que te lo diga, espera. ¿Qué es?",
+      "correcta": "La pera",
+      "incorrectas": [
+        "La manzana",
+        "El melón",
+        "La uva"
+      ],
+      "explicacion": "Es una adivinanza popular: «pera… espera».",
+      "dibujo": "🍐"
+    },
+    {
+      "pregunta": "Oro parece, plata no es. ¿Qué es?",
+      "correcta": "El plátano",
+      "incorrectas": [
+        "El limón",
+        "La moneda",
+        "El sol"
+      ],
+      "explicacion": "«Oro parece, plata no es»: plá-ta-no.",
+      "dibujo": "🍌"
+    },
+    {
+      "pregunta": "Tiene dientes y no come, tiene cabeza y no es hombre. ¿Qué es?",
+      "correcta": "El ajo",
+      "incorrectas": [
+        "El peine",
+        "El tenedor",
+        "La cebolla"
+      ],
+      "explicacion": "El ajo tiene «dientes» y «cabeza».",
+      "dibujo": "🧄"
+    },
+    {
+      "pregunta": "Vuela sin alas, silba sin boca, pega sin manos y no se ve. ¿Qué es?",
+      "correcta": "El viento",
+      "incorrectas": [
+        "El pájaro",
+        "El avión",
+        "La lluvia"
+      ],
+      "explicacion": "El viento sopla y silba, pero no se ve.",
+      "dibujo": "🌬️"
+    },
+    {
+      "pregunta": "Cuanto más le quitas, más grande es. ¿Qué es?",
+      "correcta": "Un agujero",
+      "incorrectas": [
+        "Una tarta",
+        "Una pelota",
+        "Un globo"
+      ],
+      "explicacion": "Cuanta más tierra quitas, más grande es el agujero.",
+      "dibujo": "🕳️"
+    },
+    {
+      "pregunta": "Tengo agujas y no sé coser, tengo números y no sé leer. ¿Qué soy?",
+      "correcta": "El reloj",
+      "incorrectas": [
+        "El calendario",
+        "La aguja",
+        "El libro"
+      ],
+      "explicacion": "Las agujas del reloj marcan los números.",
+      "dibujo": "⏰"
+    },
+    {
+      "pregunta": "Lana sube, lana baja. ¿Qué es?",
+      "correcta": "La navaja",
+      "incorrectas": [
+        "La oveja",
+        "El ascensor",
+        "La escalera"
+      ],
+      "explicacion": "«La-na-va-ja»: lana va, lana baja.",
+      "dibujo": "🔪"
+    },
+    {
+      "pregunta": "Redondo, redondo, sin tapa y sin fondo. ¿Qué es?",
+      "correcta": "El anillo",
+      "incorrectas": [
+        "La pelota",
+        "El plato",
+        "La rueda"
+      ],
+      "explicacion": "Un anillo es redondo y no tiene ni tapa ni fondo.",
+      "dibujo": "💍"
+    },
+    {
+      "pregunta": "En el campo me crie, atada con verdes lazos; aquel que llora por mí me está partiendo a pedazos. ¿Qué soy?",
+      "correcta": "La cebolla",
+      "incorrectas": [
+        "La lechuga",
+        "La patata",
+        "El tomate"
+      ],
+      "explicacion": "¡Cortar cebolla hace llorar!",
+      "dibujo": "🧅"
+    },
+    {
+      "pregunta": "Una caja muy bonita que ningún carpintero sabe hacer; solo una gallina la sabe hacer. ¿Qué es?",
+      "correcta": "El huevo",
+      "incorrectas": [
+        "El nido",
+        "La pluma",
+        "El pollito"
+      ],
+      "explicacion": "El huevo es la «caja» que hace la gallina.",
+      "dibujo": "🥚"
+    },
+    {
+      "pregunta": "Tiene ojos y no ve, tiene agua y no la bebe. ¿Qué es? (Pista: es una verdura con muchos «ojos»)",
+      "correcta": "La patata",
+      "incorrectas": [
+        "La zanahoria",
+        "El pez",
+        "La nube"
+      ],
+      "explicacion": "Los puntitos de la patata se llaman ojos.",
+      "dibujo": "🥔"
+    },
+    {
+      "pregunta": "Siempre va a tu lado, de día al sol; se hace grande y pequeña y no la puedes coger. ¿Qué es?",
+      "correcta": "Tu sombra",
+      "incorrectas": [
+        "Tu perro",
+        "Tu mochila",
+        "El viento"
+      ],
+      "explicacion": "La sombra te sigue cuando hay luz.",
+      "dibujo": "👤"
+    },
+    {
+      "pregunta": "Si me nombras, desaparezco. ¿Quién soy?",
+      "correcta": "El silencio",
+      "incorrectas": [
+        "El ruido",
+        "La noche",
+        "El eco"
+      ],
+      "explicacion": "Al decir «silencio» ya hay ruido.",
+      "dibujo": "🤫"
+    },
+    {
+      "pregunta": "Doy calorcito, como leña y si me tocas te quemo. ¿Quién soy?",
+      "correcta": "El fuego",
+      "incorrectas": [
+        "El sol",
+        "La estufa",
+        "El horno"
+      ],
+      "explicacion": "El fuego quema la leña y da calor.",
+      "dibujo": "🔥"
+    },
+    {
+      "pregunta": "Paso por el agua y no me mojo. ¿Quién soy?",
+      "correcta": "La sombra",
+      "incorrectas": [
+        "El pez",
+        "El barco",
+        "El pato"
+      ],
+      "explicacion": "Tu sombra cruza el agua pero no se moja.",
+      "dibujo": "👤"
+    },
+    {
+      "pregunta": "Tiene hojas y no es árbol, tiene lomo y no es caballo. ¿Qué es?",
+      "correcta": "El libro",
+      "incorrectas": [
+        "La lechuga",
+        "El cuaderno de dibujo",
+        "La planta"
+      ],
+      "explicacion": "Un libro tiene hojas y lomo.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "Cien amigos tengo, todos en una tabla; si no los tocas, no te dicen nada. ¿Qué es?",
+      "correcta": "El teclado",
+      "incorrectas": [
+        "El piano de juguete",
+        "Los dientes",
+        "La pizarra"
+      ],
+      "explicacion": "El teclado tiene muchas teclas.",
+      "dibujo": "⌨️"
+    },
+    {
+      "pregunta": "Soy alta y delgada, tengo un ojo y hago vestidos. ¿Qué soy?",
+      "correcta": "La aguja",
+      "incorrectas": [
+        "La tijera",
+        "La cuerda",
+        "La lámpara"
+      ],
+      "explicacion": "La aguja de coser tiene un «ojo» por donde pasa el hilo.",
+      "dibujo": "🪡"
+    },
+    {
+      "pregunta": "Tengo cola pero no soy perro, y vuelo atado a un hilo. ¿Qué soy?",
+      "correcta": "La cometa",
+      "incorrectas": [
+        "El globo",
+        "El avión",
+        "La mariposa"
+      ],
+      "explicacion": "La cometa tiene cola y vuela con el viento.",
+      "dibujo": "🪁"
+    },
+    {
+      "pregunta": "Soy pequeño como un ratón y guardo la casa como un león. ¿Qué soy?",
+      "correcta": "La llave",
+      "incorrectas": [
+        "El gato",
+        "La puerta",
+        "El candado"
+      ],
+      "explicacion": "La llave es pequeña pero protege la casa.",
+      "dibujo": "🔑"
+    },
+    {
+      "pregunta": "Por un caminito estrecho va caminando un bichito, y el nombre de ese bichito ya te lo he dicho. ¿Qué es?",
+      "correcta": "La vaca",
+      "incorrectas": [
+        "El caracol",
+        "La hormiga",
+        "El gusano"
+      ],
+      "explicacion": "«Va caminando»: va-ca.",
+      "dibujo": "🐮"
+    },
+    {
+      "pregunta": "Agua pasa por mi casa, cate de mi corazón. ¿Qué es?",
+      "correcta": "El aguacate",
+      "incorrectas": [
+        "La sandía",
+        "El melón",
+        "El coco"
+      ],
+      "explicacion": "Agua-cate.",
+      "dibujo": "🥑"
+    },
+    {
+      "pregunta": "Tengo una sola pata y un sombrero en la cabeza, y salgo en el bosque cuando llueve. ¿Qué soy?",
+      "correcta": "La seta",
+      "incorrectas": [
+        "El árbol",
+        "La flor",
+        "El paraguas"
+      ],
+      "explicacion": "Las setas parecen un sombrero sobre una pata.",
+      "dibujo": "🍄"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "bancos": [
+    { "id": "saber", "nombre": "Saber", "icono": "🌍", "niveles": 4, "voz_hasta": 2, "inicio": { "alex": 1, "abril": 2 } },
+    { "id": "acertijos", "nombre": "Acertijos", "icono": "🤔", "niveles": 4, "voz_hasta": 2, "inicio": { "alex": 1, "abril": 2 } },
+    { "id": "verdad-o-mentira", "nombre": "¿Verdad o mentira?", "icono": "🤥", "niveles": 3, "voz_hasta": 2, "inicio": { "alex": 1, "abril": 2 } }
+  ]
+}

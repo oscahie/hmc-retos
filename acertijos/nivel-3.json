@@ -1,0 +1,282 @@
+{
+  "nivel": 3,
+  "nombre": "Acertijos para pensar",
+  "edad": "7-8",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué pesa más, un kilo de plumas o un kilo de hierro?",
+      "correcta": "Pesan lo mismo",
+      "incorrectas": [
+        "El hierro",
+        "Las plumas",
+        "Depende del día"
+      ],
+      "explicacion": "Un kilo es un kilo, sea de lo que sea.",
+      "dibujo": "⚖️"
+    },
+    {
+      "pregunta": "Si tienes 3 manzanas y te comes 1, ¿cuántas manzanas tienes en la mano?",
+      "correcta": "2",
+      "incorrectas": [
+        "3",
+        "1",
+        "4"
+      ],
+      "explicacion": "3 − 1 = 2.",
+      "dibujo": "🍎"
+    },
+    {
+      "pregunta": "La mamá de Lucía tiene tres hijas: Ana, Eva y… ¿?",
+      "correcta": "Lucía",
+      "incorrectas": [
+        "Clara",
+        "María",
+        "Sara"
+      ],
+      "explicacion": "¡Es la mamá de Lucía! La tercera hija es Lucía.",
+      "dibujo": "👧"
+    },
+    {
+      "pregunta": "¿Qué tiene más patas: tres perros o dos arañas?",
+      "correcta": "Dos arañas",
+      "incorrectas": [
+        "Tres perros",
+        "Igual",
+        "Ninguno"
+      ],
+      "explicacion": "3 perros = 12 patas; 2 arañas = 16 patas.",
+      "dibujo": "🕷️"
+    },
+    {
+      "pregunta": "Un gallo pone un huevo en lo alto de un tejado. ¿Hacia qué lado cae?",
+      "correcta": "Los gallos no ponen huevos",
+      "incorrectas": [
+        "Hacia la derecha",
+        "Hacia la izquierda",
+        "Se queda arriba"
+      ],
+      "explicacion": "¡Los huevos los ponen las gallinas!",
+      "dibujo": "🐓"
+    },
+    {
+      "pregunta": "Hay 5 pájaros en una rama. Un niño da una palmada y se van volando 2. ¿Cuántos quedan?",
+      "correcta": "3",
+      "incorrectas": [
+        "5",
+        "2",
+        "0"
+      ],
+      "explicacion": "5 − 2 = 3.",
+      "dibujo": "🐦"
+    },
+    {
+      "pregunta": "¿Cuántos meses tienen 28 días?",
+      "correcta": "Todos",
+      "incorrectas": [
+        "Uno",
+        "Ninguno",
+        "Dos"
+      ],
+      "explicacion": "Todos los meses tienen al menos 28 días.",
+      "dibujo": "📅"
+    },
+    {
+      "pregunta": "Pablo es más alto que Ana. Ana es más alta que Leo. ¿Quién es el más bajito?",
+      "correcta": "Leo",
+      "incorrectas": [
+        "Ana",
+        "Pablo",
+        "Son iguales"
+      ],
+      "explicacion": "Pablo > Ana > Leo.",
+      "dibujo": "📏"
+    },
+    {
+      "pregunta": "Si hoy es lunes, ¿qué día será pasado mañana?",
+      "correcta": "Miércoles",
+      "incorrectas": [
+        "Martes",
+        "Jueves",
+        "Domingo"
+      ],
+      "explicacion": "Lunes → martes (mañana) → miércoles (pasado mañana).",
+      "dibujo": "📆"
+    },
+    {
+      "pregunta": "Tengo 10 dedos en las manos. ¿Cuántos dedos hay en 2 manos de 2 personas?",
+      "correcta": "20",
+      "incorrectas": [
+        "10",
+        "4",
+        "40"
+      ],
+      "explicacion": "Cada persona tiene 10: 10 + 10 = 20.",
+      "dibujo": "✋"
+    },
+    {
+      "pregunta": "En una carrera adelantas al segundo. ¿En qué puesto vas?",
+      "correcta": "Segundo",
+      "incorrectas": [
+        "Primero",
+        "Tercero",
+        "Último"
+      ],
+      "explicacion": "Si adelantas al segundo, te pones en su sitio: segundo.",
+      "dibujo": "🏃"
+    },
+    {
+      "pregunta": "¿Qué se moja mientras te seca?",
+      "correcta": "La toalla",
+      "incorrectas": [
+        "El secador",
+        "El sol",
+        "La ropa"
+      ],
+      "explicacion": "La toalla se moja al secarte.",
+      "dibujo": "🧺"
+    },
+    {
+      "pregunta": "¿Qué sube y baja pero nunca se mueve?",
+      "correcta": "La escalera",
+      "incorrectas": [
+        "El ascensor",
+        "El yoyó",
+        "La pelota"
+      ],
+      "explicacion": "Por la escalera subes y bajas, pero ella se queda quieta.",
+      "dibujo": "🪜"
+    },
+    {
+      "pregunta": "Un pato delante de dos patos, un pato detrás de dos patos y un pato en medio. ¿Cuántos patos hay?",
+      "correcta": "3",
+      "incorrectas": [
+        "5",
+        "4",
+        "6"
+      ],
+      "explicacion": "Tres patos en fila cumplen todo.",
+      "dibujo": "🦆"
+    },
+    {
+      "pregunta": "¿Qué tiene manos pero no puede aplaudir?",
+      "correcta": "El reloj",
+      "incorrectas": [
+        "El guante",
+        "El robot",
+        "La silla"
+      ],
+      "explicacion": "Las agujas del reloj también se llaman manecillas.",
+      "dibujo": "🕐"
+    },
+    {
+      "pregunta": "Si una gallina pone 1 huevo cada día, ¿cuántos huevos pone en una semana?",
+      "correcta": "7",
+      "incorrectas": [
+        "5",
+        "1",
+        "10"
+      ],
+      "explicacion": "Una semana tiene 7 días.",
+      "dibujo": "🥚"
+    },
+    {
+      "pregunta": "¿Qué hay que romper antes de usarlo?",
+      "correcta": "Un huevo",
+      "incorrectas": [
+        "Un lápiz",
+        "Un vaso",
+        "Una silla"
+      ],
+      "explicacion": "Para cocinar un huevo, primero lo rompes.",
+      "dibujo": "🍳"
+    },
+    {
+      "pregunta": "Tengo 6 caramelos y los reparto a partes iguales entre 3 amigos. ¿Cuántos le doy a cada uno?",
+      "correcta": "2",
+      "incorrectas": [
+        "3",
+        "1",
+        "6"
+      ],
+      "explicacion": "6 entre 3 son 2.",
+      "dibujo": "🍬"
+    },
+    {
+      "pregunta": "¿Qué tiene un ojo pero no puede ver?",
+      "correcta": "La aguja",
+      "incorrectas": [
+        "El pirata",
+        "La patata",
+        "El búho"
+      ],
+      "explicacion": "El agujero de la aguja se llama ojo.",
+      "dibujo": "🪡"
+    },
+    {
+      "pregunta": "Estoy en el cielo de día y de noche no me ves; si me miras fijamente, te hago daño. ¿Quién soy?",
+      "correcta": "El sol",
+      "incorrectas": [
+        "La luna",
+        "Una nube",
+        "Una estrella fugaz"
+      ],
+      "explicacion": "Nunca hay que mirar el sol directamente.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "Ana tiene 2 hermanos y 1 hermana. ¿Cuántos hijos tienen sus padres?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "2",
+        "5"
+      ],
+      "explicacion": "Ana + 2 hermanos + 1 hermana = 4.",
+      "dibujo": "👨‍👩‍👧‍👦"
+    },
+    {
+      "pregunta": "¿Qué es lo que cuanto más grande es, menos se ve?",
+      "correcta": "La oscuridad",
+      "incorrectas": [
+        "Una montaña",
+        "Un elefante",
+        "La luz"
+      ],
+      "explicacion": "Cuanta más oscuridad, menos ves.",
+      "dibujo": "🌑"
+    },
+    {
+      "pregunta": "Un tren eléctrico va hacia el norte. ¿Hacia dónde va el humo?",
+      "correcta": "No echa humo",
+      "incorrectas": [
+        "Al norte",
+        "Al sur",
+        "Hacia arriba"
+      ],
+      "explicacion": "Los trenes eléctricos no echan humo.",
+      "dibujo": "🚆"
+    },
+    {
+      "pregunta": "¿Qué palabra se escribe siempre mal?",
+      "correcta": "«Mal»",
+      "incorrectas": [
+        "«Bien»",
+        "«Error»",
+        "«Falta»"
+      ],
+      "explicacion": "La palabra «mal» siempre se escribe m-a-l.",
+      "dibujo": "✏️"
+    },
+    {
+      "pregunta": "Si 3 gatos cazan 3 ratones en 3 minutos, ¿cuántos ratones caza 1 gato en 3 minutos?",
+      "correcta": "1",
+      "incorrectas": [
+        "3",
+        "9",
+        "0"
+      ],
+      "explicacion": "Cada gato caza uno en ese tiempo.",
+      "dibujo": "🐱"
+    }
+  ]
+}

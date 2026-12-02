@@ -1,0 +1,238 @@
+{
+  "nivel": 4,
+  "nombre": "Acertijos con truco",
+  "edad": "8-10",
+  "preguntas": [
+    {
+      "pregunta": "Un granjero tiene 17 ovejas. Se escapan todas menos 9. ¿Cuántas le quedan?",
+      "correcta": "9",
+      "incorrectas": [
+        "8",
+        "17",
+        "0"
+      ],
+      "explicacion": "«Todas menos 9» significa que se quedan 9.",
+      "dibujo": "🐑"
+    },
+    {
+      "pregunta": "¿Cuántas veces puedes restar 1 a 10?",
+      "correcta": "Una vez",
+      "incorrectas": [
+        "Diez veces",
+        "Nueve veces",
+        "Infinitas"
+      ],
+      "explicacion": "Después de la primera ya no restas a 10, sino a 9.",
+      "dibujo": "➖"
+    },
+    {
+      "pregunta": "Si me tienes, quieres compartirme; si me compartes, ya no me tienes. ¿Qué soy?",
+      "correcta": "Un secreto",
+      "incorrectas": [
+        "Un bocadillo",
+        "Un juguete",
+        "Un abrazo"
+      ],
+      "explicacion": "Un secreto deja de serlo al contarlo.",
+      "dibujo": "🤫"
+    },
+    {
+      "pregunta": "Tengo ciudades pero no casas, ríos pero no agua, y bosques pero no árboles. ¿Qué soy?",
+      "correcta": "Un mapa",
+      "incorrectas": [
+        "Un libro",
+        "Un sueño",
+        "Un cuadro"
+      ],
+      "explicacion": "En un mapa están dibujados.",
+      "dibujo": "🗺️"
+    },
+    {
+      "pregunta": "¿Qué pasa una vez en un minuto, dos veces en un momento y nunca en cien años?",
+      "correcta": "La letra «m»",
+      "incorrectas": [
+        "Un parpadeo",
+        "Un tic-tac",
+        "Un estornudo"
+      ],
+      "explicacion": "MinUto tiene una m, MoMento dos, y «cien años» ninguna.",
+      "dibujo": "🔤"
+    },
+    {
+      "pregunta": "El padre de María tiene cinco hijas: Nana, Nene, Nini, Nono… ¿Cómo se llama la quinta?",
+      "correcta": "María",
+      "incorrectas": [
+        "Nunu",
+        "Nani",
+        "Nina"
+      ],
+      "explicacion": "¡Es el padre de María!",
+      "dibujo": "👧"
+    },
+    {
+      "pregunta": "¿Qué tiene cuello pero no cabeza?",
+      "correcta": "Una botella",
+      "incorrectas": [
+        "Una jirafa",
+        "Un zapato",
+        "Un cisne"
+      ],
+      "explicacion": "Las botellas tienen cuello.",
+      "dibujo": "🍾"
+    },
+    {
+      "pregunta": "¿Qué tiene dientes pero no muerde?",
+      "correcta": "El peine",
+      "incorrectas": [
+        "El tiburón",
+        "El cocodrilo",
+        "El perro"
+      ],
+      "explicacion": "El peine tiene «dientes» para el pelo.",
+      "dibujo": "🪮"
+    },
+    {
+      "pregunta": "Si estás en una habitación oscura con una vela, una lámpara de aceite y una chimenea, ¿qué enciendes primero?",
+      "correcta": "La cerilla",
+      "incorrectas": [
+        "La vela",
+        "La lámpara",
+        "La chimenea"
+      ],
+      "explicacion": "Sin encender la cerilla no puedes encender nada.",
+      "dibujo": "🔥"
+    },
+    {
+      "pregunta": "Un caracol sube por un pozo de 5 metros. De día sube 3 y de noche resbala 2. ¿Cuántos días tarda en salir?",
+      "correcta": "3 días",
+      "incorrectas": [
+        "5 días",
+        "2 días",
+        "4 días"
+      ],
+      "explicacion": "Día 1: llega a 3 y baja a 1. Día 2: llega a 4 y baja a 2. Día 3: llega a 5 y sale.",
+      "dibujo": "🐌"
+    },
+    {
+      "pregunta": "¿Qué es tuyo pero lo usan los demás más que tú?",
+      "correcta": "Tu nombre",
+      "incorrectas": [
+        "Tu ropa",
+        "Tu bici",
+        "Tu cama"
+      ],
+      "explicacion": "Los demás dicen tu nombre mucho más que tú.",
+      "dibujo": "📛"
+    },
+    {
+      "pregunta": "Tengo teclas pero no abro cerraduras, tengo espacio pero no habitaciones. ¿Qué soy?",
+      "correcta": "Un teclado",
+      "incorrectas": [
+        "Un piano",
+        "Un llavero",
+        "Una casa"
+      ],
+      "explicacion": "El teclado tiene teclas y la tecla «espacio».",
+      "dibujo": "⌨️"
+    },
+    {
+      "pregunta": "Hay 3 manzanas y te llevas 2. ¿Cuántas tienes tú?",
+      "correcta": "2",
+      "incorrectas": [
+        "1",
+        "3",
+        "0"
+      ],
+      "explicacion": "Las que te llevas son las que tienes: 2.",
+      "dibujo": "🍎"
+    },
+    {
+      "pregunta": "¿Qué número, si le das la vuelta, vale 3 más?",
+      "correcta": "6",
+      "incorrectas": [
+        "8",
+        "1",
+        "0"
+      ],
+      "explicacion": "6 al revés es 9, que es 3 más.",
+      "dibujo": "🔄"
+    },
+    {
+      "pregunta": "Va a la escuela todos los días pero nunca aprende nada. ¿Qué es?",
+      "correcta": "La mochila",
+      "incorrectas": [
+        "El profesor",
+        "El autobús",
+        "El conserje"
+      ],
+      "explicacion": "La mochila va contigo pero no aprende.",
+      "dibujo": "🎒"
+    },
+    {
+      "pregunta": "¿Qué es más largo: un año o 12 meses?",
+      "correcta": "Igual",
+      "incorrectas": [
+        "Un año",
+        "12 meses",
+        "Depende"
+      ],
+      "explicacion": "Un año tiene 12 meses.",
+      "dibujo": "📆"
+    },
+    {
+      "pregunta": "En una carrera, adelantas al último. ¿En qué posición vas?",
+      "correcta": "Imposible: nadie va detrás del último",
+      "incorrectas": [
+        "Penúltimo",
+        "Último",
+        "Primero"
+      ],
+      "explicacion": "Si eres el último, no hay nadie detrás a quien adelantar.",
+      "dibujo": "🏁"
+    },
+    {
+      "pregunta": "¿Qué puedes atrapar pero no lanzar?",
+      "correcta": "Un resfriado",
+      "incorrectas": [
+        "Una pelota",
+        "Un pez",
+        "Una piedra"
+      ],
+      "explicacion": "Puedes «pillar» un resfriado, pero no lanzarlo.",
+      "dibujo": "🤧"
+    },
+    {
+      "pregunta": "¿Qué tiene que pasar para que un número 8 se convierta en 0?",
+      "correcta": "Quitarle la cintura",
+      "incorrectas": [
+        "Sumarle 2",
+        "Darle la vuelta",
+        "Restarle 1"
+      ],
+      "explicacion": "Si le quitas la parte de en medio al 8, queda un 0.",
+      "dibujo": "8️⃣"
+    },
+    {
+      "pregunta": "Si hay 4 esquinas en una habitación y en cada esquina hay un gato, y cada gato ve 3 gatos, ¿cuántos gatos hay?",
+      "correcta": "4",
+      "incorrectas": [
+        "16",
+        "12",
+        "7"
+      ],
+      "explicacion": "Cada uno ve a los otros tres: son 4.",
+      "dibujo": "🐈"
+    },
+    {
+      "pregunta": "¿Qué es lo que se rompe sin tocarlo?",
+      "correcta": "Una promesa",
+      "incorrectas": [
+        "Un plato",
+        "Un hilo",
+        "Un globo"
+      ],
+      "explicacion": "Las promesas se rompen si no las cumples.",
+      "dibujo": "🤝"
+    }
+  ]
+}

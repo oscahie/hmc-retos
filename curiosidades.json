@@ -2,195 +2,403 @@
   "curiosidades": [
     {
       "dibujo": "🐙",
-      "texto": "Los pulpos tienen tres corazones y la sangre azul."
+      "texto": "Los pulpos tienen tres corazones y la sangre azul.",
+      "edad": 5
     },
     {
       "dibujo": "🐌",
-      "texto": "Algunos caracoles pueden dormir hasta tres años seguidos."
+      "texto": "Algunos caracoles pueden dormir hasta tres años seguidos.",
+      "edad": 7
     },
     {
       "dibujo": "🦒",
-      "texto": "La lengua de una jirafa mide casi medio metro y es de color oscuro."
+      "texto": "La lengua de una jirafa mide casi medio metro y es de color oscuro.",
+      "edad": 7
     },
     {
       "dibujo": "🐝",
-      "texto": "Las abejas se cuentan dónde están las flores bailando."
+      "texto": "Las abejas se cuentan dónde están las flores bailando.",
+      "edad": 7
     },
     {
       "dibujo": "🦈",
-      "texto": "Los tiburones ya existían antes que los dinosaurios."
+      "texto": "Los tiburones ya existían antes que los dinosaurios.",
+      "edad": 7
     },
     {
       "dibujo": "🐘",
-      "texto": "Los elefantes no pueden saltar."
+      "texto": "Los elefantes no pueden saltar.",
+      "edad": 5
     },
     {
       "dibujo": "🦘",
-      "texto": "Los canguros no pueden andar hacia atrás."
+      "texto": "Los canguros no pueden andar hacia atrás.",
+      "edad": 5
     },
     {
       "dibujo": "🐧",
-      "texto": "Los pingüinos emperador aguantan el frío apretándose todos juntos en grupo."
+      "texto": "Los pingüinos emperador aguantan el frío apretándose todos juntos en grupo.",
+      "edad": 5
     },
     {
       "dibujo": "🦉",
-      "texto": "Los búhos pueden girar la cabeza muchísimo: casi tres cuartos de vuelta."
+      "texto": "Los búhos pueden girar la cabeza muchísimo: casi tres cuartos de vuelta.",
+      "edad": 7
     },
     {
       "dibujo": "🐢",
-      "texto": "Algunas tortugas gigantes viven más de 150 años."
+      "texto": "Algunas tortugas gigantes viven más de 150 años.",
+      "edad": 5
     },
     {
       "dibujo": "🐬",
-      "texto": "Los delfines duermen con medio cerebro despierto."
+      "texto": "Los delfines duermen con medio cerebro despierto.",
+      "edad": 7
     },
     {
       "dibujo": "🦩",
-      "texto": "Los flamencos son rosas por lo que comen: gambitas y algas."
+      "texto": "Los flamencos son rosas por lo que comen: gambitas y algas.",
+      "edad": 5
     },
     {
       "dibujo": "🐨",
-      "texto": "Los koalas duermen unas 20 horas al día."
+      "texto": "Los koalas duermen unas 20 horas al día.",
+      "edad": 5
     },
     {
       "dibujo": "🐳",
-      "texto": "La ballena azul es el animal más grande que ha existido nunca, más que cualquier dinosaurio."
+      "texto": "La ballena azul es el animal más grande que ha existido nunca, más que cualquier dinosaurio.",
+      "edad": 7
     },
     {
       "dibujo": "🕷️",
-      "texto": "El hilo de las arañas es más fuerte que un hilo de acero del mismo grosor."
+      "texto": "El hilo de las arañas es más fuerte que un hilo de acero del mismo grosor.",
+      "edad": 7
     },
     {
       "dibujo": "🐜",
-      "texto": "Las hormigas pueden levantar muchas veces su propio peso."
+      "texto": "Las hormigas pueden levantar muchas veces su propio peso.",
+      "edad": 7
     },
     {
       "dibujo": "🦔",
-      "texto": "Un erizo tiene unas 5.000 púas."
+      "texto": "Un erizo tiene unas 5.000 púas.",
+      "edad": 5
     },
     {
       "dibujo": "🐸",
-      "texto": "Las ranas beben agua a través de la piel."
+      "texto": "Las ranas beben agua a través de la piel.",
+      "edad": 5
     },
     {
       "dibujo": "🦋",
-      "texto": "Las mariposas saborean con las patas."
+      "texto": "Las mariposas saborean con las patas.",
+      "edad": 5
     },
     {
       "dibujo": "🐄",
-      "texto": "Las vacas tienen mejores amigas y se ponen tristes si las separan."
+      "texto": "Las vacas tienen mejores amigas y se ponen tristes si las separan.",
+      "edad": 5
     },
     {
       "dibujo": "🌞",
-      "texto": "La luz del Sol tarda unos 8 minutos en llegar a la Tierra."
+      "texto": "La luz del Sol tarda unos 8 minutos en llegar a la Tierra.",
+      "edad": 7
     },
     {
       "dibujo": "🌕",
-      "texto": "En la Luna no hay viento, así que las huellas de los astronautas siguen allí."
+      "texto": "En la Luna no hay viento, así que las huellas de los astronautas siguen allí.",
+      "edad": 7
     },
     {
       "dibujo": "🪐",
-      "texto": "Saturno flota: si hubiera una bañera gigante, no se hundiría."
+      "texto": "Saturno flota: si hubiera una bañera gigante, no se hundiría.",
+      "edad": 7
     },
     {
       "dibujo": "🔴",
-      "texto": "En Marte hay un volcán tres veces más alto que el Everest: el monte Olimpo."
+      "texto": "En Marte hay un volcán tres veces más alto que el Everest: el monte Olimpo.",
+      "edad": 7
     },
     {
       "dibujo": "🌍",
-      "texto": "La Tierra da una vuelta al Sol cada 365 días y un cuarto: por eso hay años bisiestos."
+      "texto": "La Tierra da una vuelta al Sol cada 365 días y un cuarto: por eso hay años bisiestos.",
+      "edad": 7
     },
     {
       "dibujo": "⭐",
-      "texto": "Hay más estrellas en el universo que granos de arena en todas las playas de la Tierra."
+      "texto": "Hay más estrellas en el universo que granos de arena en todas las playas de la Tierra.",
+      "edad": 7
     },
     {
       "dibujo": "☄️",
-      "texto": "Un día en Venus dura más que un año en Venus."
+      "texto": "Un día en Venus dura más que un año en Venus.",
+      "edad": 7
     },
     {
       "dibujo": "🚀",
-      "texto": "En el espacio los astronautas crecen un poco porque la espalda se estira."
+      "texto": "En el espacio los astronautas crecen un poco porque la espalda se estira.",
+      "edad": 7
     },
     {
       "dibujo": "🌈",
-      "texto": "Para ver un arcoíris, el Sol tiene que estar a tu espalda."
+      "texto": "Para ver un arcoíris, el Sol tiene que estar a tu espalda.",
+      "edad": 7
     },
     {
       "dibujo": "❄️",
-      "texto": "Todos los copos de nieve tienen seis puntas."
+      "texto": "Todos los copos de nieve tienen seis puntas.",
+      "edad": 5
     },
     {
       "dibujo": "⚡",
-      "texto": "Un rayo está más caliente que la superficie del Sol."
+      "texto": "Un rayo está más caliente que la superficie del Sol.",
+      "edad": 7
     },
     {
       "dibujo": "🌋",
-      "texto": "Debajo del mar hay más volcanes que en tierra firme."
+      "texto": "Debajo del mar hay más volcanes que en tierra firme.",
+      "edad": 7
     },
     {
       "dibujo": "💧",
-      "texto": "Casi toda el agua de la Tierra es salada; la dulce es muy poquita."
+      "texto": "Casi toda el agua de la Tierra es salada; la dulce es muy poquita.",
+      "edad": 7
     },
     {
       "dibujo": "🌳",
-      "texto": "Los árboles más viejos del mundo tienen casi 5.000 años."
-    },
-    {
-      "dibujo": "🍌",
-      "texto": "Los plátanos son un poquito radiactivos, pero no pasa nada por comerlos."
-    },
-    {
-      "dibujo": "🍓",
-      "texto": "La fresa es la única fruta con las semillas por fuera."
+      "texto": "Los árboles más viejos del mundo tienen casi 5.000 años.",
+      "edad": 7
     },
     {
       "dibujo": "🥕",
-      "texto": "Las primeras zanahorias eran moradas, no naranjas."
+      "texto": "Las primeras zanahorias eran moradas, no naranjas.",
+      "edad": 5
     },
     {
       "dibujo": "🍯",
-      "texto": "La miel no se estropea nunca: se ha encontrado miel comestible en tumbas egipcias."
+      "texto": "La miel no se estropea nunca: se ha encontrado miel comestible en tumbas egipcias.",
+      "edad": 5
     },
     {
       "dibujo": "🦴",
-      "texto": "Un bebé tiene unos 300 huesos y un adulto 206: algunos se juntan al crecer."
+      "texto": "Un bebé tiene unos 300 huesos y un adulto 206: algunos se juntan al crecer.",
+      "edad": 7
     },
     {
       "dibujo": "👃",
-      "texto": "La nariz puede distinguir muchísimos olores distintos."
+      "texto": "La nariz puede distinguir muchísimos olores distintos.",
+      "edad": 7
     },
     {
       "dibujo": "😴",
-      "texto": "Mientras duermes, tu cerebro ordena lo que has aprendido durante el día."
+      "texto": "Mientras duermes, tu cerebro ordena lo que has aprendido durante el día.",
+      "edad": 7
     },
     {
       "dibujo": "👅",
-      "texto": "Cada persona tiene una huella de la lengua distinta, como la de los dedos."
+      "texto": "Cada persona tiene una huella de la lengua distinta, como la de los dedos.",
+      "edad": 7
     },
     {
       "dibujo": "❤️",
-      "texto": "Tu corazón late unas 100.000 veces al día."
+      "texto": "Tu corazón late unas 100.000 veces al día.",
+      "edad": 7
     },
     {
       "dibujo": "🗼",
-      "texto": "La torre Eiffel crece unos centímetros en verano por el calor."
+      "texto": "La torre Eiffel crece unos centímetros en verano por el calor.",
+      "edad": 7
     },
     {
       "dibujo": "🏰",
-      "texto": "La Gran Muralla China mide miles de kilómetros: se tardaría meses en recorrerla andando."
+      "texto": "La Gran Muralla China mide miles de kilómetros: se tardaría meses en recorrerla andando.",
+      "edad": 7
     },
     {
       "dibujo": "🎹",
-      "texto": "Un piano tiene 88 teclas: 52 blancas y 36 negras."
+      "texto": "Un piano tiene 88 teclas: 52 blancas y 36 negras.",
+      "edad": 5
     },
     {
       "dibujo": "✏️",
-      "texto": "Con un solo lápiz se puede dibujar una raya de unos 50 kilómetros."
+      "texto": "Con un solo lápiz se puede dibujar una raya de unos 50 kilómetros.",
+      "edad": 7
     },
     {
-      "dibujo": "🧊",
-      "texto": "El agua caliente puede congelarse antes que la fría en algunas condiciones."
+      "dibujo": "🐱",
+      "texto": "Los gatos se pasan casi todo el día durmiendo: más de 12 horas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐶",
+      "texto": "Cada perro tiene la nariz con un dibujo distinto, como nuestras huellas de los dedos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐴",
+      "texto": "Los caballos pueden dormir de pie.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦆",
+      "texto": "Los patitos siguen a lo primero que ven al nacer, como si fuera su mamá.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐮",
+      "texto": "Las vacas tienen un estómago con cuatro partes.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐰",
+      "texto": "Cuando un conejo está muy contento, da saltitos en el aire.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦒",
+      "texto": "Las jirafas casi no duermen: a veces solo un ratito al día.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐌",
+      "texto": "Los caracoles tienen miles de dientes diminutos en la lengua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐝",
+      "texto": "Una abeja hace en toda su vida solo una cucharadita de miel.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦓",
+      "texto": "No hay dos cebras con las mismas rayas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐻",
+      "texto": "Los osos panda comen bambú casi todo el día.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐟",
+      "texto": "Los peces payaso viven entre las anémonas, que les protegen.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦜",
+      "texto": "Algunos loros pueden aprender a decir palabras.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐿️",
+      "texto": "Las ardillas esconden bellotas y se olvidan de muchas: ¡así nacen árboles nuevos!",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌻",
+      "texto": "Los girasoles jóvenes giran para mirar al sol.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌙",
+      "texto": "La Luna se aleja de la Tierra un poquito cada año, unos 4 centímetros.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍎",
+      "texto": "Las manzanas flotan en el agua porque tienen aire dentro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥚",
+      "texto": "Las gallinas ponen huevos de colores distintos: blancos, marrones ¡y hasta verdes!",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦷",
+      "texto": "Los tiburones pierden dientes toda su vida y les salen nuevos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐞",
+      "texto": "Las mariquitas se comen los bichitos que estropean las plantas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦴",
+      "texto": "El hueso más pequeño del cuerpo está dentro del oído y es más pequeño que un grano de arroz.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👁️",
+      "texto": "Parpadeamos unas 15 veces cada minuto sin darnos cuenta.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🫁",
+      "texto": "Respiramos unas 20.000 veces al día.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💪",
+      "texto": "Para sonreír usamos muchos músculos de la cara.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦕",
+      "texto": "El dinosaurio más largo medía tanto como tres autobuses en fila.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "La parte más profunda del mar es más honda que alto es el Everest.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌍",
+      "texto": "La Tierra gira tan rápido que en el ecuador vamos a más de 1.600 km por hora sin notarlo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "☀️",
+      "texto": "En el Sol cabrían más de un millón de Tierras.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧲",
+      "texto": "La Tierra es como un imán gigante: por eso funcionan las brújulas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐋",
+      "texto": "El corazón de una ballena azul es tan grande como un coche pequeño.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐦",
+      "texto": "Los colibríes mueven las alas tan rápido que zumban.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦎",
+      "texto": "Algunas lagartijas sueltan la cola para escapar, y les vuelve a crecer.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐜",
+      "texto": "Hay más hormigas en el mundo que personas: muchísimas más.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏔️",
+      "texto": "El Everest crece un poquito cada año.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📚",
+      "texto": "La biblioteca más grande del mundo tiene más de 170 millones de cosas guardadas.",
+      "edad": 7
     }
   ]
 }

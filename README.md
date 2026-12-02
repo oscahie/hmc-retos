@@ -2,18 +2,21 @@
 
 Contenido de los retos diarios de la sección «Descubre» del panel de casa. La tablet descarga estos ficheros una vez al día; si no hay conexión usa la última copia buena.
 
-Las mates, los números, las series y el tiempo se generan en la app. Aquí está el resto:
+Las mates, los números, las series, la lógica, el tiempo y el inglés se generan en la app (aquí solo está su vocabulario). Lo demás son **bancos de preguntas por niveles**:
 
 | Fichero | Qué contiene |
 |---|---|
-| `saber/nivel-N.json` | Preguntas de cultura general. Cada nivel tiene `nombre`, `edad` orientativa y `preguntas`. |
-| `ingles.json` | Vocabulario y colores con dibujo, palabra en castellano y en inglés. |
+| `retos.json` | La lista de bancos. Cada uno es un reto más en la tablet. |
+| `saber/`, `acertijos/`, `verdad-o-mentira/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
+| `ingles.json` | Vocabulario y colores (dibujo, castellano, inglés). |
 | `logica.json` | Grupos para «¿Cuál no es del grupo?» (`facil` para los primeros niveles) y parejas («va con»). |
-| `curiosidades.json` | Tarjetas «¿Sabías que…?». |
+| `curiosidades.json` | Tarjetas «¿Sabías que…?», con `edad` (5 = vale para Álex, 7 = para mayores). |
 
-## Añadir una pregunta
+Cada día salen 6 retos por niño, turnándose entre todos los temas. Cada niño tiene su nivel en cada tema y sube o baja solo según cómo le va.
 
-En `saber/nivel-N.json`, dentro de `preguntas`:
+## Añadir preguntas
+
+En `<banco>/nivel-N.json`, dentro de `preguntas`:
 
 ```json
 {
@@ -25,9 +28,20 @@ En `saber/nivel-N.json`, dentro de `preguntas`:
 }
 ```
 
-`dibujo` es opcional. En los niveles 1 y 2 la pregunta se lee en voz alta, así que mejor respuestas con dibujos o muy cortas.
+- `incorrectas` lleva de 1 a 3 respuestas (en «¿Verdad o mentira?» solo una).
+- `dibujo` es opcional.
+- En los niveles que se leen en voz alta (`voz_hasta` en `retos.json`), mejor respuestas con dibujos o muy cortas.
 
-Para añadir un nivel nuevo, crea `saber/nivel-5.json` con la misma forma; la tablet lo coge sola.
+## Añadir un nivel o un reto nuevo
+
+- **Nivel nuevo:** crea `nivel-5.json` en la carpeta y sube `niveles` en `retos.json`.
+- **Reto nuevo:** crea una carpeta (por ejemplo `animales/`) con sus niveles y añádelo a `retos.json`:
+
+```json
+{ "id": "animales", "nombre": "Animales", "icono": "🐾", "niveles": 3, "voz_hasta": 1, "inicio": { "alex": 1, "abril": 2 } }
+```
+
+`voz_hasta`: hasta qué nivel se lee la pregunta en voz alta. `inicio`: nivel con el que empieza cada niño.
 
 ## Comprobar
 

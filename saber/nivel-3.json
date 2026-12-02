@@ -420,6 +420,237 @@
       ],
       "explicacion": "En verde se puede cruzar, mirando antes.",
       "dibujo": "🚦"
+    },
+    {
+      "pregunta": "¿Cuál es la capital de Francia?",
+      "correcta": "París",
+      "incorrectas": [
+        "Londres",
+        "Roma",
+        "Berlín"
+      ],
+      "explicacion": "París es la capital de Francia.",
+      "dibujo": "🇫🇷"
+    },
+    {
+      "pregunta": "¿Cuál es la capital de Italia?",
+      "correcta": "Roma",
+      "incorrectas": [
+        "Milán",
+        "París",
+        "Lisboa"
+      ],
+      "explicacion": "Roma es la capital de Italia.",
+      "dibujo": "🇮🇹"
+    },
+    {
+      "pregunta": "¿Cuál es la capital de Portugal?",
+      "correcta": "Lisboa",
+      "incorrectas": [
+        "Oporto",
+        "Madrid",
+        "Roma"
+      ],
+      "explicacion": "Lisboa es la capital de Portugal.",
+      "dibujo": "🇵🇹"
+    },
+    {
+      "pregunta": "¿Qué país está al lado de España, al oeste?",
+      "correcta": "Portugal",
+      "incorrectas": [
+        "Francia",
+        "Italia",
+        "Marruecos"
+      ],
+      "explicacion": "Portugal está a nuestro lado.",
+      "dibujo": "🗺️"
+    },
+    {
+      "pregunta": "¿Qué hay en el centro del sistema solar?",
+      "correcta": "El Sol",
+      "incorrectas": [
+        "La Tierra",
+        "La Luna",
+        "Marte"
+      ],
+      "explicacion": "Los planetas giran alrededor del Sol.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "¿Cuántas horas tiene un día?",
+      "correcta": "24",
+      "incorrectas": [
+        "12",
+        "10",
+        "60"
+      ],
+      "explicacion": "Un día completo tiene 24 horas.",
+      "dibujo": "🕐"
+    },
+    {
+      "pregunta": "¿Cuántos minutos tiene una hora?",
+      "correcta": "60",
+      "incorrectas": [
+        "100",
+        "30",
+        "24"
+      ],
+      "explicacion": "Una hora son 60 minutos.",
+      "dibujo": "⏱️"
+    },
+    {
+      "pregunta": "¿En qué ciudad juega el Real Madrid?",
+      "correcta": "Madrid",
+      "incorrectas": [
+        "Barcelona",
+        "Sevilla",
+        "Bilbao"
+      ],
+      "explicacion": "¡Se llama como la ciudad!",
+      "dibujo": "⚽"
+    },
+    {
+      "pregunta": "¿Qué fiesta se celebra el 25 de diciembre?",
+      "correcta": "Navidad",
+      "incorrectas": [
+        "Carnaval",
+        "Halloween",
+        "San Juan"
+      ],
+      "explicacion": "El 25 de diciembre es Navidad.",
+      "dibujo": "🎄"
+    },
+    {
+      "pregunta": "¿Qué se celebra disfrazándose en febrero?",
+      "correcta": "Carnaval",
+      "incorrectas": [
+        "Navidad",
+        "Reyes",
+        "Semana Santa"
+      ],
+      "explicacion": "En Carnaval nos disfrazamos.",
+      "dibujo": "🎭"
+    },
+    {
+      "pregunta": "¿En qué ciudad está la Sagrada Familia?",
+      "correcta": "Barcelona",
+      "incorrectas": [
+        "Madrid",
+        "Valencia",
+        "Sevilla"
+      ],
+      "explicacion": "La diseñó Gaudí.",
+      "dibujo": "⛪"
+    },
+    {
+      "pregunta": "¿Qué idioma se habla en Francia?",
+      "correcta": "Francés",
+      "incorrectas": [
+        "Inglés",
+        "Italiano",
+        "Alemán"
+      ],
+      "explicacion": "En Francia se habla francés.",
+      "dibujo": "🇫🇷"
+    },
+    {
+      "pregunta": "¿Cuántos lados tiene un triángulo?",
+      "correcta": "3",
+      "incorrectas": [
+        "4",
+        "5",
+        "6"
+      ],
+      "explicacion": "Tri- significa tres.",
+      "dibujo": "🔺"
+    },
+    {
+      "pregunta": "¿Cuántos lados tiene un cuadrado?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "5",
+        "8"
+      ],
+      "explicacion": "Cuatro lados iguales.",
+      "dibujo": "🟥"
+    },
+    {
+      "pregunta": "¿Qué animal es el símbolo de Australia?",
+      "correcta": "El canguro",
+      "incorrectas": [
+        "El león",
+        "El oso",
+        "El elefante"
+      ],
+      "explicacion": "Los canguros viven allí.",
+      "dibujo": "🦘"
+    },
+    {
+      "pregunta": "¿Qué famoso reloj está en Londres?",
+      "correcta": "El Big Ben",
+      "incorrectas": [
+        "La Torre Eiffel",
+        "El Coliseo",
+        "La Alhambra"
+      ],
+      "explicacion": "El Big Ben es una gran campana con reloj.",
+      "dibujo": "🕰️"
+    },
+    {
+      "pregunta": "¿Dónde está la Alhambra?",
+      "correcta": "Granada",
+      "incorrectas": [
+        "Madrid",
+        "Bilbao",
+        "Valencia"
+      ],
+      "explicacion": "Es un palacio árabe en Granada.",
+      "dibujo": "🏰"
+    },
+    {
+      "pregunta": "¿Qué instrumento se toca soplando?",
+      "correcta": "La flauta",
+      "incorrectas": [
+        "El tambor",
+        "El piano",
+        "La guitarra"
+      ],
+      "explicacion": "La flauta se toca soplando.",
+      "dibujo": "🪈"
+    },
+    {
+      "pregunta": "¿Qué deporte se juega con raqueta y una pelota amarilla?",
+      "correcta": "Tenis",
+      "incorrectas": [
+        "Fútbol",
+        "Baloncesto",
+        "Natación"
+      ],
+      "explicacion": "Rafa Nadal es un tenista famoso.",
+      "dibujo": "🎾"
+    },
+    {
+      "pregunta": "¿Qué deporte se juega metiendo la pelota en una canasta?",
+      "correcta": "Baloncesto",
+      "incorrectas": [
+        "Fútbol",
+        "Tenis",
+        "Golf"
+      ],
+      "explicacion": "En baloncesto se encesta.",
+      "dibujo": "🏀"
+    },
+    {
+      "pregunta": "¿En qué continente están los leones salvajes?",
+      "correcta": "África",
+      "incorrectas": [
+        "Europa",
+        "Antártida",
+        "Oceanía"
+      ],
+      "explicacion": "La mayoría viven en África.",
+      "dibujo": "🦁"
     }
   ]
 }

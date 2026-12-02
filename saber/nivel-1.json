@@ -402,6 +402,207 @@
         "🦶"
       ],
       "explicacion": "Vemos con los ojos."
+    },
+    {
+      "pregunta": "¿Qué animal tiene una melena?",
+      "correcta": "🦁",
+      "incorrectas": [
+        "🐯",
+        "🐻",
+        "🐺"
+      ],
+      "explicacion": "El león macho tiene melena."
+    },
+    {
+      "pregunta": "¿Qué usamos para cortar papel?",
+      "correcta": "✂️",
+      "incorrectas": [
+        "🥄",
+        "🪥",
+        "🔑"
+      ],
+      "explicacion": "Con las tijeras, ¡con cuidado!"
+    },
+    {
+      "pregunta": "¿Qué animal vive en una colmena?",
+      "correcta": "🐝",
+      "incorrectas": [
+        "🐜",
+        "🐞",
+        "🦋"
+      ],
+      "explicacion": "Las abejas viven en colmenas."
+    },
+    {
+      "pregunta": "¿Qué fruta es morada y viene en racimos?",
+      "correcta": "🍇",
+      "incorrectas": [
+        "🍎",
+        "🍌",
+        "🍊"
+      ],
+      "explicacion": "Las uvas crecen en racimos."
+    },
+    {
+      "pregunta": "¿Qué ponemos en el árbol de Navidad arriba del todo?",
+      "correcta": "⭐",
+      "incorrectas": [
+        "🌙",
+        "🍎",
+        "🎈"
+      ],
+      "explicacion": "Suele llevar una estrella."
+    },
+    {
+      "pregunta": "¿Qué se derrite al sol?",
+      "correcta": "⛄",
+      "incorrectas": [
+        "🪨",
+        "🌳",
+        "🧱"
+      ],
+      "explicacion": "El muñeco de nieve se derrite con el calor."
+    },
+    {
+      "pregunta": "¿Qué animal da saltos y vive en el estanque?",
+      "correcta": "🐸",
+      "incorrectas": [
+        "🐔",
+        "🐮",
+        "🐴"
+      ],
+      "explicacion": "La rana vive en el estanque."
+    },
+    {
+      "pregunta": "¿Con qué se barre el suelo?",
+      "correcta": "🧹",
+      "incorrectas": [
+        "🪣",
+        "🧽",
+        "🪥"
+      ],
+      "explicacion": "Con la escoba."
+    },
+    {
+      "pregunta": "¿Qué necesita un coche para andar?",
+      "correcta": "⛽",
+      "incorrectas": [
+        "🥛",
+        "🍞",
+        "💧"
+      ],
+      "explicacion": "Gasolina, o electricidad si es eléctrico."
+    },
+    {
+      "pregunta": "¿Qué animal hace «quac, quac»?",
+      "correcta": "🦆",
+      "incorrectas": [
+        "🐔",
+        "🐦",
+        "🐧"
+      ],
+      "explicacion": "El pato hace «cuac»."
+    },
+    {
+      "pregunta": "¿Qué ponemos en la cabeza para ir en bici?",
+      "correcta": "⛑️",
+      "incorrectas": [
+        "👑",
+        "🎩",
+        "🧢"
+      ],
+      "explicacion": "El casco protege la cabeza."
+    },
+    {
+      "pregunta": "¿Qué animal es muy grande y negro con blanco, y come bambú?",
+      "correcta": "🐼",
+      "incorrectas": [
+        "🐻",
+        "🐨",
+        "🦓"
+      ],
+      "explicacion": "El oso panda."
+    },
+    {
+      "pregunta": "¿Qué se usa para ver cosas muy lejanas en el cielo?",
+      "correcta": "🔭",
+      "incorrectas": [
+        "🔬",
+        "👓",
+        "📷"
+      ],
+      "explicacion": "Con el telescopio."
+    },
+    {
+      "pregunta": "¿Qué hace la oruga cuando crece?",
+      "correcta": "🦋",
+      "incorrectas": [
+        "🐝",
+        "🐞",
+        "🐛"
+      ],
+      "explicacion": "Se convierte en mariposa."
+    },
+    {
+      "pregunta": "¿Qué tiene el pez en el cuerpo?",
+      "correcta": "Escamas",
+      "incorrectas": [
+        "Plumas",
+        "Pelo",
+        "Lana"
+      ],
+      "explicacion": "Los peces tienen escamas.",
+      "dibujo": "🐟"
+    },
+    {
+      "pregunta": "¿Qué comemos en el desayuno con leche?",
+      "correcta": "🥣",
+      "incorrectas": [
+        "🍝",
+        "🍕",
+        "🍔"
+      ],
+      "explicacion": "Cereales con leche."
+    },
+    {
+      "pregunta": "¿Qué animal vive en el mar y tiene 8 brazos?",
+      "correcta": "🐙",
+      "incorrectas": [
+        "🦀",
+        "🐠",
+        "🐬"
+      ],
+      "explicacion": "El pulpo."
+    },
+    {
+      "pregunta": "¿Dónde viven los pájaros?",
+      "correcta": "🪺",
+      "incorrectas": [
+        "🏠",
+        "🚗",
+        "🛁"
+      ],
+      "explicacion": "En nidos en los árboles."
+    },
+    {
+      "pregunta": "¿Qué se pone el bombero en la cabeza?",
+      "correcta": "⛑️",
+      "incorrectas": [
+        "🎩",
+        "👑",
+        "🧢"
+      ],
+      "explicacion": "Un casco para protegerse."
+    },
+    {
+      "pregunta": "¿Qué es frío y lo tomamos en verano?",
+      "correcta": "🍦",
+      "incorrectas": [
+        "☕",
+        "🍲",
+        "🫖"
+      ],
+      "explicacion": "El helado está frío."
     }
   ]
 }

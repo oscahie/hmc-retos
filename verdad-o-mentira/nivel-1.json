@@ -1,0 +1,232 @@
+{
+  "nivel": 1,
+  "nombre": "Animales y cosas",
+  "edad": "5-6",
+  "preguntas": [
+    {
+      "pregunta": "Los peces viven en el agua.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sí, los peces viven en ríos, lagos y el mar.",
+      "dibujo": "🐟"
+    },
+    {
+      "pregunta": "Las vacas vuelan.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "¡Las vacas no vuelan! Andan por el campo.",
+      "dibujo": "🐮"
+    },
+    {
+      "pregunta": "Los pájaros tienen plumas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Todos los pájaros tienen plumas.",
+      "dibujo": "🐦"
+    },
+    {
+      "pregunta": "El sol sale por la noche.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El sol se ve de día; de noche vemos la luna.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "El hielo está frío.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El hielo es agua congelada, ¡muy fría!",
+      "dibujo": "🧊"
+    },
+    {
+      "pregunta": "Los perros dicen «miau».",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los perros dicen «guau»; los gatos, «miau».",
+      "dibujo": "🐶"
+    },
+    {
+      "pregunta": "Las gallinas ponen huevos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sí, de los huevos salen los pollitos.",
+      "dibujo": "🐔"
+    },
+    {
+      "pregunta": "Las plantas necesitan agua.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sin agua las plantas se secan.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "Los elefantes son muy pequeños.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "¡Son enormes! Es el animal de tierra más grande.",
+      "dibujo": "🐘"
+    },
+    {
+      "pregunta": "Las arañas tienen 8 patas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sí, ocho patas.",
+      "dibujo": "🕷️"
+    },
+    {
+      "pregunta": "El fuego está frío.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El fuego quema: está muy caliente.",
+      "dibujo": "🔥"
+    },
+    {
+      "pregunta": "Las ranas saltan.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las ranas tienen patas muy fuertes para saltar.",
+      "dibujo": "🐸"
+    },
+    {
+      "pregunta": "Los caracoles corren muy rápido.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los caracoles van muy despacio.",
+      "dibujo": "🐌"
+    },
+    {
+      "pregunta": "La nieve es blanca.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La nieve es blanca y fría.",
+      "dibujo": "❄️"
+    },
+    {
+      "pregunta": "Los plátanos son azules.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los plátanos son amarillos (y verdes si no están maduros).",
+      "dibujo": "🍌"
+    },
+    {
+      "pregunta": "Las abejas hacen miel.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sí, con el néctar de las flores.",
+      "dibujo": "🐝"
+    },
+    {
+      "pregunta": "Los coches tienen ruedas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Normalmente cuatro.",
+      "dibujo": "🚗"
+    },
+    {
+      "pregunta": "Las tortugas llevan su casa a cuestas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su caparazón es su casa.",
+      "dibujo": "🐢"
+    },
+    {
+      "pregunta": "Los gatos tienen bigotes.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Les ayudan a medir por dónde caben.",
+      "dibujo": "🐱"
+    },
+    {
+      "pregunta": "Las nubes están hechas de algodón.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Están hechas de gotitas de agua.",
+      "dibujo": "☁️"
+    },
+    {
+      "pregunta": "Por la noche salen las estrellas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Siempre están, pero de noche se ven.",
+      "dibujo": "⭐"
+    },
+    {
+      "pregunta": "Los peces tienen patas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los peces tienen aletas, no patas.",
+      "dibujo": "🐠"
+    },
+    {
+      "pregunta": "La leche viene de la vaca.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La leche que bebemos suele ser de vaca.",
+      "dibujo": "🥛"
+    },
+    {
+      "pregunta": "Los osos duermen mucho en invierno.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Muchos osos hibernan.",
+      "dibujo": "🐻"
+    },
+    {
+      "pregunta": "Las mariposas antes son orugas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La oruga se convierte en mariposa.",
+      "dibujo": "🦋"
+    }
+  ]
+}

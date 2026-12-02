@@ -398,6 +398,226 @@
       ],
       "explicacion": "El búho caza de noche.",
       "dibujo": "🦉"
+    },
+    {
+      "pregunta": "¿Cuántas patas tiene un perro?",
+      "correcta": "4",
+      "incorrectas": [
+        "2",
+        "6",
+        "8"
+      ],
+      "explicacion": "Cuatro patas.",
+      "dibujo": "🐶"
+    },
+    {
+      "pregunta": "¿Cuántos ojos tenemos?",
+      "correcta": "2",
+      "incorrectas": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explicacion": "Tenemos dos ojos.",
+      "dibujo": "👀"
+    },
+    {
+      "pregunta": "¿Qué animal tiene la piel con rayas naranjas y negras?",
+      "correcta": "El tigre",
+      "incorrectas": [
+        "El león",
+        "La cebra",
+        "El leopardo"
+      ],
+      "explicacion": "El tigre tiene rayas.",
+      "dibujo": "🐯"
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo usamos para masticar?",
+      "correcta": "Los dientes",
+      "incorrectas": [
+        "Las orejas",
+        "Los codos",
+        "Las rodillas"
+      ],
+      "explicacion": "Masticamos con los dientes.",
+      "dibujo": "🦷"
+    },
+    {
+      "pregunta": "¿Qué se forma cuando hace mucho frío en los charcos?",
+      "correcta": "Hielo",
+      "incorrectas": [
+        "Arena",
+        "Barro caliente",
+        "Vapor"
+      ],
+      "explicacion": "El agua se congela.",
+      "dibujo": "🧊"
+    },
+    {
+      "pregunta": "¿Qué hacen las semillas cuando las plantas en tierra y las riegas?",
+      "correcta": "Crecen plantas",
+      "incorrectas": [
+        "Se convierten en piedras",
+        "Desaparecen",
+        "Se hacen caramelos"
+      ],
+      "explicacion": "De la semilla sale una plantita.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "¿Qué animal tiene el cuerpo cubierto de púas?",
+      "correcta": "El erizo",
+      "incorrectas": [
+        "El gato",
+        "El conejo",
+        "El pato"
+      ],
+      "explicacion": "Las púas le protegen.",
+      "dibujo": "🦔"
+    },
+    {
+      "pregunta": "¿Qué animal es el más alto del mundo?",
+      "correcta": "La jirafa",
+      "incorrectas": [
+        "El elefante",
+        "El caballo",
+        "El oso"
+      ],
+      "explicacion": "Puede medir más de 5 metros.",
+      "dibujo": "🦒"
+    },
+    {
+      "pregunta": "¿Qué sentido usamos para oler una flor?",
+      "correcta": "El olfato",
+      "incorrectas": [
+        "El oído",
+        "La vista",
+        "El gusto"
+      ],
+      "explicacion": "El olfato está en la nariz.",
+      "dibujo": "🌸"
+    },
+    {
+      "pregunta": "¿Qué sentido usamos para saborear?",
+      "correcta": "El gusto",
+      "incorrectas": [
+        "El tacto",
+        "El oído",
+        "La vista"
+      ],
+      "explicacion": "Saboreamos con la lengua.",
+      "dibujo": "👅"
+    },
+    {
+      "pregunta": "¿Qué animal hace la tela de seda?",
+      "correcta": "El gusano de seda",
+      "incorrectas": [
+        "La araña",
+        "La abeja",
+        "La hormiga"
+      ],
+      "explicacion": "Fabrica un capullo de seda.",
+      "dibujo": "🐛"
+    },
+    {
+      "pregunta": "¿Qué pájaro no puede volar pero corre muy rápido?",
+      "correcta": "El avestruz",
+      "incorrectas": [
+        "El loro",
+        "La paloma",
+        "El águila"
+      ],
+      "explicacion": "Es el ave más grande.",
+      "dibujo": "🦤"
+    },
+    {
+      "pregunta": "¿Qué animal vive en el desierto y aguanta mucho sin beber?",
+      "correcta": "El camello",
+      "incorrectas": [
+        "El pingüino",
+        "La rana",
+        "El pez"
+      ],
+      "explicacion": "Puede pasar días sin beber.",
+      "dibujo": "🐪"
+    },
+    {
+      "pregunta": "¿Qué parte de la planta es de colores y huele bien?",
+      "correcta": "La flor",
+      "incorrectas": [
+        "La raíz",
+        "El tallo",
+        "La tierra"
+      ],
+      "explicacion": "Las flores atraen a las abejas.",
+      "dibujo": "🌺"
+    },
+    {
+      "pregunta": "¿Qué necesitamos hacer cada noche para descansar?",
+      "correcta": "Dormir",
+      "incorrectas": [
+        "Correr",
+        "Comer helado",
+        "Saltar"
+      ],
+      "explicacion": "Dormir ayuda a crecer.",
+      "dibujo": "😴"
+    },
+    {
+      "pregunta": "¿De dónde sale el agua de los ríos?",
+      "correcta": "De la lluvia y la nieve de las montañas",
+      "incorrectas": [
+        "Del grifo",
+        "Del mar",
+        "De los árboles"
+      ],
+      "explicacion": "La lluvia y la nieve derretida bajan por los ríos.",
+      "dibujo": "🏞️"
+    },
+    {
+      "pregunta": "¿Qué animal tiene una concha y vive en el mar caminando de lado?",
+      "correcta": "El cangrejo",
+      "incorrectas": [
+        "El caracol",
+        "La tortuga",
+        "El pez"
+      ],
+      "explicacion": "Los cangrejos andan de lado.",
+      "dibujo": "🦀"
+    },
+    {
+      "pregunta": "¿Qué fruta tiene la piel peluda y es verde por dentro?",
+      "correcta": "El kiwi",
+      "incorrectas": [
+        "La manzana",
+        "El plátano",
+        "La uva"
+      ],
+      "explicacion": "El kiwi es peludito por fuera.",
+      "dibujo": "🥝"
+    },
+    {
+      "pregunta": "¿Cuántas estaciones tiene el año?",
+      "correcta": "4",
+      "incorrectas": [
+        "2",
+        "3",
+        "12"
+      ],
+      "explicacion": "Primavera, verano, otoño e invierno.",
+      "dibujo": "📅"
+    },
+    {
+      "pregunta": "¿Qué animal vive en la granja y nos da lana?",
+      "correcta": "La oveja",
+      "incorrectas": [
+        "La vaca",
+        "El cerdo",
+        "La gallina"
+      ],
+      "explicacion": "Con la lana se hacen jerséis.",
+      "dibujo": "🐑"
     }
   ]
 }
