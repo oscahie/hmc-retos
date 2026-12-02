@@ -264,6 +264,54 @@
       "tema": "animales"
     },
     {
+      "es": "león",
+      "palabra": "lehoi",
+      "tema": "animales",
+      "dibujo": "🦁"
+    },
+    {
+      "es": "oso",
+      "palabra": "hartz",
+      "tema": "animales",
+      "dibujo": "🐻"
+    },
+    {
+      "es": "mono",
+      "palabra": "tximino",
+      "tema": "animales",
+      "dibujo": "🐒"
+    },
+    {
+      "es": "tigre",
+      "palabra": "tigre",
+      "tema": "animales",
+      "dibujo": "🐯"
+    },
+    {
+      "es": "jirafa",
+      "palabra": "jirafa",
+      "tema": "animales",
+      "dibujo": "🦒"
+    },
+    {
+      "es": "cebra",
+      "palabra": "zebra",
+      "tema": "animales",
+      "dibujo": "🦓"
+    },
+    {
+      "es": "pingüino",
+      "palabra": "pinguino",
+      "tema": "animales",
+      "dibujo": "🐧"
+    },
+    {
+      "es": "zorro",
+      "palabra": "azeri",
+      "tema": "animales",
+      "dibujo": "🦊"
+    },
+    {
       "es": "cabeza",
       "palabra": "buru",
       "tema": "cuerpo humano"
@@ -501,6 +549,50 @@
     {
       "es": "espejo",
       "palabra": "ispilu",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "paraguas",
+      "palabra": "aterki",
+      "tema": "objetos cotidianos",
+      "dibujo": "☂️"
+    },
+    {
+      "es": "peine",
+      "palabra": "orrazi",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "cepillo",
+      "palabra": "eskuila",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "jabón",
+      "palabra": "xaboi",
+      "tema": "objetos cotidianos",
+      "dibujo": "🧼"
+    },
+    {
+      "es": "toalla",
+      "palabra": "eskuoihal",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "teléfono",
+      "palabra": "telefono",
+      "tema": "objetos cotidianos",
+      "dibujo": "☎️"
+    },
+    {
+      "es": "globo",
+      "palabra": "puxika",
+      "tema": "objetos cotidianos",
+      "dibujo": "🎈"
+    },
+    {
+      "es": "botella",
+      "palabra": "botila",
       "tema": "objetos cotidianos"
     }
   ]

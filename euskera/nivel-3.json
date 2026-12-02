@@ -231,7 +231,7 @@
     {
       "es": "coger",
       "palabra": "hartu",
-      "tema": "acciones con objetos"
+      "tema": "acciones"
     },
     {
       "es": "dar",
@@ -241,7 +241,7 @@
     {
       "es": "limpiar",
       "palabra": "garbitu",
-      "tema": "tareas de casa"
+      "tema": "acciones"
     },
     {
       "es": "preparar",
@@ -256,7 +256,8 @@
     {
       "es": "baño",
       "palabra": "komun",
-      "tema": "una habitación de casa"
+      "tema": "lugares y transportes",
+      "nota": "una habitación de casa"
     },
     {
       "es": "cocina",
@@ -281,7 +282,7 @@
     {
       "es": "camino",
       "palabra": "bide",
-      "tema": "un lugar por el que caminar"
+      "tema": "lugares y transportes"
     },
     {
       "es": "puente",
@@ -305,163 +306,286 @@
     },
     {
       "es": "¡Hola!",
-      "palabra": "Kaixo!"
+      "palabra": "Kaixo!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Adiós!",
-      "palabra": "Agur!"
+      "palabra": "Agur!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Buenos días!",
-      "palabra": "Egun on!"
+      "palabra": "Egun on!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Buenas tardes!",
-      "palabra": "Arratsalde on!"
+      "palabra": "Arratsalde on!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Buenas noches!",
-      "palabra": "Gabon!"
+      "palabra": "Gabon!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Hasta luego!",
-      "palabra": "Gero arte!"
+      "palabra": "Gero arte!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Hasta mañana!",
-      "palabra": "Bihar arte!"
+      "palabra": "Bihar arte!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Muchas gracias!",
-      "palabra": "Eskerrik asko!"
+      "palabra": "Eskerrik asko!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "De nada.",
-      "palabra": "Ez horregatik."
+      "palabra": "Ez horregatik.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Por favor.",
-      "palabra": "Mesedez."
+      "palabra": "Mesedez.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Perdona.",
-      "palabra": "Barkatu."
+      "palabra": "Barkatu.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Sí.",
-      "palabra": "Bai."
+      "palabra": "Bai.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "No.",
-      "palabra": "Ez."
+      "palabra": "Ez.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¿Qué tal?",
-      "palabra": "Zer moduz?"
+      "palabra": "Zer moduz?",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Bien.",
-      "palabra": "Ondo."
+      "palabra": "Ondo.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¿Cómo te llamas?",
-      "palabra": "Nola duzu izena?"
+      "palabra": "Nola duzu izena?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "Mi nombre es Ana.",
-      "palabra": "Nire izena Ana da."
+      "palabra": "Nire izena Ana da.",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Cuántos años tienes?",
-      "palabra": "Zenbat urte dituzu?"
+      "palabra": "Zenbat urte dituzu?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "Tengo siete años.",
-      "palabra": "Zazpi urte ditut."
+      "palabra": "Zazpi urte ditut.",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Dónde vives?",
-      "palabra": "Non bizi zara?"
+      "palabra": "Non bizi zara?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "Vivo en Bilbao.",
-      "palabra": "Bilbon bizi naiz."
+      "palabra": "Bilbon bizi naiz.",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "No entiendo.",
-      "palabra": "Ez dut ulertzen."
+      "palabra": "Ez dut ulertzen.",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "Otra vez, por favor.",
-      "palabra": "Berriro, mesedez."
+      "palabra": "Berriro, mesedez.",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "Despacio, por favor.",
-      "palabra": "Poliki, mesedez."
+      "palabra": "Poliki, mesedez.",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "Ayuda, por favor.",
-      "palabra": "Lagundu, mesedez."
+      "palabra": "Lagundu, mesedez.",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "¿Dónde está el baño?",
-      "palabra": "Non dago komuna?"
+      "palabra": "Non dago komuna?",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "¿Qué es esto?",
-      "palabra": "Zer da hau?"
+      "palabra": "Zer da hau?",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "Esto es un libro.",
-      "palabra": "Hau liburu bat da."
+      "palabra": "Hau liburu bat da.",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "¿Quién eres tú?",
-      "palabra": "Nor zara zu?"
+      "palabra": "Nor zara zu?",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "¿Qué quieres?",
-      "palabra": "Zer nahi duzu?"
+      "palabra": "Zer nahi duzu?",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "Quiero agua.",
-      "palabra": "Ura nahi dut."
+      "palabra": "Ura nahi dut.",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "Me gusta.",
-      "palabra": "Gustatzen zait."
+      "palabra": "Gustatzen zait.",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "No me gusta.",
-      "palabra": "Ez zait gustatzen."
+      "palabra": "Ez zait gustatzen.",
+      "tema": "comunicación y peticiones"
     },
     {
       "es": "Estoy en casa.",
-      "palabra": "Etxean nago."
+      "palabra": "Etxean nago.",
+      "tema": "indicaciones y despedidas"
     },
     {
       "es": "¡Vamos!",
-      "palabra": "Goazen!"
+      "palabra": "Goazen!",
+      "tema": "indicaciones y despedidas"
     },
     {
       "es": "¡Ven!",
-      "palabra": "Zatoz!"
+      "palabra": "Zatoz!",
+      "tema": "indicaciones y despedidas"
     },
     {
       "es": "¡Espera!",
-      "palabra": "Itxaron!"
+      "palabra": "Itxaron!",
+      "tema": "indicaciones y despedidas"
     },
     {
       "es": "¡Toma!",
-      "palabra": "Tori!"
+      "palabra": "Tori!",
+      "tema": "indicaciones y despedidas"
     },
     {
       "es": "¡Felicidades!",
-      "palabra": "Zorionak!"
+      "palabra": "Zorionak!",
+      "tema": "indicaciones y despedidas"
     },
     {
       "es": "¡Pásalo bien!",
-      "palabra": "Ondo pasa!"
+      "palabra": "Ondo pasa!",
+      "tema": "indicaciones y despedidas"
+    },
+    {
+      "es": "yo",
+      "palabra": "ni",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "tú",
+      "palabra": "zu",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "él o ella",
+      "palabra": "hura",
+      "tema": "personas y preguntas",
+      "nota": "para hablar de personas"
+    },
+    {
+      "es": "nosotros",
+      "palabra": "gu",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "vosotros",
+      "palabra": "zuek",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "ellos o ellas",
+      "palabra": "haiek",
+      "tema": "personas y preguntas",
+      "nota": "para hablar de personas"
+    },
+    {
+      "es": "quién",
+      "palabra": "nor",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "qué",
+      "palabra": "zer",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "mañana (día siguiente)",
+      "palabra": "bihar",
+      "tema": "tiempo",
+      "nota": "el día siguiente a hoy"
+    },
+    {
+      "es": "ahora",
+      "palabra": "orain",
+      "tema": "tiempo"
+    },
+    {
+      "es": "luego",
+      "palabra": "gero",
+      "tema": "tiempo"
+    },
+    {
+      "es": "siempre",
+      "palabra": "beti",
+      "tema": "tiempo"
+    },
+    {
+      "es": "nunca",
+      "palabra": "inoiz ez",
+      "tema": "tiempo"
+    },
+    {
+      "es": "mucho",
+      "palabra": "asko",
+      "tema": "cantidades"
+    },
+    {
+      "es": "poco",
+      "palabra": "gutxi",
+      "tema": "cantidades"
+    },
+    {
+      "es": "demasiado",
+      "palabra": "gehiegi",
+      "tema": "cantidades"
     }
   ]
 }

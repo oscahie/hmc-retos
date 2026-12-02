@@ -5,421 +5,606 @@
   "palabras": [
     {
       "es": "correr",
-      "palabra": "run"
+      "palabra": "run",
+      "tema": "acciones"
     },
     {
       "es": "caminar",
-      "palabra": "walk"
+      "palabra": "walk",
+      "tema": "acciones"
     },
     {
       "es": "saltar",
-      "palabra": "jump"
+      "palabra": "jump",
+      "tema": "acciones"
     },
     {
       "es": "nadar",
-      "palabra": "swim"
+      "palabra": "swim",
+      "tema": "acciones"
     },
     {
       "es": "cantar",
-      "palabra": "sing"
+      "palabra": "sing",
+      "tema": "acciones"
     },
     {
       "es": "bailar",
-      "palabra": "dance"
+      "palabra": "dance",
+      "tema": "acciones"
     },
     {
       "es": "leer",
-      "palabra": "read"
+      "palabra": "read",
+      "tema": "acciones"
     },
     {
       "es": "escribir",
-      "palabra": "write"
+      "palabra": "write",
+      "tema": "acciones"
     },
     {
       "es": "dibujar",
-      "palabra": "draw"
+      "palabra": "draw",
+      "tema": "acciones"
     },
     {
       "es": "pintar",
       "palabra": "paint",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "escuchar",
-      "palabra": "listen"
+      "palabra": "listen",
+      "tema": "acciones"
     },
     {
       "es": "hablar",
-      "palabra": "speak"
+      "palabra": "speak",
+      "tema": "acciones"
     },
     {
       "es": "comer",
-      "palabra": "eat"
+      "palabra": "eat",
+      "tema": "acciones"
     },
     {
       "es": "beber",
       "palabra": "drink",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "dormir",
-      "palabra": "sleep"
+      "palabra": "sleep",
+      "tema": "acciones"
     },
     {
       "es": "despertarse",
-      "palabra": "wake up"
+      "palabra": "wake up",
+      "tema": "acciones"
     },
     {
       "es": "sentarse",
-      "palabra": "sit down"
+      "palabra": "sit down",
+      "tema": "acciones"
     },
     {
       "es": "levantarse",
-      "palabra": "stand up"
+      "palabra": "stand up",
+      "tema": "acciones"
     },
     {
       "es": "abrir",
       "palabra": "open",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "cerrar",
       "palabra": "close",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "dar",
-      "palabra": "give"
+      "palabra": "give",
+      "tema": "acciones"
     },
     {
       "es": "coger",
-      "palabra": "take"
+      "palabra": "take",
+      "tema": "acciones",
+      "nota": "coger algo, como en «take a card»"
     },
     {
       "es": "encontrar",
-      "palabra": "find"
+      "palabra": "find",
+      "tema": "acciones"
     },
     {
       "es": "buscar",
-      "palabra": "look for"
+      "palabra": "look for",
+      "tema": "acciones"
     },
     {
       "es": "jugar",
-      "palabra": "play"
+      "palabra": "play",
+      "tema": "acciones"
     },
     {
       "es": "ayudar",
       "palabra": "help",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "lavar",
-      "palabra": "wash"
+      "palabra": "wash",
+      "tema": "acciones"
     },
     {
       "es": "ordenar",
       "palabra": "tidy",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "cocinar",
-      "palabra": "cook"
+      "palabra": "cook",
+      "tema": "acciones"
     },
     {
       "es": "cortar",
       "palabra": "cut",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "contar",
       "palabra": "count",
-      "nota": "al contar objetos"
+      "nota": "al contar objetos",
+      "tema": "acciones"
     },
     {
       "es": "trepar",
-      "palabra": "climb"
+      "palabra": "climb",
+      "tema": "acciones"
     },
     {
       "es": "lanzar",
-      "palabra": "throw"
+      "palabra": "throw",
+      "tema": "acciones"
     },
     {
       "es": "atrapar",
       "palabra": "catch",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "chutar",
-      "palabra": "kick"
+      "palabra": "kick",
+      "tema": "acciones"
     },
     {
       "es": "sonreír",
       "palabra": "smile",
-      "nota": "como acción"
+      "nota": "como acción",
+      "tema": "acciones"
     },
     {
       "es": "reír",
-      "palabra": "laugh"
+      "palabra": "laugh",
+      "tema": "acciones"
     },
     {
       "es": "pensar",
-      "palabra": "think"
+      "palabra": "think",
+      "tema": "acciones"
     },
     {
       "es": "aprender",
-      "palabra": "learn"
+      "palabra": "learn",
+      "tema": "acciones"
     },
     {
       "es": "compartir",
       "palabra": "share",
+      "nota": "como acción",
+      "tema": "acciones"
+    },
+    {
+      "es": "construir",
+      "palabra": "build",
+      "tema": "acciones"
+    },
+    {
+      "es": "romper",
+      "palabra": "break",
+      "tema": "acciones",
       "nota": "como acción"
     },
     {
+      "es": "arreglar",
+      "palabra": "fix",
+      "tema": "acciones",
+      "nota": "reparar algo"
+    },
+    {
+      "es": "recordar",
+      "palabra": "remember",
+      "tema": "acciones"
+    },
+    {
+      "es": "olvidar",
+      "palabra": "forget",
+      "tema": "acciones"
+    },
+    {
+      "es": "elegir",
+      "palabra": "choose",
+      "tema": "acciones"
+    },
+    {
+      "es": "necesitar",
+      "palabra": "need",
+      "tema": "acciones"
+    },
+    {
+      "es": "querer",
+      "palabra": "want",
+      "tema": "acciones"
+    },
+    {
       "es": "grande",
-      "palabra": "big"
+      "palabra": "big",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "pequeño",
-      "palabra": "small"
+      "palabra": "small",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "alto",
-      "palabra": "tall"
+      "palabra": "tall",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "corto",
-      "palabra": "short"
+      "palabra": "short",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "largo",
-      "palabra": "long"
+      "palabra": "long",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "rápido",
-      "palabra": "fast"
+      "palabra": "fast",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "lento",
-      "palabra": "slow"
+      "palabra": "slow",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "contento",
-      "palabra": "happy"
+      "palabra": "happy",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "triste",
-      "palabra": "sad"
+      "palabra": "sad",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "cansado",
-      "palabra": "tired"
+      "palabra": "tired",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "con hambre",
-      "palabra": "hungry"
+      "palabra": "hungry",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "con sed",
-      "palabra": "thirsty"
+      "palabra": "thirsty",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "caliente",
-      "palabra": "hot"
+      "palabra": "hot",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "frío",
-      "palabra": "cold"
+      "palabra": "cold",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "templado",
       "palabra": "warm",
-      "tema": "temperatura"
+      "tema": "cómo son las cosas"
     },
     {
       "es": "limpio",
-      "palabra": "clean"
+      "palabra": "clean",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "sucio",
-      "palabra": "dirty"
+      "palabra": "dirty",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "mojado",
-      "palabra": "wet"
+      "palabra": "wet",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "seco",
-      "palabra": "dry"
+      "palabra": "dry",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "suave",
-      "palabra": "soft"
+      "palabra": "soft",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "duro",
-      "palabra": "hard"
+      "palabra": "hard",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "pesado",
-      "palabra": "heavy"
+      "palabra": "heavy",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "ligero",
-      "palabra": "light"
+      "palabra": "light",
+      "tema": "cómo son las cosas",
+      "nota": "para hablar del peso"
     },
     {
       "es": "fuerte",
-      "palabra": "loud"
+      "palabra": "loud",
+      "tema": "cómo son las cosas"
     },
     {
       "es": "silencioso",
-      "palabra": "quiet"
+      "palabra": "quiet",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "vacío",
+      "palabra": "empty",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "lleno",
+      "palabra": "full",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "mismo",
+      "palabra": "same",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "distinto",
+      "palabra": "different",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "fácil",
+      "palabra": "easy",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "difícil",
+      "palabra": "difficult",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "redondo",
+      "palabra": "round",
+      "tema": "cómo son las cosas",
+      "nota": "como forma"
+    },
+    {
+      "es": "cuadrado",
+      "palabra": "square",
+      "tema": "cómo son las cosas",
+      "nota": "como forma"
     },
     {
       "es": "dentro de",
       "palabra": "in",
-      "nota": "para indicar una posición"
+      "nota": "para indicar una posición",
+      "tema": "posiciones"
     },
     {
       "es": "encima de",
-      "palabra": "on"
+      "palabra": "on",
+      "tema": "posiciones"
     },
     {
       "es": "debajo de",
       "palabra": "under",
-      "nota": "para indicar una posición"
+      "nota": "para indicar una posición",
+      "tema": "posiciones"
     },
     {
       "es": "detrás de",
       "palabra": "behind",
-      "nota": "para indicar una posición"
+      "nota": "para indicar una posición",
+      "tema": "posiciones"
     },
     {
       "es": "delante de",
       "palabra": "in front of",
-      "nota": "para indicar una posición"
+      "nota": "para indicar una posición",
+      "tema": "posiciones"
     },
     {
       "es": "al lado de",
       "palabra": "next to",
-      "nota": "para indicar una posición"
+      "nota": "para indicar una posición",
+      "tema": "posiciones"
     },
     {
       "es": "entre",
       "palabra": "between",
-      "nota": "para indicar una posición"
+      "nota": "para indicar una posición",
+      "tema": "posiciones"
     },
     {
       "es": "cerca de",
-      "palabra": "near"
+      "palabra": "near",
+      "tema": "posiciones"
     },
     {
       "es": "lejos",
-      "palabra": "far"
+      "palabra": "far",
+      "tema": "posiciones"
     },
     {
       "es": "aquí",
-      "palabra": "here"
+      "palabra": "here",
+      "tema": "posiciones"
     },
     {
       "es": "lluvia",
-      "palabra": "rain"
+      "palabra": "rain",
+      "tema": "naturaleza"
     },
     {
       "es": "nieve",
-      "palabra": "snow"
+      "palabra": "snow",
+      "tema": "naturaleza"
     },
     {
       "es": "viento",
-      "palabra": "wind"
+      "palabra": "wind",
+      "tema": "naturaleza"
     },
     {
       "es": "nube",
-      "palabra": "cloud"
+      "palabra": "cloud",
+      "tema": "naturaleza"
     },
     {
       "es": "cielo",
-      "palabra": "sky"
+      "palabra": "sky",
+      "tema": "naturaleza"
     },
     {
       "es": "mar",
-      "palabra": "sea"
+      "palabra": "sea",
+      "tema": "naturaleza"
     },
     {
       "es": "río",
-      "palabra": "river"
+      "palabra": "river",
+      "tema": "naturaleza"
     },
     {
       "es": "montaña",
-      "palabra": "mountain"
+      "palabra": "mountain",
+      "tema": "naturaleza"
     },
     {
       "es": "playa",
-      "palabra": "beach"
+      "palabra": "beach",
+      "tema": "naturaleza"
     },
     {
       "es": "bosque",
-      "palabra": "forest"
+      "palabra": "forest",
+      "tema": "naturaleza"
     },
     {
       "es": "hierba",
-      "palabra": "grass"
+      "palabra": "grass",
+      "tema": "naturaleza"
     },
     {
       "es": "hoja",
-      "palabra": "leaf"
+      "palabra": "leaf",
+      "tema": "naturaleza"
     },
     {
       "es": "piedra",
-      "palabra": "stone"
+      "palabra": "stone",
+      "tema": "naturaleza"
     },
     {
       "es": "soleado",
-      "palabra": "sunny"
+      "palabra": "sunny",
+      "tema": "naturaleza"
     },
     {
       "es": "nublado",
-      "palabra": "cloudy"
+      "palabra": "cloudy",
+      "tema": "naturaleza"
     },
     {
       "es": "colegio",
-      "palabra": "school"
+      "palabra": "school",
+      "tema": "lugares"
     },
     {
       "es": "parque",
-      "palabra": "park"
+      "palabra": "park",
+      "tema": "lugares"
     },
     {
       "es": "tienda",
-      "palabra": "shop"
+      "palabra": "shop",
+      "tema": "lugares"
     },
     {
       "es": "biblioteca",
-      "palabra": "library"
+      "palabra": "library",
+      "tema": "lugares"
     },
     {
       "es": "hospital",
-      "palabra": "hospital"
+      "palabra": "hospital",
+      "tema": "lugares"
     },
     {
       "es": "granja",
-      "palabra": "farm"
+      "palabra": "farm",
+      "tema": "lugares"
     },
     {
       "es": "zoológico",
-      "palabra": "zoo"
+      "palabra": "zoo",
+      "tema": "lugares"
     },
     {
       "es": "estación",
-      "palabra": "station"
+      "palabra": "station",
+      "tema": "lugares"
     },
     {
       "es": "cine",
-      "palabra": "cinema"
+      "palabra": "cinema",
+      "tema": "lugares"
     },
     {
       "es": "zona de juegos",
-      "palabra": "playground"
+      "palabra": "playground",
+      "tema": "lugares"
     }
   ]
 }

@@ -5,410 +5,590 @@
   "palabras": [
     {
       "es": "Hola.",
-      "palabra": "Hello."
+      "palabra": "Hello.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Buenos días.",
-      "palabra": "Good morning."
+      "palabra": "Good morning.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Buenas tardes.",
-      "palabra": "Good afternoon."
+      "palabra": "Good afternoon.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Encantado de conocerte.",
       "palabra": "Nice to meet you",
-      "nota": "al conocer a alguien"
+      "nota": "al conocer a alguien",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Buenas noches",
       "palabra": "Good night.",
-      "nota": "al ir a dormir"
+      "nota": "al ir a dormir",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Hasta mañana.",
-      "palabra": "See you tomorrow."
+      "palabra": "See you tomorrow.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Hasta pronto.",
-      "palabra": "See you soon."
+      "palabra": "See you soon.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Bienvenido!",
-      "palabra": "Welcome!"
+      "palabra": "Welcome!",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Gracias.",
-      "palabra": "Thank you."
+      "palabra": "Thank you.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "De nada.",
-      "palabra": "You're welcome."
+      "palabra": "You're welcome.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Por favor.",
-      "palabra": "Please."
+      "palabra": "Please.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Lo siento.",
-      "palabra": "I'm sorry."
+      "palabra": "I'm sorry.",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "Perdona",
       "palabra": "Excuse me.",
-      "nota": "para llamar la atención"
+      "nota": "para llamar la atención",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¡Bien hecho!",
       "palabra": "Well done!",
-      "nota": "al felicitar por un trabajo"
+      "nota": "al felicitar por un trabajo",
+      "tema": "saludos y cortesía"
     },
     {
       "es": "¿Cómo estás?",
-      "palabra": "How are you?"
+      "palabra": "How are you?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Cómo te llamas?",
-      "palabra": "What's your name?"
+      "palabra": "What's your name?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "Me llamo Ana.",
-      "palabra": "My name is Ana."
+      "palabra": "My name is Ana.",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Cuántos años tienes?",
-      "palabra": "How old are you?"
+      "palabra": "How old are you?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "Tengo siete años.",
-      "palabra": "I'm seven years old."
+      "palabra": "I'm seven years old.",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Dónde vives?",
-      "palabra": "Where do you live?"
+      "palabra": "Where do you live?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿De dónde eres?",
-      "palabra": "Where are you from?"
+      "palabra": "Where are you from?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Quién es esa persona?",
-      "palabra": "Who's that?"
+      "palabra": "Who's that?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Qué es esto?",
-      "palabra": "What is this?"
+      "palabra": "What is this?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Cuál es tu juego favorito?",
-      "palabra": "What's your favourite game?"
+      "palabra": "What's your favourite game?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Qué estás haciendo?",
-      "palabra": "What are you doing?"
+      "palabra": "What are you doing?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Adónde vas?",
-      "palabra": "Where are you going?"
+      "palabra": "Where are you going?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿De quién es esta bolsa?",
-      "palabra": "Whose bag is this?"
+      "palabra": "Whose bag is this?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Qué hora es?",
-      "palabra": "What time is it?"
+      "palabra": "What time is it?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Qué día es hoy?",
-      "palabra": "What day is it today?"
+      "palabra": "What day is it today?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Cuántos libros hay?",
-      "palabra": "How many books are there?"
+      "palabra": "How many books are there?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Cuánto cuesta?",
       "palabra": "How much is it?",
-      "nota": "para preguntar el precio"
+      "nota": "para preguntar el precio",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Por qué te ríes?",
-      "palabra": "Why are you laughing?"
+      "palabra": "Why are you laughing?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Cuándo es tu cumpleaños?",
-      "palabra": "When is your birthday?"
+      "palabra": "When is your birthday?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Cuál quieres?",
-      "palabra": "Which one do you want?"
+      "palabra": "Which one do you want?",
+      "tema": "preguntas y presentaciones"
     },
     {
       "es": "¿Puedes ayudarme?",
-      "palabra": "Can you help me?"
+      "palabra": "Can you help me?",
+      "tema": "comunicación"
     },
     {
       "es": "No lo entiendo.",
-      "palabra": "I don't understand."
+      "palabra": "I don't understand.",
+      "tema": "comunicación"
     },
     {
       "es": "¿Puedes repetirlo, por favor?",
-      "palabra": "Can you say that again, please?"
+      "palabra": "Can you say that again, please?",
+      "tema": "comunicación"
     },
     {
       "es": "Habla despacio, por favor.",
-      "palabra": "Please speak slowly."
+      "palabra": "Please speak slowly.",
+      "tema": "comunicación"
     },
     {
       "es": "¿Cómo se escribe tu nombre?",
-      "palabra": "How do you spell your name?"
+      "palabra": "How do you spell your name?",
+      "tema": "comunicación"
     },
     {
       "es": "¿Qué significa esta palabra?",
-      "palabra": "What does this word mean?"
+      "palabra": "What does this word mean?",
+      "tema": "comunicación"
     },
     {
       "es": "Abre tu libro.",
-      "palabra": "Open your book."
+      "palabra": "Open your book.",
+      "tema": "en el cole"
     },
     {
       "es": "Cierra la puerta.",
-      "palabra": "Close the door."
+      "palabra": "Close the door.",
+      "tema": "en el cole"
     },
     {
       "es": "Si llueve, jugaremos dentro.",
-      "palabra": "If it rains, we’ll play indoors."
+      "palabra": "If it rains, we’ll play indoors.",
+      "tema": "en el cole"
     },
     {
       "es": "No hace falta que te des prisa.",
-      "palabra": "You don’t have to hurry"
+      "palabra": "You don’t have to hurry",
+      "tema": "en el cole"
     },
     {
       "es": "Escucha con atención.",
-      "palabra": "Listen carefully."
+      "palabra": "Listen carefully.",
+      "tema": "en el cole"
     },
     {
       "es": "Mira la pizarra.",
-      "palabra": "Look at the board."
+      "palabra": "Look at the board.",
+      "tema": "en el cole"
     },
     {
       "es": "Levanta la mano.",
-      "palabra": "Put your hand up."
+      "palabra": "Put your hand up.",
+      "tema": "en el cole"
     },
     {
       "es": "Escribe tu nombre.",
-      "palabra": "Write your name."
+      "palabra": "Write your name.",
+      "tema": "en el cole"
     },
     {
       "es": "Lee la frase.",
-      "palabra": "Read the sentence."
+      "palabra": "Read the sentence.",
+      "tema": "en el cole"
     },
     {
       "es": "Dibuja un círculo.",
-      "palabra": "Draw a circle."
+      "palabra": "Draw a circle.",
+      "tema": "en el cole"
     },
     {
       "es": "Colorea la estrella.",
-      "palabra": "Colour the star."
+      "palabra": "Colour the star.",
+      "tema": "en el cole"
     },
     {
       "es": "Cuenta hasta diez.",
-      "palabra": "Count to ten."
+      "palabra": "Count to ten.",
+      "tema": "en el cole"
     },
     {
       "es": "Trabajad en parejas.",
-      "palabra": "Work in pairs."
+      "palabra": "Work in pairs.",
+      "tema": "en el cole"
     },
     {
       "es": "Espera tu turno.",
-      "palabra": "Wait your turn."
+      "palabra": "Wait your turn.",
+      "tema": "en el cole"
     },
     {
       "es": "Es hora de recoger.",
-      "palabra": "It's time to tidy up."
+      "palabra": "It's time to tidy up.",
+      "tema": "en el cole"
     },
     {
       "es": "Guarda los lápices.",
-      "palabra": "Put the pencils away."
+      "palabra": "Put the pencils away.",
+      "tema": "en el cole"
     },
     {
       "es": "Ven aquí.",
-      "palabra": "Come here."
+      "palabra": "Come here.",
+      "tema": "en el cole"
     },
     {
       "es": "Sígueme.",
-      "palabra": "Follow me."
+      "palabra": "Follow me.",
+      "tema": "en el cole"
     },
     {
       "es": "Forma una fila.",
-      "palabra": "Line up."
+      "palabra": "Line up.",
+      "tema": "en el cole"
     },
     {
       "es": "Inténtalo otra vez.",
-      "palabra": "Try again."
+      "palabra": "Try again.",
+      "tema": "en el cole"
     },
     {
       "es": "Tengo hambre.",
-      "palabra": "I'm hungry."
+      "palabra": "I'm hungry.",
+      "tema": "estados y necesidades"
     },
     {
       "es": "Tengo sed.",
-      "palabra": "I'm thirsty."
+      "palabra": "I'm thirsty.",
+      "tema": "estados y necesidades"
     },
     {
       "es": "Tengo frío.",
-      "palabra": "I'm cold."
+      "palabra": "I'm cold.",
+      "tema": "estados y necesidades"
     },
     {
       "es": "Estoy cansado.",
-      "palabra": "I'm tired."
+      "palabra": "I'm tired.",
+      "tema": "estados y necesidades"
     },
     {
       "es": "Estoy contento.",
-      "palabra": "I'm happy."
+      "palabra": "I'm happy.",
+      "tema": "estados y necesidades"
     },
     {
       "es": "Me aburro.",
-      "palabra": "I'm bored."
+      "palabra": "I'm bored.",
+      "tema": "estados y necesidades"
     },
     {
       "es": "Estoy listo.",
-      "palabra": "I'm ready."
+      "palabra": "I'm ready.",
+      "tema": "estados y necesidades"
     },
     {
       "es": "Necesito un descanso.",
-      "palabra": "I need a break."
+      "palabra": "I need a break.",
+      "tema": "estados y necesidades"
     },
     {
       "es": "Me gustaría un poco de agua.",
-      "palabra": "I'd like some water."
+      "palabra": "I'd like some water.",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "¿Puedo ir al baño, por favor?",
-      "palabra": "Can I go to the toilet, please?"
+      "palabra": "Can I go to the toilet, please?",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "¿Puedo entrar?",
-      "palabra": "Can I come in?"
+      "palabra": "Can I come in?",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "¿Me prestas tu lápiz?",
-      "palabra": "Can I borrow your pencil?"
+      "palabra": "Can I borrow your pencil?",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "¿Puedo sentarme aquí?",
-      "palabra": "Can I sit here?"
+      "palabra": "Can I sit here?",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "¿Puedes pasarme el pan, por favor?",
-      "palabra": "Can you pass me the bread, please?"
+      "palabra": "Can you pass me the bread, please?",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "Me gustan las fresas.",
-      "palabra": "I like strawberries."
+      "palabra": "I like strawberries.",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "No me gustan las cebollas.",
-      "palabra": "I don't like onions."
+      "palabra": "I don't like onions.",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "Prefiero este.",
-      "palabra": "I prefer this one."
+      "palabra": "I prefer this one.",
+      "tema": "peticiones y preferencias"
     },
     {
       "es": "¿Te apetece jugar?",
-      "palabra": "Would you like to play?"
+      "palabra": "Would you like to play?",
+      "tema": "jugar y conversar"
     },
     {
       "es": "Vamos a leer juntos.",
-      "palabra": "Let's read together."
+      "palabra": "Let's read together.",
+      "tema": "jugar y conversar"
     },
     {
       "es": "Es mi turno.",
-      "palabra": "It's my turn."
+      "palabra": "It's my turn.",
+      "tema": "jugar y conversar"
     },
     {
       "es": "¿Puedo unirme a vosotros?",
-      "palabra": "Can I join you?"
+      "palabra": "Can I join you?",
+      "tema": "jugar y conversar"
     },
     {
       "es": "Vamos a compartir.",
-      "palabra": "Let's share."
+      "palabra": "Let's share.",
+      "tema": "jugar y conversar"
     },
     {
       "es": "Estoy de acuerdo.",
-      "palabra": "I agree."
+      "palabra": "I agree.",
+      "tema": "jugar y conversar"
     },
     {
       "es": "No lo sé.",
-      "palabra": "I don't know."
+      "palabra": "I don't know.",
+      "tema": "jugar y conversar"
     },
     {
       "es": "No pasa nada",
       "palabra": "That's all right.",
-      "nota": "al aceptar unas disculpas"
+      "nota": "al aceptar unas disculpas",
+      "tema": "jugar y conversar"
     },
     {
       "es": "Aquí tienes.",
       "palabra": "Here you are",
-      "nota": "al dar algo a otra persona"
+      "nota": "al dar algo a otra persona",
+      "tema": "jugar y conversar"
     },
     {
       "es": "Ten cuidado.",
-      "palabra": "Be careful."
+      "palabra": "Be careful.",
+      "tema": "indicaciones"
     },
     {
       "es": "Silencio, por favor.",
-      "palabra": "Be quiet, please."
+      "palabra": "Be quiet, please.",
+      "tema": "indicaciones"
     },
     {
       "es": "Date prisa.",
-      "palabra": "Hurry up."
+      "palabra": "Hurry up.",
+      "tema": "indicaciones"
     },
     {
       "es": "Ve más despacio.",
-      "palabra": "Slow down."
+      "palabra": "Slow down.",
+      "tema": "indicaciones"
     },
     {
       "es": "Gira a la izquierda.",
-      "palabra": "Turn left."
+      "palabra": "Turn left.",
+      "tema": "indicaciones"
     },
     {
       "es": "Sigue recto.",
-      "palabra": "Go straight on."
+      "palabra": "Go straight on.",
+      "tema": "indicaciones"
     },
     {
       "es": "Está debajo de la mesa.",
-      "palabra": "It's under the table."
+      "palabra": "It's under the table.",
+      "tema": "indicaciones"
     },
     {
       "es": "Estoy de camino.",
-      "palabra": "I'm on my way."
+      "palabra": "I'm on my way.",
+      "tema": "rutinas"
     },
     {
       "es": "Me levanto por la mañana.",
-      "palabra": "I get up in the morning."
+      "palabra": "I get up in the morning.",
+      "tema": "rutinas"
     },
     {
       "es": "Desayuno en casa.",
-      "palabra": "I have breakfast at home."
+      "palabra": "I have breakfast at home.",
+      "tema": "rutinas"
     },
     {
       "es": "Voy andando al colegio.",
-      "palabra": "I walk to school."
+      "palabra": "I walk to school.",
+      "tema": "rutinas"
     },
     {
       "es": "Me cepillo los dientes antes de acostarme.",
-      "palabra": "I brush my teeth before bed."
+      "palabra": "I brush my teeth before bed.",
+      "tema": "rutinas"
     },
     {
       "es": "¿Has terminado?",
-      "palabra": "Have you finished?"
+      "palabra": "Have you finished?",
+      "tema": "rutinas"
     },
     {
       "es": "Todavía no.",
-      "palabra": "Not yet."
+      "palabra": "Not yet.",
+      "tema": "rutinas"
+    },
+    {
+      "es": "No queda zumo.",
+      "palabra": "There isn’t any juice left.",
+      "tema": "rutinas"
+    },
+    {
+      "es": "Tenemos suficientes sillas.",
+      "palabra": "We have enough chairs.",
+      "tema": "rutinas"
+    },
+    {
+      "es": "Estos zapatos son demasiado pequeños.",
+      "palabra": "These shoes are too small.",
+      "tema": "rutinas"
+    },
+    {
+      "es": "Sé atarme los cordones.",
+      "palabra": "I can tie my shoelaces.",
+      "tema": "rutinas"
+    },
+    {
+      "es": "Esta bolsa pesa más.",
+      "palabra": "This bag is heavier.",
+      "tema": "comparaciones"
+    },
+    {
+      "es": "Mi bicicleta es más rápida que la tuya.",
+      "palabra": "My bike is faster than yours.",
+      "tema": "comparaciones"
+    },
+    {
+      "es": "Esta es la caja más pequeña.",
+      "palabra": "This is the smallest box.",
+      "tema": "comparaciones"
+    },
+    {
+      "es": "El rojo es más barato.",
+      "palabra": "The red one is cheaper.",
+      "tema": "comparaciones"
+    },
+    {
+      "es": "Ayer fui al parque.",
+      "palabra": "I went to the park yesterday.",
+      "tema": "acciones pasadas"
+    },
+    {
+      "es": "Vimos un arcoíris.",
+      "palabra": "We saw a rainbow.",
+      "tema": "acciones pasadas"
+    },
+    {
+      "es": "Ella encontró sus llaves.",
+      "palabra": "She found her keys.",
+      "tema": "acciones pasadas"
+    },
+    {
+      "es": "Jugaron fuera.",
+      "palabra": "They played outside.",
+      "tema": "acciones pasadas"
+    },
+    {
+      "es": "Vamos a hornear una tarta.",
+      "palabra": "We’re going to bake a cake.",
+      "tema": "planes"
+    },
+    {
+      "es": "Prefiero quedarme aquí.",
+      "palabra": "I’d rather stay here.",
+      "tema": "planes"
+    },
+    {
+      "es": "Si estás listo, podemos empezar.",
+      "palabra": "If you’re ready, we can start.",
+      "tema": "planes"
+    },
+    {
+      "es": "Tenemos que irnos antes de comer.",
+      "palabra": "We need to leave before lunch.",
+      "tema": "planes"
     }
   ]
 }

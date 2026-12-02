@@ -2,12 +2,12 @@
 
 Contenido de los retos diarios de la sección «Descubre» del panel de casa. La tablet descarga estos ficheros una vez al día; si no hay conexión usa la última copia buena.
 
-Las mates, los números, las series, la lógica, el tiempo y los ejercicios de inglés con dibujos se generan en la app (aquí solo está su vocabulario). Además hay **bancos de preguntas por niveles**, incluidos los nuevos retos de traducción de inglés y euskera:
+Las mates, los números, las series, la lógica y el tiempo se generan en la app. Los demás temas usan **bancos por niveles**: preguntas para los retos de conocimiento y listas de palabras para los idiomas.
 
 | Fichero | Qué contiene |
 |---|---|
 | `retos.json` | La lista de bancos. Cada uno es un reto más en la tablet. |
-| `saber/`, `acertijos/`, `verdad-o-mentira/`, `animales/`, `ingles-practica/`, `euskera/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
+| `saber/`, `acertijos/`, `verdad-o-mentira/`, `animales/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
 | `ingles/`, `euskera/` | Idiomas: listas de palabras por nivel (`"tipo": "vocabulario"`). La app hace las preguntas y los repasos espaciados (ver `AGENTS.md`). |
 | `ingles.json` | Antiguo; ya no se usa (se mantiene para versiones viejas de la app). |
 | `logica.json` | Grupos para «¿Cuál no es del grupo?» (`facil` para los primeros niveles) y parejas («va con»). |
@@ -17,19 +17,32 @@ Cada día salen 6 retos por niño, turnándose entre todos los temas. Cada niño
 
 ## Idiomas
 
-`ingles-practica/` y `euskera/` tienen **300 preguntas cada uno**, repartidas en tres niveles de 100. Cada pregunta ofrece tres opciones y una explicación; la mitad de cada nivel traduce del castellano al idioma y la otra mitad en sentido contrario.
+`ingles/` contiene **391 palabras y frases** (159, 116 y 116 por nivel) y `euskera/` contiene **348** (116 por nivel). Estos bancos llevan `"tipo": "vocabulario"` en `retos.json`; la app genera las preguntas en ambos sentidos y gestiona los repasos.
+
+Cada fichero `nivel-N.json` conserva `nivel`, `nombre` y `edad`, y tiene una lista `palabras`:
+
+```json
+{
+  "es": "perro",
+  "palabra": "dog",
+  "dibujo": "🐶",
+  "tema": "animales"
+}
+```
+
+`es` y `palabra` son obligatorios. `tema` agrupa entradas parecidas para que la app elija las respuestas incorrectas; mantenlas juntas y pon primero las más útiles. `dibujo` es opcional: úsalo solo si el emoji representa la palabra con claridad. `nota` permite aclarar un sentido o una variante del idioma. No repitas una palabra en otros niveles del mismo idioma. Las frases cortas también van en `palabras`, sin preguntas ni respuestas incorrectas escritas a mano.
 
 | Nivel | Inglés: palabras y frases | Euskera |
 |---|---|---|
 | 1 | Vocabulario cotidiano: animales, cuerpo, familia, ropa, comida y objetos. | Primeras palabras: colores, números del 0 al 20, animales, cuerpo, familia y objetos. |
 | 2 | Acciones, adjetivos, posiciones, naturaleza y lugares. | Alimentos, ropa, lugares, acciones y vocabulario del entorno. |
-| 3 | Frases del cole y de la vida diaria, preguntas, peticiones y algunas estructuras más complejas. | Calendario, posiciones, estados y acciones, más 40 expresiones cortas para saludar, presentarse y pedir cosas. |
+| 3 | Frases del cole y de la vida diaria, preguntas, peticiones y algunas estructuras más complejas. | Calendario, posiciones, estados, acciones, pronombres y cantidades, más 40 expresiones cortas para saludar, presentarse y pedir cosas. |
 
-La progresión de euskera se mantiene en principiante; las edades son orientativas y conviene elegir el nivel por conocimiento del idioma. Álex empieza inglés en el nivel 1 y Abril en el 2; ambos empiezan euskera en el 1. Los dos primeros niveles usan respuestas de hasta tres palabras, para los retos con voz.
+La progresión de euskera se mantiene en principiante; las edades son orientativas y conviene elegir el nivel por conocimiento del idioma. Ambos niños empiezan los idiomas en el nivel 1. Los bancos de vocabulario llevan `voz_hasta: 0`; la app gestiona el aprendizaje por grupos de ocho palabras y los repasos espaciados descritos en `AGENTS.md`.
 
-El banco de inglés tiene un identificador propio, `ingles-practica`, y complementa el vocabulario de `ingles.json` con objetivos nuevos. Cuando una variante o un sentido puede causar dudas, se indica el contexto, por ejemplo el inglés británico de «jumper». En euskera se usan formas de diccionario, normalmente sin artículo; en las frases aparecen las formas que necesita cada oración.
+`ingles.json` se conserva para versiones antiguas de la app; el contenido nuevo se añade a `ingles/`. Cuando una variante o un sentido puede causar dudas, se aclara en la entrada. En euskera se usan formas de diccionario, normalmente sin artículo; en las frases aparecen las formas que necesita cada oración.
 
-Referencias para revisar el vocabulario y los usos: [British Council: juegos de vocabulario infantil](https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games), [Cambridge: rubber](https://dictionary.cambridge.org/us/dictionary/english-spanish/rubber), [Elhuyar: goiz](https://hiztegiak.elhuyar.eus/eu_es/goiz), [Elhuyar: gose](https://hiztegiak.elhuyar.eus/eu_es/gose), [Elhuyar: klarion](https://hiztegiak.elhuyar.eus/eu_es/klarion), [HABE: preguntas para conocer datos personales](https://www.ikasbil.eus/documents/20928/15491399/4-%20Bai%2C%20esan-%20-%20Ikaslearena.pdf), [Ayuntamiento de Aretxabaleta: ropa y expresiones habituales](https://www.aretxabaleta.eus/eu/merkatare/hiztegiak/jantzi-dendak?set_language=eu) y [Ayuntamiento de Oñati: Gure Katona, columna de euskera batua](https://www.xn--oati-gqa.eus/eu/udala/argitalpenak/gure-katona_herrikoa-batua-gaztelania-bat-eginda.pdf).
+Referencias para revisar el vocabulario y los usos: [British Council: juegos de vocabulario infantil](https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games), [Cambridge: rubber](https://dictionary.cambridge.org/us/dictionary/english-spanish/rubber), [Elhuyar: goiz](https://hiztegiak.elhuyar.eus/eu_es/goiz), [Elhuyar: gose](https://hiztegiak.elhuyar.eus/eu_es/gose), [Elhuyar: klarion](https://hiztegiak.elhuyar.eus/eu_es/klarion), [HABE: preguntas para conocer datos personales](https://www.ikasbil.eus/documents/20928/15491399/4-%20Bai%2C%20esan-%20-%20Ikaslearena.pdf), [Ayuntamiento de Aretxabaleta: ropa y expresiones habituales](https://www.aretxabaleta.eus/eu/merkatare/hiztegiak/jantzi-dendak?set_language=eu) [Elhuyar: orrazi](https://hiztegiak.elhuyar.eus/eu_es/orrazi), [Elhuyar: mertxika](https://hiztegiak.elhuyar.eus/eu_es/mertxika), [Instituto Etxepare: diccionario visual básico](https://www.etxepare.eus/media/uploads/euskera/relacionados/irudi_bidezko_hiztegia1.pdf) y [Ayuntamiento de Oñati: Gure Katona, columna de euskera batua](https://www.xn--oati-gqa.eus/eu/udala/argitalpenak/gure-katona_herrikoa-batua-gaztelania-bat-eginda.pdf).
 
 ## Añadir preguntas
 

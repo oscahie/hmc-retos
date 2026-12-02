@@ -104,6 +104,53 @@
       "tema": "alimentos"
     },
     {
+      "es": "cereza",
+      "palabra": "gerezi",
+      "tema": "alimentos",
+      "dibujo": "🍒"
+    },
+    {
+      "es": "melocotón",
+      "palabra": "mertxika",
+      "tema": "alimentos",
+      "dibujo": "🍑"
+    },
+    {
+      "es": "sandía",
+      "palabra": "sandia",
+      "tema": "alimentos",
+      "dibujo": "🍉"
+    },
+    {
+      "es": "piña",
+      "palabra": "anana",
+      "tema": "alimentos",
+      "dibujo": "🍍"
+    },
+    {
+      "es": "cebolla",
+      "palabra": "tipula",
+      "tema": "alimentos",
+      "dibujo": "🧅"
+    },
+    {
+      "es": "lechuga",
+      "palabra": "letxuga",
+      "tema": "alimentos"
+    },
+    {
+      "es": "pepino",
+      "palabra": "pepino",
+      "tema": "alimentos",
+      "dibujo": "🥒"
+    },
+    {
+      "es": "chocolate",
+      "palabra": "txokolate",
+      "tema": "alimentos",
+      "dibujo": "🍫"
+    },
+    {
       "es": "camisa",
       "palabra": "alkandora",
       "tema": "ropa"
@@ -154,6 +201,49 @@
       "tema": "ropa"
     },
     {
+      "es": "camiseta",
+      "palabra": "kamiseta",
+      "tema": "ropa",
+      "dibujo": "👕"
+    },
+    {
+      "es": "pijama",
+      "palabra": "pijama",
+      "tema": "ropa"
+    },
+    {
+      "es": "bufanda",
+      "palabra": "bufanda",
+      "tema": "ropa",
+      "dibujo": "🧣"
+    },
+    {
+      "es": "chaqueta",
+      "palabra": "txaketa",
+      "tema": "ropa"
+    },
+    {
+      "es": "bota",
+      "palabra": "bota",
+      "tema": "ropa",
+      "dibujo": "👢"
+    },
+    {
+      "es": "zapatilla",
+      "palabra": "zapatila",
+      "tema": "ropa"
+    },
+    {
+      "es": "cinturón",
+      "palabra": "gerriko",
+      "tema": "ropa"
+    },
+    {
+      "es": "boina",
+      "palabra": "txapel",
+      "tema": "ropa"
+    },
+    {
       "es": "escuela",
       "palabra": "eskola",
       "tema": "lugares"
@@ -189,11 +279,6 @@
       "tema": "lugares"
     },
     {
-      "es": "bosque",
-      "palabra": "baso",
-      "tema": "naturaleza"
-    },
-    {
       "es": "río",
       "palabra": "ibai",
       "tema": "lugares"
@@ -202,6 +287,62 @@
       "es": "mar",
       "palabra": "itsaso",
       "tema": "lugares"
+    },
+    {
+      "es": "bosque",
+      "palabra": "baso",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "sol",
+      "palabra": "eguzki",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "luna",
+      "palabra": "ilargi",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "estrella",
+      "palabra": "izar",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "nube",
+      "palabra": "hodei",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "nieve",
+      "palabra": "elur",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "viento",
+      "palabra": "haize",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "flor",
+      "palabra": "lore",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "árbol",
+      "palabra": "zuhaitz",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "hoja de árbol",
+      "palabra": "hosto",
+      "tema": "naturaleza",
+      "nota": "partes de un árbol"
+    },
+    {
+      "es": "piedra",
+      "palabra": "harri",
+      "tema": "naturaleza"
     },
     {
       "es": "grande",
@@ -216,32 +357,32 @@
     {
       "es": "largo",
       "palabra": "luze",
-      "tema": "longitud"
+      "tema": "cómo son las cosas"
     },
     {
       "es": "corto",
       "palabra": "labur",
-      "tema": "longitud"
+      "tema": "cómo son las cosas"
     },
     {
       "es": "caliente",
       "palabra": "bero",
-      "tema": "temperatura"
+      "tema": "cómo son las cosas"
     },
     {
       "es": "frío",
       "palabra": "hotz",
-      "tema": "temperatura"
+      "tema": "cómo son las cosas"
     },
     {
       "es": "nuevo",
       "palabra": "berri",
-      "tema": "cómo es un objeto"
+      "tema": "cómo son las cosas"
     },
     {
       "es": "viejo",
       "palabra": "zahar",
-      "tema": "cómo es un objeto"
+      "tema": "cómo son las cosas"
     },
     {
       "es": "limpio",
@@ -339,9 +480,10 @@
       "tema": "tiempo"
     },
     {
-      "es": "mañana",
+      "es": "mañana (parte del día)",
       "palabra": "goiz",
-      "tema": "primera parte del día"
+      "tema": "tiempo",
+      "nota": "primera parte del día"
     },
     {
       "es": "tarde",
@@ -411,7 +553,7 @@
     {
       "es": "hoja de papel",
       "palabra": "orri",
-      "tema": "material del cole"
+      "tema": "objetos"
     },
     {
       "es": "tiza",
@@ -421,7 +563,8 @@
     {
       "es": "cuadro",
       "palabra": "koadro",
-      "tema": "una pintura"
+      "tema": "objetos",
+      "nota": "una pintura"
     },
     {
       "es": "tela",
@@ -452,56 +595,6 @@
       "es": "tren",
       "palabra": "tren",
       "tema": "objetos"
-    },
-    {
-      "es": "sol",
-      "palabra": "eguzki",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "luna",
-      "palabra": "ilargi",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "estrella",
-      "palabra": "izar",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nube",
-      "palabra": "hodei",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nieve",
-      "palabra": "elur",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "viento",
-      "palabra": "haize",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "flor",
-      "palabra": "lore",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "árbol",
-      "palabra": "zuhaitz",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "hoja de árbol",
-      "palabra": "hosto",
-      "tema": "partes de un árbol"
-    },
-    {
-      "es": "piedra",
-      "palabra": "harri",
-      "tema": "naturaleza"
     }
   ]
 }
