@@ -8,7 +8,8 @@ Las mates, los números, las series, la lógica, el tiempo y los ejercicios de i
 |---|---|
 | `retos.json` | La lista de bancos. Cada uno es un reto más en la tablet. |
 | `saber/`, `acertijos/`, `verdad-o-mentira/`, `animales/`, `ingles-practica/`, `euskera/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
-| `ingles.json` | Vocabulario y colores (dibujo, castellano, inglés). |
+| `ingles/`, `euskera/` | Idiomas: listas de palabras por nivel (`"tipo": "vocabulario"`). La app hace las preguntas y los repasos espaciados (ver `AGENTS.md`). |
+| `ingles.json` | Antiguo; ya no se usa (se mantiene para versiones viejas de la app). |
 | `logica.json` | Grupos para «¿Cuál no es del grupo?» (`facil` para los primeros niveles) y parejas («va con»). |
 | `curiosidades.json` | Tarjetas «¿Sabías que…?», con `edad` (5 = vale para Álex, 7 = para mayores). |
 
