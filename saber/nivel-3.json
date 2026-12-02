@@ -15,17 +15,6 @@
       "dibujo": "🇪🇸"
     },
     {
-      "pregunta": "¿De qué colores es la bandera de España?",
-      "correcta": "Rojo y amarillo",
-      "incorrectas": [
-        "Azul y blanco",
-        "Verde y rojo",
-        "Negro y amarillo"
-      ],
-      "explicacion": "La bandera de España es roja y amarilla.",
-      "dibujo": "🇪🇸"
-    },
-    {
       "pregunta": "¿Cuál es el planeta en el que vivimos?",
       "correcta": "La Tierra",
       "incorrectas": [
@@ -81,25 +70,14 @@
       "dibujo": "🪐"
     },
     {
-      "pregunta": "¿Cuántos continentes hay?",
-      "correcta": "6",
-      "incorrectas": [
-        "3",
-        "10",
-        "20"
-      ],
-      "explicacion": "África, América, Antártida, Asia, Europa y Oceanía (a veces se cuentan 7).",
-      "dibujo": "🌍"
-    },
-    {
-      "pregunta": "¿En qué continente está España?",
+      "pregunta": "¿En qué continente está la península ibérica?",
       "correcta": "Europa",
       "incorrectas": [
         "África",
         "Asia",
         "América"
       ],
-      "explicacion": "España está en Europa.",
+      "explicacion": "La península ibérica está en el suroeste de Europa.",
       "dibujo": "🗺️"
     },
     {
@@ -114,14 +92,14 @@
       "dibujo": "🌊"
     },
     {
-      "pregunta": "¿En qué país están las pirámides más famosas?",
+      "pregunta": "¿En qué país están las pirámides de Guiza?",
       "correcta": "Egipto",
       "incorrectas": [
         "Francia",
         "China",
         "México"
       ],
-      "explicacion": "Las pirámides de Guiza están en Egipto.",
+      "explicacion": "Las pirámides de Guiza están cerca de El Cairo, en Egipto.",
       "dibujo": "🏜️"
     },
     {
@@ -191,14 +169,14 @@
       "dibujo": "🐪"
     },
     {
-      "pregunta": "¿Cuál es la montaña más alta del mundo?",
+      "pregunta": "¿Qué montaña tiene la cima más alta sobre el nivel del mar?",
       "correcta": "El Everest",
       "incorrectas": [
         "El Teide",
         "El Mulhacén",
         "El Aneto"
       ],
-      "explicacion": "El Everest, en el Himalaya, mide casi 9 km.",
+      "explicacion": "La cima del Everest es la más alta sobre el nivel del mar.",
       "dibujo": "🏔️"
     },
     {
@@ -210,17 +188,6 @@
         "La Bola del Mundo"
       ],
       "explicacion": "El Teide está en Tenerife, en Canarias.",
-      "dibujo": "🌋"
-    },
-    {
-      "pregunta": "¿Qué es el Teide?",
-      "correcta": "Un volcán",
-      "incorrectas": [
-        "Un río",
-        "Un lago",
-        "Un castillo"
-      ],
-      "explicacion": "El Teide es un volcán en Tenerife.",
       "dibujo": "🌋"
     },
     {
@@ -246,36 +213,14 @@
       "dibujo": "🏞️"
     },
     {
-      "pregunta": "¿Quiénes traen regalos el 6 de enero?",
-      "correcta": "Los Reyes Magos",
-      "incorrectas": [
-        "El Ratoncito Pérez",
-        "Los Pitufos",
-        "Los piratas"
-      ],
-      "explicacion": "Melchor, Gaspar y Baltasar.",
-      "dibujo": "👑"
-    },
-    {
-      "pregunta": "¿Quién se lleva los dientes de leche y deja un regalito?",
-      "correcta": "El Ratoncito Pérez",
-      "incorrectas": [
-        "Papá Noel",
-        "El Coco",
-        "Los Reyes"
-      ],
-      "explicacion": "El Ratoncito Pérez nació en Madrid, en un cuento para un rey niño.",
-      "dibujo": "🐭"
-    },
-    {
-      "pregunta": "¿Cuántas uvas se comen en Nochevieja?",
+      "pregunta": "En España, ¿cuántas uvas se suelen tomar con las campanadas de Nochevieja?",
       "correcta": "12",
       "incorrectas": [
         "10",
         "7",
         "20"
       ],
-      "explicacion": "Una por cada campanada de medianoche.",
+      "explicacion": "La tradición consiste en tomar doce uvas, una por campanada.",
       "dibujo": "🍇"
     },
     {
@@ -323,14 +268,14 @@
       "dibujo": "📅"
     },
     {
-      "pregunta": "¿Quién trabaja en un hospital curando a la gente?",
+      "pregunta": "¿Quién atiende a los pacientes en un hospital?",
       "correcta": "Médicos y enfermeras",
       "incorrectas": [
         "Bomberos",
         "Panaderos",
         "Pilotos"
       ],
-      "explicacion": "En el hospital nos curan médicos y enfermeras.",
+      "explicacion": "En un hospital, el personal sanitario atiende a los pacientes.",
       "dibujo": "🏥"
     },
     {
@@ -374,29 +319,29 @@
         "El tambor",
         "La flauta"
       ],
-      "explicacion": "El piano tiene 88 teclas.",
+      "explicacion": "El piano combina teclas blancas y negras.",
       "dibujo": "🎹"
     },
     {
-      "pregunta": "¿Cuántas cuerdas tiene una guitarra normal?",
+      "pregunta": "¿Cuántas cuerdas tiene una guitarra española habitual?",
       "correcta": "6",
       "incorrectas": [
         "2",
         "10",
         "4"
       ],
-      "explicacion": "La guitarra española tiene 6 cuerdas.",
+      "explicacion": "La guitarra española habitual tiene seis cuerdas.",
       "dibujo": "🎸"
     },
     {
-      "pregunta": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+      "pregunta": "En fútbol once, ¿con cuántos jugadores empieza cada equipo en el campo?",
       "correcta": "11",
       "incorrectas": [
         "5",
         "7",
         "20"
       ],
-      "explicacion": "Once jugadores, uno de ellos el portero.",
+      "explicacion": "Cada equipo empieza con once jugadores, incluido el portero.",
       "dibujo": "⚽"
     },
     {
@@ -411,14 +356,14 @@
       "dibujo": "🛑"
     },
     {
-      "pregunta": "En el semáforo, ¿con qué color se cruza?",
+      "pregunta": "¿Qué color del muñeco del semáforo indica que se puede cruzar?",
       "correcta": "Verde",
       "incorrectas": [
         "Rojo",
         "Amarillo",
         "Morado"
       ],
-      "explicacion": "En verde se puede cruzar, mirando antes.",
+      "explicacion": "El muñeco verde indica el turno de los peatones para cruzar.",
       "dibujo": "🚦"
     },
     {
@@ -499,50 +444,6 @@
       "dibujo": "⏱️"
     },
     {
-      "pregunta": "¿En qué ciudad juega el Real Madrid?",
-      "correcta": "Madrid",
-      "incorrectas": [
-        "Barcelona",
-        "Sevilla",
-        "Bilbao"
-      ],
-      "explicacion": "¡Se llama como la ciudad!",
-      "dibujo": "⚽"
-    },
-    {
-      "pregunta": "¿Qué fiesta se celebra el 25 de diciembre?",
-      "correcta": "Navidad",
-      "incorrectas": [
-        "Carnaval",
-        "Halloween",
-        "San Juan"
-      ],
-      "explicacion": "El 25 de diciembre es Navidad.",
-      "dibujo": "🎄"
-    },
-    {
-      "pregunta": "¿Qué se celebra disfrazándose en febrero?",
-      "correcta": "Carnaval",
-      "incorrectas": [
-        "Navidad",
-        "Reyes",
-        "Semana Santa"
-      ],
-      "explicacion": "En Carnaval nos disfrazamos.",
-      "dibujo": "🎭"
-    },
-    {
-      "pregunta": "¿En qué ciudad está la Sagrada Familia?",
-      "correcta": "Barcelona",
-      "incorrectas": [
-        "Madrid",
-        "Valencia",
-        "Sevilla"
-      ],
-      "explicacion": "La diseñó Gaudí.",
-      "dibujo": "⛪"
-    },
-    {
       "pregunta": "¿Qué idioma se habla en Francia?",
       "correcta": "Francés",
       "incorrectas": [
@@ -576,25 +477,14 @@
       "dibujo": "🟥"
     },
     {
-      "pregunta": "¿Qué animal es el símbolo de Australia?",
-      "correcta": "El canguro",
+      "pregunta": "¿En qué ciudad está la campana llamada Big Ben?",
+      "correcta": "Londres",
       "incorrectas": [
-        "El león",
-        "El oso",
-        "El elefante"
+        "París",
+        "Roma",
+        "Madrid"
       ],
-      "explicacion": "Los canguros viven allí.",
-      "dibujo": "🦘"
-    },
-    {
-      "pregunta": "¿Qué famoso reloj está en Londres?",
-      "correcta": "El Big Ben",
-      "incorrectas": [
-        "La Torre Eiffel",
-        "El Coliseo",
-        "La Alhambra"
-      ],
-      "explicacion": "El Big Ben es una gran campana con reloj.",
+      "explicacion": "Big Ben es el nombre de una gran campana situada en Londres.",
       "dibujo": "🕰️"
     },
     {
@@ -605,7 +495,7 @@
         "Bilbao",
         "Valencia"
       ],
-      "explicacion": "Es un palacio árabe en Granada.",
+      "explicacion": "La Alhambra es un conjunto de palacios y jardines en Granada.",
       "dibujo": "🏰"
     },
     {
@@ -627,7 +517,7 @@
         "Baloncesto",
         "Natación"
       ],
-      "explicacion": "Rafa Nadal es un tenista famoso.",
+      "explicacion": "En tenis se golpea una pelota con una raqueta.",
       "dibujo": "🎾"
     },
     {
@@ -642,14 +532,14 @@
       "dibujo": "🏀"
     },
     {
-      "pregunta": "¿En qué continente están los leones salvajes?",
+      "pregunta": "¿En qué continente está la sabana del Serengeti, donde viven leones?",
       "correcta": "África",
       "incorrectas": [
         "Europa",
         "Antártida",
         "Oceanía"
       ],
-      "explicacion": "La mayoría viven en África.",
+      "explicacion": "El Serengeti está en África, entre Tanzania y Kenia.",
       "dibujo": "🦁"
     }
   ]

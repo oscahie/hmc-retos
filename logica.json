@@ -75,34 +75,9 @@
   ],
   "parejas": [
     {
-      "a": "🐶",
-      "b": "🦴",
-      "relacion": "come"
-    },
-    {
-      "a": "🐰",
-      "b": "🥕",
-      "relacion": "come"
-    },
-    {
-      "a": "🐵",
-      "b": "🍌",
-      "relacion": "come"
-    },
-    {
       "a": "🐝",
       "b": "🌼",
       "relacion": "va a"
-    },
-    {
-      "a": "🐟",
-      "b": "🌊",
-      "relacion": "vive en"
-    },
-    {
-      "a": "🐦",
-      "b": "🪺",
-      "relacion": "vive en"
     },
     {
       "a": "🔑",
@@ -118,16 +93,6 @@
       "a": "✏️",
       "b": "📒",
       "relacion": "escribe en"
-    },
-    {
-      "a": "🪥",
-      "b": "🦷",
-      "relacion": "limpia"
-    },
-    {
-      "a": "☔",
-      "b": "🌧️",
-      "relacion": "es para"
     },
     {
       "a": "🕶️",

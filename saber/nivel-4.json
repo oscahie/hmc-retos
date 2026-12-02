@@ -59,48 +59,37 @@
       "dibujo": "🌕"
     },
     {
-      "pregunta": "¿Qué gas respiramos para vivir?",
+      "pregunta": "¿Qué gas del aire necesita nuestro cuerpo para vivir?",
       "correcta": "Oxígeno",
       "incorrectas": [
         "Helio",
         "Humo",
         "Vapor"
       ],
-      "explicacion": "Necesitamos oxígeno, y las plantas lo fabrican.",
+      "explicacion": "Nuestro cuerpo utiliza el oxígeno del aire que respiramos.",
       "dibujo": "🌬️"
     },
     {
-      "pregunta": "¿Qué tiene dentro un globo que sube solo?",
+      "pregunta": "¿Con qué gas se suelen llenar los globos que flotan en el aire?",
       "correcta": "Helio",
       "incorrectas": [
         "Agua",
         "Arena",
         "Aire de los pulmones"
       ],
-      "explicacion": "El helio pesa menos que el aire, por eso el globo sube.",
+      "explicacion": "El helio es menos denso que el aire y permite que el globo suba.",
       "dibujo": "🎈"
     },
     {
-      "pregunta": "¿A cuántos grados hierve el agua?",
-      "correcta": "100",
+      "pregunta": "Al nivel del mar, ¿a qué temperatura hierve el agua pura?",
+      "correcta": "100 °C",
       "incorrectas": [
-        "10",
-        "50",
-        "1000"
+        "10 °C",
+        "50 °C",
+        "1000 °C"
       ],
-      "explicacion": "El agua hierve a 100 grados.",
+      "explicacion": "Al nivel del mar, el agua pura hierve a unos cien grados Celsius.",
       "dibujo": "♨️"
-    },
-    {
-      "pregunta": "¿A cuántos grados se congela el agua?",
-      "correcta": "0",
-      "incorrectas": [
-        "10",
-        "100",
-        "-50"
-      ],
-      "explicacion": "A 0 grados el agua se convierte en hielo.",
-      "dibujo": "🧊"
     },
     {
       "pregunta": "¿Qué atrae un imán?",
@@ -110,29 +99,29 @@
         "Papel",
         "Plástico"
       ],
-      "explicacion": "Los imanes atraen el hierro y el acero.",
+      "explicacion": "Los imanes atraen el hierro y muchos tipos de acero.",
       "dibujo": "🧲"
     },
     {
-      "pregunta": "¿Qué llega antes: el rayo o el trueno?",
-      "correcta": "El rayo",
+      "pregunta": "En una tormenta lejana, ¿qué percibimos antes?",
+      "correcta": "La luz del rayo",
       "incorrectas": [
-        "El trueno",
-        "A la vez",
+        "El sonido del trueno",
+        "Ambos siempre a la vez",
         "Ninguno"
       ],
       "explicacion": "La luz viaja mucho más rápido que el sonido.",
       "dibujo": "⚡"
     },
     {
-      "pregunta": "¿Cuántos huesos tiene un adulto?",
+      "pregunta": "¿Cuántos huesos se suelen contar en el esqueleto de un adulto?",
       "correcta": "206",
       "incorrectas": [
         "20",
         "1000",
         "52"
       ],
-      "explicacion": "Un adulto tiene 206 huesos; un bebé tiene casi 300.",
+      "explicacion": "Lo habitual es contar doscientos seis huesos en el esqueleto adulto.",
       "dibujo": "🦴"
     },
     {
@@ -147,48 +136,37 @@
       "dibujo": "🦵"
     },
     {
-      "pregunta": "¿Cuántos colores tiene el arcoíris?",
+      "pregunta": "¿En cuántos colores se suele dividir el arcoíris al nombrarlos?",
       "correcta": "7",
       "incorrectas": [
         "3",
         "5",
         "10"
       ],
-      "explicacion": "Rojo, naranja, amarillo, verde, azul, añil y violeta.",
+      "explicacion": "Se suelen nombrar siete colores, aunque pasan suavemente de uno a otro.",
       "dibujo": "🌈"
     },
     {
-      "pregunta": "¿Qué colores mezclados dan verde?",
-      "correcta": "Azul y amarillo",
+      "pregunta": "Al mezclar pintura azul y amarilla, ¿qué color se obtiene?",
+      "correcta": "Verde",
       "incorrectas": [
-        "Rojo y blanco",
-        "Rojo y azul",
-        "Negro y blanco"
+        "Rojo",
+        "Naranja",
+        "Negro"
       ],
-      "explicacion": "Azul + amarillo = verde.",
+      "explicacion": "Al mezclar estas pinturas se obtiene verde.",
       "dibujo": "🎨"
     },
     {
-      "pregunta": "¿Qué colores mezclados dan naranja?",
-      "correcta": "Rojo y amarillo",
+      "pregunta": "Al mezclar pintura roja y amarilla, ¿qué color se obtiene?",
+      "correcta": "Naranja",
       "incorrectas": [
-        "Azul y verde",
-        "Negro y azul",
-        "Blanco y verde"
+        "Verde",
+        "Azul",
+        "Blanco"
       ],
-      "explicacion": "Rojo + amarillo = naranja.",
+      "explicacion": "Al mezclar estas pinturas se obtiene naranja.",
       "dibujo": "🎨"
-    },
-    {
-      "pregunta": "¿Qué dinosaurio era famoso por sus dientes enormes?",
-      "correcta": "Tiranosaurio",
-      "incorrectas": [
-        "Diplodocus",
-        "Triceratops",
-        "Estegosaurio"
-      ],
-      "explicacion": "El Tyrannosaurus rex tenía dientes como plátanos.",
-      "dibujo": "🦖"
     },
     {
       "pregunta": "¿Qué dinosaurio tenía tres cuernos?",
@@ -199,17 +177,6 @@
         "Diplodocus"
       ],
       "explicacion": "Tri-cera-tops significa «cara con tres cuernos».",
-      "dibujo": "🦕"
-    },
-    {
-      "pregunta": "¿Los dinosaurios convivieron con las personas?",
-      "correcta": "No, mucho antes",
-      "incorrectas": [
-        "Sí",
-        "Solo los pequeños",
-        "Solo en España"
-      ],
-      "explicacion": "Se extinguieron hace 66 millones de años, mucho antes de que existieran las personas.",
       "dibujo": "🦕"
     },
     {
@@ -224,28 +191,6 @@
       "dibujo": "🐙"
     },
     {
-      "pregunta": "¿Cuántos brazos tiene un pulpo?",
-      "correcta": "8",
-      "incorrectas": [
-        "6",
-        "10",
-        "4"
-      ],
-      "explicacion": "Octo- significa ocho.",
-      "dibujo": "🐙"
-    },
-    {
-      "pregunta": "¿Qué animal puede dormir de pie?",
-      "correcta": "El caballo",
-      "incorrectas": [
-        "El perro",
-        "El gato",
-        "El pez"
-      ],
-      "explicacion": "Los caballos pueden dormir de pie bloqueando las patas.",
-      "dibujo": "🐴"
-    },
-    {
       "pregunta": "¿Qué ave puede volar hacia atrás?",
       "correcta": "El colibrí",
       "incorrectas": [
@@ -255,39 +200,6 @@
       ],
       "explicacion": "El colibrí aletea tan rápido que puede volar hacia atrás.",
       "dibujo": "🐦"
-    },
-    {
-      "pregunta": "¿Cuál es el ave más grande?",
-      "correcta": "El avestruz",
-      "incorrectas": [
-        "El águila",
-        "La paloma",
-        "El loro"
-      ],
-      "explicacion": "El avestruz no vuela pero corre muchísimo.",
-      "dibujo": "🦤"
-    },
-    {
-      "pregunta": "¿Qué inventó Thomas Edison que usamos en casa?",
-      "correcta": "La bombilla",
-      "incorrectas": [
-        "La rueda",
-        "El móvil",
-        "La tele"
-      ],
-      "explicacion": "Edison hizo bombillas que duraban mucho.",
-      "dibujo": "💡"
-    },
-    {
-      "pregunta": "¿Qué pintor español pintó el «Guernica»?",
-      "correcta": "Picasso",
-      "incorrectas": [
-        "Velázquez",
-        "Goya",
-        "Dalí"
-      ],
-      "explicacion": "Pablo Picasso lo pintó en 1937.",
-      "dibujo": "🖼️"
     },
     {
       "pregunta": "¿Quién pintó «Las Meninas»?",
@@ -308,19 +220,8 @@
         "Shakespeare",
         "Gloria Fuertes"
       ],
-      "explicacion": "Miguel de Cervantes; Don Quijote luchaba contra molinos.",
+      "explicacion": "Miguel de Cervantes escribió la novela Don Quijote de la Mancha.",
       "dibujo": "📖"
-    },
-    {
-      "pregunta": "¿En qué año llegó Colón a América?",
-      "correcta": "1492",
-      "incorrectas": [
-        "1992",
-        "1066",
-        "2000"
-      ],
-      "explicacion": "Cristóbal Colón llegó en 1492.",
-      "dibujo": "⛵"
     },
     {
       "pregunta": "¿Qué estudia un astrónomo?",
@@ -330,29 +231,29 @@
         "Los volcanes",
         "Las plantas"
       ],
-      "explicacion": "Los astrónomos miran el cielo con telescopios.",
+      "explicacion": "La astronomía estudia los astros, como las estrellas y los planetas.",
       "dibujo": "🔭"
     },
     {
       "pregunta": "¿Qué estudia un paleontólogo?",
-      "correcta": "Fósiles y dinosaurios",
+      "correcta": "Los seres vivos del pasado",
       "incorrectas": [
         "Estrellas",
         "Coches",
         "El mar"
       ],
-      "explicacion": "Los paleontólogos buscan fósiles.",
+      "explicacion": "La paleontología estudia los seres vivos del pasado a través de sus fósiles.",
       "dibujo": "🦴"
     },
     {
-      "pregunta": "¿Qué es un fósil?",
-      "correcta": "Restos de seres antiguos en piedra",
+      "pregunta": "¿Qué puede ser un fósil?",
+      "correcta": "Una huella antigua conservada en roca",
       "incorrectas": [
         "Un tipo de pez",
         "Una moneda",
         "Un planeta"
       ],
-      "explicacion": "Los fósiles son huellas o huesos muy antiguos convertidos en piedra.",
+      "explicacion": "Los fósiles pueden ser restos o señales de seres vivos del pasado.",
       "dibujo": "🐚"
     },
     {
@@ -374,7 +275,7 @@
         "Igual",
         "Depende del día"
       ],
-      "explicacion": "En la Tierra cabrían unas 50 lunas.",
+      "explicacion": "La Tierra tiene un diámetro mayor que la Luna.",
       "dibujo": "🌍"
     },
     {
@@ -412,13 +313,13 @@
     },
     {
       "pregunta": "¿Cuántas patas tiene un ciempiés de verdad?",
-      "correcta": "Depende, casi nunca 100",
+      "correcta": "Varía según la especie",
       "incorrectas": [
         "Exactamente 100",
         "6",
         "8"
       ],
-      "explicacion": "Según la especie tienen entre 30 y más de 300, pero casi nunca 100 justas.",
+      "explicacion": "Los ciempiés tienen un par de patas por segmento y su número varía según la especie.",
       "dibujo": "🐛"
     },
     {
@@ -433,33 +334,11 @@
       "dibujo": "🔵"
     },
     {
-      "pregunta": "¿Qué órgano bombea la sangre?",
-      "correcta": "El corazón",
-      "incorrectas": [
-        "El estómago",
-        "El pulmón",
-        "El hígado"
-      ],
-      "explicacion": "El corazón es una bomba muscular.",
-      "dibujo": "❤️"
-    },
-    {
-      "pregunta": "¿Qué órgano usamos para respirar?",
-      "correcta": "Los pulmones",
-      "incorrectas": [
-        "El corazón",
-        "Los riñones",
-        "El estómago"
-      ],
-      "explicacion": "Los pulmones toman el aire.",
-      "dibujo": "🫁"
-    },
-    {
       "pregunta": "¿Qué es la Vía Láctea?",
       "correcta": "Nuestra galaxia",
       "incorrectas": [
         "Un río",
-        "Una marca de leche",
+        "Una montaña",
         "Un planeta"
       ],
       "explicacion": "Es la galaxia donde está el Sol.",
@@ -473,63 +352,30 @@
         "8",
         "4"
       ],
-      "explicacion": "Hexa- significa seis, como las celdas de las abejas.",
-      "dibujo": "⬡"
+      "explicacion": "Un hexágono es una figura con seis lados.",
+      "dibujo": "🔷"
     },
     {
-      "pregunta": "¿Qué animal es el más rápido en el aire?",
+      "pregunta": "¿Qué ave alcanza una velocidad enorme al bajar en picado?",
       "correcta": "El halcón peregrino",
       "incorrectas": [
         "El colibrí",
         "La gaviota",
         "El murciélago"
       ],
-      "explicacion": "En picado supera los 300 km/h.",
+      "explicacion": "El halcón peregrino puede superar los trescientos kilómetros por hora en picado.",
       "dibujo": "🦅"
     },
     {
-      "pregunta": "¿Qué inventó Alexander Graham Bell?",
-      "correcta": "El teléfono",
-      "incorrectas": [
-        "La bombilla",
-        "El coche",
-        "La radio"
-      ],
-      "explicacion": "Patentó el teléfono en 1876.",
-      "dibujo": "☎️"
-    },
-    {
-      "pregunta": "¿Quién descubrió que las cosas caen por la gravedad (según la historia de la manzana)?",
-      "correcta": "Isaac Newton",
-      "incorrectas": [
-        "Galileo",
-        "Einstein",
-        "Colón"
-      ],
-      "explicacion": "Cuenta la historia que le cayó una manzana.",
-      "dibujo": "🍎"
-    },
-    {
-      "pregunta": "¿Cuál es el río más largo de España?",
+      "pregunta": "¿Cuál de estos ríos recorre más kilómetros en total, sumando España y Portugal?",
       "correcta": "El Tajo",
       "incorrectas": [
         "El Ebro",
         "El Guadalquivir",
         "El Duero"
       ],
-      "explicacion": "El Tajo pasa por Toledo y llega a Lisboa.",
+      "explicacion": "El Tajo nace en España y desemboca en el Atlántico, junto a Lisboa.",
       "dibujo": "🏞️"
-    },
-    {
-      "pregunta": "¿Cuál es el metal que atraen los imanes?",
-      "correcta": "El hierro",
-      "incorrectas": [
-        "El oro",
-        "La plata",
-        "El cobre"
-      ],
-      "explicacion": "El hierro y el acero.",
-      "dibujo": "🧲"
     },
     {
       "pregunta": "¿Qué estudia un biólogo?",
@@ -583,7 +429,7 @@
         "La altura",
         "El tiempo"
       ],
-      "explicacion": "Mide el calor y el frío.",
+      "explicacion": "Un termómetro mide la temperatura.",
       "dibujo": "🌡️"
     },
     {
@@ -607,39 +453,6 @@
       ],
       "explicacion": "Un kilo son 1000 gramos.",
       "dibujo": "⚖️"
-    },
-    {
-      "pregunta": "¿Qué escritor creó a Harry Potter?",
-      "correcta": "J. K. Rowling",
-      "incorrectas": [
-        "Roald Dahl",
-        "Gloria Fuertes",
-        "Cervantes"
-      ],
-      "explicacion": "Es una escritora británica.",
-      "dibujo": "⚡"
-    },
-    {
-      "pregunta": "¿Qué famoso científico tenía el pelo alborotado y habló de la relatividad?",
-      "correcta": "Albert Einstein",
-      "incorrectas": [
-        "Isaac Newton",
-        "Charles Darwin",
-        "Marie Curie"
-      ],
-      "explicacion": "Einstein cambió nuestra idea del tiempo y el espacio.",
-      "dibujo": "🧑‍🔬"
-    },
-    {
-      "pregunta": "¿Qué científica ganó dos premios Nobel?",
-      "correcta": "Marie Curie",
-      "incorrectas": [
-        "Frida Kahlo",
-        "Ada Lovelace",
-        "Rosalía"
-      ],
-      "explicacion": "Estudió la radiactividad.",
-      "dibujo": "🧪"
     }
   ]
 }

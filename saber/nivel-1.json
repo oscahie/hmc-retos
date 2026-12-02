@@ -114,14 +114,14 @@
       "explicacion": "El conejo salta y tiene orejas largas."
     },
     {
-      "pregunta": "¿Qué animal lleva su casa a cuestas?",
+      "pregunta": "¿Qué animal lleva una concha en espiral sobre el cuerpo?",
       "correcta": "🐌",
       "incorrectas": [
         "🐶",
         "🐦",
         "🐴"
       ],
-      "explicacion": "El caracol lleva su concha a todas partes."
+      "explicacion": "El caracol tiene una concha que protege su cuerpo."
     },
     {
       "pregunta": "¿Qué animal hace miel?",
@@ -141,47 +141,7 @@
         "🐷",
         "🐟"
       ],
-      "explicacion": "Los pájaros vuelan con sus alas."
-    },
-    {
-      "pregunta": "¿Qué animal es el rey de la selva?",
-      "correcta": "🦁",
-      "incorrectas": [
-        "🐭",
-        "🐔",
-        "🐑"
-      ],
-      "explicacion": "Al león le llaman el rey de la selva."
-    },
-    {
-      "pregunta": "¿Qué le gusta comer al conejo?",
-      "correcta": "🥕",
-      "incorrectas": [
-        "🍖",
-        "🐟",
-        "🍕"
-      ],
-      "explicacion": "A los conejos les encantan las zanahorias."
-    },
-    {
-      "pregunta": "¿Qué le gusta comer al mono?",
-      "correcta": "🍌",
-      "incorrectas": [
-        "🥩",
-        "🧀",
-        "🍞"
-      ],
-      "explicacion": "A los monos les gustan los plátanos."
-    },
-    {
-      "pregunta": "¿Qué come el ratón en los cuentos?",
-      "correcta": "🧀",
-      "incorrectas": [
-        "🥕",
-        "🍌",
-        "🍦"
-      ],
-      "explicacion": "En los cuentos al ratón le encanta el queso."
+      "explicacion": "Muchas aves vuelan con sus alas, como los gorriones."
     },
     {
       "pregunta": "¿Qué usamos cuando llueve?",
@@ -224,16 +184,6 @@
       "explicacion": "En la cabeza, una gorra o un gorro."
     },
     {
-      "pregunta": "¿Qué sale por la noche en el cielo?",
-      "correcta": "🌙",
-      "incorrectas": [
-        "☀️",
-        "🌈",
-        "🌻"
-      ],
-      "explicacion": "Por la noche vemos la luna."
-    },
-    {
       "pregunta": "¿Qué está muy frío?",
       "correcta": "🧊",
       "incorrectas": [
@@ -242,16 +192,6 @@
         "☀️"
       ],
       "explicacion": "El hielo está helado."
-    },
-    {
-      "pregunta": "¿Qué quema?",
-      "correcta": "🔥",
-      "incorrectas": [
-        "🧊",
-        "❄️",
-        "💧"
-      ],
-      "explicacion": "El fuego quema: ¡cuidado!"
     },
     {
       "pregunta": "¿Qué fruta es amarilla y alargada?",
@@ -264,14 +204,14 @@
       "explicacion": "El plátano es amarillo y alargado."
     },
     {
-      "pregunta": "¿Qué fruta es roja y tiene pepitas por fuera?",
+      "pregunta": "¿Qué fruta roja tiene puntitos en su superficie?",
       "correcta": "🍓",
       "incorrectas": [
         "🍌",
         "🍊",
         "🍐"
       ],
-      "explicacion": "La fresa tiene pepitas por fuera."
+      "explicacion": "Los puntitos de la fresa son pequeños frutos que contienen semillas."
     },
     {
       "pregunta": "¿Con qué se escribe?",
@@ -314,24 +254,14 @@
       "explicacion": "El avión lleva gente por el cielo."
     },
     {
-      "pregunta": "¿Qué apaga los fuegos?",
-      "correcta": "🚒",
-      "incorrectas": [
-        "🚑",
-        "🚌",
-        "🚜"
-      ],
-      "explicacion": "Los bomberos van en el camión de bomberos."
-    },
-    {
       "pregunta": "¿Dónde vive el pez de casa?",
-      "correcta": "🐠 en la pecera",
+      "correcta": "La pecera",
       "incorrectas": [
-        "🛏️ en la cama",
-        "📦 en una caja",
-        "🌳 en un árbol"
+        "La cama",
+        "Una caja",
+        "Un armario"
       ],
-      "explicacion": "El pez vive en una pecera con agua."
+      "explicacion": "Un pez de acuario necesita una pecera adecuada con agua."
     },
     {
       "pregunta": "¿Qué animal es muy lento?",
@@ -354,24 +284,14 @@
       "explicacion": "La cebra tiene rayas."
     },
     {
-      "pregunta": "¿Qué animal vive en el Polo y no vuela aunque es un pájaro?",
-      "correcta": "🐧",
-      "incorrectas": [
-        "🦅",
-        "🐦",
-        "🦜"
-      ],
-      "explicacion": "El pingüino es un ave que no vuela, ¡pero nada genial!"
-    },
-    {
-      "pregunta": "¿Qué sale después de llover si hay sol?",
+      "pregunta": "¿Qué arco de colores podemos ver con lluvia y sol?",
       "correcta": "🌈",
       "incorrectas": [
         "🌙",
         "⛄",
         "🔥"
       ],
-      "explicacion": "El arcoíris aparece cuando hay sol y lluvia a la vez."
+      "explicacion": "La luz del sol y las gotas de agua pueden formar un arcoíris."
     },
     {
       "pregunta": "¿Qué hacemos con los oídos?",
@@ -434,24 +354,14 @@
       "explicacion": "Las abejas viven en colmenas."
     },
     {
-      "pregunta": "¿Qué fruta es morada y viene en racimos?",
+      "pregunta": "¿Qué fruta puede ser morada y crece en racimos?",
       "correcta": "🍇",
       "incorrectas": [
         "🍎",
         "🍌",
         "🍊"
       ],
-      "explicacion": "Las uvas crecen en racimos."
-    },
-    {
-      "pregunta": "¿Qué ponemos en el árbol de Navidad arriba del todo?",
-      "correcta": "⭐",
-      "incorrectas": [
-        "🌙",
-        "🍎",
-        "🎈"
-      ],
-      "explicacion": "Suele llevar una estrella."
+      "explicacion": "Las uvas crecen en racimos y pueden tener distintos colores."
     },
     {
       "pregunta": "¿Qué se derrite al sol?",
@@ -484,17 +394,7 @@
       "explicacion": "Con la escoba."
     },
     {
-      "pregunta": "¿Qué necesita un coche para andar?",
-      "correcta": "⛽",
-      "incorrectas": [
-        "🥛",
-        "🍞",
-        "💧"
-      ],
-      "explicacion": "Gasolina, o electricidad si es eléctrico."
-    },
-    {
-      "pregunta": "¿Qué animal hace «quac, quac»?",
+      "pregunta": "¿Qué animal hace «cuac, cuac»?",
       "correcta": "🦆",
       "incorrectas": [
         "🐔",
@@ -534,75 +434,25 @@
       "explicacion": "Con el telescopio."
     },
     {
-      "pregunta": "¿Qué hace la oruga cuando crece?",
-      "correcta": "🦋",
-      "incorrectas": [
-        "🐝",
-        "🐞",
-        "🐛"
-      ],
-      "explicacion": "Se convierte en mariposa."
-    },
-    {
-      "pregunta": "¿Qué tiene el pez en el cuerpo?",
+      "pregunta": "¿Qué cubre el cuerpo de una sardina?",
       "correcta": "Escamas",
       "incorrectas": [
         "Plumas",
         "Pelo",
         "Lana"
       ],
-      "explicacion": "Los peces tienen escamas.",
+      "explicacion": "Las sardinas tienen escamas que cubren su cuerpo.",
       "dibujo": "🐟"
     },
     {
-      "pregunta": "¿Qué comemos en el desayuno con leche?",
-      "correcta": "🥣",
-      "incorrectas": [
-        "🍝",
-        "🍕",
-        "🍔"
-      ],
-      "explicacion": "Cereales con leche."
-    },
-    {
-      "pregunta": "¿Qué animal vive en el mar y tiene 8 brazos?",
-      "correcta": "🐙",
-      "incorrectas": [
-        "🦀",
-        "🐠",
-        "🐬"
-      ],
-      "explicacion": "El pulpo."
-    },
-    {
-      "pregunta": "¿Dónde viven los pájaros?",
-      "correcta": "🪺",
-      "incorrectas": [
-        "🏠",
-        "🚗",
-        "🛁"
-      ],
-      "explicacion": "En nidos en los árboles."
-    },
-    {
-      "pregunta": "¿Qué se pone el bombero en la cabeza?",
-      "correcta": "⛑️",
-      "incorrectas": [
-        "🎩",
-        "👑",
-        "🧢"
-      ],
-      "explicacion": "Un casco para protegerse."
-    },
-    {
-      "pregunta": "¿Qué es frío y lo tomamos en verano?",
+      "pregunta": "¿Qué postre se conserva congelado?",
       "correcta": "🍦",
       "incorrectas": [
         "☕",
         "🍲",
         "🫖"
       ],
-      "explicacion": "El helado está frío."
+      "explicacion": "El helado se guarda congelado para mantener su forma."
     }
   ]
 }

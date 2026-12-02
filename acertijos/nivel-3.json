@@ -15,14 +15,14 @@
       "dibujo": "⚖️"
     },
     {
-      "pregunta": "Si tienes 3 manzanas y te comes 1, ¿cuántas manzanas tienes en la mano?",
+      "pregunta": "Tienes 3 manzanas en una cesta y sacas 1 para merendar. ¿Cuántas quedan en la cesta?",
       "correcta": "2",
       "incorrectas": [
         "3",
         "1",
         "4"
       ],
-      "explicacion": "3 − 1 = 2.",
+      "explicacion": "Al sacar una de las tres manzanas, quedan dos en la cesta.",
       "dibujo": "🍎"
     },
     {
@@ -70,14 +70,14 @@
       "dibujo": "🐦"
     },
     {
-      "pregunta": "¿Cuántos meses tienen 28 días?",
+      "pregunta": "¿Cuántos meses del año tienen al menos 28 días?",
       "correcta": "Todos",
       "incorrectas": [
         "Uno",
         "Ninguno",
         "Dos"
       ],
-      "explicacion": "Todos los meses tienen al menos 28 días.",
+      "explicacion": "Hasta el mes más corto, febrero, tiene al menos 28 días.",
       "dibujo": "📅"
     },
     {
@@ -103,17 +103,6 @@
       "dibujo": "📆"
     },
     {
-      "pregunta": "Tengo 10 dedos en las manos. ¿Cuántos dedos hay en 2 manos de 2 personas?",
-      "correcta": "20",
-      "incorrectas": [
-        "10",
-        "4",
-        "40"
-      ],
-      "explicacion": "Cada persona tiene 10: 10 + 10 = 20.",
-      "dibujo": "✋"
-    },
-    {
       "pregunta": "En una carrera adelantas al segundo. ¿En qué puesto vas?",
       "correcta": "Segundo",
       "incorrectas": [
@@ -136,14 +125,14 @@
       "dibujo": "🧺"
     },
     {
-      "pregunta": "¿Qué sube y baja pero nunca se mueve?",
+      "pregunta": "Tengo peldaños por los que subes y bajas, pero yo no me muevo. ¿Qué soy?",
       "correcta": "La escalera",
       "incorrectas": [
         "El ascensor",
         "El yoyó",
         "La pelota"
       ],
-      "explicacion": "Por la escalera subes y bajas, pero ella se queda quieta.",
+      "explicacion": "Los peldaños de una escalera se quedan quietos al pisarlos.",
       "dibujo": "🪜"
     },
     {
@@ -158,17 +147,6 @@
       "dibujo": "🦆"
     },
     {
-      "pregunta": "¿Qué tiene manos pero no puede aplaudir?",
-      "correcta": "El reloj",
-      "incorrectas": [
-        "El guante",
-        "El robot",
-        "La silla"
-      ],
-      "explicacion": "Las agujas del reloj también se llaman manecillas.",
-      "dibujo": "🕐"
-    },
-    {
       "pregunta": "Si una gallina pone 1 huevo cada día, ¿cuántos huevos pone en una semana?",
       "correcta": "7",
       "incorrectas": [
@@ -180,14 +158,14 @@
       "dibujo": "🥚"
     },
     {
-      "pregunta": "¿Qué hay que romper antes de usarlo?",
+      "pregunta": "Para hacer una tortilla, me cascas antes de batirme. ¿Qué soy?",
       "correcta": "Un huevo",
       "incorrectas": [
         "Un lápiz",
         "Un vaso",
         "Una silla"
       ],
-      "explicacion": "Para cocinar un huevo, primero lo rompes.",
+      "explicacion": "Cascar un huevo permite sacar su contenido para batirlo.",
       "dibujo": "🍳"
     },
     {
@@ -200,28 +178,6 @@
       ],
       "explicacion": "6 entre 3 son 2.",
       "dibujo": "🍬"
-    },
-    {
-      "pregunta": "¿Qué tiene un ojo pero no puede ver?",
-      "correcta": "La aguja",
-      "incorrectas": [
-        "El pirata",
-        "La patata",
-        "El búho"
-      ],
-      "explicacion": "El agujero de la aguja se llama ojo.",
-      "dibujo": "🪡"
-    },
-    {
-      "pregunta": "Estoy en el cielo de día y de noche no me ves; si me miras fijamente, te hago daño. ¿Quién soy?",
-      "correcta": "El sol",
-      "incorrectas": [
-        "La luna",
-        "Una nube",
-        "Una estrella fugaz"
-      ],
-      "explicacion": "Nunca hay que mirar el sol directamente.",
-      "dibujo": "☀️"
     },
     {
       "pregunta": "Ana tiene 2 hermanos y 1 hermana. ¿Cuántos hijos tienen sus padres?",
@@ -266,17 +222,6 @@
       ],
       "explicacion": "La palabra «mal» siempre se escribe m-a-l.",
       "dibujo": "✏️"
-    },
-    {
-      "pregunta": "Si 3 gatos cazan 3 ratones en 3 minutos, ¿cuántos ratones caza 1 gato en 3 minutos?",
-      "correcta": "1",
-      "incorrectas": [
-        "3",
-        "9",
-        "0"
-      ],
-      "explicacion": "Cada gato caza uno en ese tiempo.",
-      "dibujo": "🐱"
     }
   ]
 }

@@ -15,17 +15,6 @@
       "dibujo": "🍐"
     },
     {
-      "pregunta": "Oro parece, plata no es. ¿Qué es?",
-      "correcta": "El plátano",
-      "incorrectas": [
-        "El limón",
-        "La moneda",
-        "El sol"
-      ],
-      "explicacion": "«Oro parece, plata no es»: plá-ta-no.",
-      "dibujo": "🍌"
-    },
-    {
       "pregunta": "Tiene dientes y no come, tiene cabeza y no es hombre. ¿Qué es?",
       "correcta": "El ajo",
       "incorrectas": [
@@ -37,7 +26,7 @@
       "dibujo": "🧄"
     },
     {
-      "pregunta": "Vuela sin alas, silba sin boca, pega sin manos y no se ve. ¿Qué es?",
+      "pregunta": "Vuela sin alas, silba sin boca y no se ve. ¿Qué es?",
       "correcta": "El viento",
       "incorrectas": [
         "El pájaro",
@@ -59,40 +48,18 @@
       "dibujo": "🕳️"
     },
     {
-      "pregunta": "Tengo agujas y no sé coser, tengo números y no sé leer. ¿Qué soy?",
-      "correcta": "El reloj",
-      "incorrectas": [
-        "El calendario",
-        "La aguja",
-        "El libro"
-      ],
-      "explicacion": "Las agujas del reloj marcan los números.",
-      "dibujo": "⏰"
-    },
-    {
-      "pregunta": "Lana sube, lana baja. ¿Qué es?",
-      "correcta": "La navaja",
-      "incorrectas": [
-        "La oveja",
-        "El ascensor",
-        "La escalera"
-      ],
-      "explicacion": "«La-na-va-ja»: lana va, lana baja.",
-      "dibujo": "🔪"
-    },
-    {
-      "pregunta": "Redondo, redondo, sin tapa y sin fondo. ¿Qué es?",
+      "pregunta": "Soy una joya redonda y me llevas alrededor de un dedo. ¿Qué soy?",
       "correcta": "El anillo",
       "incorrectas": [
         "La pelota",
         "El plato",
         "La rueda"
       ],
-      "explicacion": "Un anillo es redondo y no tiene ni tapa ni fondo.",
+      "explicacion": "El anillo rodea un dedo.",
       "dibujo": "💍"
     },
     {
-      "pregunta": "En el campo me crie, atada con verdes lazos; aquel que llora por mí me está partiendo a pedazos. ¿Qué soy?",
+      "pregunta": "En el campo me crié, atada con verdes lazos; aquel que llora por mí me está partiendo a pedazos. ¿Qué soy?",
       "correcta": "La cebolla",
       "incorrectas": [
         "La lechuga",
@@ -101,17 +68,6 @@
       ],
       "explicacion": "¡Cortar cebolla hace llorar!",
       "dibujo": "🧅"
-    },
-    {
-      "pregunta": "Una caja muy bonita que ningún carpintero sabe hacer; solo una gallina la sabe hacer. ¿Qué es?",
-      "correcta": "El huevo",
-      "incorrectas": [
-        "El nido",
-        "La pluma",
-        "El pollito"
-      ],
-      "explicacion": "El huevo es la «caja» que hace la gallina.",
-      "dibujo": "🥚"
     },
     {
       "pregunta": "Tiene ojos y no ve, tiene agua y no la bebe. ¿Qué es? (Pista: es una verdura con muchos «ojos»)",
@@ -147,48 +103,15 @@
       "dibujo": "🤫"
     },
     {
-      "pregunta": "Doy calorcito, como leña y si me tocas te quemo. ¿Quién soy?",
-      "correcta": "El fuego",
-      "incorrectas": [
-        "El sol",
-        "La estufa",
-        "El horno"
-      ],
-      "explicacion": "El fuego quema la leña y da calor.",
-      "dibujo": "🔥"
-    },
-    {
-      "pregunta": "Paso por el agua y no me mojo. ¿Quién soy?",
-      "correcta": "La sombra",
-      "incorrectas": [
-        "El pez",
-        "El barco",
-        "El pato"
-      ],
-      "explicacion": "Tu sombra cruza el agua pero no se moja.",
-      "dibujo": "👤"
-    },
-    {
       "pregunta": "Tiene hojas y no es árbol, tiene lomo y no es caballo. ¿Qué es?",
       "correcta": "El libro",
       "incorrectas": [
         "La lechuga",
-        "El cuaderno de dibujo",
+        "La bufanda",
         "La planta"
       ],
-      "explicacion": "Un libro tiene hojas y lomo.",
+      "explicacion": "Las páginas de un libro son sus hojas y el lomo las une.",
       "dibujo": "📖"
-    },
-    {
-      "pregunta": "Cien amigos tengo, todos en una tabla; si no los tocas, no te dicen nada. ¿Qué es?",
-      "correcta": "El teclado",
-      "incorrectas": [
-        "El piano de juguete",
-        "Los dientes",
-        "La pizarra"
-      ],
-      "explicacion": "El teclado tiene muchas teclas.",
-      "dibujo": "⌨️"
     },
     {
       "pregunta": "Soy alta y delgada, tengo un ojo y hago vestidos. ¿Qué soy?",
@@ -213,14 +136,14 @@
       "dibujo": "🪁"
     },
     {
-      "pregunta": "Soy pequeño como un ratón y guardo la casa como un león. ¿Qué soy?",
+      "pregunta": "Entro en una cerradura, giro y abro la puerta. ¿Qué soy?",
       "correcta": "La llave",
       "incorrectas": [
         "El gato",
         "La puerta",
         "El candado"
       ],
-      "explicacion": "La llave es pequeña pero protege la casa.",
+      "explicacion": "La llave adecuada permite abrir una cerradura.",
       "dibujo": "🔑"
     },
     {

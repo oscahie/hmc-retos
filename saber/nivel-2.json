@@ -33,7 +33,7 @@
         "Araña",
         "Caracol"
       ],
-      "explicacion": "La oruga hace un capullo y sale mariposa.",
+      "explicacion": "La oruga pasa por una etapa de crisálida antes de ser mariposa.",
       "dibujo": "🐛"
     },
     {
@@ -59,17 +59,6 @@
       "dibujo": "✋"
     },
     {
-      "pregunta": "¿Qué necesitan las plantas para crecer?",
-      "correcta": "Agua y sol",
-      "incorrectas": [
-        "Chocolate",
-        "Música",
-        "Oscuridad"
-      ],
-      "explicacion": "Las plantas necesitan agua, luz del sol y tierra.",
-      "dibujo": "🌱"
-    },
-    {
       "pregunta": "¿De qué color son las hojas de los árboles casi siempre?",
       "correcta": "Verdes",
       "incorrectas": [
@@ -77,7 +66,7 @@
         "Moradas",
         "Negras"
       ],
-      "explicacion": "Son verdes; en otoño se ponen amarillas y marrones.",
+      "explicacion": "Muchas hojas son verdes por una sustancia llamada clorofila.",
       "dibujo": "🌳"
     },
     {
@@ -90,17 +79,6 @@
       ],
       "explicacion": "Con mucho frío el agua se congela.",
       "dibujo": "❄️"
-    },
-    {
-      "pregunta": "¿Qué animal duerme todo el invierno?",
-      "correcta": "El oso",
-      "incorrectas": [
-        "El perro",
-        "La vaca",
-        "La gallina"
-      ],
-      "explicacion": "El oso hiberna: duerme casi todo el invierno.",
-      "dibujo": "🐻"
     },
     {
       "pregunta": "¿Qué tienen los peces para nadar?",
@@ -125,7 +103,7 @@
       "dibujo": "🐦"
     },
     {
-      "pregunta": "¿Qué animal es el más grande del mundo?",
+      "pregunta": "¿Qué animal vivo es el más pesado?",
       "correcta": "La ballena azul",
       "incorrectas": [
         "El elefante",
@@ -136,14 +114,14 @@
       "dibujo": "🐋"
     },
     {
-      "pregunta": "¿Cuál es el animal terrestre más rápido?",
+      "pregunta": "¿Qué animal terrestre corre más rápido en distancias cortas?",
       "correcta": "El guepardo",
       "incorrectas": [
         "El caballo",
         "El perro",
         "El conejo"
       ],
-      "explicacion": "El guepardo corre más rápido que un coche en ciudad.",
+      "explicacion": "El guepardo puede alcanzar una gran velocidad en carreras cortas.",
       "dibujo": "🐆"
     },
     {
@@ -167,17 +145,6 @@
       ],
       "explicacion": "Con la lana de la oveja se hacen jerséis.",
       "dibujo": "🐑"
-    },
-    {
-      "pregunta": "¿Dónde viven los pingüinos?",
-      "correcta": "Donde hace mucho frío",
-      "incorrectas": [
-        "En el desierto",
-        "En la selva",
-        "En la ciudad"
-      ],
-      "explicacion": "Viven en sitios helados, como la Antártida.",
-      "dibujo": "🐧"
     },
     {
       "pregunta": "¿Qué animal tiene bolsa para llevar a su cría?",
@@ -246,14 +213,14 @@
       "dibujo": "🌸"
     },
     {
-      "pregunta": "¿En qué estación se caen las hojas?",
+      "pregunta": "En España, ¿en qué estación pierden las hojas muchos robles?",
       "correcta": "Otoño",
       "incorrectas": [
         "Primavera",
         "Verano",
         "Ninguna"
       ],
-      "explicacion": "En otoño muchos árboles pierden las hojas.",
+      "explicacion": "Muchos robles pierden sus hojas en otoño.",
       "dibujo": "🍂"
     },
     {
@@ -280,13 +247,13 @@
     },
     {
       "pregunta": "¿El delfín es un pez?",
-      "correcta": "No, es un mamífero",
+      "correcta": "Es un mamífero",
       "incorrectas": [
-        "Sí, es un pez",
-        "Es un pájaro",
-        "Es un insecto"
+        "Un pez",
+        "Un pájaro",
+        "Un insecto"
       ],
-      "explicacion": "El delfín respira aire y toma leche de su mamá: es un mamífero.",
+      "explicacion": "Los delfines son mamíferos y respiran aire.",
       "dibujo": "🐬"
     },
     {
@@ -301,14 +268,14 @@
       "dibujo": "🌧️"
     },
     {
-      "pregunta": "¿Qué ves en el cielo cuando hay tormenta?",
+      "pregunta": "¿Qué destellos de luz se ven durante una tormenta?",
       "correcta": "Rayos",
       "incorrectas": [
         "Arcoíris",
         "Estrellas fugaces",
         "Mariposas"
       ],
-      "explicacion": "En las tormentas hay rayos y truenos.",
+      "explicacion": "Los rayos producen destellos de luz durante las tormentas.",
       "dibujo": "⛈️"
     },
     {
@@ -323,14 +290,14 @@
       "dibujo": "🐦"
     },
     {
-      "pregunta": "¿Qué animal hace telarañas?",
+      "pregunta": "¿Qué animal fabrica los hilos de una telaraña?",
       "correcta": "La araña",
       "incorrectas": [
         "La hormiga",
         "El caracol",
         "La mosca"
       ],
-      "explicacion": "La araña teje su tela para cazar.",
+      "explicacion": "Las arañas producen seda para construir sus telas.",
       "dibujo": "🕸️"
     },
     {
@@ -345,36 +312,36 @@
       "dibujo": "🌳"
     },
     {
-      "pregunta": "¿De qué color es la sangre?",
+      "pregunta": "¿De qué color es la sangre de las personas?",
       "correcta": "Roja",
       "incorrectas": [
         "Azul",
         "Verde",
         "Amarilla"
       ],
-      "explicacion": "La sangre es roja.",
+      "explicacion": "La sangre de las personas es roja, tanto en las arterias como en las venas.",
       "dibujo": "🩸"
     },
     {
-      "pregunta": "¿Cuántos dientes de leche tienen los niños?",
+      "pregunta": "¿Cuántos dientes tiene una dentadura de leche completa?",
       "correcta": "20",
       "incorrectas": [
         "10",
         "32",
         "50"
       ],
-      "explicacion": "Tenemos 20 dientes de leche, que se caen para dejar sitio a los de mayor.",
+      "explicacion": "Una dentadura de leche completa tiene veinte dientes.",
       "dibujo": "🦷"
     },
     {
-      "pregunta": "¿Qué animal cambia de color para esconderse?",
+      "pregunta": "¿Qué animal puede cambiar el color de su piel?",
       "correcta": "El camaleón",
       "incorrectas": [
         "El caballo",
         "La vaca",
         "El pato"
       ],
-      "explicacion": "El camaleón cambia de color.",
+      "explicacion": "El camaleón puede cambiar de color para comunicarse y regular su temperatura.",
       "dibujo": "🦎"
     },
     {
@@ -383,20 +350,20 @@
       "incorrectas": [
         "Los pinta",
         "Los lanza",
-        "Los esconde en el agua"
+        "Los moja"
       ],
       "explicacion": "La gallina se sienta encima para darles calor hasta que salen los pollitos.",
       "dibujo": "🐔"
     },
     {
-      "pregunta": "¿Qué animal nocturno ve muy bien de noche y dice «uuh»?",
+      "pregunta": "¿Qué ave tiene grandes ojos y suele estar activa de noche?",
       "correcta": "El búho",
       "incorrectas": [
         "La gallina",
         "El pato",
         "La paloma"
       ],
-      "explicacion": "El búho caza de noche.",
+      "explicacion": "Muchos búhos están activos durante la noche.",
       "dibujo": "🦉"
     },
     {
@@ -422,14 +389,14 @@
       "dibujo": "👀"
     },
     {
-      "pregunta": "¿Qué animal tiene la piel con rayas naranjas y negras?",
+      "pregunta": "¿Qué animal tiene el pelaje naranja con rayas negras?",
       "correcta": "El tigre",
       "incorrectas": [
         "El león",
         "La cebra",
         "El leopardo"
       ],
-      "explicacion": "El tigre tiene rayas.",
+      "explicacion": "El tigre tiene rayas en el pelaje y también en la piel.",
       "dibujo": "🐯"
     },
     {
@@ -444,25 +411,14 @@
       "dibujo": "🦷"
     },
     {
-      "pregunta": "¿Qué se forma cuando hace mucho frío en los charcos?",
-      "correcta": "Hielo",
+      "pregunta": "¿Qué puede empezar a crecer de una semilla al germinar?",
+      "correcta": "Una planta",
       "incorrectas": [
-        "Arena",
-        "Barro caliente",
-        "Vapor"
+        "Una piedra",
+        "Un caramelo",
+        "Una nube"
       ],
-      "explicacion": "El agua se congela.",
-      "dibujo": "🧊"
-    },
-    {
-      "pregunta": "¿Qué hacen las semillas cuando las plantas en tierra y las riegas?",
-      "correcta": "Crecen plantas",
-      "incorrectas": [
-        "Se convierten en piedras",
-        "Desaparecen",
-        "Se hacen caramelos"
-      ],
-      "explicacion": "De la semilla sale una plantita.",
+      "explicacion": "Al germinar, de la semilla empieza a salir una nueva planta.",
       "dibujo": "🌱"
     },
     {
@@ -477,28 +433,6 @@
       "dibujo": "🦔"
     },
     {
-      "pregunta": "¿Qué animal es el más alto del mundo?",
-      "correcta": "La jirafa",
-      "incorrectas": [
-        "El elefante",
-        "El caballo",
-        "El oso"
-      ],
-      "explicacion": "Puede medir más de 5 metros.",
-      "dibujo": "🦒"
-    },
-    {
-      "pregunta": "¿Qué sentido usamos para oler una flor?",
-      "correcta": "El olfato",
-      "incorrectas": [
-        "El oído",
-        "La vista",
-        "El gusto"
-      ],
-      "explicacion": "El olfato está en la nariz.",
-      "dibujo": "🌸"
-    },
-    {
       "pregunta": "¿Qué sentido usamos para saborear?",
       "correcta": "El gusto",
       "incorrectas": [
@@ -510,14 +444,14 @@
       "dibujo": "👅"
     },
     {
-      "pregunta": "¿Qué animal hace la tela de seda?",
-      "correcta": "El gusano de seda",
+      "pregunta": "¿Qué animal produce el hilo usado habitualmente para fabricar telas de seda?",
+      "correcta": "Gusano de seda",
       "incorrectas": [
         "La araña",
         "La abeja",
         "La hormiga"
       ],
-      "explicacion": "Fabrica un capullo de seda.",
+      "explicacion": "El gusano de seda forma un capullo con un hilo de seda.",
       "dibujo": "🐛"
     },
     {
@@ -543,14 +477,14 @@
       "dibujo": "🐪"
     },
     {
-      "pregunta": "¿Qué parte de la planta es de colores y huele bien?",
+      "pregunta": "¿Qué parte de la planta tiene pétalos?",
       "correcta": "La flor",
       "incorrectas": [
         "La raíz",
         "El tallo",
         "La tierra"
       ],
-      "explicacion": "Las flores atraen a las abejas.",
+      "explicacion": "Los pétalos forman parte de las flores.",
       "dibujo": "🌺"
     },
     {
@@ -566,39 +500,39 @@
     },
     {
       "pregunta": "¿De dónde sale el agua de los ríos?",
-      "correcta": "De la lluvia y la nieve de las montañas",
+      "correcta": "Lluvia y nieve",
       "incorrectas": [
         "Del grifo",
         "Del mar",
         "De los árboles"
       ],
-      "explicacion": "La lluvia y la nieve derretida bajan por los ríos.",
+      "explicacion": "La lluvia, la nieve derretida y las aguas subterráneas alimentan los ríos.",
       "dibujo": "🏞️"
     },
     {
-      "pregunta": "¿Qué animal tiene una concha y vive en el mar caminando de lado?",
+      "pregunta": "¿Qué animal tiene pinzas y suele caminar de lado?",
       "correcta": "El cangrejo",
       "incorrectas": [
         "El caracol",
         "La tortuga",
         "El pez"
       ],
-      "explicacion": "Los cangrejos andan de lado.",
+      "explicacion": "Muchos cangrejos caminan de lado y tienen un caparazón duro.",
       "dibujo": "🦀"
     },
     {
-      "pregunta": "¿Qué fruta tiene la piel peluda y es verde por dentro?",
+      "pregunta": "¿Qué fruta suele tener piel marrón con pelitos y pulpa verde?",
       "correcta": "El kiwi",
       "incorrectas": [
         "La manzana",
         "El plátano",
         "La uva"
       ],
-      "explicacion": "El kiwi es peludito por fuera.",
+      "explicacion": "El kiwi verde tiene piel marrón y pequeñas semillas negras.",
       "dibujo": "🥝"
     },
     {
-      "pregunta": "¿Cuántas estaciones tiene el año?",
+      "pregunta": "En España, ¿cuántas estaciones distinguimos en el año?",
       "correcta": "4",
       "incorrectas": [
         "2",
@@ -607,17 +541,6 @@
       ],
       "explicacion": "Primavera, verano, otoño e invierno.",
       "dibujo": "📅"
-    },
-    {
-      "pregunta": "¿Qué animal vive en la granja y nos da lana?",
-      "correcta": "La oveja",
-      "incorrectas": [
-        "La vaca",
-        "El cerdo",
-        "La gallina"
-      ],
-      "explicacion": "Con la lana se hacen jerséis.",
-      "dibujo": "🐑"
     }
   ]
 }

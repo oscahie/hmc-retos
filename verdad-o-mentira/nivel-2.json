@@ -4,60 +4,6 @@
   "edad": "6-8",
   "preguntas": [
     {
-      "pregunta": "El corazón está en la barriga.",
-      "correcta": "❌ Mentira",
-      "incorrectas": [
-        "✅ Verdad"
-      ],
-      "explicacion": "El corazón está en el pecho.",
-      "dibujo": "❤️"
-    },
-    {
-      "pregunta": "Las ballenas son peces.",
-      "correcta": "❌ Mentira",
-      "incorrectas": [
-        "✅ Verdad"
-      ],
-      "explicacion": "Las ballenas son mamíferos: respiran aire.",
-      "dibujo": "🐋"
-    },
-    {
-      "pregunta": "Los murciélagos son mamíferos que vuelan.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "Es el único mamífero que vuela de verdad.",
-      "dibujo": "🦇"
-    },
-    {
-      "pregunta": "Los pingüinos pueden volar.",
-      "correcta": "❌ Mentira",
-      "incorrectas": [
-        "✅ Verdad"
-      ],
-      "explicacion": "No vuelan, pero nadan muy bien.",
-      "dibujo": "🐧"
-    },
-    {
-      "pregunta": "Las plantas fabrican oxígeno.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "Lo sueltan cuando reciben luz del sol.",
-      "dibujo": "🌿"
-    },
-    {
-      "pregunta": "Los tomates son frutas.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "Para los botánicos, sí: tienen semillas dentro.",
-      "dibujo": "🍅"
-    },
-    {
       "pregunta": "Los dientes de leche no se caen nunca.",
       "correcta": "❌ Mentira",
       "incorrectas": [
@@ -74,42 +20,6 @@
       ],
       "explicacion": "Guardan grasa; ¡pueden pasar mucho sin beber!",
       "dibujo": "🐪"
-    },
-    {
-      "pregunta": "El agua hierve si la calentamos mucho.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "A 100 grados.",
-      "dibujo": "♨️"
-    },
-    {
-      "pregunta": "Las serpientes tienen patas.",
-      "correcta": "❌ Mentira",
-      "incorrectas": [
-        "✅ Verdad"
-      ],
-      "explicacion": "No tienen patas: se arrastran.",
-      "dibujo": "🐍"
-    },
-    {
-      "pregunta": "Los pulpos tienen ocho brazos.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "¡Y tres corazones!",
-      "dibujo": "🐙"
-    },
-    {
-      "pregunta": "El arcoíris tiene siete colores.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "Rojo, naranja, amarillo, verde, azul, añil y violeta.",
-      "dibujo": "🌈"
     },
     {
       "pregunta": "La luna da luz propia.",
@@ -148,40 +58,13 @@
       "dibujo": "🦴"
     },
     {
-      "pregunta": "Los insectos tienen seis patas.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "Todos los insectos tienen seis patas.",
-      "dibujo": "🐞"
-    },
-    {
-      "pregunta": "Las hojas de los árboles caen en primavera.",
+      "pregunta": "Todos los árboles pierden todas sus hojas en otoño.",
       "correcta": "❌ Mentira",
       "incorrectas": [
         "✅ Verdad"
       ],
-      "explicacion": "Caen en otoño.",
+      "explicacion": "Los árboles de hoja perenne conservan hojas durante todo el año.",
       "dibujo": "🍂"
-    },
-    {
-      "pregunta": "Los cocodrilos ponen huevos.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "Sí, son reptiles.",
-      "dibujo": "🐊"
-    },
-    {
-      "pregunta": "Las fresas tienen las semillas por fuera.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "Esos puntitos son sus semillas.",
-      "dibujo": "🍓"
     },
     {
       "pregunta": "Los gatos ven en completa oscuridad.",
@@ -211,21 +94,12 @@
       "dibujo": "🧍"
     },
     {
-      "pregunta": "El canguro lleva a su cría en una bolsa.",
-      "correcta": "✅ Verdad",
-      "incorrectas": [
-        "❌ Mentira"
-      ],
-      "explicacion": "La cría vive ahí sus primeros meses.",
-      "dibujo": "🦘"
-    },
-    {
       "pregunta": "Las estrellas de mar son peces.",
       "correcta": "❌ Mentira",
       "incorrectas": [
         "✅ Verdad"
       ],
-      "explicacion": "No son peces: no tienen espinas ni aletas.",
+      "explicacion": "Las estrellas de mar pertenecen a un grupo distinto al de los peces.",
       "dibujo": "⭐"
     }
   ]

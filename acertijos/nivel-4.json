@@ -15,36 +15,14 @@
       "dibujo": "🐑"
     },
     {
-      "pregunta": "¿Cuántas veces puedes restar 1 a 10?",
-      "correcta": "Una vez",
-      "incorrectas": [
-        "Diez veces",
-        "Nueve veces",
-        "Infinitas"
-      ],
-      "explicacion": "Después de la primera ya no restas a 10, sino a 9.",
-      "dibujo": "➖"
-    },
-    {
-      "pregunta": "Si me tienes, quieres compartirme; si me compartes, ya no me tienes. ¿Qué soy?",
-      "correcta": "Un secreto",
-      "incorrectas": [
-        "Un bocadillo",
-        "Un juguete",
-        "Un abrazo"
-      ],
-      "explicacion": "Un secreto deja de serlo al contarlo.",
-      "dibujo": "🤫"
-    },
-    {
-      "pregunta": "Tengo ciudades pero no casas, ríos pero no agua, y bosques pero no árboles. ¿Qué soy?",
+      "pregunta": "Represento ciudades, ríos y bosques con dibujos y símbolos para orientarte. ¿Qué soy?",
       "correcta": "Un mapa",
       "incorrectas": [
-        "Un libro",
-        "Un sueño",
-        "Un cuadro"
+        "Una receta",
+        "Un billete",
+        "Una bufanda"
       ],
-      "explicacion": "En un mapa están dibujados.",
+      "explicacion": "Un mapa representa lugares y ayuda a orientarse.",
       "dibujo": "🗺️"
     },
     {
@@ -55,19 +33,8 @@
         "Un tic-tac",
         "Un estornudo"
       ],
-      "explicacion": "MinUto tiene una m, MoMento dos, y «cien años» ninguna.",
+      "explicacion": "«Minuto» tiene una m, «momento» tiene dos y «cien años» no tiene ninguna.",
       "dibujo": "🔤"
-    },
-    {
-      "pregunta": "El padre de María tiene cinco hijas: Nana, Nene, Nini, Nono… ¿Cómo se llama la quinta?",
-      "correcta": "María",
-      "incorrectas": [
-        "Nunu",
-        "Nani",
-        "Nina"
-      ],
-      "explicacion": "¡Es el padre de María!",
-      "dibujo": "👧"
     },
     {
       "pregunta": "¿Qué tiene cuello pero no cabeza?",
@@ -77,8 +44,8 @@
         "Un zapato",
         "Un cisne"
       ],
-      "explicacion": "Las botellas tienen cuello.",
-      "dibujo": "🍾"
+      "explicacion": "La parte estrecha de una botella se llama cuello.",
+      "dibujo": "💧"
     },
     {
       "pregunta": "¿Qué tiene dientes pero no muerde?",
@@ -92,17 +59,6 @@
       "dibujo": "🪮"
     },
     {
-      "pregunta": "Si estás en una habitación oscura con una vela, una lámpara de aceite y una chimenea, ¿qué enciendes primero?",
-      "correcta": "La cerilla",
-      "incorrectas": [
-        "La vela",
-        "La lámpara",
-        "La chimenea"
-      ],
-      "explicacion": "Sin encender la cerilla no puedes encender nada.",
-      "dibujo": "🔥"
-    },
-    {
       "pregunta": "Un caracol sube por un pozo de 5 metros. De día sube 3 y de noche resbala 2. ¿Cuántos días tarda en salir?",
       "correcta": "3 días",
       "incorrectas": [
@@ -114,14 +70,14 @@
       "dibujo": "🐌"
     },
     {
-      "pregunta": "¿Qué es tuyo pero lo usan los demás más que tú?",
+      "pregunta": "Lo dices al presentarte y los demás lo usan para llamarte. ¿Qué es?",
       "correcta": "Tu nombre",
       "incorrectas": [
         "Tu ropa",
         "Tu bici",
         "Tu cama"
       ],
-      "explicacion": "Los demás dicen tu nombre mucho más que tú.",
+      "explicacion": "Tu nombre sirve para identificarte y para que los demás te llamen.",
       "dibujo": "📛"
     },
     {
@@ -158,61 +114,6 @@
       "dibujo": "🔄"
     },
     {
-      "pregunta": "Va a la escuela todos los días pero nunca aprende nada. ¿Qué es?",
-      "correcta": "La mochila",
-      "incorrectas": [
-        "El profesor",
-        "El autobús",
-        "El conserje"
-      ],
-      "explicacion": "La mochila va contigo pero no aprende.",
-      "dibujo": "🎒"
-    },
-    {
-      "pregunta": "¿Qué es más largo: un año o 12 meses?",
-      "correcta": "Igual",
-      "incorrectas": [
-        "Un año",
-        "12 meses",
-        "Depende"
-      ],
-      "explicacion": "Un año tiene 12 meses.",
-      "dibujo": "📆"
-    },
-    {
-      "pregunta": "En una carrera, adelantas al último. ¿En qué posición vas?",
-      "correcta": "Imposible: nadie va detrás del último",
-      "incorrectas": [
-        "Penúltimo",
-        "Último",
-        "Primero"
-      ],
-      "explicacion": "Si eres el último, no hay nadie detrás a quien adelantar.",
-      "dibujo": "🏁"
-    },
-    {
-      "pregunta": "¿Qué puedes atrapar pero no lanzar?",
-      "correcta": "Un resfriado",
-      "incorrectas": [
-        "Una pelota",
-        "Un pez",
-        "Una piedra"
-      ],
-      "explicacion": "Puedes «pillar» un resfriado, pero no lanzarlo.",
-      "dibujo": "🤧"
-    },
-    {
-      "pregunta": "¿Qué tiene que pasar para que un número 8 se convierta en 0?",
-      "correcta": "Quitarle la cintura",
-      "incorrectas": [
-        "Sumarle 2",
-        "Darle la vuelta",
-        "Restarle 1"
-      ],
-      "explicacion": "Si le quitas la parte de en medio al 8, queda un 0.",
-      "dibujo": "8️⃣"
-    },
-    {
       "pregunta": "Si hay 4 esquinas en una habitación y en cada esquina hay un gato, y cada gato ve 3 gatos, ¿cuántos gatos hay?",
       "correcta": "4",
       "incorrectas": [
@@ -224,14 +125,14 @@
       "dibujo": "🐈"
     },
     {
-      "pregunta": "¿Qué es lo que se rompe sin tocarlo?",
+      "pregunta": "Si hago lo que había dicho, la cumplo; si no, digo que la rompo. ¿Qué es?",
       "correcta": "Una promesa",
       "incorrectas": [
         "Un plato",
         "Un hilo",
         "Un globo"
       ],
-      "explicacion": "Las promesas se rompen si no las cumples.",
+      "explicacion": "Cumplir una promesa consiste en hacer lo que habías dicho.",
       "dibujo": "🤝"
     }
   ]
