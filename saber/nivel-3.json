@@ -1,0 +1,425 @@
+{
+  "nivel": 3,
+  "nombre": "El mundo",
+  "edad": "6-8",
+  "preguntas": [
+    {
+      "pregunta": "¿Cuál es la capital de España?",
+      "correcta": "Madrid",
+      "incorrectas": [
+        "Barcelona",
+        "Sevilla",
+        "Valencia"
+      ],
+      "explicacion": "Madrid es la capital de España.",
+      "dibujo": "🇪🇸"
+    },
+    {
+      "pregunta": "¿De qué colores es la bandera de España?",
+      "correcta": "Rojo y amarillo",
+      "incorrectas": [
+        "Azul y blanco",
+        "Verde y rojo",
+        "Negro y amarillo"
+      ],
+      "explicacion": "La bandera de España es roja y amarilla.",
+      "dibujo": "🇪🇸"
+    },
+    {
+      "pregunta": "¿Cuál es el planeta en el que vivimos?",
+      "correcta": "La Tierra",
+      "incorrectas": [
+        "Marte",
+        "La Luna",
+        "El Sol"
+      ],
+      "explicacion": "Vivimos en el planeta Tierra.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "¿Qué es el Sol?",
+      "correcta": "Una estrella",
+      "incorrectas": [
+        "Un planeta",
+        "Una nube",
+        "Una luna"
+      ],
+      "explicacion": "El Sol es una estrella, la más cercana a nosotros.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "¿Cuál es el planeta rojo?",
+      "correcta": "Marte",
+      "incorrectas": [
+        "Júpiter",
+        "Venus",
+        "La Tierra"
+      ],
+      "explicacion": "Marte se ve rojizo por su polvo de hierro oxidado.",
+      "dibujo": "🔴"
+    },
+    {
+      "pregunta": "¿Cuál es el planeta más grande?",
+      "correcta": "Júpiter",
+      "incorrectas": [
+        "Marte",
+        "La Tierra",
+        "Mercurio"
+      ],
+      "explicacion": "Júpiter es el gigante del sistema solar.",
+      "dibujo": "🪐"
+    },
+    {
+      "pregunta": "¿Qué planeta tiene unos anillos muy famosos?",
+      "correcta": "Saturno",
+      "incorrectas": [
+        "Marte",
+        "Venus",
+        "La Tierra"
+      ],
+      "explicacion": "Saturno tiene anillos de hielo y roca.",
+      "dibujo": "🪐"
+    },
+    {
+      "pregunta": "¿Cuántos continentes hay?",
+      "correcta": "6",
+      "incorrectas": [
+        "3",
+        "10",
+        "20"
+      ],
+      "explicacion": "África, América, Antártida, Asia, Europa y Oceanía (a veces se cuentan 7).",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "¿En qué continente está España?",
+      "correcta": "Europa",
+      "incorrectas": [
+        "África",
+        "Asia",
+        "América"
+      ],
+      "explicacion": "España está en Europa.",
+      "dibujo": "🗺️"
+    },
+    {
+      "pregunta": "¿Cuál es el océano más grande?",
+      "correcta": "El Pacífico",
+      "incorrectas": [
+        "El Atlántico",
+        "El Índico",
+        "El Ártico"
+      ],
+      "explicacion": "El Pacífico es el más grande y profundo.",
+      "dibujo": "🌊"
+    },
+    {
+      "pregunta": "¿En qué país están las pirámides más famosas?",
+      "correcta": "Egipto",
+      "incorrectas": [
+        "Francia",
+        "China",
+        "México"
+      ],
+      "explicacion": "Las pirámides de Guiza están en Egipto.",
+      "dibujo": "🏜️"
+    },
+    {
+      "pregunta": "¿En qué ciudad está la Torre Eiffel?",
+      "correcta": "París",
+      "incorrectas": [
+        "Roma",
+        "Londres",
+        "Madrid"
+      ],
+      "explicacion": "La Torre Eiffel está en París, Francia.",
+      "dibujo": "🗼"
+    },
+    {
+      "pregunta": "¿Qué idioma se habla en Inglaterra?",
+      "correcta": "Inglés",
+      "incorrectas": [
+        "Francés",
+        "Chino",
+        "Alemán"
+      ],
+      "explicacion": "En Inglaterra se habla inglés.",
+      "dibujo": "🇬🇧"
+    },
+    {
+      "pregunta": "¿Qué país tiene forma de bota?",
+      "correcta": "Italia",
+      "incorrectas": [
+        "Francia",
+        "Portugal",
+        "Japón"
+      ],
+      "explicacion": "Italia parece una bota en el mapa.",
+      "dibujo": "🥾"
+    },
+    {
+      "pregunta": "¿Dónde vive el canguro?",
+      "correcta": "Australia",
+      "incorrectas": [
+        "España",
+        "Noruega",
+        "Canadá"
+      ],
+      "explicacion": "Los canguros viven en Australia.",
+      "dibujo": "🦘"
+    },
+    {
+      "pregunta": "¿Dónde vive el oso panda?",
+      "correcta": "China",
+      "incorrectas": [
+        "Brasil",
+        "Francia",
+        "Egipto"
+      ],
+      "explicacion": "Los pandas viven en los bosques de bambú de China.",
+      "dibujo": "🐼"
+    },
+    {
+      "pregunta": "¿Cuál es el desierto más grande de África?",
+      "correcta": "El Sáhara",
+      "incorrectas": [
+        "El Gobi",
+        "El de Tabernas",
+        "El de Atacama"
+      ],
+      "explicacion": "El Sáhara es enorme y caluroso.",
+      "dibujo": "🐪"
+    },
+    {
+      "pregunta": "¿Cuál es la montaña más alta del mundo?",
+      "correcta": "El Everest",
+      "incorrectas": [
+        "El Teide",
+        "El Mulhacén",
+        "El Aneto"
+      ],
+      "explicacion": "El Everest, en el Himalaya, mide casi 9 km.",
+      "dibujo": "🏔️"
+    },
+    {
+      "pregunta": "¿Cuál es la montaña más alta de España?",
+      "correcta": "El Teide",
+      "incorrectas": [
+        "El Everest",
+        "El Moncayo",
+        "La Bola del Mundo"
+      ],
+      "explicacion": "El Teide está en Tenerife, en Canarias.",
+      "dibujo": "🌋"
+    },
+    {
+      "pregunta": "¿Qué es el Teide?",
+      "correcta": "Un volcán",
+      "incorrectas": [
+        "Un río",
+        "Un lago",
+        "Un castillo"
+      ],
+      "explicacion": "El Teide es un volcán en Tenerife.",
+      "dibujo": "🌋"
+    },
+    {
+      "pregunta": "¿Qué río pasa por Sevilla?",
+      "correcta": "El Guadalquivir",
+      "incorrectas": [
+        "El Ebro",
+        "El Tajo",
+        "El Nilo"
+      ],
+      "explicacion": "El Guadalquivir pasa por Córdoba y Sevilla.",
+      "dibujo": "🏞️"
+    },
+    {
+      "pregunta": "¿Qué río pasa por Madrid?",
+      "correcta": "El Manzanares",
+      "incorrectas": [
+        "El Ebro",
+        "El Duero",
+        "El Sena"
+      ],
+      "explicacion": "El Manzanares pasa por Madrid.",
+      "dibujo": "🏞️"
+    },
+    {
+      "pregunta": "¿Quiénes traen regalos el 6 de enero?",
+      "correcta": "Los Reyes Magos",
+      "incorrectas": [
+        "El Ratoncito Pérez",
+        "Los Pitufos",
+        "Los piratas"
+      ],
+      "explicacion": "Melchor, Gaspar y Baltasar.",
+      "dibujo": "👑"
+    },
+    {
+      "pregunta": "¿Quién se lleva los dientes de leche y deja un regalito?",
+      "correcta": "El Ratoncito Pérez",
+      "incorrectas": [
+        "Papá Noel",
+        "El Coco",
+        "Los Reyes"
+      ],
+      "explicacion": "El Ratoncito Pérez nació en Madrid, en un cuento para un rey niño.",
+      "dibujo": "🐭"
+    },
+    {
+      "pregunta": "¿Cuántas uvas se comen en Nochevieja?",
+      "correcta": "12",
+      "incorrectas": [
+        "10",
+        "7",
+        "20"
+      ],
+      "explicacion": "Una por cada campanada de medianoche.",
+      "dibujo": "🍇"
+    },
+    {
+      "pregunta": "¿Cuántos días tiene una semana?",
+      "correcta": "7",
+      "incorrectas": [
+        "5",
+        "10",
+        "30"
+      ],
+      "explicacion": "Lunes, martes, miércoles, jueves, viernes, sábado y domingo.",
+      "dibujo": "📅"
+    },
+    {
+      "pregunta": "¿Cuántos meses tiene un año?",
+      "correcta": "12",
+      "incorrectas": [
+        "10",
+        "7",
+        "52"
+      ],
+      "explicacion": "De enero a diciembre hay 12 meses.",
+      "dibujo": "📆"
+    },
+    {
+      "pregunta": "¿Qué mes viene después de diciembre?",
+      "correcta": "Enero",
+      "incorrectas": [
+        "Noviembre",
+        "Febrero",
+        "Marzo"
+      ],
+      "explicacion": "Después de diciembre empieza un año nuevo en enero.",
+      "dibujo": "🎉"
+    },
+    {
+      "pregunta": "¿Qué mes es el más corto?",
+      "correcta": "Febrero",
+      "incorrectas": [
+        "Enero",
+        "Agosto",
+        "Diciembre"
+      ],
+      "explicacion": "Febrero tiene 28 días (29 en años bisiestos).",
+      "dibujo": "📅"
+    },
+    {
+      "pregunta": "¿Quién trabaja en un hospital curando a la gente?",
+      "correcta": "Médicos y enfermeras",
+      "incorrectas": [
+        "Bomberos",
+        "Panaderos",
+        "Pilotos"
+      ],
+      "explicacion": "En el hospital nos curan médicos y enfermeras.",
+      "dibujo": "🏥"
+    },
+    {
+      "pregunta": "¿Quién hace el pan?",
+      "correcta": "El panadero",
+      "incorrectas": [
+        "El cartero",
+        "El policía",
+        "El dentista"
+      ],
+      "explicacion": "El panadero hornea el pan cada mañana.",
+      "dibujo": "🥖"
+    },
+    {
+      "pregunta": "¿Quién reparte las cartas?",
+      "correcta": "El cartero",
+      "incorrectas": [
+        "El cocinero",
+        "El granjero",
+        "El astronauta"
+      ],
+      "explicacion": "El cartero lleva las cartas a cada casa.",
+      "dibujo": "✉️"
+    },
+    {
+      "pregunta": "¿Quién viaja al espacio?",
+      "correcta": "Un astronauta",
+      "incorrectas": [
+        "Un buzo",
+        "Un pirata",
+        "Un granjero"
+      ],
+      "explicacion": "Los astronautas viajan en cohete.",
+      "dibujo": "🧑‍🚀"
+    },
+    {
+      "pregunta": "¿Qué instrumento tiene teclas blancas y negras?",
+      "correcta": "El piano",
+      "incorrectas": [
+        "La guitarra",
+        "El tambor",
+        "La flauta"
+      ],
+      "explicacion": "El piano tiene 88 teclas.",
+      "dibujo": "🎹"
+    },
+    {
+      "pregunta": "¿Cuántas cuerdas tiene una guitarra normal?",
+      "correcta": "6",
+      "incorrectas": [
+        "2",
+        "10",
+        "4"
+      ],
+      "explicacion": "La guitarra española tiene 6 cuerdas.",
+      "dibujo": "🎸"
+    },
+    {
+      "pregunta": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+      "correcta": "11",
+      "incorrectas": [
+        "5",
+        "7",
+        "20"
+      ],
+      "explicacion": "Once jugadores, uno de ellos el portero.",
+      "dibujo": "⚽"
+    },
+    {
+      "pregunta": "¿De qué color es la señal de «stop»?",
+      "correcta": "Roja",
+      "incorrectas": [
+        "Verde",
+        "Azul",
+        "Amarilla"
+      ],
+      "explicacion": "La señal de stop es roja y octogonal.",
+      "dibujo": "🛑"
+    },
+    {
+      "pregunta": "En el semáforo, ¿con qué color se cruza?",
+      "correcta": "Verde",
+      "incorrectas": [
+        "Rojo",
+        "Amarillo",
+        "Morado"
+      ],
+      "explicacion": "En verde se puede cruzar, mirando antes.",
+      "dibujo": "🚦"
+    }
+  ]
+}

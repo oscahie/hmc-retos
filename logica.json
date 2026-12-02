@@ -1,0 +1,138 @@
+{
+  "grupos": [
+    {
+      "nombre": "frutas",
+      "dibujos": [
+        "🍎",
+        "🍌",
+        "🍇",
+        "🍓",
+        "🍐",
+        "🍊"
+      ],
+      "facil": true
+    },
+    {
+      "nombre": "animales",
+      "dibujos": [
+        "🐶",
+        "🐱",
+        "🐰",
+        "🦊",
+        "🐻",
+        "🐼"
+      ],
+      "facil": true
+    },
+    {
+      "nombre": "vehículos",
+      "dibujos": [
+        "🚗",
+        "🚌",
+        "🚲",
+        "🚂",
+        "✈️",
+        "🚀"
+      ],
+      "facil": true
+    },
+    {
+      "nombre": "pelotas",
+      "dibujos": [
+        "⚽",
+        "🏀",
+        "🎾",
+        "🏐",
+        "🏈",
+        "⚾"
+      ],
+      "facil": false
+    },
+    {
+      "nombre": "instrumentos",
+      "dibujos": [
+        "🎸",
+        "🎹",
+        "🥁",
+        "🎺",
+        "🎻",
+        "🪗"
+      ],
+      "facil": false
+    },
+    {
+      "nombre": "ropa",
+      "dibujos": [
+        "👕",
+        "👖",
+        "🧦",
+        "🧢",
+        "👗",
+        "🧥"
+      ],
+      "facil": false
+    }
+  ],
+  "parejas": [
+    {
+      "a": "🐶",
+      "b": "🦴",
+      "relacion": "come"
+    },
+    {
+      "a": "🐰",
+      "b": "🥕",
+      "relacion": "come"
+    },
+    {
+      "a": "🐵",
+      "b": "🍌",
+      "relacion": "come"
+    },
+    {
+      "a": "🐝",
+      "b": "🌼",
+      "relacion": "va a"
+    },
+    {
+      "a": "🐟",
+      "b": "🌊",
+      "relacion": "vive en"
+    },
+    {
+      "a": "🐦",
+      "b": "🪺",
+      "relacion": "vive en"
+    },
+    {
+      "a": "🔑",
+      "b": "🔒",
+      "relacion": "abre"
+    },
+    {
+      "a": "🧦",
+      "b": "👟",
+      "relacion": "va con"
+    },
+    {
+      "a": "✏️",
+      "b": "📒",
+      "relacion": "escribe en"
+    },
+    {
+      "a": "🪥",
+      "b": "🦷",
+      "relacion": "limpia"
+    },
+    {
+      "a": "☔",
+      "b": "🌧️",
+      "relacion": "es para"
+    },
+    {
+      "a": "🕶️",
+      "b": "☀️",
+      "relacion": "es para"
+    }
+  ]
+}

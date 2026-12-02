@@ -1,0 +1,407 @@
+{
+  "nivel": 1,
+  "nombre": "Animales y cosas",
+  "edad": "4-6",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué animal dice «muuu»?",
+      "correcta": "🐮",
+      "incorrectas": [
+        "🐶",
+        "🐱",
+        "🐷"
+      ],
+      "explicacion": "La vaca hace «muuu»."
+    },
+    {
+      "pregunta": "¿Qué animal dice «guau»?",
+      "correcta": "🐶",
+      "incorrectas": [
+        "🐮",
+        "🐸",
+        "🐔"
+      ],
+      "explicacion": "El perro ladra: «¡guau!»."
+    },
+    {
+      "pregunta": "¿Qué animal dice «miau»?",
+      "correcta": "🐱",
+      "incorrectas": [
+        "🐶",
+        "🐴",
+        "🐑"
+      ],
+      "explicacion": "El gato maúlla: «miau»."
+    },
+    {
+      "pregunta": "¿Qué animal dice «croac»?",
+      "correcta": "🐸",
+      "incorrectas": [
+        "🐷",
+        "🐦",
+        "🐮"
+      ],
+      "explicacion": "La rana croa: «croac»."
+    },
+    {
+      "pregunta": "¿Qué animal hace «beee»?",
+      "correcta": "🐑",
+      "incorrectas": [
+        "🐶",
+        "🐔",
+        "🐴"
+      ],
+      "explicacion": "La oveja bala: «beee»."
+    },
+    {
+      "pregunta": "¿Qué animal pone huevos?",
+      "correcta": "🐔",
+      "incorrectas": [
+        "🐶",
+        "🐱",
+        "🐮"
+      ],
+      "explicacion": "La gallina pone huevos."
+    },
+    {
+      "pregunta": "¿Qué animal da leche?",
+      "correcta": "🐮",
+      "incorrectas": [
+        "🐔",
+        "🐟",
+        "🐸"
+      ],
+      "explicacion": "La vaca nos da leche."
+    },
+    {
+      "pregunta": "¿Qué animal vive en el agua?",
+      "correcta": "🐟",
+      "incorrectas": [
+        "🐱",
+        "🐴",
+        "🐔"
+      ],
+      "explicacion": "Los peces viven en el agua."
+    },
+    {
+      "pregunta": "¿Qué animal tiene la trompa larga?",
+      "correcta": "🐘",
+      "incorrectas": [
+        "🦁",
+        "🐻",
+        "🐶"
+      ],
+      "explicacion": "El elefante tiene una trompa muy larga."
+    },
+    {
+      "pregunta": "¿Qué animal tiene el cuello más largo?",
+      "correcta": "🦒",
+      "incorrectas": [
+        "🐘",
+        "🐷",
+        "🐰"
+      ],
+      "explicacion": "La jirafa tiene el cuello larguísimo."
+    },
+    {
+      "pregunta": "¿Qué animal salta y tiene las orejas largas?",
+      "correcta": "🐰",
+      "incorrectas": [
+        "🐟",
+        "🐢",
+        "🐮"
+      ],
+      "explicacion": "El conejo salta y tiene orejas largas."
+    },
+    {
+      "pregunta": "¿Qué animal lleva su casa a cuestas?",
+      "correcta": "🐌",
+      "incorrectas": [
+        "🐶",
+        "🐦",
+        "🐴"
+      ],
+      "explicacion": "El caracol lleva su concha a todas partes."
+    },
+    {
+      "pregunta": "¿Qué animal hace miel?",
+      "correcta": "🐝",
+      "incorrectas": [
+        "🐞",
+        "🦋",
+        "🐜"
+      ],
+      "explicacion": "Las abejas hacen la miel."
+    },
+    {
+      "pregunta": "¿Qué animal vuela?",
+      "correcta": "🐦",
+      "incorrectas": [
+        "🐢",
+        "🐷",
+        "🐟"
+      ],
+      "explicacion": "Los pájaros vuelan con sus alas."
+    },
+    {
+      "pregunta": "¿Qué animal es el rey de la selva?",
+      "correcta": "🦁",
+      "incorrectas": [
+        "🐭",
+        "🐔",
+        "🐑"
+      ],
+      "explicacion": "Al león le llaman el rey de la selva."
+    },
+    {
+      "pregunta": "¿Qué le gusta comer al conejo?",
+      "correcta": "🥕",
+      "incorrectas": [
+        "🍖",
+        "🐟",
+        "🍕"
+      ],
+      "explicacion": "A los conejos les encantan las zanahorias."
+    },
+    {
+      "pregunta": "¿Qué le gusta comer al mono?",
+      "correcta": "🍌",
+      "incorrectas": [
+        "🥩",
+        "🧀",
+        "🍞"
+      ],
+      "explicacion": "A los monos les gustan los plátanos."
+    },
+    {
+      "pregunta": "¿Qué come el ratón en los cuentos?",
+      "correcta": "🧀",
+      "incorrectas": [
+        "🥕",
+        "🍌",
+        "🍦"
+      ],
+      "explicacion": "En los cuentos al ratón le encanta el queso."
+    },
+    {
+      "pregunta": "¿Qué usamos cuando llueve?",
+      "correcta": "☂️",
+      "incorrectas": [
+        "🕶️",
+        "🧤",
+        "🎈"
+      ],
+      "explicacion": "El paraguas nos protege de la lluvia."
+    },
+    {
+      "pregunta": "¿Con qué nos lavamos los dientes?",
+      "correcta": "🪥",
+      "incorrectas": [
+        "🥄",
+        "✏️",
+        "🔑"
+      ],
+      "explicacion": "Con el cepillo de dientes."
+    },
+    {
+      "pregunta": "¿Qué nos ponemos en los pies?",
+      "correcta": "👟",
+      "incorrectas": [
+        "🧢",
+        "🧤",
+        "👓"
+      ],
+      "explicacion": "En los pies nos ponemos zapatos."
+    },
+    {
+      "pregunta": "¿Qué nos ponemos en la cabeza?",
+      "correcta": "🧢",
+      "incorrectas": [
+        "👟",
+        "🧦",
+        "🧤"
+      ],
+      "explicacion": "En la cabeza, una gorra o un gorro."
+    },
+    {
+      "pregunta": "¿Qué sale por la noche en el cielo?",
+      "correcta": "🌙",
+      "incorrectas": [
+        "☀️",
+        "🌈",
+        "🌻"
+      ],
+      "explicacion": "Por la noche vemos la luna."
+    },
+    {
+      "pregunta": "¿Qué está muy frío?",
+      "correcta": "🧊",
+      "incorrectas": [
+        "🔥",
+        "☕",
+        "☀️"
+      ],
+      "explicacion": "El hielo está helado."
+    },
+    {
+      "pregunta": "¿Qué quema?",
+      "correcta": "🔥",
+      "incorrectas": [
+        "🧊",
+        "❄️",
+        "💧"
+      ],
+      "explicacion": "El fuego quema: ¡cuidado!"
+    },
+    {
+      "pregunta": "¿Qué fruta es amarilla y alargada?",
+      "correcta": "🍌",
+      "incorrectas": [
+        "🍎",
+        "🍇",
+        "🍓"
+      ],
+      "explicacion": "El plátano es amarillo y alargado."
+    },
+    {
+      "pregunta": "¿Qué fruta es roja y tiene pepitas por fuera?",
+      "correcta": "🍓",
+      "incorrectas": [
+        "🍌",
+        "🍊",
+        "🍐"
+      ],
+      "explicacion": "La fresa tiene pepitas por fuera."
+    },
+    {
+      "pregunta": "¿Con qué se escribe?",
+      "correcta": "✏️",
+      "incorrectas": [
+        "🍴",
+        "🪥",
+        "⚽"
+      ],
+      "explicacion": "Con un lápiz."
+    },
+    {
+      "pregunta": "¿Qué va por las vías?",
+      "correcta": "🚂",
+      "incorrectas": [
+        "🚗",
+        "⛵",
+        "✈️"
+      ],
+      "explicacion": "El tren va por las vías."
+    },
+    {
+      "pregunta": "¿Qué navega por el mar?",
+      "correcta": "⛵",
+      "incorrectas": [
+        "🚂",
+        "🚲",
+        "🚗"
+      ],
+      "explicacion": "El barco navega por el mar."
+    },
+    {
+      "pregunta": "¿Qué vuela por el cielo con gente dentro?",
+      "correcta": "✈️",
+      "incorrectas": [
+        "🚂",
+        "🚲",
+        "⛵"
+      ],
+      "explicacion": "El avión lleva gente por el cielo."
+    },
+    {
+      "pregunta": "¿Qué apaga los fuegos?",
+      "correcta": "🚒",
+      "incorrectas": [
+        "🚑",
+        "🚌",
+        "🚜"
+      ],
+      "explicacion": "Los bomberos van en el camión de bomberos."
+    },
+    {
+      "pregunta": "¿Dónde vive el pez de casa?",
+      "correcta": "🐠 en la pecera",
+      "incorrectas": [
+        "🛏️ en la cama",
+        "📦 en una caja",
+        "🌳 en un árbol"
+      ],
+      "explicacion": "El pez vive en una pecera con agua."
+    },
+    {
+      "pregunta": "¿Qué animal es muy lento?",
+      "correcta": "🐢",
+      "incorrectas": [
+        "🐆",
+        "🐇",
+        "🐎"
+      ],
+      "explicacion": "La tortuga anda muy despacio."
+    },
+    {
+      "pregunta": "¿Qué animal tiene rayas blancas y negras?",
+      "correcta": "🦓",
+      "incorrectas": [
+        "🐴",
+        "🐘",
+        "🐷"
+      ],
+      "explicacion": "La cebra tiene rayas."
+    },
+    {
+      "pregunta": "¿Qué animal vive en el Polo y no vuela aunque es un pájaro?",
+      "correcta": "🐧",
+      "incorrectas": [
+        "🦅",
+        "🐦",
+        "🦜"
+      ],
+      "explicacion": "El pingüino es un ave que no vuela, ¡pero nada genial!"
+    },
+    {
+      "pregunta": "¿Qué sale después de llover si hay sol?",
+      "correcta": "🌈",
+      "incorrectas": [
+        "🌙",
+        "⛄",
+        "🔥"
+      ],
+      "explicacion": "El arcoíris aparece cuando hay sol y lluvia a la vez."
+    },
+    {
+      "pregunta": "¿Qué hacemos con los oídos?",
+      "correcta": "👂 oír",
+      "incorrectas": [
+        "👀 ver",
+        "👃 oler",
+        "👅 saborear"
+      ],
+      "explicacion": "Con los oídos oímos."
+    },
+    {
+      "pregunta": "¿Con qué olemos?",
+      "correcta": "👃",
+      "incorrectas": [
+        "👂",
+        "✋",
+        "👀"
+      ],
+      "explicacion": "Olemos con la nariz."
+    },
+    {
+      "pregunta": "¿Con qué vemos?",
+      "correcta": "👀",
+      "incorrectas": [
+        "👂",
+        "👃",
+        "🦶"
+      ],
+      "explicacion": "Vemos con los ojos."
+    }
+  ]
+}

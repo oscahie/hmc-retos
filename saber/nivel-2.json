@@ -1,0 +1,403 @@
+{
+  "nivel": 2,
+  "nombre": "Naturaleza y cuerpo",
+  "edad": "5-7",
+  "preguntas": [
+    {
+      "pregunta": "¿Cuántas patas tiene una araña?",
+      "correcta": "8",
+      "incorrectas": [
+        "6",
+        "4",
+        "10"
+      ],
+      "explicacion": "Las arañas tienen 8 patas.",
+      "dibujo": "🕷️"
+    },
+    {
+      "pregunta": "¿Cuántas patas tiene un insecto, como la hormiga?",
+      "correcta": "6",
+      "incorrectas": [
+        "8",
+        "4",
+        "2"
+      ],
+      "explicacion": "Los insectos tienen 6 patas.",
+      "dibujo": "🐜"
+    },
+    {
+      "pregunta": "¿En qué se convierte la oruga?",
+      "correcta": "Mariposa",
+      "incorrectas": [
+        "Abeja",
+        "Araña",
+        "Caracol"
+      ],
+      "explicacion": "La oruga hace un capullo y sale mariposa.",
+      "dibujo": "🐛"
+    },
+    {
+      "pregunta": "¿En qué se convierte el renacuajo?",
+      "correcta": "Rana",
+      "incorrectas": [
+        "Pez",
+        "Tortuga",
+        "Pato"
+      ],
+      "explicacion": "El renacuajo crece y se hace rana.",
+      "dibujo": "🐸"
+    },
+    {
+      "pregunta": "¿Cuántos dedos tenemos en una mano?",
+      "correcta": "5",
+      "incorrectas": [
+        "4",
+        "6",
+        "10"
+      ],
+      "explicacion": "Cinco dedos en cada mano.",
+      "dibujo": "✋"
+    },
+    {
+      "pregunta": "¿Qué necesitan las plantas para crecer?",
+      "correcta": "Agua y sol",
+      "incorrectas": [
+        "Chocolate",
+        "Música",
+        "Oscuridad"
+      ],
+      "explicacion": "Las plantas necesitan agua, luz del sol y tierra.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "¿De qué color son las hojas de los árboles casi siempre?",
+      "correcta": "Verdes",
+      "incorrectas": [
+        "Azules",
+        "Moradas",
+        "Negras"
+      ],
+      "explicacion": "Son verdes; en otoño se ponen amarillas y marrones.",
+      "dibujo": "🌳"
+    },
+    {
+      "pregunta": "¿Qué pasa con el agua cuando hace mucho frío?",
+      "correcta": "Se hace hielo",
+      "incorrectas": [
+        "Se hace fuego",
+        "Se vuelve leche",
+        "Se pone roja"
+      ],
+      "explicacion": "Con mucho frío el agua se congela.",
+      "dibujo": "❄️"
+    },
+    {
+      "pregunta": "¿Qué animal duerme todo el invierno?",
+      "correcta": "El oso",
+      "incorrectas": [
+        "El perro",
+        "La vaca",
+        "La gallina"
+      ],
+      "explicacion": "El oso hiberna: duerme casi todo el invierno.",
+      "dibujo": "🐻"
+    },
+    {
+      "pregunta": "¿Qué tienen los peces para nadar?",
+      "correcta": "Aletas",
+      "incorrectas": [
+        "Alas",
+        "Patas",
+        "Ruedas"
+      ],
+      "explicacion": "Los peces nadan con sus aletas.",
+      "dibujo": "🐟"
+    },
+    {
+      "pregunta": "¿Qué tienen los pájaros en el cuerpo?",
+      "correcta": "Plumas",
+      "incorrectas": [
+        "Escamas",
+        "Pelo",
+        "Caparazón"
+      ],
+      "explicacion": "Los pájaros tienen plumas.",
+      "dibujo": "🐦"
+    },
+    {
+      "pregunta": "¿Qué animal es el más grande del mundo?",
+      "correcta": "La ballena azul",
+      "incorrectas": [
+        "El elefante",
+        "La jirafa",
+        "El tiburón"
+      ],
+      "explicacion": "La ballena azul es el animal más grande que existe.",
+      "dibujo": "🐋"
+    },
+    {
+      "pregunta": "¿Cuál es el animal terrestre más rápido?",
+      "correcta": "El guepardo",
+      "incorrectas": [
+        "El caballo",
+        "El perro",
+        "El conejo"
+      ],
+      "explicacion": "El guepardo corre más rápido que un coche en ciudad.",
+      "dibujo": "🐆"
+    },
+    {
+      "pregunta": "¿De qué árbol caen las bellotas?",
+      "correcta": "Encina",
+      "incorrectas": [
+        "Pino",
+        "Manzano",
+        "Palmera"
+      ],
+      "explicacion": "Las bellotas son de la encina y el roble.",
+      "dibujo": "🌰"
+    },
+    {
+      "pregunta": "¿Qué nos da la oveja?",
+      "correcta": "Lana",
+      "incorrectas": [
+        "Leche de coco",
+        "Plumas",
+        "Miel"
+      ],
+      "explicacion": "Con la lana de la oveja se hacen jerséis.",
+      "dibujo": "🐑"
+    },
+    {
+      "pregunta": "¿Dónde viven los pingüinos?",
+      "correcta": "Donde hace mucho frío",
+      "incorrectas": [
+        "En el desierto",
+        "En la selva",
+        "En la ciudad"
+      ],
+      "explicacion": "Viven en sitios helados, como la Antártida.",
+      "dibujo": "🐧"
+    },
+    {
+      "pregunta": "¿Qué animal tiene bolsa para llevar a su cría?",
+      "correcta": "El canguro",
+      "incorrectas": [
+        "El león",
+        "El caballo",
+        "El cerdo"
+      ],
+      "explicacion": "La mamá canguro lleva a su cría en la bolsa.",
+      "dibujo": "🦘"
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo late?",
+      "correcta": "El corazón",
+      "incorrectas": [
+        "La nariz",
+        "El pelo",
+        "La rodilla"
+      ],
+      "explicacion": "El corazón late para mover la sangre.",
+      "dibujo": "❤️"
+    },
+    {
+      "pregunta": "¿Con qué parte del cuerpo pensamos?",
+      "correcta": "El cerebro",
+      "incorrectas": [
+        "El codo",
+        "El ombligo",
+        "La oreja"
+      ],
+      "explicacion": "Pensamos con el cerebro, dentro de la cabeza.",
+      "dibujo": "🧠"
+    },
+    {
+      "pregunta": "¿Qué respiramos?",
+      "correcta": "Aire",
+      "incorrectas": [
+        "Agua",
+        "Arena",
+        "Zumo"
+      ],
+      "explicacion": "Respiramos aire con los pulmones.",
+      "dibujo": "🌬️"
+    },
+    {
+      "pregunta": "¿Qué hay que hacer antes de comer?",
+      "correcta": "Lavarse las manos",
+      "incorrectas": [
+        "Saltar",
+        "Dormir",
+        "Ponerse el pijama"
+      ],
+      "explicacion": "Lavarse las manos quita los microbios.",
+      "dibujo": "🧼"
+    },
+    {
+      "pregunta": "¿Qué estación viene después del invierno?",
+      "correcta": "Primavera",
+      "incorrectas": [
+        "Verano",
+        "Otoño",
+        "Invierno otra vez"
+      ],
+      "explicacion": "Invierno, primavera, verano y otoño.",
+      "dibujo": "🌸"
+    },
+    {
+      "pregunta": "¿En qué estación se caen las hojas?",
+      "correcta": "Otoño",
+      "incorrectas": [
+        "Primavera",
+        "Verano",
+        "Ninguna"
+      ],
+      "explicacion": "En otoño muchos árboles pierden las hojas.",
+      "dibujo": "🍂"
+    },
+    {
+      "pregunta": "¿Qué come la vaca?",
+      "correcta": "Hierba",
+      "incorrectas": [
+        "Carne",
+        "Pescado",
+        "Galletas"
+      ],
+      "explicacion": "La vaca es herbívora: come hierba.",
+      "dibujo": "🐮"
+    },
+    {
+      "pregunta": "¿Qué animal es un reptil?",
+      "correcta": "El lagarto",
+      "incorrectas": [
+        "El perro",
+        "El gorrión",
+        "El delfín"
+      ],
+      "explicacion": "Lagartos, serpientes y tortugas son reptiles.",
+      "dibujo": "🦎"
+    },
+    {
+      "pregunta": "¿El delfín es un pez?",
+      "correcta": "No, es un mamífero",
+      "incorrectas": [
+        "Sí, es un pez",
+        "Es un pájaro",
+        "Es un insecto"
+      ],
+      "explicacion": "El delfín respira aire y toma leche de su mamá: es un mamífero.",
+      "dibujo": "🐬"
+    },
+    {
+      "pregunta": "¿De dónde sale la lluvia?",
+      "correcta": "De las nubes",
+      "incorrectas": [
+        "Del sol",
+        "De la luna",
+        "De los árboles"
+      ],
+      "explicacion": "Las nubes están hechas de gotitas de agua.",
+      "dibujo": "🌧️"
+    },
+    {
+      "pregunta": "¿Qué ves en el cielo cuando hay tormenta?",
+      "correcta": "Rayos",
+      "incorrectas": [
+        "Arcoíris",
+        "Estrellas fugaces",
+        "Mariposas"
+      ],
+      "explicacion": "En las tormentas hay rayos y truenos.",
+      "dibujo": "⛈️"
+    },
+    {
+      "pregunta": "¿Cuántas alas tiene un pájaro?",
+      "correcta": "2",
+      "incorrectas": [
+        "4",
+        "1",
+        "6"
+      ],
+      "explicacion": "Los pájaros tienen dos alas.",
+      "dibujo": "🐦"
+    },
+    {
+      "pregunta": "¿Qué animal hace telarañas?",
+      "correcta": "La araña",
+      "incorrectas": [
+        "La hormiga",
+        "El caracol",
+        "La mosca"
+      ],
+      "explicacion": "La araña teje su tela para cazar.",
+      "dibujo": "🕸️"
+    },
+    {
+      "pregunta": "¿Qué fruta sale del manzano?",
+      "correcta": "Manzana",
+      "incorrectas": [
+        "Pera",
+        "Naranja",
+        "Plátano"
+      ],
+      "explicacion": "Del manzano salen manzanas.",
+      "dibujo": "🌳"
+    },
+    {
+      "pregunta": "¿De qué color es la sangre?",
+      "correcta": "Roja",
+      "incorrectas": [
+        "Azul",
+        "Verde",
+        "Amarilla"
+      ],
+      "explicacion": "La sangre es roja.",
+      "dibujo": "🩸"
+    },
+    {
+      "pregunta": "¿Cuántos dientes de leche tienen los niños?",
+      "correcta": "20",
+      "incorrectas": [
+        "10",
+        "32",
+        "50"
+      ],
+      "explicacion": "Tenemos 20 dientes de leche, que se caen para dejar sitio a los de mayor.",
+      "dibujo": "🦷"
+    },
+    {
+      "pregunta": "¿Qué animal cambia de color para esconderse?",
+      "correcta": "El camaleón",
+      "incorrectas": [
+        "El caballo",
+        "La vaca",
+        "El pato"
+      ],
+      "explicacion": "El camaleón cambia de color.",
+      "dibujo": "🦎"
+    },
+    {
+      "pregunta": "¿Qué hace la gallina sobre los huevos?",
+      "correcta": "Les da calor",
+      "incorrectas": [
+        "Los pinta",
+        "Los lanza",
+        "Los esconde en el agua"
+      ],
+      "explicacion": "La gallina se sienta encima para darles calor hasta que salen los pollitos.",
+      "dibujo": "🐔"
+    },
+    {
+      "pregunta": "¿Qué animal nocturno ve muy bien de noche y dice «uuh»?",
+      "correcta": "El búho",
+      "incorrectas": [
+        "La gallina",
+        "El pato",
+        "La paloma"
+      ],
+      "explicacion": "El búho caza de noche.",
+      "dibujo": "🦉"
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "nivel": 4,
+  "nombre": "Ciencia y curiosidades",
+  "edad": "7-10",
+  "preguntas": [
+    {
+      "pregunta": "¿Cuántos planetas hay en el sistema solar?",
+      "correcta": "8",
+      "incorrectas": [
+        "9",
+        "5",
+        "12"
+      ],
+      "explicacion": "Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.",
+      "dibujo": "🪐"
+    },
+    {
+      "pregunta": "¿Cuál es el planeta más cercano al Sol?",
+      "correcta": "Mercurio",
+      "incorrectas": [
+        "Venus",
+        "La Tierra",
+        "Neptuno"
+      ],
+      "explicacion": "Mercurio es el primero y el más pequeño.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "¿Cuánto tarda la Tierra en dar una vuelta al Sol?",
+      "correcta": "Un año",
+      "incorrectas": [
+        "Un día",
+        "Un mes",
+        "Una semana"
+      ],
+      "explicacion": "Una vuelta al Sol dura un año, unos 365 días.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "¿Por qué hay día y noche?",
+      "correcta": "Porque la Tierra gira",
+      "incorrectas": [
+        "Porque el Sol se apaga",
+        "Porque la Luna tapa el Sol",
+        "Porque llueve"
+      ],
+      "explicacion": "La Tierra gira sobre sí misma: la parte que mira al Sol tiene día.",
+      "dibujo": "🌓"
+    },
+    {
+      "pregunta": "¿Quién fue la primera persona en pisar la Luna?",
+      "correcta": "Neil Armstrong",
+      "incorrectas": [
+        "Cristóbal Colón",
+        "Albert Einstein",
+        "Picasso"
+      ],
+      "explicacion": "Neil Armstrong pisó la Luna en 1969.",
+      "dibujo": "🌕"
+    },
+    {
+      "pregunta": "¿Qué gas respiramos para vivir?",
+      "correcta": "Oxígeno",
+      "incorrectas": [
+        "Helio",
+        "Humo",
+        "Vapor"
+      ],
+      "explicacion": "Necesitamos oxígeno, y las plantas lo fabrican.",
+      "dibujo": "🌬️"
+    },
+    {
+      "pregunta": "¿Qué tiene dentro un globo que sube solo?",
+      "correcta": "Helio",
+      "incorrectas": [
+        "Agua",
+        "Arena",
+        "Aire de los pulmones"
+      ],
+      "explicacion": "El helio pesa menos que el aire, por eso el globo sube.",
+      "dibujo": "🎈"
+    },
+    {
+      "pregunta": "¿A cuántos grados hierve el agua?",
+      "correcta": "100",
+      "incorrectas": [
+        "10",
+        "50",
+        "1000"
+      ],
+      "explicacion": "El agua hierve a 100 grados.",
+      "dibujo": "♨️"
+    },
+    {
+      "pregunta": "¿A cuántos grados se congela el agua?",
+      "correcta": "0",
+      "incorrectas": [
+        "10",
+        "100",
+        "-50"
+      ],
+      "explicacion": "A 0 grados el agua se convierte en hielo.",
+      "dibujo": "🧊"
+    },
+    {
+      "pregunta": "¿Qué atrae un imán?",
+      "correcta": "Cosas de hierro",
+      "incorrectas": [
+        "Madera",
+        "Papel",
+        "Plástico"
+      ],
+      "explicacion": "Los imanes atraen el hierro y el acero.",
+      "dibujo": "🧲"
+    },
+    {
+      "pregunta": "¿Qué llega antes: el rayo o el trueno?",
+      "correcta": "El rayo",
+      "incorrectas": [
+        "El trueno",
+        "A la vez",
+        "Ninguno"
+      ],
+      "explicacion": "La luz viaja mucho más rápido que el sonido.",
+      "dibujo": "⚡"
+    },
+    {
+      "pregunta": "¿Cuántos huesos tiene un adulto?",
+      "correcta": "206",
+      "incorrectas": [
+        "20",
+        "1000",
+        "52"
+      ],
+      "explicacion": "Un adulto tiene 206 huesos; un bebé tiene casi 300.",
+      "dibujo": "🦴"
+    },
+    {
+      "pregunta": "¿Cuál es el hueso más largo del cuerpo?",
+      "correcta": "El fémur",
+      "incorrectas": [
+        "La costilla",
+        "El dedo",
+        "La nariz"
+      ],
+      "explicacion": "El fémur está en el muslo.",
+      "dibujo": "🦵"
+    },
+    {
+      "pregunta": "¿Cuántos colores tiene el arcoíris?",
+      "correcta": "7",
+      "incorrectas": [
+        "3",
+        "5",
+        "10"
+      ],
+      "explicacion": "Rojo, naranja, amarillo, verde, azul, añil y violeta.",
+      "dibujo": "🌈"
+    },
+    {
+      "pregunta": "¿Qué colores mezclados dan verde?",
+      "correcta": "Azul y amarillo",
+      "incorrectas": [
+        "Rojo y blanco",
+        "Rojo y azul",
+        "Negro y blanco"
+      ],
+      "explicacion": "Azul + amarillo = verde.",
+      "dibujo": "🎨"
+    },
+    {
+      "pregunta": "¿Qué colores mezclados dan naranja?",
+      "correcta": "Rojo y amarillo",
+      "incorrectas": [
+        "Azul y verde",
+        "Negro y azul",
+        "Blanco y verde"
+      ],
+      "explicacion": "Rojo + amarillo = naranja.",
+      "dibujo": "🎨"
+    },
+    {
+      "pregunta": "¿Qué dinosaurio era famoso por sus dientes enormes?",
+      "correcta": "Tiranosaurio",
+      "incorrectas": [
+        "Diplodocus",
+        "Triceratops",
+        "Estegosaurio"
+      ],
+      "explicacion": "El Tyrannosaurus rex tenía dientes como plátanos.",
+      "dibujo": "🦖"
+    },
+    {
+      "pregunta": "¿Qué dinosaurio tenía tres cuernos?",
+      "correcta": "Triceratops",
+      "incorrectas": [
+        "Tiranosaurio",
+        "Velociraptor",
+        "Diplodocus"
+      ],
+      "explicacion": "Tri-cera-tops significa «cara con tres cuernos».",
+      "dibujo": "🦕"
+    },
+    {
+      "pregunta": "¿Los dinosaurios convivieron con las personas?",
+      "correcta": "No, mucho antes",
+      "incorrectas": [
+        "Sí",
+        "Solo los pequeños",
+        "Solo en España"
+      ],
+      "explicacion": "Se extinguieron hace 66 millones de años, mucho antes de que existieran las personas.",
+      "dibujo": "🦕"
+    },
+    {
+      "pregunta": "¿Qué animal tiene tres corazones?",
+      "correcta": "El pulpo",
+      "incorrectas": [
+        "El perro",
+        "El caballo",
+        "La gallina"
+      ],
+      "explicacion": "El pulpo tiene tres corazones ¡y sangre azul!",
+      "dibujo": "🐙"
+    },
+    {
+      "pregunta": "¿Cuántos brazos tiene un pulpo?",
+      "correcta": "8",
+      "incorrectas": [
+        "6",
+        "10",
+        "4"
+      ],
+      "explicacion": "Octo- significa ocho.",
+      "dibujo": "🐙"
+    },
+    {
+      "pregunta": "¿Qué animal puede dormir de pie?",
+      "correcta": "El caballo",
+      "incorrectas": [
+        "El perro",
+        "El gato",
+        "El pez"
+      ],
+      "explicacion": "Los caballos pueden dormir de pie bloqueando las patas.",
+      "dibujo": "🐴"
+    },
+    {
+      "pregunta": "¿Qué ave puede volar hacia atrás?",
+      "correcta": "El colibrí",
+      "incorrectas": [
+        "La gallina",
+        "El pingüino",
+        "El avestruz"
+      ],
+      "explicacion": "El colibrí aletea tan rápido que puede volar hacia atrás.",
+      "dibujo": "🐦"
+    },
+    {
+      "pregunta": "¿Cuál es el ave más grande?",
+      "correcta": "El avestruz",
+      "incorrectas": [
+        "El águila",
+        "La paloma",
+        "El loro"
+      ],
+      "explicacion": "El avestruz no vuela pero corre muchísimo.",
+      "dibujo": "🦤"
+    },
+    {
+      "pregunta": "¿Qué inventó Thomas Edison que usamos en casa?",
+      "correcta": "La bombilla",
+      "incorrectas": [
+        "La rueda",
+        "El móvil",
+        "La tele"
+      ],
+      "explicacion": "Edison hizo bombillas que duraban mucho.",
+      "dibujo": "💡"
+    },
+    {
+      "pregunta": "¿Qué pintor español pintó el «Guernica»?",
+      "correcta": "Picasso",
+      "incorrectas": [
+        "Velázquez",
+        "Goya",
+        "Dalí"
+      ],
+      "explicacion": "Pablo Picasso lo pintó en 1937.",
+      "dibujo": "🖼️"
+    },
+    {
+      "pregunta": "¿Quién pintó «Las Meninas»?",
+      "correcta": "Velázquez",
+      "incorrectas": [
+        "Picasso",
+        "Van Gogh",
+        "Miró"
+      ],
+      "explicacion": "Diego Velázquez; está en el Museo del Prado.",
+      "dibujo": "🖼️"
+    },
+    {
+      "pregunta": "¿Quién escribió «Don Quijote»?",
+      "correcta": "Cervantes",
+      "incorrectas": [
+        "Lorca",
+        "Shakespeare",
+        "Gloria Fuertes"
+      ],
+      "explicacion": "Miguel de Cervantes; Don Quijote luchaba contra molinos.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "¿En qué año llegó Colón a América?",
+      "correcta": "1492",
+      "incorrectas": [
+        "1992",
+        "1066",
+        "2000"
+      ],
+      "explicacion": "Cristóbal Colón llegó en 1492.",
+      "dibujo": "⛵"
+    },
+    {
+      "pregunta": "¿Qué estudia un astrónomo?",
+      "correcta": "Las estrellas y planetas",
+      "incorrectas": [
+        "Los dinosaurios",
+        "Los volcanes",
+        "Las plantas"
+      ],
+      "explicacion": "Los astrónomos miran el cielo con telescopios.",
+      "dibujo": "🔭"
+    },
+    {
+      "pregunta": "¿Qué estudia un paleontólogo?",
+      "correcta": "Fósiles y dinosaurios",
+      "incorrectas": [
+        "Estrellas",
+        "Coches",
+        "El mar"
+      ],
+      "explicacion": "Los paleontólogos buscan fósiles.",
+      "dibujo": "🦴"
+    },
+    {
+      "pregunta": "¿Qué es un fósil?",
+      "correcta": "Restos de seres antiguos en piedra",
+      "incorrectas": [
+        "Un tipo de pez",
+        "Una moneda",
+        "Un planeta"
+      ],
+      "explicacion": "Los fósiles son huellas o huesos muy antiguos convertidos en piedra.",
+      "dibujo": "🐚"
+    },
+    {
+      "pregunta": "¿Qué sale de un volcán?",
+      "correcta": "Lava",
+      "incorrectas": [
+        "Agua dulce",
+        "Nieve",
+        "Chocolate"
+      ],
+      "explicacion": "La lava es roca derretida muy caliente.",
+      "dibujo": "🌋"
+    },
+    {
+      "pregunta": "¿Qué es más grande, la Tierra o la Luna?",
+      "correcta": "La Tierra",
+      "incorrectas": [
+        "La Luna",
+        "Igual",
+        "Depende del día"
+      ],
+      "explicacion": "En la Tierra cabrían unas 50 lunas.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "¿Por qué el mar es salado?",
+      "correcta": "Tiene sal disuelta",
+      "incorrectas": [
+        "Los peces lloran",
+        "Le echan sal",
+        "Por la lluvia"
+      ],
+      "explicacion": "Los ríos arrastran minerales y sal al mar durante millones de años.",
+      "dibujo": "🌊"
+    },
+    {
+      "pregunta": "¿Qué parte de la planta absorbe el agua?",
+      "correcta": "La raíz",
+      "incorrectas": [
+        "La flor",
+        "La hoja",
+        "El fruto"
+      ],
+      "explicacion": "Las raíces chupan el agua de la tierra.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "¿Qué fabrican las plantas con la luz del sol?",
+      "correcta": "Su alimento",
+      "incorrectas": [
+        "Música",
+        "Piedras",
+        "Luz"
+      ],
+      "explicacion": "Se llama fotosíntesis, y además sueltan oxígeno.",
+      "dibujo": "🌿"
+    },
+    {
+      "pregunta": "¿Cuántas patas tiene un ciempiés de verdad?",
+      "correcta": "Depende, casi nunca 100",
+      "incorrectas": [
+        "Exactamente 100",
+        "6",
+        "8"
+      ],
+      "explicacion": "Según la especie tienen entre 30 y más de 300, pero casi nunca 100 justas.",
+      "dibujo": "🐛"
+    }
+  ]
+}
