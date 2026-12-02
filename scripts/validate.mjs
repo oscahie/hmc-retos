@@ -11,6 +11,7 @@ const retos = read('retos.json');
 const ids = new Set();
 need(Array.isArray(retos?.bancos) && retos.bancos.length > 0, 'retos.json: falta la lista "bancos"');
 let total = 0;
+const everywhere = new Map(); // pregunta normalizada → fichero, para detectar repetidas entre niveles y bancos
 for (const b of retos?.bancos ?? []) {
   const at = `retos.json banco «${b.id ?? '?'}»`;
   need(str(b.id) && /^[a-z0-9-]+$/.test(b.id), `${at}: "id" en minúsculas y guiones (es el nombre de la carpeta)`);
@@ -36,6 +37,9 @@ for (const b of retos?.bancos ?? []) {
       need(str(q.explicacion), `${at}: falta "explicacion"`);
       need(!seen.has(q.pregunta), `${at}: pregunta repetida`);
       seen.add(q.pregunta);
+      const key = String(q.pregunta).toLowerCase().replace(/[^a-záéíóúñü0-9]/g, '');
+      if (everywhere.has(key) && everywhere.get(key) !== p) errors.push(`${at}: ya está en ${everywhere.get(key)}`);
+      else everywhere.set(key, p);
     });
     total += d.preguntas?.length ?? 0;
   }

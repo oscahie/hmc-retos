@@ -43,6 +43,10 @@ En `<banco>/nivel-N.json`, dentro de `preguntas`:
 
 `voz_hasta`: hasta qué nivel se lee la pregunta en voz alta. `inicio`: nivel con el que empieza cada niño.
 
+## Añadir contenido con una IA
+
+Las reglas para Codex, Claude u otro asistente están en `AGENTS.md`.
+
 ## Comprobar
 
 ```bash
