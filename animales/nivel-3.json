@@ -1,0 +1,407 @@
+{
+  "nivel": 3,
+  "nombre": "Detectives de la naturaleza",
+  "edad": "7-8",
+  "preguntas": [
+    {
+      "pregunta": "¿Cómo se llaman los animales que comen principalmente plantas?",
+      "correcta": "Herbívoros",
+      "incorrectas": [
+        "Carnívoros",
+        "Insectívoros"
+      ],
+      "explicacion": "Los herbívoros se alimentan sobre todo de plantas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo se llaman los animales que comen alimentos tanto vegetales como animales?",
+      "correcta": "Omnívoros",
+      "incorrectas": [
+        "Herbívoros",
+        "Rumiantes"
+      ],
+      "explicacion": "Los omnívoros pueden alimentarse de vegetales y de otros animales.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué significa que un animal sea vertebrado?",
+      "correcta": "Tiene columna vertebral",
+      "incorrectas": [
+        "Tiene seis patas",
+        "Vive en un árbol"
+      ],
+      "explicacion": "Los vertebrados tienen una columna formada por vértebras.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo es el cuerpo de una lombriz al mirarlo de cerca?",
+      "correcta": "Dividido en anillos",
+      "incorrectas": [
+        "Cubierto de plumas",
+        "Formado por dos conchas"
+      ],
+      "explicacion": "Las lombrices son anélidos y su cuerpo está dividido en segmentos parecidos a anillos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué órgano permite a la mayoría de los peces tomar oxígeno del agua?",
+      "correcta": "Las branquias",
+      "incorrectas": [
+        "El pico",
+        "Las antenas"
+      ],
+      "explicacion": "Las branquias extraen del agua el oxígeno disuelto.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es la muda de un saltamontes?",
+      "correcta": "El cambio de cubierta externa",
+      "incorrectas": [
+        "Un cambio de nido",
+        "Su canto"
+      ],
+      "explicacion": "El saltamontes se desprende de su cubierta externa para poder crecer.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué nombre recibe la cubierta dura externa de un escarabajo?",
+      "correcta": "Exoesqueleto",
+      "incorrectas": [
+        "Columna vertebral",
+        "Pelaje"
+      ],
+      "explicacion": "El exoesqueleto sostiene y protege el cuerpo desde fuera.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es el camuflaje de un insecto hoja?",
+      "correcta": "Parecerse al entorno",
+      "incorrectas": [
+        "Cantar más alto",
+        "Dormir bajo tierra"
+      ],
+      "explicacion": "El insecto hoja se parece a una hoja y así pasa desapercibido.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es una colonia de hormigas?",
+      "correcta": "Un grupo que vive organizado",
+      "incorrectas": [
+        "Una especie de flor",
+        "Una fase de su vuelo"
+      ],
+      "explicacion": "Las hormigas de una colonia comparten tareas y viven juntas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué trabajo hacen las abejas al llevar polen de una flor a otra?",
+      "correcta": "Polinización",
+      "incorrectas": [
+        "Germinación",
+        "Evaporación"
+      ],
+      "explicacion": "Al transportar polen, las abejas ayudan a que muchas plantas formen semillas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es el néctar que toman muchas mariposas?",
+      "correcta": "Un líquido dulce de las flores",
+      "incorrectas": [
+        "Un polvo de las rocas",
+        "Una parte del ala"
+      ],
+      "explicacion": "Muchas flores producen néctar que sirve de alimento a insectos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿A qué grupo de moluscos pertenece una almeja, con dos piezas en la concha?",
+      "correcta": "Bivalvos",
+      "incorrectas": [
+        "Cefalópodos",
+        "Arácnidos"
+      ],
+      "explicacion": "Los bivalvos tienen una concha formada por dos valvas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué tienen en común el pulpo y el calamar?",
+      "correcta": "Son moluscos",
+      "incorrectas": [
+        "Son reptiles",
+        "Tienen pelo"
+      ],
+      "explicacion": "El pulpo y el calamar son moluscos del grupo de los cefalópodos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es un coral?",
+      "correcta": "Un animal",
+      "incorrectas": [
+        "Una planta con flores",
+        "Una roca sin vida"
+      ],
+      "explicacion": "Los corales son animales y muchos forman colonias.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué son las esponjas marinas?",
+      "correcta": "Animales",
+      "incorrectas": [
+        "Plantas con raíces",
+        "Hongos terrestres"
+      ],
+      "explicacion": "Las esponjas marinas son animales que filtran agua para alimentarse.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué insecto puede producir luz en su cuerpo?",
+      "correcta": "Luciérnaga",
+      "incorrectas": [
+        "Hormiga",
+        "Mosca doméstica"
+      ],
+      "explicacion": "Las luciérnagas producen luz mediante una reacción dentro del cuerpo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal es un equinodermo?",
+      "correcta": "Erizo de mar",
+      "incorrectas": [
+        "Caballito de mar",
+        "Sepia"
+      ],
+      "explicacion": "Los erizos y las estrellas de mar pertenecen a los equinodermos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué significa que una especie sea endémica de una isla?",
+      "correcta": "Solo vive allí de forma natural",
+      "incorrectas": [
+        "Puede vivir en cualquier planeta",
+        "Todos sus individuos vuelan"
+      ],
+      "explicacion": "Una especie endémica tiene una zona natural de distribución limitada.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué significa que un animal tenga hábitos nocturnos?",
+      "correcta": "Está activo sobre todo de noche",
+      "incorrectas": [
+        "Siempre vive bajo tierra",
+        "No puede ver de día"
+      ],
+      "explicacion": "Los animales nocturnos realizan gran parte de su actividad durante la noche.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal crece pasando por ninfa, sin una fase de pupa?",
+      "correcta": "Saltamontes",
+      "incorrectas": [
+        "Mariposa",
+        "Escarabajo"
+      ],
+      "explicacion": "Las ninfas de saltamontes se parecen a los adultos, pero aún no tienen alas desarrolladas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene crías que nacen de huevos y después toman leche?",
+      "correcta": "Equidna",
+      "incorrectas": [
+        "Gallina",
+        "Tortuga"
+      ],
+      "explicacion": "Los equidnas son mamíferos que ponen huevos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué lleva el macho del caballito de mar en una bolsa especial?",
+      "correcta": "Los huevos mientras se desarrollan",
+      "incorrectas": [
+        "Piedras para hacer un nido",
+        "Algas para secarlas"
+      ],
+      "explicacion": "La hembra deposita los huevos en la bolsa del macho.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué usa un murciélago para orientarse mediante ecolocalización?",
+      "correcta": "Sonidos y sus ecos",
+      "incorrectas": [
+        "Solo la luz del Sol",
+        "El olor de las flores"
+      ],
+      "explicacion": "Muchos murciélagos emiten sonidos y escuchan los ecos para orientarse.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ayuda a una foca a conservar el calor en el agua fría?",
+      "correcta": "Una capa de grasa",
+      "incorrectas": [
+        "Una capa de plumas",
+        "Una concha de caracol"
+      ],
+      "explicacion": "Bajo la piel, las focas tienen grasa que ayuda a aislarlas del frío.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué levanta una mariquita para desplegar sus alas de vuelo?",
+      "correcta": "Dos cubiertas duras",
+      "incorrectas": [
+        "Dos conchas de mar",
+        "Dos bolsas de aire"
+      ],
+      "explicacion": "Las alas delanteras duras protegen las alas de vuelo y se llaman élitros.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal pertenece a los gasterópodos?",
+      "correcta": "Babosa",
+      "incorrectas": [
+        "Medusa",
+        "Cangrejo"
+      ],
+      "explicacion": "Las babosas y los caracoles son moluscos gasterópodos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal pertenece a los crustáceos?",
+      "correcta": "Langosta de mar",
+      "incorrectas": [
+        "Lombriz",
+        "Rana"
+      ],
+      "explicacion": "La langosta de mar es un crustáceo con cubierta externa articulada.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué hace un animal rumiante cuando rumia?",
+      "correcta": "Vuelve a masticar alimento que había tragado",
+      "incorrectas": [
+        "Cambia de pelaje",
+        "Construye un nido"
+      ],
+      "explicacion": "Los rumiantes devuelven alimento a la boca para masticarlo otra vez.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es una bandada?",
+      "correcta": "Un grupo de aves",
+      "incorrectas": [
+        "Un nido de hormigas",
+        "Un grupo de peces"
+      ],
+      "explicacion": "Una bandada es un conjunto de aves que se desplazan o están juntas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es una madriguera?",
+      "correcta": "Un refugio excavado en el suelo",
+      "incorrectas": [
+        "Una parte del ala",
+        "Un tipo de pluma"
+      ],
+      "explicacion": "Animales como los conejos utilizan madrigueras como refugio.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave tiene patas con plumas hasta los dedos para caminar sobre la nieve?",
+      "correcta": "Lagópodo",
+      "incorrectas": [
+        "Flamenco",
+        "Pelícano"
+      ],
+      "explicacion": "Los lagópodos tienen las patas cubiertas de plumas que ayudan a aislarlas del frío.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es el plumón de un ave?",
+      "correcta": "Plumas suaves que conservan calor",
+      "incorrectas": [
+        "Una parte del pico",
+        "Su alimento"
+      ],
+      "explicacion": "El plumón atrapa aire cerca del cuerpo y ayuda a mantener el calor.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué significa que un animal sea ovíparo?",
+      "correcta": "Nace de un huevo puesto fuera del cuerpo",
+      "incorrectas": [
+        "Solo come fruta",
+        "Tiene ocho patas"
+      ],
+      "explicacion": "Los ovíparos se desarrollan en huevos que se ponen fuera del cuerpo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal conserva branquias externas cuando es adulto?",
+      "correcta": "Ajolote",
+      "incorrectas": [
+        "Gallina",
+        "Cabra"
+      ],
+      "explicacion": "El ajolote suele conservar unas branquias externas con aspecto de plumas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo pasan algunos caracoles las épocas muy secas y calurosas?",
+      "correcta": "Se quedan en reposo",
+      "incorrectas": [
+        "Les crecen alas",
+        "Cambian la concha por pelo"
+      ],
+      "explicacion": "Algunos caracoles reducen mucho su actividad para conservar agua.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué son los cromatóforos de un pulpo?",
+      "correcta": "Células que ayudan a cambiar su color",
+      "incorrectas": [
+        "Dientes para roer",
+        "Pequeños huesos"
+      ],
+      "explicacion": "Los cromatóforos de su piel contienen pigmentos y ayudan a cambiar el aspecto del pulpo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene un esqueleto hecho sobre todo de cartílago?",
+      "correcta": "Tiburón",
+      "incorrectas": [
+        "Caballo",
+        "Paloma"
+      ],
+      "explicacion": "Los tiburones tienen un esqueleto de cartílago, un material flexible.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es un banco de sardinas?",
+      "correcta": "Un grupo de sardinas que nadan juntas",
+      "incorrectas": [
+        "Un nido bajo tierra",
+        "Un asiento de coral"
+      ],
+      "explicacion": "Muchas sardinas se agrupan y nadan formando bancos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo se sujeta un percebe a una roca?",
+      "correcta": "Con una parte flexible de su cuerpo",
+      "incorrectas": [
+        "Con raíces de madera",
+        "Con plumas pegajosas"
+      ],
+      "explicacion": "El percebe tiene una parte flexible que lo mantiene unido a la roca.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué es una anémona de mar, aunque parezca una flor?",
+      "correcta": "Un animal con tentáculos",
+      "incorrectas": [
+        "Una planta con pétalos",
+        "Un hongo con sombrero"
+      ],
+      "explicacion": "Las anémonas son animales marinos con tentáculos alrededor de la boca.",
+      "dibujo": "🐾"
+    }
+  ]
+}

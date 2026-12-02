@@ -453,6 +453,276 @@
         "🫖"
       ],
       "explicacion": "El helado se guarda congelado para mantener su forma."
+    },
+    {
+      "pregunta": "¿Dónde compramos barras de pan?",
+      "correcta": "Panadería",
+      "incorrectas": [
+        "Zapatería",
+        "Biblioteca"
+      ],
+      "explicacion": "En la panadería se prepara y se vende pan."
+    },
+    {
+      "pregunta": "¿Dónde compramos zapatos?",
+      "correcta": "Zapatería",
+      "incorrectas": [
+        "Frutería",
+        "Piscina"
+      ],
+      "explicacion": "En la zapatería se venden zapatos y otros tipos de calzado."
+    },
+    {
+      "pregunta": "¿En qué tienda venden peras y naranjas?",
+      "correcta": "Frutería",
+      "incorrectas": [
+        "Librería",
+        "Ferretería"
+      ],
+      "explicacion": "Una frutería vende frutas."
+    },
+    {
+      "pregunta": "¿Dónde podemos pedir libros prestados para leer en casa?",
+      "correcta": "Biblioteca",
+      "incorrectas": [
+        "Estación",
+        "Gimnasio"
+      ],
+      "explicacion": "En la biblioteca puedes tomar libros prestados y devolverlos después."
+    },
+    {
+      "pregunta": "¿Dónde se representan obras con actores sobre un escenario?",
+      "correcta": "Teatro",
+      "incorrectas": [
+        "Huerto",
+        "Garaje"
+      ],
+      "explicacion": "En el teatro los actores representan historias ante el público."
+    },
+    {
+      "pregunta": "¿Dónde se exponen cuadros y esculturas para visitarlos?",
+      "correcta": "Museo",
+      "incorrectas": [
+        "Mercado",
+        "Piscina"
+      ],
+      "explicacion": "Los museos conservan y muestran obras y otros objetos."
+    },
+    {
+      "pregunta": "¿En qué lugar se nada en calles señaladas con corcheras?",
+      "correcta": "Piscina",
+      "incorrectas": [
+        "Pista de tenis",
+        "Biblioteca"
+      ],
+      "explicacion": "Las corcheras separan las calles de una piscina."
+    },
+    {
+      "pregunta": "¿Qué verdura tiene muchas hojas juntas formando una bola?",
+      "correcta": "Repollo",
+      "incorrectas": [
+        "Zanahoria",
+        "Pepino"
+      ],
+      "explicacion": "Las hojas del repollo crecen muy juntas."
+    },
+    {
+      "pregunta": "¿Qué parte del puerro suele ser blanca cerca de la tierra?",
+      "correcta": "La base",
+      "incorrectas": [
+        "La flor",
+        "La semilla"
+      ],
+      "explicacion": "La parte baja del puerro queda blanca porque recibe poca luz."
+    },
+    {
+      "pregunta": "¿Qué fruta tiene gajos y una cáscara naranja?",
+      "correcta": "Mandarina",
+      "incorrectas": [
+        "Manzana",
+        "Kiwi"
+      ],
+      "explicacion": "La mandarina se divide en gajos bajo su cáscara."
+    },
+    {
+      "pregunta": "¿Qué alimento se obtiene al moler granos de trigo?",
+      "correcta": "Harina",
+      "incorrectas": [
+        "Sal",
+        "Aceite"
+      ],
+      "explicacion": "Los granos de trigo se muelen para hacer harina."
+    },
+    {
+      "pregunta": "¿Qué se obtiene al exprimir aceitunas?",
+      "correcta": "Aceite de oliva",
+      "incorrectas": [
+        "Zumo de pera",
+        "Leche"
+      ],
+      "explicacion": "El aceite de oliva se extrae de las aceitunas."
+    },
+    {
+      "pregunta": "¿Qué fruto seco está dentro de una cáscara dura y arrugada?",
+      "correcta": "Nuez",
+      "incorrectas": [
+        "Uva",
+        "Fresa"
+      ],
+      "explicacion": "La nuez tiene una cáscara dura que protege su interior."
+    },
+    {
+      "pregunta": "¿Qué fruto suele llevar una cúpula llamada sombrerito?",
+      "correcta": "Bellota",
+      "incorrectas": [
+        "Limón",
+        "Ciruela"
+      ],
+      "explicacion": "La bellota tiene una pequeña cúpula en su base."
+    },
+    {
+      "pregunta": "¿Qué parte del maíz tiene muchos granos en filas?",
+      "correcta": "La mazorca",
+      "incorrectas": [
+        "La raíz",
+        "La hoja"
+      ],
+      "explicacion": "Los granos de maíz crecen juntos formando una mazorca."
+    },
+    {
+      "pregunta": "¿Qué verdura se recoge en forma de bolitas verdes dentro de una vaina?",
+      "correcta": "Guisantes",
+      "incorrectas": [
+        "Patata",
+        "Lechuga"
+      ],
+      "explicacion": "Los guisantes crecen protegidos dentro de una vaina."
+    },
+    {
+      "pregunta": "¿Qué instrumento suena al agitarlo y lleva pequeños discos metálicos?",
+      "correcta": "Pandereta",
+      "incorrectas": [
+        "Violín",
+        "Trompeta"
+      ],
+      "explicacion": "Los discos de la pandereta suenan cuando la agitas."
+    },
+    {
+      "pregunta": "¿Qué instrumento pequeño de madera se toca haciendo chocar sus dos piezas?",
+      "correcta": "Castañuelas",
+      "incorrectas": [
+        "Arpa",
+        "Acordeón"
+      ],
+      "explicacion": "Las dos piezas de las castañuelas chocan para marcar el ritmo."
+    },
+    {
+      "pregunta": "¿Qué instrumento tiene láminas de madera que se golpean con mazas?",
+      "correcta": "Xilófono",
+      "incorrectas": [
+        "Violín",
+        "Flauta"
+      ],
+      "explicacion": "El xilófono tiene láminas de madera de distintos tamaños."
+    },
+    {
+      "pregunta": "¿Qué usamos para que nuestra voz se oiga por altavoces?",
+      "correcta": "Micrófono",
+      "incorrectas": [
+        "Atril",
+        "Pincel"
+      ],
+      "explicacion": "El micrófono recoge la voz para que pueda amplificarse."
+    },
+    {
+      "pregunta": "¿Qué se abre al empezar muchas obras de teatro?",
+      "correcta": "El telón",
+      "incorrectas": [
+        "El grifo",
+        "El paraguas"
+      ],
+      "explicacion": "El telón es una gran cortina del escenario."
+    },
+    {
+      "pregunta": "¿Qué se ponen en los pies quienes patinan sobre hielo?",
+      "correcta": "Patines de hielo",
+      "incorrectas": [
+        "Aletas",
+        "Botas de agua"
+      ],
+      "explicacion": "Los patines de hielo tienen una cuchilla para deslizarse."
+    },
+    {
+      "pregunta": "¿Sobre qué superficie se practica el esquí de nieve?",
+      "correcta": "Nieve",
+      "incorrectas": [
+        "Arena",
+        "Césped"
+      ],
+      "explicacion": "Los esquís permiten deslizarse sobre la nieve."
+    },
+    {
+      "pregunta": "¿Qué deporte consiste en trepar por paredes con presas de colores?",
+      "correcta": "Escalada",
+      "incorrectas": [
+        "Natación",
+        "Remo"
+      ],
+      "explicacion": "En los rocódromos se practica escalada usando presas."
+    },
+    {
+      "pregunta": "¿Con qué se impulsa una piragua sin motor?",
+      "correcta": "Una pala",
+      "incorrectas": [
+        "Un bate",
+        "Un arco"
+      ],
+      "explicacion": "La pala empuja el agua para mover la piragua."
+    },
+    {
+      "pregunta": "¿Qué deporte se practica haciendo equilibrios y volteretas en una colchoneta?",
+      "correcta": "Gimnasia",
+      "incorrectas": [
+        "Ciclismo",
+        "Golf"
+      ],
+      "explicacion": "Las colchonetas se usan para practicar ejercicios de gimnasia."
+    },
+    {
+      "pregunta": "¿Qué juego consiste en lanzar aros hacia un palo para rodearlo?",
+      "correcta": "Juego de anillas",
+      "incorrectas": [
+        "Dominó",
+        "Ajedrez"
+      ],
+      "explicacion": "En el juego de anillas intentamos encajar los aros en un palo."
+    },
+    {
+      "pregunta": "¿Qué hacemos al pasar un balón a otra persona del equipo?",
+      "correcta": "Un pase",
+      "incorrectas": [
+        "Una siesta",
+        "Un dibujo"
+      ],
+      "explicacion": "Un pase envía el balón a un compañero o compañera."
+    },
+    {
+      "pregunta": "¿Qué sostiene las partituras para poder leerlas al tocar?",
+      "correcta": "Un atril",
+      "incorrectas": [
+        "Un taburete",
+        "Un estuche"
+      ],
+      "explicacion": "El atril permite colocar la partitura a la vista."
+    },
+    {
+      "pregunta": "¿Qué objeto escolar tiene hojas unidas para escribir en ellas?",
+      "correcta": "Cuaderno",
+      "incorrectas": [
+        "Estuche",
+        "Regla"
+      ],
+      "explicacion": "Las hojas de un cuaderno están unidas para que no se pierdan."
     }
   ]
 }

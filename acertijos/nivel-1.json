@@ -72,6 +72,906 @@
         "🧢"
       ],
       "explicacion": "Los calcetines cubren el pie dentro del zapato."
+    },
+    {
+      "pregunta": "Tengo respaldo y asiento, y descanso sobre mis patas mientras tú te sientas. ¿Qué soy?",
+      "correcta": "La silla",
+      "incorrectas": [
+        "La alfombra",
+        "El armario"
+      ],
+      "explicacion": "El respaldo de la silla sirve para apoyar la espalda."
+    },
+    {
+      "pregunta": "Me abres para entrar en una habitación y me cierras al salir. ¿Qué soy?",
+      "correcta": "La puerta",
+      "incorrectas": [
+        "La ventana",
+        "La mesa"
+      ],
+      "explicacion": "Una puerta permite pasar de una habitación a otra."
+    },
+    {
+      "pregunta": "Soy de cristal y, cerrada, dejo ver la calle desde casa. ¿Qué soy?",
+      "correcta": "La ventana",
+      "incorrectas": [
+        "La pared",
+        "La puerta"
+      ],
+      "explicacion": "El cristal de la ventana deja pasar la luz."
+    },
+    {
+      "pregunta": "Estoy en el suelo y me pisas con los pies; puedo ser suave y tener flecos. ¿Qué soy?",
+      "correcta": "La alfombra",
+      "incorrectas": [
+        "La manta",
+        "La cortina"
+      ],
+      "explicacion": "Una alfombra cubre una parte del suelo."
+    },
+    {
+      "pregunta": "Cuelgo junto a la ventana y me corres para tapar la luz. ¿Qué soy?",
+      "correcta": "La cortina",
+      "incorrectas": [
+        "La toalla",
+        "La sábana"
+      ],
+      "explicacion": "Al cerrar una cortina entra menos luz por la ventana."
+    },
+    {
+      "pregunta": "Estoy sobre la cama y apoyas la cabeza en mí para dormir. ¿Qué soy?",
+      "correcta": "La almohada",
+      "incorrectas": [
+        "El colchón",
+        "La silla"
+      ],
+      "explicacion": "La almohada sirve de apoyo para la cabeza."
+    },
+    {
+      "pregunta": "Me pones encima al dormir para estar más calentito. Soy gruesa y de tela. ¿Qué soy?",
+      "correcta": "La manta",
+      "incorrectas": [
+        "La bandeja",
+        "La carpeta"
+      ],
+      "explicacion": "Una manta ayuda a conservar el calor del cuerpo."
+    },
+    {
+      "pregunta": "Tengo baldas, cuelgas ropa en mí y puedes cerrar mis puertas. ¿Qué soy?",
+      "correcta": "El armario",
+      "incorrectas": [
+        "La mesa",
+        "El sofá"
+      ],
+      "explicacion": "El armario sirve para guardar la ropa ordenada."
+    },
+    {
+      "pregunta": "Guardo tus tesoros dentro de una mesa y me sacas tirando de mi asa. ¿Qué soy?",
+      "correcta": "El cajón",
+      "incorrectas": [
+        "El estante",
+        "La bandeja"
+      ],
+      "explicacion": "Un cajón se desliza hacia fuera para abrirse."
+    },
+    {
+      "pregunta": "Soy un asiento grande y blandito donde caben varias personas. ¿Qué soy?",
+      "correcta": "El sofá",
+      "incorrectas": [
+        "El taburete",
+        "El escritorio"
+      ],
+      "explicacion": "En un sofá se pueden sentar varias personas juntas."
+    },
+    {
+      "pregunta": "Me aprietas y lleno de luz una habitación al encender la lámpara. ¿Qué soy?",
+      "correcta": "El interruptor",
+      "incorrectas": [
+        "El grifo",
+        "El tirador"
+      ],
+      "explicacion": "El interruptor permite encender y apagar una luz."
+    },
+    {
+      "pregunta": "Te miro cuando me miras, pero soy tu imagen en un cristal. ¿Qué soy?",
+      "correcta": "El espejo",
+      "incorrectas": [
+        "El cuadro",
+        "El libro"
+      ],
+      "explicacion": "El espejo refleja la imagen de lo que tiene delante."
+    },
+    {
+      "pregunta": "Me giras y dejo salir agua para lavarte las manos. ¿Qué soy?",
+      "correcta": "El grifo",
+      "incorrectas": [
+        "El pomo",
+        "El botón"
+      ],
+      "explicacion": "El grifo abre o cierra el paso del agua."
+    },
+    {
+      "pregunta": "Soy una bañera pequeña para lavar las manos, con un grifo encima. ¿Qué soy?",
+      "correcta": "El lavabo",
+      "incorrectas": [
+        "El inodoro",
+        "La fuente"
+      ],
+      "explicacion": "En el lavabo nos lavamos las manos."
+    },
+    {
+      "pregunta": "Hago espuma en tus manos cuando me frotas con agua. ¿Qué soy?",
+      "correcta": "El jabón",
+      "incorrectas": [
+        "La sal",
+        "La harina"
+      ],
+      "explicacion": "El jabón ayuda a limpiar las manos."
+    },
+    {
+      "pregunta": "Tengo un mango y muchos pelitos para ordenar tu pelo. ¿Qué soy?",
+      "correcta": "El cepillo",
+      "incorrectas": [
+        "La esponja",
+        "La cuchara"
+      ],
+      "explicacion": "Las cerdas de un cepillo ayudan a desenredar el pelo."
+    },
+    {
+      "pregunta": "Me llenas de agua y espuma y te metes dentro para lavarte. ¿Qué soy?",
+      "correcta": "La bañera",
+      "incorrectas": [
+        "La nevera",
+        "La lavadora"
+      ],
+      "explicacion": "La bañera tiene espacio para bañarse dentro."
+    },
+    {
+      "pregunta": "Soy blandita, tengo agujeritos y me llenas de agua al lavarte. ¿Qué soy?",
+      "correcta": "La esponja",
+      "incorrectas": [
+        "La piedra",
+        "El peine"
+      ],
+      "explicacion": "Los poros de la esponja pueden retener agua."
+    },
+    {
+      "pregunta": "Tengo un asa y guardas la leche o el cacao que vas a beber. ¿Qué soy?",
+      "correcta": "La taza",
+      "incorrectas": [
+        "El plato",
+        "El tenedor"
+      ],
+      "explicacion": "El asa de la taza permite sujetarla."
+    },
+    {
+      "pregunta": "Soy hondo y pequeño, y llevo sopa desde el plato hasta tu boca. ¿Qué soy?",
+      "correcta": "La cuchara",
+      "incorrectas": [
+        "El tenedor",
+        "El vaso"
+      ],
+      "explicacion": "La forma honda de la cuchara sirve para recoger líquidos."
+    },
+    {
+      "pregunta": "Tengo púas y me pinchas en la comida para llevártela a la boca. ¿Qué soy?",
+      "correcta": "El tenedor",
+      "incorrectas": [
+        "La cuchara",
+        "La taza"
+      ],
+      "explicacion": "Las púas del tenedor sujetan trozos de comida."
+    },
+    {
+      "pregunta": "Soy redondo y llano, y colocas sobre mí la comida de la mesa. ¿Qué soy?",
+      "correcta": "El plato",
+      "incorrectas": [
+        "El colador",
+        "El vaso"
+      ],
+      "explicacion": "Un plato llano sirve para poner alimentos sólidos."
+    },
+    {
+      "pregunta": "Me llenas de agua para beber y no tengo asa. ¿Qué soy?",
+      "correcta": "El vaso",
+      "incorrectas": [
+        "La olla",
+        "La servilleta"
+      ],
+      "explicacion": "Un vaso es un recipiente para beber."
+    },
+    {
+      "pregunta": "Soy de tela o papel y me usas en la mesa para limpiarte la boca. ¿Qué soy?",
+      "correcta": "La servilleta",
+      "incorrectas": [
+        "El mantel",
+        "La cortina"
+      ],
+      "explicacion": "La servilleta se usa para limpiarse durante la comida."
+    },
+    {
+      "pregunta": "Me extiendes sobre la mesa antes de poner los platos. ¿Qué soy?",
+      "correcta": "El mantel",
+      "incorrectas": [
+        "La toalla",
+        "La bufanda"
+      ],
+      "explicacion": "El mantel cubre y protege la mesa al comer."
+    },
+    {
+      "pregunta": "Conservo fresca la comida dentro de casa y mi puerta se abre. ¿Qué soy?",
+      "correcta": "La nevera",
+      "incorrectas": [
+        "El horno",
+        "El armario"
+      ],
+      "explicacion": "La nevera mantiene los alimentos a baja temperatura."
+    },
+    {
+      "pregunta": "Doy vueltas a la ropa con agua para dejarla limpia. ¿Qué soy?",
+      "correcta": "La lavadora",
+      "incorrectas": [
+        "La nevera",
+        "La tostadora"
+      ],
+      "explicacion": "La lavadora mueve la ropa durante el lavado."
+    },
+    {
+      "pregunta": "Soy una cesta con asa donde metes ropa para llevarla al tendedero. ¿Qué soy?",
+      "correcta": "El cesto",
+      "incorrectas": [
+        "El cajón",
+        "El plato"
+      ],
+      "explicacion": "Un cesto permite transportar varias prendas juntas."
+    },
+    {
+      "pregunta": "Sujeto la ropa a una cuerda para que no se caiga al tenderla. ¿Qué soy?",
+      "correcta": "La pinza",
+      "incorrectas": [
+        "La percha",
+        "La hebilla"
+      ],
+      "explicacion": "La pinza aprieta la ropa contra el tendedero."
+    },
+    {
+      "pregunta": "Tengo un gancho y mis hombros sostienen tu chaqueta dentro del armario. ¿Qué soy?",
+      "correcta": "La percha",
+      "incorrectas": [
+        "La silla",
+        "La pinza"
+      ],
+      "explicacion": "La percha mantiene una prenda colgada."
+    },
+    {
+      "pregunta": "Voy alrededor de tu cuello para abrigarlo cuando hace frío. ¿Qué soy?",
+      "correcta": "La bufanda",
+      "incorrectas": [
+        "El cinturón",
+        "El calcetín"
+      ],
+      "explicacion": "La bufanda abriga el cuello."
+    },
+    {
+      "pregunta": "Tengo cinco huecos para los dedos y abrigo una mano. ¿Qué soy?",
+      "correcta": "El guante",
+      "incorrectas": [
+        "El gorro",
+        "El zapato"
+      ],
+      "explicacion": "Cada dedo entra en una parte del guante."
+    },
+    {
+      "pregunta": "Me cierras por delante y abrigo el cuerpo encima de la ropa. ¿Qué soy?",
+      "correcta": "El abrigo",
+      "incorrectas": [
+        "El bañador",
+        "El pijama"
+      ],
+      "explicacion": "El abrigo se lleva sobre otras prendas cuando hace frío."
+    },
+    {
+      "pregunta": "Soy ropa para dormir; puedo tener un pantalón y una camiseta. ¿Qué soy?",
+      "correcta": "El pijama",
+      "incorrectas": [
+        "El uniforme",
+        "El chubasquero"
+      ],
+      "explicacion": "El pijama se usa a la hora de dormir."
+    },
+    {
+      "pregunta": "Soy una prenda para ir al agua y nadar en la piscina. ¿Qué soy?",
+      "correcta": "El bañador",
+      "incorrectas": [
+        "El abrigo",
+        "La bufanda"
+      ],
+      "explicacion": "El bañador está pensado para bañarse y nadar."
+    },
+    {
+      "pregunta": "Rodeo tu cintura y ayudo a sujetar el pantalón. ¿Qué soy?",
+      "correcta": "El cinturón",
+      "incorrectas": [
+        "El tirante",
+        "El collar"
+      ],
+      "explicacion": "El cinturón se ajusta alrededor de la cintura."
+    },
+    {
+      "pregunta": "Me pasas por agujeros del zapato y me atas con un lazo. ¿Qué soy?",
+      "correcta": "El cordón",
+      "incorrectas": [
+        "La cremallera",
+        "La goma"
+      ],
+      "explicacion": "El cordón sirve para ajustar un zapato."
+    },
+    {
+      "pregunta": "Tengo dientes de plástico o metal y subo para cerrar tu chaqueta. ¿Qué soy?",
+      "correcta": "La cremallera",
+      "incorrectas": [
+        "El botón",
+        "El lazo"
+      ],
+      "explicacion": "Los dientes de una cremallera se encajan al cerrarla."
+    },
+    {
+      "pregunta": "Soy pequeño y redondo; entro por un ojal para cerrar una camisa. ¿Qué soy?",
+      "correcta": "El botón",
+      "incorrectas": [
+        "El cordón",
+        "El bolsillo"
+      ],
+      "explicacion": "El botón sujeta la tela al pasar por el ojal."
+    },
+    {
+      "pregunta": "Voy cosido en tu pantalón y guardas un pañuelo dentro de mí. ¿Qué soy?",
+      "correcta": "El bolsillo",
+      "incorrectas": [
+        "El cuello",
+        "La manga"
+      ],
+      "explicacion": "Un bolsillo forma una bolsita en la ropa."
+    },
+    {
+      "pregunta": "Rodeo tus ojos con cristales para ayudarte a ver mejor. ¿Qué soy?",
+      "correcta": "Las gafas",
+      "incorrectas": [
+        "Los prismáticos",
+        "El casco"
+      ],
+      "explicacion": "Las gafas graduadas ayudan a corregir la visión."
+    },
+    {
+      "pregunta": "Me colocas sobre las orejas para escuchar música sin que todos la oigan. ¿Qué soy?",
+      "correcta": "Los auriculares",
+      "incorrectas": [
+        "Las gafas",
+        "Los guantes"
+      ],
+      "explicacion": "Los auriculares llevan el sonido cerca de los oídos."
+    },
+    {
+      "pregunta": "Tengo botones y me usas para cambiar de canal sin levantarte. ¿Qué soy?",
+      "correcta": "El mando",
+      "incorrectas": [
+        "La radio",
+        "El teclado"
+      ],
+      "explicacion": "El mando a distancia permite controlar el televisor."
+    },
+    {
+      "pregunta": "Llevo tus cosas en la espalda y tengo dos tiras para los hombros. ¿Qué soy?",
+      "correcta": "La mochila",
+      "incorrectas": [
+        "La maleta",
+        "El monedero"
+      ],
+      "explicacion": "Las dos tiras permiten llevar la mochila a la espalda."
+    },
+    {
+      "pregunta": "Viajo contigo y llevo ropa dentro; puedes arrastrarme con mis ruedas. ¿Qué soy?",
+      "correcta": "La maleta",
+      "incorrectas": [
+        "La mochila",
+        "El estuche"
+      ],
+      "explicacion": "Las ruedas facilitan llevar una maleta."
+    },
+    {
+      "pregunta": "Soy pequeño y guardas dentro lápices y gomas para el cole. ¿Qué soy?",
+      "correcta": "El estuche",
+      "incorrectas": [
+        "La fiambrera",
+        "El joyero"
+      ],
+      "explicacion": "Un estuche mantiene juntos los útiles de escribir."
+    },
+    {
+      "pregunta": "Borro marcas de lápiz al frotar el papel. ¿Qué soy?",
+      "correcta": "La goma",
+      "incorrectas": [
+        "La tiza",
+        "La regla"
+      ],
+      "explicacion": "La goma de borrar retira las marcas del lápiz."
+    },
+    {
+      "pregunta": "Mi punta deja colores de cera en tu dibujo y no necesito tinta. ¿Qué soy?",
+      "correcta": "La cera",
+      "incorrectas": [
+        "El pincel",
+        "El bolígrafo"
+      ],
+      "explicacion": "Las ceras de colores dejan su material sobre el papel."
+    },
+    {
+      "pregunta": "Tengo pelos en una punta y me mojas en pintura para pintar. ¿Qué soy?",
+      "correcta": "El pincel",
+      "incorrectas": [
+        "La regla",
+        "El lápiz"
+      ],
+      "explicacion": "Los pelos del pincel recogen y extienden la pintura."
+    },
+    {
+      "pregunta": "Soy una barra blanca que escribe en una pizarra oscura. ¿Qué soy?",
+      "correcta": "La tiza",
+      "incorrectas": [
+        "La goma",
+        "La cera azul"
+      ],
+      "explicacion": "La tiza deja un polvo claro sobre la pizarra."
+    },
+    {
+      "pregunta": "Soy una tablita con números y me usas para dibujar líneas rectas. ¿Qué soy?",
+      "correcta": "La regla",
+      "incorrectas": [
+        "La goma",
+        "La libreta"
+      ],
+      "explicacion": "El borde recto de la regla guía el trazo."
+    },
+    {
+      "pregunta": "Me llevas en la cabeza al disfrazarte de cocinero. Soy alto y blanco. ¿Qué soy?",
+      "correcta": "Gorro de cocinero",
+      "incorrectas": [
+        "La bufanda",
+        "El delantal"
+      ],
+      "explicacion": "El gorro alto y blanco forma parte del traje tradicional de cocinero."
+    },
+    {
+      "pregunta": "Uno papeles con una pasta pegajosa que sale de mi barra. ¿Qué soy?",
+      "correcta": "El pegamento",
+      "incorrectas": [
+        "El jabón",
+        "El lápiz"
+      ],
+      "explicacion": "El pegamento sirve para unir materiales."
+    },
+    {
+      "pregunta": "Soy una masa de colores que amasas para crear figuras sin hornearlas. ¿Qué soy?",
+      "correcta": "La plastilina",
+      "incorrectas": [
+        "La arena",
+        "La pintura"
+      ],
+      "explicacion": "La plastilina se puede modelar con las manos."
+    },
+    {
+      "pregunta": "Me pegas en una hoja para decorarla y tengo un dibujo. ¿Qué soy?",
+      "correcta": "La pegatina",
+      "incorrectas": [
+        "La goma",
+        "La regla"
+      ],
+      "explicacion": "La pegatina se adhiere por su cara pegajosa."
+    },
+    {
+      "pregunta": "Soy una figura de cartón a la que le faltan piezas; las unes para completarme. ¿Qué soy?",
+      "correcta": "El puzle",
+      "incorrectas": [
+        "El dominó",
+        "El balón"
+      ],
+      "explicacion": "En un puzle cada pieza encaja en un lugar del dibujo."
+    },
+    {
+      "pregunta": "Soy un cubo con puntos y me lanzas para jugar en un tablero. ¿Qué soy?",
+      "correcta": "El dado",
+      "incorrectas": [
+        "La ficha",
+        "La peonza"
+      ],
+      "explicacion": "Los puntos del dado indican el resultado de la tirada."
+    },
+    {
+      "pregunta": "Tengo piezas rectangulares con puntos y las unes por números iguales. ¿Qué soy?",
+      "correcta": "El dominó",
+      "incorrectas": [
+        "El puzle",
+        "El ajedrez"
+      ],
+      "explicacion": "En el dominó se unen extremos con el mismo número."
+    },
+    {
+      "pregunta": "Giro sobre una punta después de que tiras de mi cuerda. ¿Qué soy?",
+      "correcta": "La peonza",
+      "incorrectas": [
+        "El dado",
+        "La cometa"
+      ],
+      "explicacion": "La cuerda ayuda a poner la peonza en movimiento."
+    },
+    {
+      "pregunta": "Bajo y subo sujeto a una cuerda enrollada en mi centro. ¿Qué soy?",
+      "correcta": "El yoyó",
+      "incorrectas": [
+        "La peonza",
+        "La pelota"
+      ],
+      "explicacion": "El yoyó enrolla y desenrolla la cuerda al moverse."
+    },
+    {
+      "pregunta": "Soy un oso de juguete blandito al que puedes abrazar. ¿Qué soy?",
+      "correcta": "El peluche",
+      "incorrectas": [
+        "El robot",
+        "El patinete"
+      ],
+      "explicacion": "Un peluche lleva un relleno blando."
+    },
+    {
+      "pregunta": "Tengo ruedas bajo una tabla y un manillar para sujetarte con las manos. ¿Qué soy?",
+      "correcta": "El patinete",
+      "incorrectas": [
+        "La bicicleta",
+        "El trineo"
+      ],
+      "explicacion": "En el patinete se apoya un pie y se impulsa con el otro."
+    },
+    {
+      "pregunta": "Soy un asiento que cuelga de cadenas y va adelante y atrás. ¿Qué soy?",
+      "correcta": "El columpio",
+      "incorrectas": [
+        "El tobogán",
+        "El banco"
+      ],
+      "explicacion": "Las cadenas permiten que el asiento del columpio se balancee."
+    },
+    {
+      "pregunta": "Subes por mis peldaños y bajas sentado por mi rampa lisa. ¿Qué soy?",
+      "correcta": "El tobogán",
+      "incorrectas": [
+        "El columpio",
+        "El túnel"
+      ],
+      "explicacion": "La rampa del tobogán permite deslizarse sentado."
+    },
+    {
+      "pregunta": "Soy una tabla larga con un asiento en cada punta; cuando uno sube, otro baja. ¿Qué soy?",
+      "correcta": "El balancín",
+      "incorrectas": [
+        "El columpio",
+        "La cama"
+      ],
+      "explicacion": "El balancín gira alrededor de un apoyo central."
+    },
+    {
+      "pregunta": "Tengo una cabeza de trapo y un cuerpo que mueves metiendo la mano dentro. ¿Qué soy?",
+      "correcta": "Títere de guante",
+      "incorrectas": [
+        "El peluche",
+        "El dado"
+      ],
+      "explicacion": "La mano da movimiento a la marioneta de guante."
+    },
+    {
+      "pregunta": "Tengo dos postes y un larguero para que entre el balón de fútbol. ¿Qué soy?",
+      "correcta": "La portería",
+      "incorrectas": [
+        "La canasta",
+        "La valla"
+      ],
+      "explicacion": "La portería marca el lugar donde se puede meter gol."
+    },
+    {
+      "pregunta": "Me ajustas en la cara y parezco otra persona al disfrazarte. Tengo huecos para los ojos. ¿Qué soy?",
+      "correcta": "La careta",
+      "incorrectas": [
+        "La gorra",
+        "La bufanda"
+      ],
+      "explicacion": "Los huecos de la careta permiten ver al llevarla puesta."
+    },
+    {
+      "pregunta": "Soy un aro grande de plástico que puedes hacer girar alrededor de tu cintura. ¿Qué soy?",
+      "correcta": "El aro",
+      "incorrectas": [
+        "El disco",
+        "La rueda"
+      ],
+      "explicacion": "El movimiento de la cintura ayuda a mantener el aro girando."
+    },
+    {
+      "pregunta": "Soy una cuerda larga; me haces girar y saltas por encima. ¿Qué soy?",
+      "correcta": "La comba",
+      "incorrectas": [
+        "La bufanda",
+        "La cinta"
+      ],
+      "explicacion": "Saltar a la comba consiste en pasar la cuerda bajo los pies."
+    },
+    {
+      "pregunta": "Me llevas en los pies y mis ruedas te dejan deslizarte por el suelo. ¿Qué soy?",
+      "correcta": "Los patines",
+      "incorrectas": [
+        "Las botas",
+        "Las aletas"
+      ],
+      "explicacion": "Las ruedas de los patines giran al avanzar."
+    },
+    {
+      "pregunta": "Soy de tela y me atas por delante para no manchar tu ropa al cocinar. ¿Qué soy?",
+      "correcta": "El delantal",
+      "incorrectas": [
+        "La gorra",
+        "El pañuelo"
+      ],
+      "explicacion": "El delantal cubre la parte delantera de la ropa."
+    },
+    {
+      "pregunta": "Soy un cubo pequeño con asa que llenas de arena para jugar en la playa. ¿Qué soy?",
+      "correcta": "El cubo",
+      "incorrectas": [
+        "El vaso",
+        "El embudo"
+      ],
+      "explicacion": "El cubo permite transportar arena para construir figuras."
+    },
+    {
+      "pregunta": "Tengo mango y una parte ancha que hundes en la arena para recogerla. ¿Qué soy?",
+      "correcta": "La pala",
+      "incorrectas": [
+        "El rastrillo",
+        "La regadera"
+      ],
+      "explicacion": "La pala sirve para recoger y mover arena."
+    },
+    {
+      "pregunta": "Tengo mango y dientes largos para hacer surcos en la arena. ¿Qué soy?",
+      "correcta": "El rastrillo",
+      "incorrectas": [
+        "La pala",
+        "El cubo"
+      ],
+      "explicacion": "Los dientes del rastrillo dibujan varios surcos a la vez."
+    },
+    {
+      "pregunta": "Llevo agua dentro y tengo un pico con agujeritos para regar. ¿Qué soy?",
+      "correcta": "La regadera",
+      "incorrectas": [
+        "El cubo",
+        "La jarra"
+      ],
+      "explicacion": "Los agujeritos reparten el agua en gotas pequeñas."
+    },
+    {
+      "pregunta": "Soy un recipiente con tierra donde cuidas una planta. ¿Qué soy?",
+      "correcta": "La maceta",
+      "incorrectas": [
+        "El jarrón",
+        "La cesta"
+      ],
+      "explicacion": "Una maceta contiene la tierra de una planta."
+    },
+    {
+      "pregunta": "Tengo alas de papel doblado y me lanzas con la mano para jugar. ¿Qué soy?",
+      "correcta": "Avión de papel",
+      "incorrectas": [
+        "barco de papel",
+        "La cometa"
+      ],
+      "explicacion": "Los pliegues dan forma a las alas del avión de papel."
+    },
+    {
+      "pregunta": "Soy de papel doblado y navego en un barreño sin llevar personas. ¿Qué soy?",
+      "correcta": "Barco de papel",
+      "incorrectas": [
+        "avión de papel",
+        "La pelota"
+      ],
+      "explicacion": "Un barco de papel puede flotar en el agua."
+    },
+    {
+      "pregunta": "Me llenas de aire y llevo asas para ayudarte a jugar en el agua. Soy un aro. ¿Qué soy?",
+      "correcta": "El flotador",
+      "incorrectas": [
+        "La colchoneta",
+        "El cubo"
+      ],
+      "explicacion": "El aire del flotador ocupa su interior en forma de aro."
+    },
+    {
+      "pregunta": "Tengo un aro que mojas en jabón; soplas por él y salen pompas. ¿Qué soy?",
+      "correcta": "El pompero",
+      "incorrectas": [
+        "La flauta",
+        "El silbato"
+      ],
+      "explicacion": "Al soplar se forma una pompa en la película de jabón del aro."
+    },
+    {
+      "pregunta": "Brillo con pilas y me sujetas con la mano para ver un rincón. ¿Qué soy?",
+      "correcta": "La linterna",
+      "incorrectas": [
+        "La vela",
+        "La lámpara"
+      ],
+      "explicacion": "Una linterna permite dirigir la luz hacia donde la necesitas."
+    },
+    {
+      "pregunta": "Soy una cajita con pantalla y hablas por mí con alguien que está lejos. ¿Qué soy?",
+      "correcta": "El teléfono",
+      "incorrectas": [
+        "La calculadora",
+        "La radio"
+      ],
+      "explicacion": "El teléfono permite conversar a distancia."
+    },
+    {
+      "pregunta": "Muestro dibujos y programas en una pantalla grande del salón. ¿Qué soy?",
+      "correcta": "La televisión",
+      "incorrectas": [
+        "La radio",
+        "El espejo"
+      ],
+      "explicacion": "El televisor muestra imágenes y reproduce sonido."
+    },
+    {
+      "pregunta": "Soy una caja que suena con canciones y noticias, pero no muestra imágenes. ¿Qué soy?",
+      "correcta": "La radio",
+      "incorrectas": [
+        "La televisión",
+        "El reloj"
+      ],
+      "explicacion": "La radio reproduce sonidos sin mostrar imágenes."
+    },
+    {
+      "pregunta": "Guardo monedas y las metes por una ranura para ahorrar. ¿Qué soy?",
+      "correcta": "La hucha",
+      "incorrectas": [
+        "El bolso",
+        "El cajón"
+      ],
+      "explicacion": "La ranura de una hucha deja entrar las monedas."
+    },
+    {
+      "pregunta": "Tengo páginas con fotos de tu familia pegadas o guardadas dentro. ¿Qué soy?",
+      "correcta": "El álbum",
+      "incorrectas": [
+        "El cuaderno",
+        "El calendario"
+      ],
+      "explicacion": "Un álbum permite reunir fotografías."
+    },
+    {
+      "pregunta": "Soy un dibujo hecho con pintura y cuelgo enmarcado en la pared. ¿Qué soy?",
+      "correcta": "El cuadro",
+      "incorrectas": [
+        "El espejo",
+        "La ventana"
+      ],
+      "explicacion": "El marco rodea y sostiene el cuadro."
+    },
+    {
+      "pregunta": "Soy un papel doblado que lleva un mensaje dentro de un sobre. ¿Qué soy?",
+      "correcta": "La carta",
+      "incorrectas": [
+        "El sello",
+        "La postal"
+      ],
+      "explicacion": "Una carta contiene un mensaje para otra persona."
+    },
+    {
+      "pregunta": "Me atas en el pelo, tengo dos orejas de tela y decoro una coleta. ¿Qué soy?",
+      "correcta": "El lazo",
+      "incorrectas": [
+        "El collar",
+        "La pulsera"
+      ],
+      "explicacion": "El lazo se forma doblando y anudando una cinta."
+    },
+    {
+      "pregunta": "Tengo tapa y base; al abrirme encuentras el regalo escondido dentro. ¿Qué soy?",
+      "correcta": "La caja",
+      "incorrectas": [
+        "La bandeja",
+        "El plato"
+      ],
+      "explicacion": "Una caja permite guardar un objeto en su interior."
+    },
+    {
+      "pregunta": "Me pones sobre el regalo, soy de papel de colores y me atas con una cinta. ¿Qué soy?",
+      "correcta": "El envoltorio",
+      "incorrectas": [
+        "La servilleta",
+        "La cortina"
+      ],
+      "explicacion": "El envoltorio cubre el regalo hasta abrirlo."
+    },
+    {
+      "pregunta": "Estoy en el baño y desenrollas mis hojas para limpiarte al ir al váter. ¿Qué soy?",
+      "correcta": "El papel higiénico",
+      "incorrectas": [
+        "El mantel",
+        "El periódico"
+      ],
+      "explicacion": "El papel higiénico viene enrollado para usarlo poco a poco."
+    },
+    {
+      "pregunta": "Soy pequeño, de tela o papel, y me usas para limpiarte la nariz. ¿Qué soy?",
+      "correcta": "El pañuelo",
+      "incorrectas": [
+        "La servilleta",
+        "La sábana"
+      ],
+      "explicacion": "El pañuelo sirve para limpiarse la nariz."
+    },
+    {
+      "pregunta": "Tengo dibujos y casillas por las que avanzan las fichas al jugar. ¿Qué soy?",
+      "correcta": "El tablero",
+      "incorrectas": [
+        "El mantel",
+        "El álbum"
+      ],
+      "explicacion": "Las casillas del tablero indican por dónde se juega."
+    },
+    {
+      "pregunta": "Me pongo en tu muñeca y tengo cuentas de colores unidas por un hilo. ¿Qué soy?",
+      "correcta": "La pulsera",
+      "incorrectas": [
+        "El collar",
+        "La diadema"
+      ],
+      "explicacion": "Una pulsera rodea la muñeca."
+    },
+    {
+      "pregunta": "Rodeo tu cabeza por arriba y aparto el pelo de tu cara. ¿Qué soy?",
+      "correcta": "La diadema",
+      "incorrectas": [
+        "La pulsera",
+        "El cinturón"
+      ],
+      "explicacion": "Una diadema ayuda a sujetar el pelo hacia atrás."
+    },
+    {
+      "pregunta": "Soy una pieza de tela que llega desde el hombro hasta la mano. ¿Qué parte de la camisa soy?",
+      "correcta": "La manga",
+      "incorrectas": [
+        "El bolsillo",
+        "El cuello"
+      ],
+      "explicacion": "La manga cubre el brazo."
+    },
+    {
+      "pregunta": "Estoy bajo los cordones de tu zapato y cubro la parte alta del pie. ¿Qué soy?",
+      "correcta": "La lengüeta",
+      "incorrectas": [
+        "La suela",
+        "La puntera"
+      ],
+      "explicacion": "La lengüeta evita que los cordones rocen directamente el empeine."
+    },
+    {
+      "pregunta": "Guardo tu merienda y cierro con tapa para llevarla al parque. ¿Qué soy?",
+      "correcta": "La fiambrera",
+      "incorrectas": [
+        "El estuche",
+        "El joyero"
+      ],
+      "explicacion": "Una fiambrera permite transportar comida."
     }
   ]
 }

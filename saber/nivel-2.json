@@ -541,6 +541,276 @@
       ],
       "explicacion": "Primavera, verano, otoño e invierno.",
       "dibujo": "📅"
+    },
+    {
+      "pregunta": "¿Qué libro explica el significado de las palabras?",
+      "correcta": "Diccionario",
+      "incorrectas": [
+        "Atlas",
+        "Recetario"
+      ],
+      "explicacion": "El diccionario reúne palabras y explica sus significados."
+    },
+    {
+      "pregunta": "¿Qué parte del libro nos ayuda a encontrar los capítulos por su página?",
+      "correcta": "Índice",
+      "incorrectas": [
+        "Portada",
+        "Lomo"
+      ],
+      "explicacion": "El índice indica en qué página empieza cada capítulo."
+    },
+    {
+      "pregunta": "¿Qué libro reúne mapas de distintos lugares?",
+      "correcta": "Atlas",
+      "incorrectas": [
+        "Diccionario",
+        "Cancionero"
+      ],
+      "explicacion": "Un atlas reúne mapas para consultar lugares."
+    },
+    {
+      "pregunta": "¿Qué marca el lugar donde has dejado de leer?",
+      "correcta": "Marcapáginas",
+      "incorrectas": [
+        "Sacapuntas",
+        "Pegamento"
+      ],
+      "explicacion": "Un marcapáginas ayuda a volver a la página que estabas leyendo."
+    },
+    {
+      "pregunta": "¿Cómo llamamos a quien ilustra los dibujos de un libro?",
+      "correcta": "Ilustrador",
+      "incorrectas": [
+        "Traductor",
+        "Impresor"
+      ],
+      "explicacion": "Un ilustrador crea imágenes que acompañan al texto."
+    },
+    {
+      "pregunta": "¿Qué hace un traductor con un texto?",
+      "correcta": "Cambia el idioma",
+      "incorrectas": [
+        "Arranca las hojas",
+        "Borra los dibujos"
+      ],
+      "explicacion": "Un traductor expresa un texto en otro idioma."
+    },
+    {
+      "pregunta": "¿Cómo se llama el lugar donde se cultivan verduras y hortalizas?",
+      "correcta": "Huerto",
+      "incorrectas": [
+        "Desván",
+        "Andén"
+      ],
+      "explicacion": "En un huerto se cultivan hortalizas para comer."
+    },
+    {
+      "pregunta": "¿Qué se añade a la tierra para aportar nutrientes a las plantas?",
+      "correcta": "Abono",
+      "incorrectas": [
+        "Jabón",
+        "Pintura"
+      ],
+      "explicacion": "El abono aporta nutrientes que ayudan a las plantas a crecer."
+    },
+    {
+      "pregunta": "¿Qué acción consiste en recoger los frutos maduros de un cultivo?",
+      "correcta": "Cosechar",
+      "incorrectas": [
+        "Lijar",
+        "Tejer"
+      ],
+      "explicacion": "Cosechar es recoger lo que produce un cultivo."
+    },
+    {
+      "pregunta": "¿Qué hacemos al quitar las hierbas que compiten con un cultivo?",
+      "correcta": "Desherbar",
+      "incorrectas": [
+        "Barnizar",
+        "Amasar"
+      ],
+      "explicacion": "Desherbar permite que el cultivo tenga más espacio y recursos."
+    },
+    {
+      "pregunta": "¿Cómo se llama el árbol que produce limones?",
+      "correcta": "Limonero",
+      "incorrectas": [
+        "Olivo",
+        "Almendro"
+      ],
+      "explicacion": "Los limones son los frutos del limonero."
+    },
+    {
+      "pregunta": "¿De qué planta se obtienen las uvas?",
+      "correcta": "Vid",
+      "incorrectas": [
+        "Cerezo",
+        "Higuera"
+      ],
+      "explicacion": "La vid produce racimos de uvas."
+    },
+    {
+      "pregunta": "¿Qué parte de la zanahoria comemos habitualmente?",
+      "correcta": "Raíz",
+      "incorrectas": [
+        "Flor",
+        "Semilla"
+      ],
+      "explicacion": "La parte naranja que comemos de la zanahoria es su raíz."
+    },
+    {
+      "pregunta": "¿Qué parte de la lechuga se come habitualmente en ensalada?",
+      "correcta": "Hojas",
+      "incorrectas": [
+        "Raíces",
+        "Semillas"
+      ],
+      "explicacion": "La lechuga se cultiva sobre todo por sus hojas."
+    },
+    {
+      "pregunta": "¿Qué son las lentejas que cocinamos?",
+      "correcta": "Semillas",
+      "incorrectas": [
+        "Hojas",
+        "Pétalos"
+      ],
+      "explicacion": "Las lentejas son las semillas de una planta leguminosa."
+    },
+    {
+      "pregunta": "¿Dónde crecen las patatas que recogemos de la planta?",
+      "correcta": "Bajo tierra",
+      "incorrectas": [
+        "En las flores",
+        "Sobre las hojas"
+      ],
+      "explicacion": "Las patatas son tubérculos que se forman bajo tierra."
+    },
+    {
+      "pregunta": "¿Qué grano se usa habitualmente para hacer palomitas?",
+      "correcta": "Maíz",
+      "incorrectas": [
+        "Arroz",
+        "Trigo"
+      ],
+      "explicacion": "Ciertas variedades de maíz se abren al calentarse y forman palomitas."
+    },
+    {
+      "pregunta": "¿Qué instrumento de cuerda se toca habitualmente con un arco apoyado en el hombro?",
+      "correcta": "Violín",
+      "incorrectas": [
+        "Arpa",
+        "Guitarra"
+      ],
+      "explicacion": "El violín se apoya cerca del hombro y sus cuerdas pueden frotarse con un arco."
+    },
+    {
+      "pregunta": "¿Qué instrumento tiene cuerdas de distinta longitud en un gran marco?",
+      "correcta": "Arpa",
+      "incorrectas": [
+        "Tambor",
+        "Trompeta"
+      ],
+      "explicacion": "En el arpa se pulsan cuerdas de distintas longitudes."
+    },
+    {
+      "pregunta": "¿Qué instrumento se abre y se cierra con un fuelle para producir sonido?",
+      "correcta": "Acordeón",
+      "incorrectas": [
+        "Xilófono",
+        "Violín"
+      ],
+      "explicacion": "El fuelle mueve el aire dentro del acordeón."
+    },
+    {
+      "pregunta": "¿Con qué se suelen golpear los tambores de una batería?",
+      "correcta": "Baquetas",
+      "incorrectas": [
+        "Pinceles de pintar",
+        "Agujas de coser"
+      ],
+      "explicacion": "Las baquetas permiten golpear tambores y platos de una batería."
+    },
+    {
+      "pregunta": "¿Qué instrumento metálico tiene tres lados y se golpea con una varilla?",
+      "correcta": "Triángulo",
+      "incorrectas": [
+        "Pandereta",
+        "Violín"
+      ],
+      "explicacion": "El triángulo musical es una barra metálica doblada con tres lados."
+    },
+    {
+      "pregunta": "¿Qué deporte utiliza un volante en lugar de una pelota?",
+      "correcta": "Bádminton",
+      "incorrectas": [
+        "Tenis",
+        "Baloncesto"
+      ],
+      "explicacion": "En bádminton se golpea un volante con una raqueta."
+    },
+    {
+      "pregunta": "¿Qué deporte utiliza un palo para llevar una bola hacia la portería?",
+      "correcta": "Hockey",
+      "incorrectas": [
+        "Natación",
+        "Voleibol"
+      ],
+      "explicacion": "En hockey los jugadores usan un palo llamado stick."
+    },
+    {
+      "pregunta": "¿Qué deporte se practica remando en embarcaciones?",
+      "correcta": "Remo",
+      "incorrectas": [
+        "Patinaje",
+        "Escalada"
+      ],
+      "explicacion": "En remo se impulsan embarcaciones con remos."
+    },
+    {
+      "pregunta": "¿En qué deporte se intenta enviar el balón por encima de una red con las manos?",
+      "correcta": "Voleibol",
+      "incorrectas": [
+        "Golf",
+        "Ciclismo"
+      ],
+      "explicacion": "En voleibol se golpea el balón para pasarlo por encima de la red."
+    },
+    {
+      "pregunta": "¿Qué se pasan los corredores en una carrera de relevos?",
+      "correcta": "Testigo",
+      "incorrectas": [
+        "Raqueta",
+        "Aleta"
+      ],
+      "explicacion": "El testigo pasa de una persona a otra durante el relevo."
+    },
+    {
+      "pregunta": "¿Qué deporte usa un balón ovalado y permite llevarlo en las manos?",
+      "correcta": "Rugby",
+      "incorrectas": [
+        "Tenis",
+        "Bádminton"
+      ],
+      "explicacion": "En rugby se juega con un balón de forma ovalada."
+    },
+    {
+      "pregunta": "¿Qué deporte consiste en golpear una bola con palos para llevarla a un hoyo?",
+      "correcta": "Golf",
+      "incorrectas": [
+        "Hockey",
+        "Balonmano"
+      ],
+      "explicacion": "En golf se intenta llevar una bola a un hoyo con pocos golpes."
+    },
+    {
+      "pregunta": "¿Qué nombre recibe el lugar de una estación donde se espera al tren?",
+      "correcta": "Andén",
+      "incorrectas": [
+        "Escenario",
+        "Huerto"
+      ],
+      "explicacion": "El andén es la zona junto a las vías donde esperan los viajeros."
     }
   ]
 }

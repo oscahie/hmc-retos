@@ -541,6 +541,276 @@
       ],
       "explicacion": "El Serengeti está en África, entre Tanzania y Kenia.",
       "dibujo": "🦁"
+    },
+    {
+      "pregunta": "¿Qué mar baña la costa de Valencia?",
+      "correcta": "Mediterráneo",
+      "incorrectas": [
+        "Báltico",
+        "Caribe"
+      ],
+      "explicacion": "Valencia está en la costa del mar Mediterráneo."
+    },
+    {
+      "pregunta": "¿Qué océano baña la costa de Galicia al oeste?",
+      "correcta": "Atlántico",
+      "incorrectas": [
+        "Índico",
+        "Pacífico"
+      ],
+      "explicacion": "La costa occidental de Galicia da al océano Atlántico."
+    },
+    {
+      "pregunta": "¿Qué cordillera separa la península ibérica del resto de Europa?",
+      "correcta": "Pirineos",
+      "incorrectas": [
+        "Andes",
+        "Alpes"
+      ],
+      "explicacion": "Los Pirineos se extienden entre España y Francia."
+    },
+    {
+      "pregunta": "¿Qué archipiélago español incluye Mallorca?",
+      "correcta": "Baleares",
+      "incorrectas": [
+        "Canarias",
+        "Azores"
+      ],
+      "explicacion": "Mallorca forma parte de las islas Baleares."
+    },
+    {
+      "pregunta": "¿Qué archipiélago español incluye Lanzarote?",
+      "correcta": "Canarias",
+      "incorrectas": [
+        "Baleares",
+        "Azores"
+      ],
+      "explicacion": "Lanzarote es una de las islas Canarias."
+    },
+    {
+      "pregunta": "¿Qué río atraviesa Zaragoza?",
+      "correcta": "Ebro",
+      "incorrectas": [
+        "Tajo",
+        "Guadiana"
+      ],
+      "explicacion": "El Ebro pasa por la ciudad de Zaragoza."
+    },
+    {
+      "pregunta": "¿En qué país está la ciudad de Tokio?",
+      "correcta": "Japón",
+      "incorrectas": [
+        "Canadá",
+        "Italia"
+      ],
+      "explicacion": "Tokio es una ciudad de Japón."
+    },
+    {
+      "pregunta": "¿En qué país está la ciudad de Sídney?",
+      "correcta": "Australia",
+      "incorrectas": [
+        "Austria",
+        "Argentina"
+      ],
+      "explicacion": "Sídney está en la costa de Australia."
+    },
+    {
+      "pregunta": "¿En qué continente está Brasil?",
+      "correcta": "América",
+      "incorrectas": [
+        "Asia",
+        "Europa"
+      ],
+      "explicacion": "Brasil está en América del Sur."
+    },
+    {
+      "pregunta": "¿Qué país tiene una frontera terrestre con España al norte de los Pirineos?",
+      "correcta": "Francia",
+      "incorrectas": [
+        "Grecia",
+        "Alemania"
+      ],
+      "explicacion": "Francia comparte una frontera con España en los Pirineos."
+    },
+    {
+      "pregunta": "¿Cómo se llama una porción de tierra rodeada de agua por todas partes?",
+      "correcta": "Isla",
+      "incorrectas": [
+        "Península",
+        "Valle"
+      ],
+      "explicacion": "Una isla está rodeada de agua."
+    },
+    {
+      "pregunta": "¿Cómo se llama un grupo de islas?",
+      "correcta": "Archipiélago",
+      "incorrectas": [
+        "Cordillera",
+        "Meseta"
+      ],
+      "explicacion": "Un archipiélago es un conjunto de islas."
+    },
+    {
+      "pregunta": "¿Cómo se llama un conjunto de montañas enlazadas?",
+      "correcta": "Cordillera",
+      "incorrectas": [
+        "Bahía",
+        "Llanura"
+      ],
+      "explicacion": "Una cordillera está formada por montañas que se extienden en una zona."
+    },
+    {
+      "pregunta": "¿Qué representa la escala de un mapa?",
+      "correcta": "La relación de tamaños con la realidad",
+      "incorrectas": [
+        "El número de habitantes",
+        "El tiempo que hace"
+      ],
+      "explicacion": "La escala relaciona las distancias del mapa con las distancias reales."
+    },
+    {
+      "pregunta": "¿Qué muestran los símbolos de la leyenda de un mapa?",
+      "correcta": "El significado de sus signos",
+      "incorrectas": [
+        "La lista de canciones",
+        "El horario de comidas"
+      ],
+      "explicacion": "La leyenda explica los símbolos utilizados en el mapa."
+    },
+    {
+      "pregunta": "¿Qué es una desembocadura?",
+      "correcta": "El lugar donde termina un río",
+      "incorrectas": [
+        "La cima de una montaña",
+        "El centro de una isla"
+      ],
+      "explicacion": "En la desembocadura el río llega a otro río, a un lago o al mar."
+    },
+    {
+      "pregunta": "¿Cómo se llama el terreno llano situado a bastante altura?",
+      "correcta": "Meseta",
+      "incorrectas": [
+        "Acantilado",
+        "Bahía"
+      ],
+      "explicacion": "Una meseta es una zona elevada y bastante llana."
+    },
+    {
+      "pregunta": "¿Cómo se llama una entrada del mar en la costa?",
+      "correcta": "Bahía",
+      "incorrectas": [
+        "Valle",
+        "Cumbre"
+      ],
+      "explicacion": "Una bahía es una entrada del mar rodeada en parte por tierra."
+    },
+    {
+      "pregunta": "¿Sobre cuántas líneas se escriben normalmente las notas en una partitura?",
+      "correcta": "Cinco",
+      "incorrectas": [
+        "Tres",
+        "Ocho"
+      ],
+      "explicacion": "El pentagrama tiene cinco líneas horizontales."
+    },
+    {
+      "pregunta": "¿Qué persona marca el ritmo y coordina a los músicos de una orquesta?",
+      "correcta": "Director o directora",
+      "incorrectas": [
+        "Escultor o escultora",
+        "Árbitro"
+      ],
+      "explicacion": "La dirección ayuda a que los músicos toquen de manera coordinada."
+    },
+    {
+      "pregunta": "¿Qué indica una pausa en una partitura?",
+      "correcta": "Un silencio",
+      "incorrectas": [
+        "Una nota más fuerte",
+        "Un cambio de instrumento obligatorio"
+      ],
+      "explicacion": "Los signos de silencio indican cuándo no debe sonar una nota."
+    },
+    {
+      "pregunta": "¿Cómo llamamos a cantar sin acompañamiento de instrumentos?",
+      "correcta": "A capela",
+      "incorrectas": [
+        "En relieve",
+        "En zigzag"
+      ],
+      "explicacion": "Cantar a capela es cantar usando solo la voz."
+    },
+    {
+      "pregunta": "¿Qué conjunto musical está formado por varias personas que cantan?",
+      "correcta": "Coro",
+      "incorrectas": [
+        "Cuarteto de cuerda",
+        "Banda de tambores"
+      ],
+      "explicacion": "Un coro reúne a varias personas para cantar juntas."
+    },
+    {
+      "pregunta": "¿Qué hace un compositor o compositora?",
+      "correcta": "Crea obras musicales",
+      "incorrectas": [
+        "Construye edificios",
+        "Arregla bicicletas"
+      ],
+      "explicacion": "La composición consiste en crear música."
+    },
+    {
+      "pregunta": "¿Qué persona escribe las palabras de una canción?",
+      "correcta": "Letrista",
+      "incorrectas": [
+        "Ceramista",
+        "Jardinero"
+      ],
+      "explicacion": "El letrista escribe la letra que se canta."
+    },
+    {
+      "pregunta": "¿Cómo se llama un grupo de cuatro músicos?",
+      "correcta": "Cuarteto",
+      "incorrectas": [
+        "Trío",
+        "Dúo"
+      ],
+      "explicacion": "Un cuarteto musical está formado por cuatro intérpretes."
+    },
+    {
+      "pregunta": "¿Qué estilo de natación se realiza tumbado boca arriba?",
+      "correcta": "Espalda",
+      "incorrectas": [
+        "Braza",
+        "Mariposa"
+      ],
+      "explicacion": "En el estilo espalda se nada boca arriba."
+    },
+    {
+      "pregunta": "¿Qué hacen los malabaristas con varios objetos?",
+      "correcta": "Los lanzan y recogen con habilidad",
+      "incorrectas": [
+        "Los plantan en la tierra",
+        "Los convierten en agua"
+      ],
+      "explicacion": "El malabarismo requiere coordinación para manejar varios objetos."
+    },
+    {
+      "pregunta": "¿Cómo se llama el dibujo que muestra las piezas antes de construir un edificio?",
+      "correcta": "Plano",
+      "incorrectas": [
+        "Partitura",
+        "Receta"
+      ],
+      "explicacion": "Los planos indican cómo será una construcción."
+    },
+    {
+      "pregunta": "¿Qué profesional diseña edificios?",
+      "correcta": "Arquitecto o arquitecta",
+      "incorrectas": [
+        "Músico",
+        "Traductor"
+      ],
+      "explicacion": "La arquitectura se ocupa del diseño de edificios y espacios."
     }
   ]
 }

@@ -1,0 +1,406 @@
+{
+  "nivel": 1,
+  "nombre": "Primeras huellas",
+  "edad": "5-6",
+  "preguntas": [
+    {
+      "pregunta": "¿Cómo se llama la cría del perro?",
+      "correcta": "Cachorro",
+      "incorrectas": [
+        "Ternero",
+        "Potro"
+      ],
+      "explicacion": "La cría del perro se llama cachorro.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría de la vaca?",
+      "correcta": "Ternero",
+      "incorrectas": [
+        "Pollito",
+        "Gatito"
+      ],
+      "explicacion": "El ternero es la cría de la vaca.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría del caballo?",
+      "correcta": "Potro",
+      "incorrectas": [
+        "Cordero",
+        "Patito"
+      ],
+      "explicacion": "El potro es la cría del caballo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría de la oveja?",
+      "correcta": "Cordero",
+      "incorrectas": [
+        "Potro",
+        "Ternero"
+      ],
+      "explicacion": "El cordero es la cría de la oveja.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo se llama la hembra del caballo?",
+      "correcta": "Yegua",
+      "incorrectas": [
+        "Gallina",
+        "Oveja"
+      ],
+      "explicacion": "La yegua es la hembra del caballo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal rebuzna?",
+      "correcta": "Burro",
+      "incorrectas": [
+        "Gato",
+        "Vaca"
+      ],
+      "explicacion": "El burro hace un sonido llamado rebuzno.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal relincha?",
+      "correcta": "Caballo",
+      "incorrectas": [
+        "Oveja",
+        "Cerdo"
+      ],
+      "explicacion": "El sonido del caballo se llama relincho.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal gruñe haciendo «oinc»?",
+      "correcta": "Cerdo",
+      "incorrectas": [
+        "Pato",
+        "Caballo"
+      ],
+      "explicacion": "El cerdo hace gruñidos que representamos como «oinc».",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué tiene el pato entre los dedos de las patas para nadar?",
+      "correcta": "Una membrana",
+      "incorrectas": [
+        "Lana",
+        "Ruedas"
+      ],
+      "explicacion": "La membrana une los dedos del pato y le ayuda a nadar.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene una gran cola plana y construye presas de ramas?",
+      "correcta": "Castor",
+      "incorrectas": [
+        "León",
+        "Jirafa"
+      ],
+      "explicacion": "El castor construye presas con ramas y barro.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal se cuelga de las ramas con los brazos y tiene los brazos muy largos?",
+      "correcta": "Gibón",
+      "incorrectas": [
+        "Cerdo",
+        "Oveja"
+      ],
+      "explicacion": "El gibón se desplaza entre las ramas balanceándose con los brazos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave golpea los troncos con el pico?",
+      "correcta": "Pájaro carpintero",
+      "incorrectas": [
+        "Pingüino",
+        "Pato"
+      ],
+      "explicacion": "El pájaro carpintero golpea la madera con su pico.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene dos grandes pinzas y una cola larga, y vive en el mar?",
+      "correcta": "Bogavante",
+      "incorrectas": [
+        "Caracol",
+        "Delfín"
+      ],
+      "explicacion": "El bogavante tiene dos grandes pinzas delanteras.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave tiene una gran bolsa debajo del pico?",
+      "correcta": "Pelícano",
+      "incorrectas": [
+        "Gallina",
+        "Gorrión"
+      ],
+      "explicacion": "El pelícano tiene una bolsa bajo el pico.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave puede desplegar una gran cola como un abanico de colores?",
+      "correcta": "Pavo real",
+      "incorrectas": [
+        "Pato",
+        "Gaviota"
+      ],
+      "explicacion": "El pavo real macho despliega sus plumas largas como un abanico.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal marino tiene el cuerpo con forma de estrella?",
+      "correcta": "Estrella de mar",
+      "incorrectas": [
+        "Ballena",
+        "Cangrejo"
+      ],
+      "explicacion": "Las estrellas de mar tienen brazos que salen de un centro.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal del mar tiene forma de paraguas y tentáculos colgantes?",
+      "correcta": "Medusa",
+      "incorrectas": [
+        "Foca",
+        "Caballito de mar"
+      ],
+      "explicacion": "El cuerpo de muchas medusas recuerda a un pequeño paraguas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal marino tiene una cabeza que recuerda a la de un caballo?",
+      "correcta": "Caballito de mar",
+      "incorrectas": [
+        "Erizo de mar",
+        "Mejillón"
+      ],
+      "explicacion": "El caballito de mar es un pez con la cabeza de forma curiosa.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene pelo y dos grandes colmillos que bajan desde la boca, y nada en el mar?",
+      "correcta": "Morsa",
+      "incorrectas": [
+        "Delfín",
+        "Pingüino"
+      ],
+      "explicacion": "Los colmillos de la morsa crecen hacia abajo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal se agarra a las ramas con los pies y suele colgar boca abajo?",
+      "correcta": "Perezoso",
+      "incorrectas": [
+        "Vaca",
+        "Caballo"
+      ],
+      "explicacion": "El perezoso puede descansar colgado de las ramas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene cuernos que le crecen hacia atrás y suele trepar por las rocas?",
+      "correcta": "Cabra",
+      "incorrectas": [
+        "Cerdo",
+        "Conejo"
+      ],
+      "explicacion": "Las cabras tienen pezuñas que les ayudan a apoyarse en las rocas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene uno o dos cuernos sobre el hocico?",
+      "correcta": "Rinoceronte",
+      "incorrectas": [
+        "Hipopótamo",
+        "Cebra"
+      ],
+      "explicacion": "Los rinocerontes tienen uno o dos cuernos sobre el hocico.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal de África pasa mucho tiempo en los ríos y tiene la boca enorme?",
+      "correcta": "Hipopótamo",
+      "incorrectas": [
+        "Caballo",
+        "Gato"
+      ],
+      "explicacion": "El hipopótamo pasa gran parte del día en el agua.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene un gran pico de colores y vive en selvas de América?",
+      "correcta": "Tucán",
+      "incorrectas": [
+        "Gallina",
+        "Pingüino"
+      ],
+      "explicacion": "El tucán destaca por su pico grande y ligero.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene escamas duras que cubren su cuerpo como tejas?",
+      "correcta": "Pangolín",
+      "incorrectas": [
+        "Conejo",
+        "Oveja"
+      ],
+      "explicacion": "El pangolín tiene el cuerpo cubierto de escamas duras.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué pequeño animal tiene una cola muy espesa y rojiza y orejas puntiagudas?",
+      "correcta": "Zorro rojo",
+      "incorrectas": [
+        "Ratón blanco",
+        "Erizo"
+      ],
+      "explicacion": "La cola del zorro rojo es larga y muy espesa.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene la cola enrollada y puede sujetarse con ella a las plantas del mar?",
+      "correcta": "Caballito de mar",
+      "incorrectas": [
+        "Tiburón",
+        "Sardina"
+      ],
+      "explicacion": "El caballito de mar se sujeta a las plantas con su cola.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene el labio superior partido en dos?",
+      "correcta": "Conejo",
+      "incorrectas": [
+        "Gallina",
+        "Tortuga"
+      ],
+      "explicacion": "El labio superior del conejo tiene una hendidura en el centro.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué tiene un gato en las patas para agarrarse al trepar?",
+      "correcta": "Garras",
+      "incorrectas": [
+        "Pezuñas",
+        "Aletas"
+      ],
+      "explicacion": "Las garras ayudan al gato a sujetarse al trepar.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué parte dura apoya el caballo en el suelo al caminar?",
+      "correcta": "Cascos",
+      "incorrectas": [
+        "Alas",
+        "Antenas"
+      ],
+      "explicacion": "Los cascos recubren el extremo de las patas del caballo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué tiene una mariposa sobre la cabeza para notar lo que hay cerca?",
+      "correcta": "Antenas",
+      "incorrectas": [
+        "Cuernos",
+        "Colmillos"
+      ],
+      "explicacion": "Las antenas ayudan a la mariposa a percibir su entorno.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene la cola con anillos blancos y negros?",
+      "correcta": "Lémur anillado",
+      "incorrectas": [
+        "Conejo",
+        "León"
+      ],
+      "explicacion": "El lémur de cola anillada tiene bandas blancas y negras en la cola.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Por dónde toma aire una ballena azul?",
+      "correcta": "Por la cabeza",
+      "incorrectas": [
+        "Por la cola",
+        "Por las aletas"
+      ],
+      "explicacion": "La ballena azul toma aire por dos orificios en lo alto de la cabeza.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal marino tiene diez patas y se parece a un pequeño langostino?",
+      "correcta": "Gamba",
+      "incorrectas": [
+        "Sardina",
+        "Pulpo"
+      ],
+      "explicacion": "Las gambas tienen diez patas para caminar.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal se desliza por la tierra húmeda y tiene el cuerpo largo, blando y sin patas?",
+      "correcta": "Lombriz",
+      "incorrectas": [
+        "Lagarto",
+        "Hormiga"
+      ],
+      "explicacion": "Las lombrices avanzan contrayendo y estirando el cuerpo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal de granja tiene pezuñas y suele darse baños de barro?",
+      "correcta": "Cerdo",
+      "incorrectas": [
+        "Gallina",
+        "Pato"
+      ],
+      "explicacion": "El barro ayuda al cerdo a refrescarse.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave de ciudad suele arrullar haciendo «ru, ru»?",
+      "correcta": "Paloma",
+      "incorrectas": [
+        "Gallo",
+        "Pato"
+      ],
+      "explicacion": "El canto suave de la paloma se llama arrullo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal se limpia a menudo el pelaje lamiéndose?",
+      "correcta": "Gato",
+      "incorrectas": [
+        "Gallina",
+        "Tortuga"
+      ],
+      "explicacion": "El gato utiliza su lengua para limpiar y ordenar su pelo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave tiene la cara con forma de corazón: la lechuza o la gallina?",
+      "correcta": "Lechuza",
+      "incorrectas": [
+        "Gallina"
+      ],
+      "explicacion": "La lechuza común tiene un disco facial con forma de corazón.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene dos conchas que se cierran, como dos tapas negras?",
+      "correcta": "Mejillón",
+      "incorrectas": [
+        "Pulpo",
+        "Gamba"
+      ],
+      "explicacion": "Las dos piezas de la concha del mejillón protegen su cuerpo blando.",
+      "dibujo": "🐾"
+    }
+  ]
+}

@@ -101,6 +101,906 @@
       ],
       "explicacion": "Las estrellas de mar pertenecen a un grupo distinto al de los peces.",
       "dibujo": "⭐"
+    },
+    {
+      "pregunta": "El vidrio transparente deja pasar la luz.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Por eso podemos ver a través de una ventana de vidrio.",
+      "dibujo": "🪟"
+    },
+    {
+      "pregunta": "Una tabla de madera es transparente como un cristal limpio.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La madera es opaca y no deja ver lo que hay detrás.",
+      "dibujo": "🪵"
+    },
+    {
+      "pregunta": "El caucho es un material que puede usarse para fabricar neumáticos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El caucho ayuda a que las ruedas se agarren al suelo.",
+      "dibujo": "🚗"
+    },
+    {
+      "pregunta": "Un ladrillo se dobla fácilmente como una goma.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los ladrillos son rígidos y mantienen su forma.",
+      "dibujo": "🧱"
+    },
+    {
+      "pregunta": "Una goma elástica puede estirarse y recuperar su forma.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La elasticidad permite volver a la forma inicial después de estirar.",
+      "dibujo": "🪢"
+    },
+    {
+      "pregunta": "Una piedra se disuelve en agua igual que el azúcar.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El azúcar se disuelve, pero una piedra corriente no.",
+      "dibujo": "🪨"
+    },
+    {
+      "pregunta": "La sal deja de existir cuando se disuelve en agua.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La sal sigue dentro del agua aunque no podamos verla.",
+      "dibujo": "🧂"
+    },
+    {
+      "pregunta": "La arena mezclada con agua se puede separar con un filtro adecuado.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El filtro retiene los granitos y deja pasar el agua.",
+      "dibujo": "🏖️"
+    },
+    {
+      "pregunta": "El aceite y el agua se mezclan siempre formando un solo líquido uniforme.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Al dejarlos reposar suelen separarse en dos capas.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "El papel de aluminio se puede arrugar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una lámina fina de aluminio se deforma al apretarla.",
+      "dibujo": "📄"
+    },
+    {
+      "pregunta": "Un trozo de cartón suele ser más rígido que una hoja de papel fino.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El mayor grosor del cartón ayuda a que mantenga su forma.",
+      "dibujo": "📦"
+    },
+    {
+      "pregunta": "El papel empapado se rompe más fácilmente que el papel seco.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El agua debilita la unión entre las fibras del papel.",
+      "dibujo": "📄"
+    },
+    {
+      "pregunta": "Una bolsa de tela impermeable deja pasar el agua como un colador.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Un material impermeable dificulta el paso del agua.",
+      "dibujo": "🛍️"
+    },
+    {
+      "pregunta": "Una tela puede fabricarse entrelazando bucles de hilo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El tejido de punto está formado por pequeños bucles unidos.",
+      "dibujo": "🧶"
+    },
+    {
+      "pregunta": "El algodón sale de una planta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las fibras del algodón crecen alrededor de las semillas.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "El papel se puede fabricar con fibras de madera.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las fibras se mezclan con agua y luego se prensan y secan.",
+      "dibujo": "📄"
+    },
+    {
+      "pregunta": "El vidrio se fabrica amasando harina.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El vidrio común se fabrica calentando arena y otros materiales.",
+      "dibujo": "🪟"
+    },
+    {
+      "pregunta": "La arcilla húmeda puede moldearse.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La arcilla se usa para formar piezas de cerámica.",
+      "dibujo": "🏺"
+    },
+    {
+      "pregunta": "Una vasija de cerámica cocida vuelve a ser barro blando al mojarse.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La cocción transforma la arcilla y la endurece.",
+      "dibujo": "🏺"
+    },
+    {
+      "pregunta": "El corcho natural viene de la corteza de un árbol.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se obtiene de la corteza del alcornoque.",
+      "dibujo": "🌳"
+    },
+    {
+      "pregunta": "El hierro es un tipo de plástico.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El hierro es un metal.",
+      "dibujo": "🔩"
+    },
+    {
+      "pregunta": "El cobre suele tener un tono rojizo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Este metal se usa mucho en cables eléctricos.",
+      "dibujo": "🔌"
+    },
+    {
+      "pregunta": "Todos los metales tienen el mismo color.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El cobre es rojizo y el oro es amarillo.",
+      "dibujo": "🪙"
+    },
+    {
+      "pregunta": "El plástico es siempre tan rígido como una piedra.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Hay plásticos rígidos y plásticos flexibles.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "Un mismo material puede servir para fabricar objetos distintos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Con madera se pueden hacer una mesa y un lápiz.",
+      "dibujo": "🪵"
+    },
+    {
+      "pregunta": "Un alambre es una pieza larga y fina de metal.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Algunos alambres se pueden doblar para darles forma.",
+      "dibujo": "🪢"
+    },
+    {
+      "pregunta": "Una hoja de papel doblada sigue siendo papel.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Doblarla cambia su forma, pero no su material.",
+      "dibujo": "📄"
+    },
+    {
+      "pregunta": "El serrín está formado por trocitos pequeños de madera.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al serrar madera se desprenden partículas de serrín.",
+      "dibujo": "🪵"
+    },
+    {
+      "pregunta": "Los ladrillos pueden usarse para construir paredes.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se colocan unidos unos sobre otros.",
+      "dibujo": "🧱"
+    },
+    {
+      "pregunta": "Una pared pintada de azul cambia de color si la pintamos de amarillo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una capa opaca de pintura cubre el color anterior.",
+      "dibujo": "🎨"
+    },
+    {
+      "pregunta": "Una superficie pulida puede reflejar la luz.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al pulir un material reducimos sus irregularidades.",
+      "dibujo": "💡"
+    },
+    {
+      "pregunta": "Un objeto áspero tiene una superficie completamente lisa.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una superficie áspera presenta pequeñas irregularidades.",
+      "dibujo": "🪨"
+    },
+    {
+      "pregunta": "El acero contiene hierro.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El acero es una mezcla de hierro con carbono y, a veces, otros elementos.",
+      "dibujo": "🔩"
+    },
+    {
+      "pregunta": "Una tela tejida puede estar formada por hilos entrecruzados.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El tejido se construye cruzando hilos en distintas direcciones.",
+      "dibujo": "🧵"
+    },
+    {
+      "pregunta": "Algo frágil es difícil de romper por definición.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Un objeto frágil se rompe con facilidad.",
+      "dibujo": "🏺"
+    },
+    {
+      "pregunta": "Un objeto hueco tiene un espacio vacío en su interior.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una caja vacía es un ejemplo de objeto hueco.",
+      "dibujo": "📦"
+    },
+    {
+      "pregunta": "Al deshinchar una pelota, suele perder su forma firme.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El aire de su interior ayuda a mantenerla tensa.",
+      "dibujo": "🏀"
+    },
+    {
+      "pregunta": "Un vaso vacío de agua no contiene nada de nada.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Normalmente contiene aire.",
+      "dibujo": "🥛"
+    },
+    {
+      "pregunta": "Al apretar una bolsa con aire, este puede salir por una abertura.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El aire se desplaza desde la zona de mayor presión.",
+      "dibujo": "💨"
+    },
+    {
+      "pregunta": "El viento puede mover una hoja de papel suelta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El aire en movimiento empuja objetos ligeros.",
+      "dibujo": "🍃"
+    },
+    {
+      "pregunta": "Un paracaídas abierto ayuda a bajar más despacio.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su gran superficie ofrece resistencia al aire.",
+      "dibujo": "🪂"
+    },
+    {
+      "pregunta": "Un barco puede flotar aunque esté hecho de metal.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su forma permite desplazar mucha agua.",
+      "dibujo": "🚢"
+    },
+    {
+      "pregunta": "Dos objetos del mismo tamaño tienen siempre el mismo peso.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Un bloque de hierro pesa más que uno de corcho del mismo tamaño.",
+      "dibujo": "⚖️"
+    },
+    {
+      "pregunta": "Un material reciclable puede volver a aprovecharse para fabricar otros objetos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Reciclar permite utilizar materiales de nuevo.",
+      "dibujo": "♻️"
+    },
+    {
+      "pregunta": "Al añadir piedras a una mochila, la mochila pesa menos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Añadir objetos aumenta el peso total.",
+      "dibujo": "🎒"
+    },
+    {
+      "pregunta": "Un litro de agua cabe en una botella de medio litro.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Un litro ocupa el doble de espacio que medio litro.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "Un recipiente ancho y bajo puede contener lo mismo que uno alto y estrecho.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La capacidad depende de todas sus dimensiones.",
+      "dibujo": "🥛"
+    },
+    {
+      "pregunta": "Cambiar agua de vaso no cambia por sí solo la cantidad de agua.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Si no derramamos agua, conservamos la misma cantidad.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "El agua líquida toma la forma del recipiente que la contiene.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los líquidos cambian de forma al pasar a otro recipiente.",
+      "dibujo": "🥛"
+    },
+    {
+      "pregunta": "Un líquido puede subir por un tubo muy fino sin que lo bombeemos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La capilaridad permite que el agua ascienda por espacios muy estrechos.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "El agua puede evaporarse de un charco sin llegar a hervir.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La evaporación también ocurre a temperatura ambiente.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "Una gota que resbala por un cristal es un líquido.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El agua líquida puede fluir por una superficie.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "El vaho de un espejo después de la ducha contiene gotitas de agua.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El vapor de agua se enfría y forma gotas sobre el espejo.",
+      "dibujo": "🪞"
+    },
+    {
+      "pregunta": "Todos los líquidos son transparentes.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Hay líquidos opacos, como la leche.",
+      "dibujo": "🥛"
+    },
+    {
+      "pregunta": "Tapar un recipiente con agua puede frenar su evaporación.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La tapa dificulta que el vapor se aleje del recipiente.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "El agua caliente y el agua fría se distinguen siempre por su color.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El agua limpia puede verse igual aunque tenga otra temperatura.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "El hielo ocupa exactamente el mismo espacio que el agua de la que se formó.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El agua aumenta de volumen cuando se congela.",
+      "dibujo": "🧊"
+    },
+    {
+      "pregunta": "La nieve que se compacta deja de contener agua.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La nieve sigue estando formada por hielo aunque la apretemos.",
+      "dibujo": "❄️"
+    },
+    {
+      "pregunta": "Una bebida templada se enfría cuando le añadimos hielo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El hielo recibe calor de la bebida mientras se derrite.",
+      "dibujo": "🧊"
+    },
+    {
+      "pregunta": "El chocolate puede ablandarse con el calor.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al calentarlo, parte de sus grasas se funden.",
+      "dibujo": "🍫"
+    },
+    {
+      "pregunta": "La cera de una vela puede volver a endurecerse al enfriarse.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La cera fundida se vuelve sólida al perder calor.",
+      "dibujo": "🕯️"
+    },
+    {
+      "pregunta": "El pan tostado vuelve a ser pan sin tostar si lo enfriamos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Tostar el pan produce cambios que no se deshacen al enfriarlo.",
+      "dibujo": "🍞"
+    },
+    {
+      "pregunta": "Una sombra se forma cuando algo impide el paso de la luz.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Detrás del objeto llega menos luz.",
+      "dibujo": "🔦"
+    },
+    {
+      "pregunta": "Una luz roja y una luz verde pueden combinarse para verse amarillas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Mezclar luces produce resultados distintos a mezclar pinturas.",
+      "dibujo": "💡"
+    },
+    {
+      "pregunta": "La luz blanca puede separarse en luces de distintos colores.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Un prisma de vidrio puede mostrar esos colores.",
+      "dibujo": "🌈"
+    },
+    {
+      "pregunta": "Para ver un objeto necesitamos que llegue luz desde él a nuestros ojos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La mayoría de los objetos reflejan la luz que reciben.",
+      "dibujo": "👀"
+    },
+    {
+      "pregunta": "Un material translúcido deja pasar luz pero no permite ver con claridad a través.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El papel vegetal deja pasar luz y difumina las imágenes.",
+      "dibujo": "📄"
+    },
+    {
+      "pregunta": "En completa oscuridad, un espejo fabrica luz por sí mismo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Un espejo refleja luz y no puede crearla.",
+      "dibujo": "🪞"
+    },
+    {
+      "pregunta": "La sombra de tu mano puede parecer un animal si cambias la postura de los dedos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las sombras muestran el contorno que bloquea la luz.",
+      "dibujo": "🖐️"
+    },
+    {
+      "pregunta": "La luz de una lámpara puede producir calor.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Parte de la energía de las lámparas se transforma en calor.",
+      "dibujo": "💡"
+    },
+    {
+      "pregunta": "Un sonido puede llegar a nuestros oídos aunque no veamos lo que suena.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El sonido puede rodear algunos obstáculos.",
+      "dibujo": "👂"
+    },
+    {
+      "pregunta": "Al golpear suavemente una campana, esta vibra.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La vibración de la campana produce sonido.",
+      "dibujo": "🔔"
+    },
+    {
+      "pregunta": "Un sonido agudo significa siempre un sonido muy fuerte.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La altura del sonido y su volumen son cualidades distintas.",
+      "dibujo": "👂"
+    },
+    {
+      "pregunta": "Al alejarnos de un sonido, normalmente lo oímos más flojo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La energía del sonido se reparte al propagarse.",
+      "dibujo": "👂"
+    },
+    {
+      "pregunta": "Una puerta cerrada puede hacer que oigamos menos un ruido.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La puerta frena parte del sonido que la atraviesa.",
+      "dibujo": "🚪"
+    },
+    {
+      "pregunta": "El eco es un sonido que se refleja y vuelve a nosotros.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una pared lejana puede devolver parte del sonido.",
+      "dibujo": "🏔️"
+    },
+    {
+      "pregunta": "Una misma melodía se puede tocar con instrumentos distintos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La melodía se puede reconocer aunque cambie el sonido del instrumento.",
+      "dibujo": "🎶"
+    },
+    {
+      "pregunta": "Un altavoz sirve para producir sonidos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una parte del altavoz vibra y mueve el aire.",
+      "dibujo": "🔊"
+    },
+    {
+      "pregunta": "Al bajar el volumen, una canción se vuelve más rápida.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El volumen cambia la intensidad del sonido, no su velocidad.",
+      "dibujo": "🎵"
+    },
+    {
+      "pregunta": "Al apretar un muelle, puede almacenar energía.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al soltarlo, el muelle puede recuperar su forma y mover algo.",
+      "dibujo": "⚙️"
+    },
+    {
+      "pregunta": "Un imán partido en dos deja de tener polos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Cada trozo conserva un polo norte y un polo sur.",
+      "dibujo": "🧲"
+    },
+    {
+      "pregunta": "Dos polos iguales de imanes se atraen.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los polos iguales se repelen y los distintos se atraen.",
+      "dibujo": "🧲"
+    },
+    {
+      "pregunta": "Un imán tiene que tocar un clip de hierro para atraerlo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La fuerza del imán puede actuar a una pequeña distancia.",
+      "dibujo": "🧲"
+    },
+    {
+      "pregunta": "El aluminio es un metal muy pesado comparado con el hierro del mismo volumen.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El aluminio tiene menor densidad que el hierro.",
+      "dibujo": "🥫"
+    },
+    {
+      "pregunta": "Una brújula funciona sin que haya que soplar sobre su aguja.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su aguja responde al campo magnético de la Tierra.",
+      "dibujo": "🧭"
+    },
+    {
+      "pregunta": "Frotar las manos puede hacer que se calienten.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El rozamiento transforma parte del movimiento en calor.",
+      "dibujo": "👐"
+    },
+    {
+      "pregunta": "Una pelota que rueda sobre arena suele frenarse antes que sobre un suelo liso.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La arena dificulta más su movimiento.",
+      "dibujo": "⚽"
+    },
+    {
+      "pregunta": "Una rueda necesita deslizarse siempre sin girar para avanzar.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las ruedas avanzan normalmente girando sobre su eje.",
+      "dibujo": "🛞"
+    },
+    {
+      "pregunta": "Una polea puede ayudar a cambiar la dirección en que tiramos de una cuerda.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La cuerda pasa por la rueda de la polea.",
+      "dibujo": "⚙️"
+    },
+    {
+      "pregunta": "Al abrir unas tijeras, sus dos hojas giran alrededor de una unión.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Esa unión permite acercar y separar las hojas.",
+      "dibujo": "✂️"
+    },
+    {
+      "pregunta": "La presión de un líquido aumenta al bajar a más profundidad.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cuanta más agua tenemos encima, mayor es la presión.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "Una superficie inclinada puede ayudar a subir una carga con menos fuerza.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La rampa permite repartir el esfuerzo en un recorrido más largo.",
+      "dibujo": "📦"
+    },
+    {
+      "pregunta": "Una rueda con dientes se llama engranaje.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus dientes pueden encajar con los de otra rueda.",
+      "dibujo": "⚙️"
+    },
+    {
+      "pregunta": "Un trozo de hierro puede oxidarse con el aire y la humedad.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El óxido forma una capa rojiza en la superficie del hierro.",
+      "dibujo": "🔩"
+    },
+    {
+      "pregunta": "Un remache puede unir dos piezas de manera fija.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus extremos ensanchados impiden que las piezas se separen.",
+      "dibujo": "🔩"
+    },
+    {
+      "pregunta": "Todos los objetos se mueven solos sin recibir energía.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Para cambiar el movimiento de un objeto hace falta una fuerza.",
+      "dibujo": "⚽"
+    },
+    {
+      "pregunta": "Si empujamos una caja en sentidos opuestos con la misma fuerza, puede quedarse quieta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Dos fuerzas opuestas iguales se compensan.",
+      "dibujo": "📦"
+    },
+    {
+      "pregunta": "Una cuerda floja empuja una caja del mismo modo que una vara rígida.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las cuerdas sirven para tirar, pero no para empujar como una vara.",
+      "dibujo": "🪢"
+    },
+    {
+      "pregunta": "Un objeto puede girar sin avanzar por el suelo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una peonza puede dar vueltas casi en el mismo sitio.",
+      "dibujo": "🌀"
+    },
+    {
+      "pregunta": "Cuando soltamos un objeto en el aire, la gravedad lo atrae hacia la Tierra.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La gravedad es una fuerza de atracción.",
+      "dibujo": "🌍"
     }
   ]
 }

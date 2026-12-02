@@ -453,6 +453,276 @@
       ],
       "explicacion": "Un kilo son 1000 gramos.",
       "dibujo": "⚖️"
+    },
+    {
+      "pregunta": "¿Qué material se aplica entre ladrillos para unirlos al construir?",
+      "correcta": "Mortero",
+      "incorrectas": [
+        "Cera de vela",
+        "Tiza en polvo"
+      ],
+      "explicacion": "El mortero es una mezcla que ayuda a unir los ladrillos."
+    },
+    {
+      "pregunta": "¿Cómo se llama la estructura que sostiene un puente entre dos apoyos?",
+      "correcta": "Viga",
+      "incorrectas": [
+        "Persiana",
+        "Canalón"
+      ],
+      "explicacion": "Las vigas soportan cargas y pueden formar parte de un puente."
+    },
+    {
+      "pregunta": "¿Qué pieza curva puede sostener el peso sobre una abertura en un muro?",
+      "correcta": "Arco",
+      "incorrectas": [
+        "Grifo",
+        "Zócalo"
+      ],
+      "explicacion": "Un arco reparte el peso hacia sus apoyos laterales."
+    },
+    {
+      "pregunta": "¿Para qué sirve el canalón que hay bajo el borde de un tejado?",
+      "correcta": "Recoger el agua de lluvia",
+      "incorrectas": [
+        "Dar luz a las habitaciones",
+        "Calentar la casa"
+      ],
+      "explicacion": "El canalón recoge el agua del tejado y la lleva hasta una bajante."
+    },
+    {
+      "pregunta": "¿Cómo se llama el revestimiento que cubre la parte baja de una pared?",
+      "correcta": "Zócalo",
+      "incorrectas": [
+        "Dintel",
+        "Teja"
+      ],
+      "explicacion": "El zócalo protege la parte inferior de la pared."
+    },
+    {
+      "pregunta": "¿Qué profesional coloca y repara tuberías de agua?",
+      "correcta": "Fontanero o fontanera",
+      "incorrectas": [
+        "Encuadernador",
+        "Alfarero"
+      ],
+      "explicacion": "La fontanería se ocupa de las tuberías y otras instalaciones de agua."
+    },
+    {
+      "pregunta": "¿Qué profesional une piezas de tela para hacer prendas?",
+      "correcta": "Modista",
+      "incorrectas": [
+        "Vidriero",
+        "Albañil"
+      ],
+      "explicacion": "La modista corta y cose telas para crear prendas."
+    },
+    {
+      "pregunta": "¿Qué profesional fabrica objetos de barro en un torno?",
+      "correcta": "Alfarero o alfarera",
+      "incorrectas": [
+        "Electricista",
+        "Joyero"
+      ],
+      "explicacion": "La alfarería da forma al barro para crear recipientes y otras piezas."
+    },
+    {
+      "pregunta": "¿Qué hace un encuadernador con las hojas de un libro?",
+      "correcta": "Las une y les pone cubierta",
+      "incorrectas": [
+        "Las traduce a otro idioma",
+        "Las convierte en cerámica"
+      ],
+      "explicacion": "La encuadernación une las hojas y protege el libro con una cubierta."
+    },
+    {
+      "pregunta": "¿Qué técnica crea imágenes al pegar papeles y otros materiales sobre una superficie?",
+      "correcta": "Collage",
+      "incorrectas": [
+        "Grabado",
+        "Torneado"
+      ],
+      "explicacion": "El collage combina materiales pegados para formar una composición."
+    },
+    {
+      "pregunta": "¿Cómo se llama una escultura que sobresale de una superficie plana?",
+      "correcta": "Relieve",
+      "incorrectas": [
+        "Acuarela",
+        "Boceto"
+      ],
+      "explicacion": "En un relieve las figuras sobresalen de una superficie."
+    },
+    {
+      "pregunta": "¿Qué es un boceto?",
+      "correcta": "Un dibujo de preparación",
+      "incorrectas": [
+        "Una obra musical cantada",
+        "Una tela tejida"
+      ],
+      "explicacion": "El boceto permite probar una idea antes de hacer la obra final."
+    },
+    {
+      "pregunta": "¿Qué caracteriza a una pintura de acuarela?",
+      "correcta": "El color se mezcla con agua",
+      "incorrectas": [
+        "Se hace solo con hilos",
+        "Se modela con barro"
+      ],
+      "explicacion": "La acuarela utiliza colores que se diluyen en agua."
+    },
+    {
+      "pregunta": "¿Qué es un autorretrato?",
+      "correcta": "Una imagen que un artista hace de sí mismo",
+      "incorrectas": [
+        "Un mapa del océano",
+        "Un dibujo de otra persona siempre"
+      ],
+      "explicacion": "En un autorretrato el artista se representa a sí mismo."
+    },
+    {
+      "pregunta": "¿Qué técnica forma imágenes con pequeñas piezas de piedra, vidrio o cerámica?",
+      "correcta": "Mosaico",
+      "incorrectas": [
+        "Origami",
+        "Acuarela"
+      ],
+      "explicacion": "Un mosaico reúne pequeñas piezas llamadas teselas."
+    },
+    {
+      "pregunta": "¿Cómo se llama el arte de crear figuras doblando papel?",
+      "correcta": "Papiroflexia",
+      "incorrectas": [
+        "Alfarería",
+        "Bordado"
+      ],
+      "explicacion": "La papiroflexia crea figuras mediante pliegues en el papel."
+    },
+    {
+      "pregunta": "¿Qué es una estribación de una cordillera?",
+      "correcta": "Una ramificación de sus montañas",
+      "incorrectas": [
+        "Un puente sobre un río",
+        "Una isla de arena"
+      ],
+      "explicacion": "Las estribaciones son ramificaciones de una cordillera."
+    },
+    {
+      "pregunta": "¿Qué es un afluente?",
+      "correcta": "Un río que desemboca en otro",
+      "incorrectas": [
+        "Un lago sin agua",
+        "Una nube sobre el mar"
+      ],
+      "explicacion": "Un afluente lleva sus aguas a otro río."
+    },
+    {
+      "pregunta": "¿Qué es una península?",
+      "correcta": "Tierra rodeada de agua salvo por una parte",
+      "incorrectas": [
+        "Tierra rodeada de agua por todas partes",
+        "Un valle entre montañas"
+      ],
+      "explicacion": "Una península se une a otra tierra por una zona llamada istmo."
+    },
+    {
+      "pregunta": "¿Qué es un istmo?",
+      "correcta": "Una franja de tierra que une dos zonas mayores",
+      "incorrectas": [
+        "Una montaña cubierta de nieve",
+        "Un río subterráneo"
+      ],
+      "explicacion": "Un istmo es una franja estrecha de tierra que conecta dos zonas mayores."
+    },
+    {
+      "pregunta": "¿Qué es un cabo en un mapa de la costa?",
+      "correcta": "Tierra que se adentra en el mar",
+      "incorrectas": [
+        "Un lago dentro de una isla",
+        "Un río que atraviesa una ciudad"
+      ],
+      "explicacion": "Un cabo es un saliente de la costa hacia el mar."
+    },
+    {
+      "pregunta": "¿Qué es una cuenca fluvial?",
+      "correcta": "El territorio cuyas aguas llegan a un mismo río",
+      "incorrectas": [
+        "El recipiente de una fuente",
+        "Una montaña aislada"
+      ],
+      "explicacion": "La cuenca reúne el terreno que aporta agua a un río y sus afluentes."
+    },
+    {
+      "pregunta": "¿Qué se cultiva en un arrozal?",
+      "correcta": "Arroz",
+      "incorrectas": [
+        "Almendras",
+        "Aceitunas"
+      ],
+      "explicacion": "Un arrozal es un terreno destinado al cultivo del arroz."
+    },
+    {
+      "pregunta": "¿Qué árbol produce albaricoques?",
+      "correcta": "Albaricoquero",
+      "incorrectas": [
+        "Avellano",
+        "Nogal"
+      ],
+      "explicacion": "Los albaricoques son los frutos del albaricoquero."
+    },
+    {
+      "pregunta": "¿Qué significa rotar los cultivos de un huerto?",
+      "correcta": "Cambiar el cultivo de una parcela entre temporadas",
+      "incorrectas": [
+        "Girar cada maceta cada hora",
+        "Recoger siempre frutos verdes"
+      ],
+      "explicacion": "La rotación alterna los cultivos de una parcela para cuidar el suelo."
+    },
+    {
+      "pregunta": "¿Qué parte de la planta es el jengibre que usamos en la cocina?",
+      "correcta": "Un tallo subterráneo",
+      "incorrectas": [
+        "Un pétalo",
+        "Una semilla"
+      ],
+      "explicacion": "El jengibre es un rizoma, un tipo de tallo que crece bajo tierra."
+    },
+    {
+      "pregunta": "¿Qué hortaliza forma un bulbo con capas que se separan al cortarlo?",
+      "correcta": "La cebolla",
+      "incorrectas": [
+        "La zanahoria",
+        "El pepino"
+      ],
+      "explicacion": "La cebolla forma un bulbo compuesto por capas carnosas."
+    },
+    {
+      "pregunta": "¿Qué fruto tiene en su interior las semillas con las que se hace cacao en polvo?",
+      "correcta": "El fruto del cacao",
+      "incorrectas": [
+        "El higo",
+        "La granada"
+      ],
+      "explicacion": "El cacao en polvo se obtiene a partir de las semillas del árbol del cacao."
+    },
+    {
+      "pregunta": "¿Qué es un invernadero?",
+      "correcta": "Una estructura que protege cultivos y deja pasar la luz",
+      "incorrectas": [
+        "Una caja oscura para libros",
+        "Un depósito de sal"
+      ],
+      "explicacion": "El invernadero ayuda a controlar las condiciones de crecimiento de las plantas."
+    },
+    {
+      "pregunta": "¿Qué es el riego por goteo?",
+      "correcta": "Aportar agua poco a poco junto a cada planta",
+      "incorrectas": [
+        "Cubrir todas las hojas con pintura",
+        "Dejar las plantas sin agua"
+      ],
+      "explicacion": "El riego por goteo suministra agua en pequeñas cantidades cerca de las raíces."
     }
   ]
 }

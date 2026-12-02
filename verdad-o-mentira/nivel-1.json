@@ -83,6 +83,906 @@
       ],
       "explicacion": "La luz del cielo durante el día nos impide ver casi todas las estrellas.",
       "dibujo": "⭐"
+    },
+    {
+      "pregunta": "Un juguete que está por completo dentro de una caja está fuera de ella al mismo tiempo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Dentro y fuera indican posiciones distintas respecto a la caja.",
+      "dibujo": "📦"
+    },
+    {
+      "pregunta": "Si miras al frente, lo que tienes detrás queda a tu espalda.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Para verlo puedes darte la vuelta.",
+      "dibujo": "🧍"
+    },
+    {
+      "pregunta": "Un objeto encima de la mesa está debajo de la mesa.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Encima indica la parte superior.",
+      "dibujo": "🟦"
+    },
+    {
+      "pregunta": "Si una pelota está entre dos cajas, tiene una caja a cada lado.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Entre indica una posición en medio de dos cosas.",
+      "dibujo": "⚽"
+    },
+    {
+      "pregunta": "Algo que está cerca se encuentra más lejos que algo lejano.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Cerca y lejos indican distintas distancias.",
+      "dibujo": "🚶"
+    },
+    {
+      "pregunta": "Al dar un paso hacia atrás, avanzas hacia donde estás mirando.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Al retroceder te mueves hacia tu espalda.",
+      "dibujo": "🚶"
+    },
+    {
+      "pregunta": "Si pones dos bloques uno sobre otro, formas una torre.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Apilar bloques permite construir en altura.",
+      "dibujo": "🧱"
+    },
+    {
+      "pregunta": "Al juntar dos objetos, disminuye la distancia entre ellos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cuando los acercamos queda menos espacio entre ambos.",
+      "dibujo": "👐"
+    },
+    {
+      "pregunta": "Al caminar de lado, nos desplazamos hacia un costado.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Podemos movernos hacia un lado sin dar la vuelta.",
+      "dibujo": "🪑"
+    },
+    {
+      "pregunta": "Para rodear un charco puedes caminar por su borde sin pisarlo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Rodear es pasar alrededor de algo.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "El centro de una rueda está en su borde.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El centro está en medio, a la misma distancia de todo el borde.",
+      "dibujo": "🛞"
+    },
+    {
+      "pregunta": "La esquina de una mesa rectangular está en medio de uno de sus lados.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una esquina es el lugar donde se encuentran dos lados.",
+      "dibujo": "🟫"
+    },
+    {
+      "pregunta": "Si giras media vuelta, quedas mirando en sentido contrario.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Media vuelta cambia la orientación hacia el lado opuesto.",
+      "dibujo": "🧍"
+    },
+    {
+      "pregunta": "Una fila de niños coloca a todos unos detrás de otros.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "En una fila cada persona ocupa un lugar ordenado.",
+      "dibujo": "🚶"
+    },
+    {
+      "pregunta": "Una pareja está formada por tres personas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una pareja está formada por dos personas.",
+      "dibujo": "👫"
+    },
+    {
+      "pregunta": "Algo vacío contiene muchas cosas dentro.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Decimos que un recipiente está vacío cuando no guarda lo que queremos poner en él.",
+      "dibujo": "📦"
+    },
+    {
+      "pregunta": "Un vaso lleno hasta el borde tiene espacio para más agua sin derramarse.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Si añadimos más agua, rebosa.",
+      "dibujo": "🥛"
+    },
+    {
+      "pregunta": "Si tapas por completo un juguete con una manta, queda oculto a la vista.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Para descubrirlo hay que retirar lo que lo tapa.",
+      "dibujo": "📦"
+    },
+    {
+      "pregunta": "Si abres del todo una caja, es más fácil ver su interior.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La abertura permite mirar dentro.",
+      "dibujo": "📦"
+    },
+    {
+      "pregunta": "Al ordenar juguetes por tamaño, los colores tienen que ser todos iguales.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Podemos comparar tamaños aunque los colores sean distintos.",
+      "dibujo": "🧸"
+    },
+    {
+      "pregunta": "Un objeto pesado y otro ligero tienen que ser del mismo color.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El color no determina el peso.",
+      "dibujo": "⚖️"
+    },
+    {
+      "pregunta": "Una superficie seca tiene que estar cubierta de agua.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Algo seco no está mojado.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "Una tela arrugada tiene pliegues.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las arrugas son pequeños dobleces en la superficie.",
+      "dibujo": "👕"
+    },
+    {
+      "pregunta": "Dos telas del mismo color pueden tener tactos distintos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una puede ser suave y otra áspera.",
+      "dibujo": "🖐️"
+    },
+    {
+      "pregunta": "Algo pegajoso puede quedarse adherido a los dedos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La miel, por ejemplo, se pega con facilidad.",
+      "dibujo": "🖐️"
+    },
+    {
+      "pregunta": "Un objeto puntiagudo termina en una punta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La punta es una parte muy estrecha del objeto.",
+      "dibujo": "🔺"
+    },
+    {
+      "pregunta": "Una superficie curva es siempre totalmente plana.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una curva cambia de dirección a lo largo de su recorrido.",
+      "dibujo": "🌀"
+    },
+    {
+      "pregunta": "Podemos notar si algo está liso al tocarlo suavemente.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El tacto nos ayuda a conocer las superficies.",
+      "dibujo": "🖐️"
+    },
+    {
+      "pregunta": "Una mancha desaparece siempre por mirarla.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Para quitar una mancha suele hacer falta limpiar.",
+      "dibujo": "👀"
+    },
+    {
+      "pregunta": "Un aroma agradable tiene que oler igual para todas las personas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "A cada persona pueden gustarle olores distintos.",
+      "dibujo": "🌸"
+    },
+    {
+      "pregunta": "El codo permite doblar el brazo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El codo es la articulación entre el brazo y el antebrazo.",
+      "dibujo": "💪"
+    },
+    {
+      "pregunta": "La rodilla está en mitad de la espalda.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La rodilla es una articulación de la pierna.",
+      "dibujo": "🦵"
+    },
+    {
+      "pregunta": "El tobillo está cerca del pie.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El tobillo une el pie con la pierna.",
+      "dibujo": "🦶"
+    },
+    {
+      "pregunta": "El talón está en la parte de atrás del pie.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El talón apoya sobre el suelo al caminar.",
+      "dibujo": "🦶"
+    },
+    {
+      "pregunta": "La palma es la parte de la mano que usamos al dar una palmada.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al aplaudir juntamos las palmas.",
+      "dibujo": "👏"
+    },
+    {
+      "pregunta": "El pulgar está en la mano.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El pulgar ayuda a agarrar objetos junto con los otros dedos.",
+      "dibujo": "👍"
+    },
+    {
+      "pregunta": "Las uñas crecen en la punta de los dedos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las uñas protegen el extremo de los dedos.",
+      "dibujo": "🖐️"
+    },
+    {
+      "pregunta": "El ombligo está en la frente.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El ombligo está en la barriga.",
+      "dibujo": "🧍"
+    },
+    {
+      "pregunta": "Los hombros están donde los brazos se unen al tronco.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los hombros permiten mover los brazos en varias direcciones.",
+      "dibujo": "🧍"
+    },
+    {
+      "pregunta": "La barbilla está debajo de la boca.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La barbilla es la parte inferior de la cara.",
+      "dibujo": "🙂"
+    },
+    {
+      "pregunta": "Las mejillas están a los lados de la cara.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Tenemos una mejilla a cada lado de la boca.",
+      "dibujo": "🙂"
+    },
+    {
+      "pregunta": "Las cejas están debajo de la barbilla.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las cejas están por encima de los ojos.",
+      "dibujo": "🙂"
+    },
+    {
+      "pregunta": "Las pestañas crecen en el borde de los párpados.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Ayudan a proteger los ojos del polvo.",
+      "dibujo": "👁️"
+    },
+    {
+      "pregunta": "Cerrar los párpados sirve para tapar los ojos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los párpados se mueven al parpadear.",
+      "dibujo": "👁️"
+    },
+    {
+      "pregunta": "Los labios están alrededor de la boca.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Movemos los labios al hablar y al comer.",
+      "dibujo": "👄"
+    },
+    {
+      "pregunta": "Para respirar por la nariz hay que tener siempre la boca abierta.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Podemos respirar por la nariz con la boca cerrada.",
+      "dibujo": "👃"
+    },
+    {
+      "pregunta": "El pelo de la cabeza se hace más corto por sí solo cada día.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El pelo crece y lo acortamos al cortarlo.",
+      "dibujo": "💇"
+    },
+    {
+      "pregunta": "La piel cubre la parte exterior de nuestro cuerpo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La piel nos ayuda a notar el contacto y la temperatura.",
+      "dibujo": "🖐️"
+    },
+    {
+      "pregunta": "Al agacharnos, nuestra cabeza queda más cerca del suelo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Agacharse reduce la altura de nuestra postura.",
+      "dibujo": "🧍"
+    },
+    {
+      "pregunta": "Al ponerse de puntillas, los talones se levantan del suelo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El peso queda apoyado en la parte delantera de los pies.",
+      "dibujo": "🦶"
+    },
+    {
+      "pregunta": "Podemos mover los dedos sin levantar todo el brazo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las articulaciones de los dedos permiten movimientos pequeños.",
+      "dibujo": "🖐️"
+    },
+    {
+      "pregunta": "Un bostezo se hace normalmente con la boca muy abierta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Bostezar es una acción que puede aparecer cuando tenemos sueño.",
+      "dibujo": "🥱"
+    },
+    {
+      "pregunta": "Si tenemos sed, beber agua ayuda a calmarla.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El cuerpo necesita reponer el agua que usa.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "Las personas necesitamos comer para obtener energía.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los alimentos aportan energía y materiales para crecer.",
+      "dibujo": "🍽️"
+    },
+    {
+      "pregunta": "Masticar consiste en tragar la comida sin mover la boca.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Al masticar trituramos la comida antes de tragarla.",
+      "dibujo": "👄"
+    },
+    {
+      "pregunta": "Comer despacio permite masticar con calma.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Podemos disfrutar de los sabores sin tener prisa.",
+      "dibujo": "🍽️"
+    },
+    {
+      "pregunta": "Un trozo de comida pequeño cabe en una boca mejor que otro demasiado grande.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Tomar bocados pequeños facilita comer con calma.",
+      "dibujo": "🥛"
+    },
+    {
+      "pregunta": "Antes de pelar una fruta, su piel está por fuera.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al pelarla retiramos esa capa exterior.",
+      "dibujo": "🍊"
+    },
+    {
+      "pregunta": "Al partir un bocadillo por la mitad, obtenemos dos partes.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las mitades son dos partes iguales de un todo.",
+      "dibujo": "🥪"
+    },
+    {
+      "pregunta": "Una miga de pan es más grande que la barra entera de la que salió.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La miga es solo una parte de la barra.",
+      "dibujo": "🍞"
+    },
+    {
+      "pregunta": "Un puré puede comerse sin tener que cortar grandes trozos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al hacer un puré se trituran sus ingredientes.",
+      "dibujo": "🥣"
+    },
+    {
+      "pregunta": "Al remover una mezcla, movemos sus ingredientes.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Remover ayuda a repartirlos por el recipiente.",
+      "dibujo": "🥣"
+    },
+    {
+      "pregunta": "Al decorar una comida podemos colocar sus ingredientes formando un dibujo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las formas y los colores ayudan a presentar los alimentos.",
+      "dibujo": "🍝"
+    },
+    {
+      "pregunta": "Una tostada crujiente puede sonar al morderla.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El sonido aparece al romperse sus partes más secas.",
+      "dibujo": "🍞"
+    },
+    {
+      "pregunta": "Amasar consiste en trabajar una masa con las manos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al amasar mezclamos y estiramos la masa.",
+      "dibujo": "🍞"
+    },
+    {
+      "pregunta": "Una etiqueta puede indicar qué contiene un envase.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Leerla ayuda a reconocer lo que hay dentro.",
+      "dibujo": "🏷️"
+    },
+    {
+      "pregunta": "Una receta puede indicar qué ingredientes necesitamos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "También explica los pasos para preparar una comida.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "Para repartir comida entre varias personas, tiene que quedarse toda en un plato.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Repartir consiste en dar una parte a cada persona.",
+      "dibujo": "🍽️"
+    },
+    {
+      "pregunta": "Una lista de la compra puede ayudarnos a recordar qué necesitamos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Anotar las cosas evita tener que recordarlas todas de memoria.",
+      "dibujo": "📝"
+    },
+    {
+      "pregunta": "Después de jugar, guardar las piezas ayuda a encontrarlas otro día.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Ordenar permite saber dónde están las cosas.",
+      "dibujo": "🧸"
+    },
+    {
+      "pregunta": "Lavarse las manos solo consiste en mojarlas un instante.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Hay que frotarlas con agua y jabón y aclararlas.",
+      "dibujo": "🧼"
+    },
+    {
+      "pregunta": "Los pies pueden sudar aunque no los hayamos mojado con agua.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La piel produce sudor para ayudar a regular la temperatura.",
+      "dibujo": "🦶"
+    },
+    {
+      "pregunta": "Un cepillo de dientes debe compartirse entre todos los de la familia.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Cada persona debe usar su propio cepillo de dientes.",
+      "dibujo": "🪥"
+    },
+    {
+      "pregunta": "Los dientes deben limpiarse aunque parezcan limpios.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El cepillado retira restos que pueden ser difíciles de ver.",
+      "dibujo": "🦷"
+    },
+    {
+      "pregunta": "Para descansar, siempre hace falta estar corriendo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El descanso incluye momentos de poca actividad.",
+      "dibujo": "🛏️"
+    },
+    {
+      "pregunta": "Dormir lo suficiente ayuda a estar más despiertos durante el día.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El sueño permite que el cuerpo y el cerebro descansen.",
+      "dibujo": "😴"
+    },
+    {
+      "pregunta": "Una siesta es un descanso en el que se duerme durante el día.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La siesta suele ser más corta que el sueño de la noche.",
+      "dibujo": "😴"
+    },
+    {
+      "pregunta": "Al estornudar, podemos cubrirnos con la parte interior del codo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Así evitamos usar la mano para taparnos.",
+      "dibujo": "💪"
+    },
+    {
+      "pregunta": "Si una prenda se queda pequeña, puede apretarnos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al crecer necesitamos ropa de una talla adecuada.",
+      "dibujo": "👕"
+    },
+    {
+      "pregunta": "Sacudirse la ropa puede hacer que se desprendan algunas migas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al mover la tela, las migas sueltas pueden caer.",
+      "dibujo": "👕"
+    },
+    {
+      "pregunta": "Al soplar suavemente, expulsamos aire por la boca.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Soplar consiste en hacer salir aire de forma dirigida.",
+      "dibujo": "🌬️"
+    },
+    {
+      "pregunta": "Podemos pedir ayuda cuando una tarea resulta difícil.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Pedir ayuda permite aprender junto a otra persona.",
+      "dibujo": "🙋"
+    },
+    {
+      "pregunta": "Compartir un juego puede significar usarlo por turnos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los turnos permiten que participen varias personas.",
+      "dibujo": "🧩"
+    },
+    {
+      "pregunta": "Escuchar a otra persona ayuda a saber lo que quiere decir.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Prestar atención facilita entender sus palabras.",
+      "dibujo": "👂"
+    },
+    {
+      "pregunta": "Hablar todos a la vez hace siempre más fácil entender cada voz.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Respetar los turnos ayuda a escuchar a cada persona.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Podemos decir «gracias» cuando alguien nos ayuda.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Dar las gracias es una forma de mostrar agradecimiento.",
+      "dibujo": "🙂"
+    },
+    {
+      "pregunta": "Pedir algo por favor obliga a que nos lo den siempre.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Pedir con amabilidad no impide que otra persona diga que no.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Si algo no nos gusta, podemos expresarlo con palabras.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Explicar cómo nos sentimos ayuda a entendernos.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Todas las personas tienen que disfrutar de los mismos juegos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Cada persona puede tener gustos diferentes.",
+      "dibujo": "🧩"
+    },
+    {
+      "pregunta": "Equivocarse al aprender significa que nunca podremos hacerlo bien.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Practicar y probar de nuevo nos ayuda a mejorar.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "Una persona puede aprender algo que todavía no sabe.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Aprendemos al observar, preguntar y practicar.",
+      "dibujo": "📚"
+    },
+    {
+      "pregunta": "Una pregunta puede servir para pedir información.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Preguntar ayuda a resolver dudas.",
+      "dibujo": "❓"
+    },
+    {
+      "pregunta": "Si no entendemos una explicación, podemos pedir que la repitan.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Escucharla de otra manera puede ayudarnos.",
+      "dibujo": "👂"
+    },
+    {
+      "pregunta": "Un dibujo puede servir para contar una idea.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "También nos comunicamos con imágenes.",
+      "dibujo": "🎨"
+    },
+    {
+      "pregunta": "Un gesto con la mano puede servir para saludar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Podemos comunicarnos sin usar palabras.",
+      "dibujo": "👋"
+    },
+    {
+      "pregunta": "Decir una palabra en voz baja hace que sea siempre más larga.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El volumen de la voz no cambia las letras de una palabra.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Podemos seguir unas instrucciones paso a paso.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los pasos indican en qué orden hacer una tarea.",
+      "dibujo": "📝"
+    },
+    {
+      "pregunta": "Al terminar una tarea, ya no queda ninguna parte de esa tarea por hacer.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Terminar significa completar lo que estábamos haciendo.",
+      "dibujo": "✅"
+    },
+    {
+      "pregunta": "Podemos inventar las reglas de un juego nuevo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Explicar las reglas permite que otras personas sepan cómo jugar.",
+      "dibujo": "🧩"
+    },
+    {
+      "pregunta": "Ensayar una canción consiste en practicarla.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La repetición nos ayuda a recordarla mejor.",
+      "dibujo": "🎵"
     }
   ]
 }

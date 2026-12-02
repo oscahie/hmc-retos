@@ -74,6 +74,906 @@
       ],
       "explicacion": "Así lleva más sangre a los músculos.",
       "dibujo": "🏃"
+    },
+    {
+      "pregunta": "En castellano hay cinco letras vocales.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las vocales son a, e, i, o y u.",
+      "dibujo": "🔤"
+    },
+    {
+      "pregunta": "La letra ñ forma parte del abecedario español.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La ñ representa un sonido distinto al de la n.",
+      "dibujo": "🔤"
+    },
+    {
+      "pregunta": "Las letras mayúsculas y minúsculas son siempre idénticas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una misma letra puede tener formas distintas, como A y a.",
+      "dibujo": "🔤"
+    },
+    {
+      "pregunta": "Los nombres de las personas se escriben con inicial mayúscula.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Ana y Pablo son nombres propios.",
+      "dibujo": "✍️"
+    },
+    {
+      "pregunta": "Una frase puede acabar con un punto.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El punto señala que una oración ha terminado.",
+      "dibujo": "✍️"
+    },
+    {
+      "pregunta": "En castellano, las preguntas escritas llevan un signo al principio y otro al final.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los signos de interrogación son ¿ y ?.",
+      "dibujo": "❓"
+    },
+    {
+      "pregunta": "El signo de exclamación sirve únicamente para escribir preguntas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las exclamaciones pueden expresar sorpresa o entusiasmo.",
+      "dibujo": "❗"
+    },
+    {
+      "pregunta": "Una coma puede separar elementos de una lista.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Podemos escribir «pan, leche y arroz» usando una coma.",
+      "dibujo": "✍️"
+    },
+    {
+      "pregunta": "Los espacios ayudan a separar las palabras de una frase.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Así resulta más fácil reconocer cada palabra.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "Una sílaba es lo mismo que una página entera.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las sílabas son las partes en que pronunciamos una palabra.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "La palabra «sol» tiene una sola sílaba.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se pronuncia en un solo golpe de voz.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "Dos palabras que riman tienen que significar lo mismo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "«Gato» y «pato» riman, pero nombran animales distintos.",
+      "dibujo": "🎵"
+    },
+    {
+      "pregunta": "Un sinónimo es una palabra de significado parecido a otra.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "«Contento» y «alegre» son sinónimos.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Un antónimo expresa un significado contrario al de otra palabra.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "«Alto» y «bajo» son antónimos.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "«Antes» y «después» significan exactamente lo mismo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Indican momentos distintos respecto a una acción.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Una palabra en plural puede referirse a más de una cosa.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "«Mesas» es el plural de «mesa».",
+      "dibujo": "🔤"
+    },
+    {
+      "pregunta": "Todas las palabras que terminan en s están en plural.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "«Lunes» puede referirse a un solo día.",
+      "dibujo": "📅"
+    },
+    {
+      "pregunta": "Un verbo puede expresar una acción.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "«Saltar», «leer» y «cantar» son verbos.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Un adjetivo puede decir cómo es algo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "En «casa blanca», «blanca» es un adjetivo.",
+      "dibujo": "🏠"
+    },
+    {
+      "pregunta": "«Ayer» se refiere a un día que todavía no ha llegado.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "«Ayer» nombra el día anterior a hoy.",
+      "dibujo": "📅"
+    },
+    {
+      "pregunta": "«Mañana» puede referirse al día siguiente a hoy.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La misma palabra también puede nombrar una parte del día.",
+      "dibujo": "📅"
+    },
+    {
+      "pregunta": "El pasado cuenta algo que ya ocurrió.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "«Ayer jugué» se refiere al pasado.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "El futuro solo sirve para contar cosas que ya terminaron.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El futuro se refiere a lo que ocurrirá después.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Una palabra compuesta puede formarse uniendo otras palabras.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "«Sacapuntas» combina el verbo «sacar» con «puntas».",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "En el orden alfabético, la z se coloca antes que la a.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "En el abecedario español, la a es la primera letra y la z la última.",
+      "dibujo": "🔤"
+    },
+    {
+      "pregunta": "Una tilde es una letra nueva que añadimos al final de la palabra.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La tilde es una rayita que se coloca sobre una vocal.",
+      "dibujo": "✍️"
+    },
+    {
+      "pregunta": "«Tú» y «tu» se escriben igual de bien en cualquier frase.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "«Tú» nombra a una persona y «tu» puede indicar que algo le pertenece.",
+      "dibujo": "✍️"
+    },
+    {
+      "pregunta": "La h es muda en palabras españolas como «hola».",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La escribimos, pero no la pronunciamos como un sonido separado.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Una abreviatura escribe una palabra de forma reducida.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Por ejemplo, «pág.» puede abreviar «página».",
+      "dibujo": "✍️"
+    },
+    {
+      "pregunta": "Una onomatopeya imita un sonido mediante palabras.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "«Tictac» imita el sonido de algunos relojes.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "La portada de un libro está siempre en su última página interior.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La portada presenta el título al comienzo del libro.",
+      "dibujo": "📚"
+    },
+    {
+      "pregunta": "El autor de un cuento es quien lo escribe.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El autor elige las palabras con las que cuenta la historia.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "Un personaje de un cuento tiene que ser una persona real.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Un personaje puede ser imaginario.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "Un diálogo incluye lo que dicen distintos personajes.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "En un diálogo se alternan intervenciones.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Una descripción puede explicar cómo es un lugar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Puede mencionar sus colores, formas y otros detalles.",
+      "dibujo": "🏞️"
+    },
+    {
+      "pregunta": "Un trabalenguas está pensado para practicar frases difíciles de pronunciar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Repetirlo despacio ayuda a decirlo mejor.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Una adivinanza suele dar pistas para descubrir una respuesta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las pistas describen algo sin decir su nombre directamente.",
+      "dibujo": "🤔"
+    },
+    {
+      "pregunta": "Un poema tiene que contar siempre una historia verdadera.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La poesía también puede expresar emociones o imaginar cosas.",
+      "dibujo": "📖"
+    },
+    {
+      "pregunta": "Un cómic puede contar una historia mediante viñetas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las viñetas combinan imágenes y, a veces, palabras.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Los bocadillos de un cómic sirven para escribir lo que dice un personaje.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su forma señala quién habla en cada viñeta.",
+      "dibujo": "💬"
+    },
+    {
+      "pregunta": "Para guardar una foto digital hace falta imprimirla siempre.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las fotos digitales se pueden guardar en una memoria electrónica.",
+      "dibujo": "📷"
+    },
+    {
+      "pregunta": "Una contraseña sirve para ayudar a proteger el acceso a una cuenta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una contraseña debe mantenerse en privado.",
+      "dibujo": "🔑"
+    },
+    {
+      "pregunta": "Al copiar un archivo, el original tiene que desaparecer.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Copiar crea otra versión y conserva el original.",
+      "dibujo": "📁"
+    },
+    {
+      "pregunta": "Cambiar el nombre de una foto cambia siempre lo que aparece en ella.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El nombre del archivo y su imagen son cosas distintas.",
+      "dibujo": "📷"
+    },
+    {
+      "pregunta": "Una carpeta digital puede contener otros archivos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las carpetas ayudan a organizar la información.",
+      "dibujo": "📁"
+    },
+    {
+      "pregunta": "Una pantalla táctil puede responder al contacto de un dedo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus sensores detectan dónde tocamos.",
+      "dibujo": "📱"
+    },
+    {
+      "pregunta": "El brillo de una pantalla cambia el volumen del sonido.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El brillo modifica la cantidad de luz de la pantalla.",
+      "dibujo": "📱"
+    },
+    {
+      "pregunta": "Ampliar una imagen digital no siempre permite ver más detalles.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La imagen puede verse borrosa si no contiene suficiente información.",
+      "dibujo": "📷"
+    },
+    {
+      "pregunta": "Un icono puede representar una aplicación.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los iconos ayudan a reconocer lo que podemos abrir.",
+      "dibujo": "📱"
+    },
+    {
+      "pregunta": "Un robot necesita tener forma de persona.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los robots pueden tener formas muy diferentes según su tarea.",
+      "dibujo": "🤖"
+    },
+    {
+      "pregunta": "Un programa puede dar instrucciones a una máquina.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La máquina sigue los pasos escritos en el programa.",
+      "dibujo": "🤖"
+    },
+    {
+      "pregunta": "Una impresora puede pasar un dibujo digital al papel.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La impresora deposita tinta o tóner siguiendo la imagen.",
+      "dibujo": "🖨️"
+    },
+    {
+      "pregunta": "Un escáner puede convertir una imagen de papel en un archivo digital.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El escáner recoge información de la superficie que examina.",
+      "dibujo": "🖨️"
+    },
+    {
+      "pregunta": "Internet y una sola página web son exactamente lo mismo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Internet conecta redes y permite acceder a muchas páginas y servicios.",
+      "dibujo": "🌐"
+    },
+    {
+      "pregunta": "Todo lo que aparece en internet tiene que ser verdad.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La información puede contener errores y conviene comprobarla.",
+      "dibujo": "🌐"
+    },
+    {
+      "pregunta": "Un mensaje de audio contiene sonido grabado.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Podemos escucharlo después de que alguien lo grabe.",
+      "dibujo": "🎙️"
+    },
+    {
+      "pregunta": "Un vídeo está formado por imágenes que se muestran en secuencia.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al mostrarlas muy deprisa percibimos movimiento.",
+      "dibujo": "🎬"
+    },
+    {
+      "pregunta": "Al poner en pausa un vídeo, sigue avanzando igual.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La pausa detiene temporalmente la reproducción.",
+      "dibujo": "⏸️"
+    },
+    {
+      "pregunta": "Una batería recargable se puede cargar más de una vez.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Recibe energía de nuevo para seguir funcionando.",
+      "dibujo": "🔋"
+    },
+    {
+      "pregunta": "Un panel solar puede transformar luz en electricidad.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las células solares aprovechan energía que llega del Sol.",
+      "dibujo": "☀️"
+    },
+    {
+      "pregunta": "Una roca es siempre igual que un único mineral.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Muchas rocas están formadas por varios minerales.",
+      "dibujo": "🪨"
+    },
+    {
+      "pregunta": "La arena puede formarse al desgastarse las rocas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El agua y el viento pueden fragmentar rocas en granos.",
+      "dibujo": "🏖️"
+    },
+    {
+      "pregunta": "El suelo solo contiene piedras y nada más.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El suelo puede contener aire, agua y restos de seres vivos.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "La capa exterior sólida de la Tierra se llama corteza.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sobre la corteza se encuentran los continentes y los fondos oceánicos.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "El interior de la Tierra está más frío que un congelador.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "A gran profundidad las temperaturas son muy altas.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "La lava y el magma son roca fundida en lugares distintos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se llama lava cuando llega a la superficie y magma mientras está dentro.",
+      "dibujo": "🌋"
+    },
+    {
+      "pregunta": "Un valle suele ser una zona baja entre elevaciones del terreno.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Muchos ríos recorren valles.",
+      "dibujo": "🏞️"
+    },
+    {
+      "pregunta": "Un meridiano es una línea imaginaria que une los polos de la Tierra.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los meridianos ayudan a indicar la posición de los lugares.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "El ecuador divide la Tierra en hemisferio norte y hemisferio sur.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Es una línea imaginaria situada a igual distancia de los polos.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "La altura de una montaña se puede indicar respecto al nivel del mar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El nivel del mar sirve como referencia para comparar alturas.",
+      "dibujo": "🏔️"
+    },
+    {
+      "pregunta": "La longitud geográfica indica si un lugar está al este o al oeste del meridiano de referencia.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El meridiano de Greenwich se usa como referencia.",
+      "dibujo": "🌍"
+    },
+    {
+      "pregunta": "El cauce es el terreno por donde circula un río.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El agua del río ocupa ese recorrido.",
+      "dibujo": "🏞️"
+    },
+    {
+      "pregunta": "Todos los lagos tienen agua salada.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Hay lagos de agua dulce y lagos de agua salada.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "En un mapa, las curvas de nivel unen lugares que están a la misma altura.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cuando las curvas están muy juntas, el terreno suele ser más inclinado.",
+      "dibujo": "🗺️"
+    },
+    {
+      "pregunta": "En los desiertos nunca puede hacer frío.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "En algunos desiertos las noches y los inviernos son muy fríos.",
+      "dibujo": "🏜️"
+    },
+    {
+      "pregunta": "El tiempo que hace hoy y el clima de un lugar son exactamente lo mismo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El clima resume cómo suele ser el tiempo a lo largo de muchos años.",
+      "dibujo": "🌦️"
+    },
+    {
+      "pregunta": "Un pluviómetro sirve para medir la lluvia que cae.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Recoge agua para conocer la cantidad de precipitación.",
+      "dibujo": "🌧️"
+    },
+    {
+      "pregunta": "Una veleta sirve para indicar de dónde viene el viento.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La veleta gira al cambiar la dirección del viento.",
+      "dibujo": "🌬️"
+    },
+    {
+      "pregunta": "La niebla es una nube cerca del suelo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus pequeñas gotas dificultan ver a lo lejos.",
+      "dibujo": "🌫️"
+    },
+    {
+      "pregunta": "El rocío puede formar gotas sobre las hojas sin que haya llovido.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El agua del aire se condensa sobre superficies frías.",
+      "dibujo": "💧"
+    },
+    {
+      "pregunta": "Los helechos tienen flores iguales que las rosas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los helechos se reproducen mediante esporas y no tienen flores.",
+      "dibujo": "🌿"
+    },
+    {
+      "pregunta": "El musgo suele ser una planta pequeña.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Puede crecer formando una cubierta verde sobre superficies húmedas.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "Los cactus tienen que vivir siempre dentro del agua.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Muchos cactus están adaptados a guardar agua en lugares secos.",
+      "dibujo": "🌵"
+    },
+    {
+      "pregunta": "Las espinas de muchos cactus son hojas transformadas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su forma ayuda a reducir la pérdida de agua.",
+      "dibujo": "🌵"
+    },
+    {
+      "pregunta": "El tronco de un árbol contiene madera.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La madera ayuda a sostener el árbol.",
+      "dibujo": "🌳"
+    },
+    {
+      "pregunta": "La corteza está en el centro del tronco.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La corteza cubre el exterior del tronco.",
+      "dibujo": "🌳"
+    },
+    {
+      "pregunta": "Las ramas pueden sostener hojas y flores.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las ramas salen del tronco y se dividen en partes más pequeñas.",
+      "dibujo": "🌳"
+    },
+    {
+      "pregunta": "Una planta trepadora puede apoyarse en otra cosa para subir.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Algunas trepadoras usan zarcillos para sujetarse.",
+      "dibujo": "🌿"
+    },
+    {
+      "pregunta": "Las plantas pueden perder agua a través de sus hojas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Ese proceso se llama transpiración.",
+      "dibujo": "🌸"
+    },
+    {
+      "pregunta": "El polen se encuentra en muchas flores.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El polen participa en la reproducción de las plantas con semillas.",
+      "dibujo": "🌼"
+    },
+    {
+      "pregunta": "Todas las flores tienen el mismo olor.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las flores pueden tener aromas diferentes y algunas apenas huelen.",
+      "dibujo": "🌸"
+    },
+    {
+      "pregunta": "El fruto puede proteger las semillas de una planta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Muchas semillas se desarrollan dentro de frutos.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "La cubierta de una semilla puede proteger lo que hay dentro.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Dentro de la semilla se encuentra el embrión de una nueva planta.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "Una semilla puede contener reservas de alimento.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Estas reservas ayudan a la nueva planta al comenzar su desarrollo.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "Las plantas también respiran.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las plantas usan oxígeno para obtener energía de su alimento.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "Un esqueje puede servir para obtener una planta nueva.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Un trozo adecuado de tallo puede formar raíces.",
+      "dibujo": "🌿"
+    },
+    {
+      "pregunta": "Podar consiste en añadir ramas de plástico a un árbol.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Podar consiste en cortar algunas ramas para cuidar la planta.",
+      "dibujo": "🌳"
+    },
+    {
+      "pregunta": "El compost puede formarse a partir de restos vegetales.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Estos restos se descomponen y ayudan a enriquecer el suelo.",
+      "dibujo": "🍂"
+    },
+    {
+      "pregunta": "Una yema de un árbol puede dar lugar a nuevas hojas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las yemas contienen partes de la planta que aún están desarrollándose.",
+      "dibujo": "🌱"
+    },
+    {
+      "pregunta": "Un árbol puede tener raíces más extendidas que su tronco.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las raíces se ramifican para sujetarlo y absorber agua.",
+      "dibujo": "🌳"
     }
   ]
 }

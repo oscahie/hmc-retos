@@ -134,6 +134,906 @@
       ],
       "explicacion": "Cumplir una promesa consiste en hacer lo que habías dicho.",
       "dibujo": "🤝"
+    },
+    {
+      "pregunta": "Ordena alfabéticamente las letras de «taco», de la a a la z. ¿Qué secuencia aparece?",
+      "correcta": "Acot",
+      "incorrectas": [
+        "Acto",
+        "Toca"
+      ],
+      "explicacion": "El orden alfabético de esas letras es a, c, o y t."
+    },
+    {
+      "pregunta": "Si añades una l entre la p y la a de «pato», ¿qué utensilio aparece?",
+      "correcta": "Plato",
+      "incorrectas": [
+        "Palo",
+        "Pato"
+      ],
+      "explicacion": "Insertar la letra l convierte «pato» en «plato»."
+    },
+    {
+      "pregunta": "Quita las cuatro primeras letras de «caracol». ¿Qué alimento queda escrito?",
+      "correcta": "Col",
+      "incorrectas": [
+        "Cara",
+        "Ajo"
+      ],
+      "explicacion": "Al retirar «cara», quedan las letras de «col»."
+    },
+    {
+      "pregunta": "Las palabras «sol», «uva» y «río» esconden una dirección en sus primeras letras, por ese orden. ¿Cuál?",
+      "correcta": "Sur",
+      "incorrectas": [
+        "Norte",
+        "Este"
+      ],
+      "explicacion": "Las iniciales s, u y r forman «sur»."
+    },
+    {
+      "pregunta": "Une «para» y «aguas» usando una sola a donde se juntan. ¿Qué objeto sale?",
+      "correcta": "Paraguas",
+      "incorrectas": [
+        "Paracaídas",
+        "Parasol"
+      ],
+      "explicacion": "Al unir «para» y «aguas» se comparte la a del punto de unión."
+    },
+    {
+      "pregunta": "Para elegir una contraseña buscas una palabra que se lea igual de izquierda a derecha y al revés. ¿Cuál sirve?",
+      "correcta": "Reconocer",
+      "incorrectas": [
+        "Caminar",
+        "Dibujar"
+      ],
+      "explicacion": "Las letras de «reconocer» forman la misma palabra en ambos sentidos."
+    },
+    {
+      "pregunta": "En «casa» cambia solo la s por una r. ¿Qué nueva palabra lees?",
+      "correcta": "Cara",
+      "incorrectas": [
+        "Cama",
+        "Capa"
+      ],
+      "explicacion": "Conservar c, a y a y cambiar s por r da «cara»."
+    },
+    {
+      "pregunta": "Una tarjeta pone «ROMA». Si la lees desde la última letra hasta la primera, ¿qué palabra aparece?",
+      "correcta": "Amor",
+      "incorrectas": [
+        "Ramo",
+        "Mora"
+      ],
+      "explicacion": "R, O, M y A en orden inverso dan A, M, O y R."
+    },
+    {
+      "pregunta": "Un código pone un guion entre cada letra de «luz». ¿Cuál cumple la regla?",
+      "correcta": "L-u-z",
+      "incorrectas": [
+        "Lu-z",
+        "L-uz"
+      ],
+      "explicacion": "El guion separa cada pareja de letras vecinas."
+    },
+    {
+      "pregunta": "Dentro de «caramelo» hay una palabra de cuatro letras seguida, sin saltos: es parte de la cara. ¿Cuál?",
+      "correcta": "Cara",
+      "incorrectas": [
+        "Mano",
+        "Ojos"
+      ],
+      "explicacion": "Las cuatro primeras letras de «caramelo» forman «cara»."
+    },
+    {
+      "pregunta": "Un robot lee solo las letras mayúsculas de «pSaOuL». ¿Qué lee?",
+      "correcta": "SOL",
+      "incorrectas": [
+        "PAU",
+        "LUZ"
+      ],
+      "explicacion": "Las mayúsculas que aparecen en orden son S, O y L."
+    },
+    {
+      "pregunta": "Separa «girasol» en «gira» y otra palabra sin añadir letras. ¿Cuál queda?",
+      "correcta": "Sol",
+      "incorrectas": [
+        "Sal",
+        "Luna"
+      ],
+      "explicacion": "Después de «gira» quedan las letras de «sol»."
+    },
+    {
+      "pregunta": "Para abrir una caja debes escribir «casa» sin ninguna a. ¿Qué escribirás?",
+      "correcta": "Cs",
+      "incorrectas": [
+        "Ca",
+        "Sa"
+      ],
+      "explicacion": "Al quitar las dos aes permanecen c y s."
+    },
+    {
+      "pregunta": "Un cartel dice «Prohibido pisar el césped». Rodeas el césped por el camino. ¿Has tenido que pisarlo para cumplir la indicación?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo una esquina"
+      ],
+      "explicacion": "La indicación prohíbe pisarlo, pero permite pasar por un camino que lo rodea."
+    },
+    {
+      "pregunta": "La sílaba «ma» se repite dos veces seguidas y se escribe una tilde en la última a. ¿Qué palabra forma?",
+      "correcta": "Mamá",
+      "incorrectas": [
+        "Mapa",
+        "Masa"
+      ],
+      "explicacion": "Dos sílabas «ma» con tilde en la última a forman «mamá»."
+    },
+    {
+      "pregunta": "Una persona dice «Voy al banco», pero no explica más. ¿Sabes si va a sentarse o a sacar dinero?",
+      "correcta": "No",
+      "incorrectas": [
+        "Seguro que a sentarse",
+        "Seguro que a sacar dinero"
+      ],
+      "explicacion": "La palabra «banco» puede nombrar un asiento o una entidad donde se guarda dinero."
+    },
+    {
+      "pregunta": "En «un oso» quitas solo el espacio, sin quitar letras. ¿Qué queda?",
+      "correcta": "Unoso",
+      "incorrectas": [
+        "Uno",
+        "Oso"
+      ],
+      "explicacion": "Quitar un espacio une las letras, pero no elimina ninguna."
+    },
+    {
+      "pregunta": "El código sustituye cada palabra por un dibujo: «casa» es un cuadrado y «sol» un círculo. ¿Qué representa «sol casa»?",
+      "correcta": "Círculo y cuadrado",
+      "incorrectas": [
+        "Cuadrado y círculo",
+        "Dos cuadrados"
+      ],
+      "explicacion": "Hay que mantener el orden de las palabras del mensaje."
+    },
+    {
+      "pregunta": "Dices «No quiero ni sopa ni puré». ¿Qué plato has aceptado con esa frase?",
+      "correcta": "Ninguno de los dos",
+      "incorrectas": [
+        "Solo sopa",
+        "Los dos"
+      ],
+      "explicacion": "La frase rechaza tanto la sopa como el puré."
+    },
+    {
+      "pregunta": "Un acertijo pregunta por una fruta y da la pista «su nombre rima con melón». ¿Qué opción encaja?",
+      "correcta": "Limón",
+      "incorrectas": [
+        "Uva",
+        "Pera"
+      ],
+      "explicacion": "«Limón» y «melón» terminan con el mismo sonido desde la vocal acentuada."
+    },
+    {
+      "pregunta": "Tienes seis monedas iguales y una balanza. Sin pesarlas, ¿puedes saber qué tres pesarán igual que las otras tres?",
+      "correcta": "Cualquier grupo de tres",
+      "incorrectas": [
+        "Solo las más nuevas",
+        "No existe un grupo así"
+      ],
+      "explicacion": "Si todas pesan igual, cualquier grupo de tres equilibra a las otras tres."
+    },
+    {
+      "pregunta": "Hay nueve bolas y una es más pesada. Pesas tres contra otras tres y se equilibran. ¿Entre cuáles buscas ahora?",
+      "correcta": "Las tres que no pesaste",
+      "incorrectas": [
+        "Las seis pesadas",
+        "Todas menos una"
+      ],
+      "explicacion": "El equilibrio descarta las bolas de ambos platos."
+    },
+    {
+      "pregunta": "Tres cajas dicen «rojas», «azules» y «mezcla», y las tres etiquetas están mal. Sacas una ficha roja de la caja «mezcla». ¿Qué contiene esa caja?",
+      "correcta": "Solo rojas",
+      "incorrectas": [
+        "Solo azules",
+        "Mezcla"
+      ],
+      "explicacion": "No puede contener mezcla y sacar rojo descarta que solo tenga azules."
+    },
+    {
+      "pregunta": "Tienes jarras vacías de 3 y 5 litros. Llenas la de 5 y viertes en la de 3 hasta llenarla. ¿Cuánto queda en la grande?",
+      "correcta": "2 litros",
+      "incorrectas": [
+        "3 litros",
+        "5 litros"
+      ],
+      "explicacion": "De los cinco litros se han trasvasado tres."
+    },
+    {
+      "pregunta": "Una esponja pesa diez gramos seca y cuarenta mojada. No ha perdido material. ¿Cuánto pesa el agua que ha retenido?",
+      "correcta": "30 gramos",
+      "incorrectas": [
+        "40 gramos",
+        "50 gramos"
+      ],
+      "explicacion": "El agua aporta la diferencia entre el peso mojado y el peso seco: treinta gramos."
+    },
+    {
+      "pregunta": "Tres amigos se saludan una vez por pareja. ¿Cuántos saludos hay?",
+      "correcta": "3",
+      "incorrectas": [
+        "6",
+        "9"
+      ],
+      "explicacion": "Las parejas son Ana con Bea, Ana con Carlos y Bea con Carlos."
+    },
+    {
+      "pregunta": "Un letrero dice «Este mensaje tiene cinco palabras». Cuenta solo las palabras entre comillas. ¿Es cierta la frase?",
+      "correcta": "Sí",
+      "incorrectas": [
+        "No, tiene cuatro",
+        "No, tiene seis"
+      ],
+      "explicacion": "Las palabras son Este, mensaje, tiene, cinco y palabras: cinco en total."
+    },
+    {
+      "pregunta": "Un calcetín puede ser rojo o azul. Sacas sin mirar de un cajón con muchos de ambos colores. ¿Cuántos bastan para asegurar dos del mismo color?",
+      "correcta": "3",
+      "incorrectas": [
+        "2",
+        "1"
+      ],
+      "explicacion": "Entre tres calcetines y solo dos colores, alguno se repite."
+    },
+    {
+      "pregunta": "Seis personas se sientan en círculo. Cada una tiene una silla. ¿Cuántos espacios quedan entre sillas vecinas?",
+      "correcta": "6",
+      "incorrectas": [
+        "5",
+        "7"
+      ],
+      "explicacion": "En un círculo, el último espacio conecta la última silla con la primera."
+    },
+    {
+      "pregunta": "Dos tarjetas dicen «vaca» y «baca». En castellano, ¿puedes distinguir cuál se lee solo por cómo suena la palabra?",
+      "correcta": "No, suenan igual",
+      "incorrectas": [
+        "Sí, siempre",
+        "Solo si se lee deprisa"
+      ],
+      "explicacion": "En estas dos palabras, la b y la v representan el mismo sonido."
+    },
+    {
+      "pregunta": "Un pastel redondo recibe dos cortes rectos que se cruzan en el centro. ¿En cuántas partes queda?",
+      "correcta": "4",
+      "incorrectas": [
+        "2",
+        "3"
+      ],
+      "explicacion": "El segundo corte divide las dos mitades que había dejado el primero."
+    },
+    {
+      "pregunta": "Una cuerda forma un aro cerrado y sin nudos. Haces un solo corte. ¿Cuántas cuerdas separadas tienes?",
+      "correcta": "Una",
+      "incorrectas": [
+        "Dos",
+        "Tres"
+      ],
+      "explicacion": "El corte abre el aro y deja una sola cuerda con dos extremos."
+    },
+    {
+      "pregunta": "Una hoja doblada una vez recibe un agujero lejos del doblez, atravesando las dos capas. ¿Cuántos agujeros ves al abrirla?",
+      "correcta": "2",
+      "incorrectas": [
+        "1",
+        "4"
+      ],
+      "explicacion": "El agujero atraviesa dos zonas distintas de la hoja desplegada."
+    },
+    {
+      "pregunta": "Un cuadrado de papel se corta de una esquina a la opuesta. ¿Qué figuras quedan?",
+      "correcta": "Dos triángulos",
+      "incorrectas": [
+        "Dos cuadrados",
+        "Dos círculos"
+      ],
+      "explicacion": "La diagonal divide el cuadrado en dos triángulos."
+    },
+    {
+      "pregunta": "Una pizza se reparte en cuatro trozos iguales. Juntas dos de esos trozos. ¿Qué parte de la pizza tienes?",
+      "correcta": "La mitad",
+      "incorrectas": [
+        "La pizza entera",
+        "Un cuarto"
+      ],
+      "explicacion": "Dos de cuatro partes iguales forman la mitad."
+    },
+    {
+      "pregunta": "Con las tarjetas 1, 2 y 3 formas un número de tres cifras usando cada tarjeta una vez. Debe ser par. ¿Cuál es el mayor posible?",
+      "correcta": "312",
+      "incorrectas": [
+        "321",
+        "132"
+      ],
+      "explicacion": "El número debe acabar en dos y el tres ocupa las centenas para hacerlo lo mayor posible."
+    },
+    {
+      "pregunta": "Escribes números de una cifra del 1 al 9. ¿Puedes elegir uno que sea mayor que 9?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo el 8"
+      ],
+      "explicacion": "Ningún número de la lista supera su límite superior, nueve."
+    },
+    {
+      "pregunta": "En una competición de saltos, gana quien llega más lejos, no quien acaba antes. Leo termina primero, pero salta menos que Eva. ¿Ha ganado Leo por terminar primero?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si corrió"
+      ],
+      "explicacion": "El criterio del juego es la distancia del salto y no el orden de finalización."
+    },
+    {
+      "pregunta": "En un grupo hay dos madres y dos hijas, pero solo tres personas. ¿Qué relación permite eso?",
+      "correcta": "Abuela, madre e hija",
+      "incorrectas": [
+        "Tres hermanas",
+        "Tres primas"
+      ],
+      "explicacion": "La madre es hija de la abuela y madre de la niña a la vez."
+    },
+    {
+      "pregunta": "Un álbum tiene fotos en hojas separadas. Quieres que dos fotos queden enfrentadas al abrirlo. ¿Dónde las colocas?",
+      "correcta": "En las páginas que se miran",
+      "incorrectas": [
+        "En la misma página",
+        "En las dos portadas exteriores"
+      ],
+      "explicacion": "Al abrir el álbum, las dos páginas enfrentadas quedan una junto a la otra."
+    },
+    {
+      "pregunta": "Un niño cumple años el 29 de febrero. ¿Tiene que esperar cuatro años para hacerse un año mayor?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si llueve"
+      ],
+      "explicacion": "La edad aumenta cada año aunque la fecha exacta no aparezca todos los años."
+    },
+    {
+      "pregunta": "En un calendario de juego, cada uno de los doce meses dura exactamente diez días. ¿Cuántos días tiene ese año inventado?",
+      "correcta": "120",
+      "incorrectas": [
+        "365",
+        "12"
+      ],
+      "explicacion": "Doce grupos de diez días suman ciento veinte en ese calendario de juego."
+    },
+    {
+      "pregunta": "Dos ruedas de distinto tamaño ruedan sin resbalar. Si cada una da una vuelta completa, ¿recorren la misma distancia?",
+      "correcta": "No, la grande recorre más",
+      "incorrectas": [
+        "Sí, recorren lo mismo",
+        "No, la pequeña recorre más"
+      ],
+      "explicacion": "En una vuelta, cada rueda recorre una distancia igual a su contorno."
+    },
+    {
+      "pregunta": "En un juego, las casillas rojas duplican tus puntos y las azules añaden tres. Tienes dos puntos y pasas primero por azul y luego por rojo. ¿Cuántos acabas teniendo?",
+      "correcta": "10",
+      "incorrectas": [
+        "7",
+        "8"
+      ],
+      "explicacion": "Primero sumas tres para llegar a cinco y después duplicas hasta diez."
+    },
+    {
+      "pregunta": "Una lámpara se enciende cada vez que pulsas y se apaga al pulsar otra vez. Empieza apagada. Tras tres pulsaciones, ¿cómo queda?",
+      "correcta": "Encendida",
+      "incorrectas": [
+        "Apagada",
+        "A medias"
+      ],
+      "explicacion": "La sucesión es encendida, apagada y encendida."
+    },
+    {
+      "pregunta": "Pones una moneda en una hucha cada día durante cinco días. El sexto no añades ninguna ni sacas dinero. ¿Cuántas de esas monedas sigue guardando?",
+      "correcta": "5",
+      "incorrectas": [
+        "6",
+        "0"
+      ],
+      "explicacion": "No añadir una moneda no retira las que ya había."
+    },
+    {
+      "pregunta": "En un teatro, la fila de delante tiene asientos impares y la de detrás pares. Tu entrada es para el 8. ¿Qué fila buscas?",
+      "correcta": "La de detrás",
+      "incorrectas": [
+        "La de delante",
+        "Cualquiera"
+      ],
+      "explicacion": "Ocho es un número par, así que corresponde a la fila de detrás."
+    },
+    {
+      "pregunta": "Un tren tarda una hora en ir de A a B. Sale otro diez minutos después por la misma vía y a igual velocidad. ¿Lo alcanza sin cambios de velocidad?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Al llegar a mitad"
+      ],
+      "explicacion": "Con la misma velocidad, la distancia entre ambos se mantiene."
+    },
+    {
+      "pregunta": "Dos niños tienen la misma cantidad de fichas. Ana da una a Luis. ¿Cuántas fichas más tiene Luis que Ana ahora?",
+      "correcta": "2",
+      "incorrectas": [
+        "1",
+        "0"
+      ],
+      "explicacion": "Ana pierde una y Luis gana una, así que la diferencia aumenta en dos."
+    },
+    {
+      "pregunta": "Tienes diez cuentas y das la mitad. Después das dos de las que quedan. ¿Cuántas conservas?",
+      "correcta": "3",
+      "incorrectas": [
+        "5",
+        "2"
+      ],
+      "explicacion": "Primero quedan cinco y al dar dos más conservas tres."
+    },
+    {
+      "pregunta": "En un juego, la ficha roja vale dos puntos y la azul cinco. ¿Qué vale más: dos rojas o una azul?",
+      "correcta": "Una azul",
+      "incorrectas": [
+        "Dos rojas",
+        "Valen igual"
+      ],
+      "explicacion": "Dos fichas rojas valen cuatro puntos y la azul cinco."
+    },
+    {
+      "pregunta": "Una máquina duplica cada ficha que metes. Metes una ficha, recoges las que salen y las metes una vez más. ¿Cuántas salen al final?",
+      "correcta": "4",
+      "incorrectas": [
+        "2",
+        "3"
+      ],
+      "explicacion": "La primera vez sale el doble de una, y la segunda el doble de dos."
+    },
+    {
+      "pregunta": "Una báscula marca 2 kilos con una caja vacía. Añades un saco de 3 kilos. ¿Cuánto marca ahora?",
+      "correcta": "5 kilos",
+      "incorrectas": [
+        "3 kilos",
+        "1 kilo"
+      ],
+      "explicacion": "La báscula cuenta el peso de la caja y el contenido juntos."
+    },
+    {
+      "pregunta": "En una balanza, dos bloques iguales equilibran seis canicas iguales. ¿Cuántas canicas equilibran un bloque?",
+      "correcta": "3",
+      "incorrectas": [
+        "6",
+        "2"
+      ],
+      "explicacion": "Cada bloque equivale a la mitad de las seis canicas."
+    },
+    {
+      "pregunta": "Solo tienes fichas que valen dos puntos cada una. ¿Puedes sumar nueve puntos exactos usando únicamente esas fichas?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí, con cuatro",
+        "Sí, con cinco"
+      ],
+      "explicacion": "Sumar doses siempre da un número par, y nueve es impar."
+    },
+    {
+      "pregunta": "En un dibujo, un cuadrado y un círculo se cruzan dejando una zona común. ¿Puede un punto estar dentro de las dos figuras a la vez?",
+      "correcta": "Sí, en la zona común",
+      "incorrectas": [
+        "No, nunca",
+        "Solo fuera de ambas"
+      ],
+      "explicacion": "La zona donde se superponen pertenece al interior de las dos figuras."
+    },
+    {
+      "pregunta": "Un cubo está pintado solo por una cara. Lo apoyas sobre esa cara. Mirando el cubo desde fuera, ¿ves la pintura?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí, arriba",
+        "Sí, en todos los lados"
+      ],
+      "explicacion": "La única cara pintada queda en contacto con la mesa y oculta."
+    },
+    {
+      "pregunta": "Un recorrido empieza con un paso al norte y otro al sur de igual longitud. ¿Dónde terminas respecto al inicio?",
+      "correcta": "En el mismo lugar",
+      "incorrectas": [
+        "Al norte",
+        "Al sur"
+      ],
+      "explicacion": "Los desplazamientos iguales y opuestos se compensan."
+    },
+    {
+      "pregunta": "Una rueda da una vuelta completa sin resbalar y tiene un punto marcado en el borde. ¿En qué orientación termina la marca?",
+      "correcta": "En la misma que empezó",
+      "incorrectas": [
+        "En la contraria",
+        "Un cuarto más allá"
+      ],
+      "explicacion": "Una vuelta completa devuelve todas las posiciones de la rueda a la misma orientación."
+    },
+    {
+      "pregunta": "Una baldosa cuadrada tiene cuatro esquinas. Recortas una esquina con un corte recto pequeño. ¿Cuántas esquinas quedan?",
+      "correcta": "5",
+      "incorrectas": [
+        "3",
+        "4"
+      ],
+      "explicacion": "Desaparece una esquina y aparecen dos nuevas en el corte."
+    },
+    {
+      "pregunta": "Un adulto y un niño quieren cruzar en una barca que solo admite a uno y solo se mueve con alguien dentro. Sin otra ayuda, ¿pueden cruzar ambos y quedar allí?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo primero el niño"
+      ],
+      "explicacion": "Tras cruzar el primero, alguien debe volver con la barca y deshacer su propio cruce."
+    },
+    {
+      "pregunta": "Tres amigos posan ante una cámara fija. Solo dispara pulsando el botón y quien lo pulsa queda fuera de la foto. ¿Quién puede pulsarlo para que salgan los tres?",
+      "correcta": "Una cuarta persona",
+      "incorrectas": [
+        "Uno de los tres",
+        "Nadie puede"
+      ],
+      "explicacion": "La cuarta persona maneja la cámara y los tres amigos quedan dentro del encuadre."
+    },
+    {
+      "pregunta": "Una cometa está atada a una cuerda de tres metros que no se estira. ¿Puede estar a cinco metros de la mano que la sujeta?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si hace viento"
+      ],
+      "explicacion": "La distancia recta no puede superar la longitud de la cuerda que la une a la mano."
+    },
+    {
+      "pregunta": "Tres cajas están en fila. La roja no está en un extremo y la azul está a su izquierda. ¿Qué caja queda en medio?",
+      "correcta": "La roja",
+      "incorrectas": [
+        "La azul",
+        "No se sabe"
+      ],
+      "explicacion": "En una fila de tres, el único lugar que no es extremo es el central."
+    },
+    {
+      "pregunta": "Dos reglas dicen «pinta solo de rojo» y «pinta solo de azul». Debes usar un color y cumplir las dos reglas. ¿Se puede?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí, rojo",
+        "Sí, azul"
+      ],
+      "explicacion": "No hay un color que sea a la vez solo rojo y solo azul."
+    },
+    {
+      "pregunta": "En una caja cerrada hay un cascabel. Al moverla suena. ¿Puedes asegurar que todo lo que suena al moverlo es un cascabel?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si es pequeño"
+      ],
+      "explicacion": "Otros objetos también pueden producir un sonido al agitarse."
+    },
+    {
+      "pregunta": "Solo se entra con invitación. Paula ha entrado siguiendo la regla. ¿Qué sabemos que tiene?",
+      "correcta": "Invitación",
+      "incorrectas": [
+        "Sombrero",
+        "Un regalo"
+      ],
+      "explicacion": "La entrada exige tener invitación según la condición dada."
+    },
+    {
+      "pregunta": "Si llueve, el juego se hace dentro. Hoy juegan fuera siguiendo esa regla. ¿Puede estar lloviendo?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo un poco"
+      ],
+      "explicacion": "Si lloviera tendrían que jugar dentro, así que jugar fuera descarta la lluvia."
+    },
+    {
+      "pregunta": "Si un sobre lleva una estrella, contiene una tarjeta. Tiene una tarjeta. ¿Seguro que lleva estrella?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si es blanco"
+      ],
+      "explicacion": "Otros sobres sin estrella también podrían contener tarjetas."
+    },
+    {
+      "pregunta": "En una isla de cuento, Ada siempre dice la verdad y Bruno siempre se equivoca. Bruno dice que la caja está vacía. ¿Cómo está la caja?",
+      "correcta": "No está vacía",
+      "incorrectas": [
+        "Está vacía",
+        "No se sabe"
+      ],
+      "explicacion": "Como esa afirmación de Bruno es falsa, la caja tiene algo dentro."
+    },
+    {
+      "pregunta": "En un juego, o hay una ficha en A o hay una en B, pero nunca en las dos. A está vacío. ¿Dónde está la ficha?",
+      "correcta": "En B",
+      "incorrectas": [
+        "En A",
+        "No hay ficha"
+      ],
+      "explicacion": "La alternativa exclusiva obliga a que esté en B."
+    },
+    {
+      "pregunta": "Un cartel dice «puedes elegir lápiz o goma, o ambos». Eliges ambos. ¿Cumples la regla?",
+      "correcta": "Sí",
+      "incorrectas": [
+        "No",
+        "Solo un día"
+      ],
+      "explicacion": "La frase permite expresamente elegir los dos objetos."
+    },
+    {
+      "pregunta": "Una caja A solo se abre con la llave guardada en B, y B solo se abre con la llave de A. Las dos están cerradas. Sin otra llave, ¿puedes empezar?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí, con A",
+        "Sí, con B"
+      ],
+      "explicacion": "Cada apertura depende de una llave inaccesible en la otra caja."
+    },
+    {
+      "pregunta": "Para abrir una caja necesitas llave y código. Ya tienes el código, pero no la llave. ¿Basta para abrirla?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si es corto"
+      ],
+      "explicacion": "La condición pide las dos cosas juntas."
+    },
+    {
+      "pregunta": "Quieres ordenar dos cintas por longitud. Las estiras y alineas sus comienzos. ¿Qué extremo debes comparar ahora?",
+      "correcta": "El del final",
+      "incorrectas": [
+        "El del comienzo",
+        "El del nudo"
+      ],
+      "explicacion": "Con un extremo alineado, el otro muestra cuál llega más lejos."
+    },
+    {
+      "pregunta": "Una regla dice «no pases antes que Eva». Eva ya ha pasado. ¿La regla permite que pases ahora?",
+      "correcta": "Sí",
+      "incorrectas": [
+        "No",
+        "Solo mañana"
+      ],
+      "explicacion": "Después de Eva ya no estás pasando antes que ella."
+    },
+    {
+      "pregunta": "Tienes monedas de uno, dos y cinco euros. ¿Cuál es la menor cantidad de monedas con la que puedes pagar seis euros exactos?",
+      "correcta": "Dos monedas",
+      "incorrectas": [
+        "Tres monedas",
+        "Seis monedas"
+      ],
+      "explicacion": "Una de cinco y una de uno completan seis con solo dos monedas."
+    },
+    {
+      "pregunta": "Dani y Eva hicieron un dibujo cada uno. El de Dani no tiene círculos. Este dibujo tiene un círculo. ¿De quién es?",
+      "correcta": "De Eva",
+      "incorrectas": [
+        "De Dani",
+        "De ambos"
+      ],
+      "explicacion": "La presencia del círculo descarta que sea el dibujo de Dani."
+    },
+    {
+      "pregunta": "En una fiesta, todos llevan una insignia, pero algunas personas no llevan sombrero. ¿Qué seguro lleva cualquier invitado?",
+      "correcta": "Una insignia",
+      "incorrectas": [
+        "Un sombrero",
+        "Una bufanda"
+      ],
+      "explicacion": "La palabra «todos» asegura la insignia para cada persona."
+    },
+    {
+      "pregunta": "En una fila, Leo es el tercero desde delante y el cuarto desde detrás. ¿Cuántos niños hay contando a Leo una sola vez?",
+      "correcta": "6",
+      "incorrectas": [
+        "7",
+        "5"
+      ],
+      "explicacion": "Hay dos delante de Leo, tres detrás y el propio Leo: seis en total."
+    },
+    {
+      "pregunta": "Una caja tiene un premio. Dicen que está en A o en B. Miras A y está vacío. Pero descubres que la pista era falsa. ¿Puedes asegurar que está en B?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Está seguro en A"
+      ],
+      "explicacion": "La deducción por descarte solo sirve si la pista inicial es cierta."
+    },
+    {
+      "pregunta": "Un dibujo tiene tres caminos a la meta: A mide cinco casillas, B mide siete y C mide seis. Todos están libres. ¿Cuál exige menos pasos de una casilla?",
+      "correcta": "A",
+      "incorrectas": [
+        "B",
+        "C"
+      ],
+      "explicacion": "El camino A tiene la menor longitud de los tres."
+    },
+    {
+      "pregunta": "Todas las cajas grandes de una mesa tienen tapa. Una caja pequeña no tiene tapa. ¿Contradice eso la regla?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si es roja"
+      ],
+      "explicacion": "La regla solo habla de las cajas grandes."
+    },
+    {
+      "pregunta": "Nora promete que, si termina el dibujo, lo enseñará. Aún no ha terminado. ¿La promesa obliga a enseñarlo ya?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo a un amigo"
+      ],
+      "explicacion": "La condición que activa la promesa todavía no se ha cumplido."
+    },
+    {
+      "pregunta": "Un juego dice que la pelota debe estar dentro del aro al final, pero no exige dejarla siempre ahí. La sacas y la devuelves antes de acabar. ¿Cumples?",
+      "correcta": "Sí",
+      "incorrectas": [
+        "No",
+        "Solo si es azul"
+      ],
+      "explicacion": "La condición se comprueba al final, y entonces está dentro."
+    },
+    {
+      "pregunta": "Un cartel dice «máximo dos personas». Entra una sola. ¿Cumple el límite?",
+      "correcta": "Sí",
+      "incorrectas": [
+        "No",
+        "Falta otra persona"
+      ],
+      "explicacion": "Un máximo indica una cantidad que no debe superarse, no una cantidad obligatoria."
+    },
+    {
+      "pregunta": "Un juego pide «al menos dos fichas». Entregas tres. ¿Cumples?",
+      "correcta": "Sí",
+      "incorrectas": [
+        "No",
+        "Solo con dos exactas"
+      ],
+      "explicacion": "«Al menos dos» permite dos o una cantidad mayor."
+    },
+    {
+      "pregunta": "La norma dice «exactamente una pegatina». Entregas dos iguales. ¿Cumples?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si son pequeñas"
+      ],
+      "explicacion": "Que sean iguales no cambia que hay dos en vez de una."
+    },
+    {
+      "pregunta": "Una caja está abierta si la luz verde está encendida. La luz está encendida. ¿Qué afirma esa regla sobre la caja?",
+      "correcta": "Está abierta",
+      "incorrectas": [
+        "Está cerrada",
+        "No dice nada"
+      ],
+      "explicacion": "La condición indicada se cumple, así que la regla asegura que está abierta."
+    },
+    {
+      "pregunta": "Tienes una linterna y dos pilas, pero necesita tres. Una pila dibujada en papel, ¿completa las tres que necesita?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si tiene color"
+      ],
+      "explicacion": "Una representación de una pila no proporciona energía como una pila real."
+    },
+    {
+      "pregunta": "Para recordar una contraseña, escribes una pista que permite dos respuestas distintas. ¿La pista basta para elegir una única contraseña?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si es corta"
+      ],
+      "explicacion": "Si dos respuestas cumplen la pista, hace falta información que las distinga."
+    },
+    {
+      "pregunta": "Un reloj parado con esfera de doce horas marca las cuatro. En un día completo de veinticuatro horas, ¿cuántas veces coincide con la hora correcta?",
+      "correcta": "2",
+      "incorrectas": [
+        "1",
+        "0"
+      ],
+      "explicacion": "La esfera vuelve a la misma hora dos veces en veinticuatro horas."
+    },
+    {
+      "pregunta": "Cinco tarjetas llevan cinco de los números del 1 al 6, sin repetirlos, y suman 17. Todos esos números suman 21. ¿Qué tarjeta falta?",
+      "correcta": "La del 4",
+      "incorrectas": [
+        "La del 6",
+        "La del 1"
+      ],
+      "explicacion": "La diferencia entre veintiuno y diecisiete indica el valor de la tarjeta que falta."
+    },
+    {
+      "pregunta": "Dos personas miden la misma mesa: una usa centímetros y otra metros. ¿Tienen que escribir el mismo número para que ambas midan bien?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si usan regla"
+      ],
+      "explicacion": "La misma longitud se expresa con números distintos al cambiar la unidad."
+    },
+    {
+      "pregunta": "Una foto muestra solo la mitad de una mesa. ¿Puedes asegurar que la otra mitad no tiene ningún objeto?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí",
+        "Solo si es una mesa grande"
+      ],
+      "explicacion": "Lo que queda fuera de la imagen no puede comprobarse con esa foto."
+    },
+    {
+      "pregunta": "Se reparten premios a tres niños. El primero elige entre tres, el segundo entre los restantes. ¿Cuántos puede elegir el último?",
+      "correcta": "1",
+      "incorrectas": [
+        "3",
+        "2"
+      ],
+      "explicacion": "Cada elección retira un premio y al final solo queda uno."
+    },
+    {
+      "pregunta": "La tapa de un bote se afloja girando hacia la izquierda y se aprieta hacia la derecha. Quieres quitarla. ¿Hacia dónde giras?",
+      "correcta": "A la izquierda",
+      "incorrectas": [
+        "A la derecha",
+        "En los dos sentidos a la vez"
+      ],
+      "explicacion": "Hay que elegir el giro que afloja la tapa según la pista."
+    },
+    {
+      "pregunta": "Una fila de cinco casas tiene números impares seguidos: 1, 3, 5, 7 y uno oculto. ¿Qué número corresponde a la última?",
+      "correcta": "9",
+      "incorrectas": [
+        "8",
+        "10"
+      ],
+      "explicacion": "Los números impares de la fila aumentan de dos en dos."
+    },
+    {
+      "pregunta": "Un juego permite elegir solo una de dos puertas. Una nota verdadera dice «el premio está tras ambas». ¿Puede haber un único premio indivisible detrás de dos puertas que dan al mismo cuarto?",
+      "correcta": "Sí",
+      "incorrectas": [
+        "No",
+        "Tiene que haber dos"
+      ],
+      "explicacion": "Las dos puertas pueden dar acceso al mismo lugar donde está el premio."
+    },
+    {
+      "pregunta": "Una pista dice «mi número es mayor que tres y menor que cinco». Debe ser un número entero. ¿Cuál es?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "5"
+      ],
+      "explicacion": "El único entero situado entre tres y cinco es cuatro."
     }
   ]
 }

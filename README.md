@@ -7,7 +7,7 @@ Las mates, los números, las series, la lógica, el tiempo y el inglés se gener
 | Fichero | Qué contiene |
 |---|---|
 | `retos.json` | La lista de bancos. Cada uno es un reto más en la tablet. |
-| `saber/`, `acertijos/`, `verdad-o-mentira/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
+| `saber/`, `acertijos/`, `verdad-o-mentira/`, `animales/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
 | `ingles.json` | Vocabulario y colores (dibujo, castellano, inglés). |
 | `logica.json` | Grupos para «¿Cuál no es del grupo?» (`facil` para los primeros niveles) y parejas («va con»). |
 | `curiosidades.json` | Tarjetas «¿Sabías que…?», con `edad` (5 = vale para Álex, 7 = para mayores). |

@@ -1,0 +1,404 @@
+{
+  "nivel": 2,
+  "nombre": "Vidas sorprendentes",
+  "edad": "6-7",
+  "preguntas": [
+    {
+      "pregunta": "¿En qué continente viven los lémures de forma natural, en la isla de Madagascar?",
+      "correcta": "África",
+      "incorrectas": [
+        "Europa",
+        "América"
+      ],
+      "explicacion": "Madagascar es una isla africana donde viven los lémures.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué comen sobre todo los koalas?",
+      "correcta": "Hojas de eucalipto",
+      "incorrectas": [
+        "Algas",
+        "Bellotas"
+      ],
+      "explicacion": "Los koalas se alimentan principalmente de hojas de eucalipto.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué lleva un cangrejo ermitaño para proteger su abdomen blando?",
+      "correcta": "Una concha vacía",
+      "incorrectas": [
+        "Una hoja",
+        "Una piña"
+      ],
+      "explicacion": "El cangrejo ermitaño ocupa conchas vacías de caracoles.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué hacen las aves migratorias cuando cambia la estación?",
+      "correcta": "Viajan a otras zonas",
+      "incorrectas": [
+        "Se vuelven peces",
+        "Pierden las patas"
+      ],
+      "explicacion": "Las aves migratorias viajan entre regiones en distintas épocas del año.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal es famoso por abrir almejas con piedras mientras flota boca arriba?",
+      "correcta": "Nutria marina",
+      "incorrectas": [
+        "Pingüino",
+        "Delfín"
+      ],
+      "explicacion": "La nutria marina puede usar piedras como herramientas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué parte de una mariposa se enrolla como una pajita para beber néctar?",
+      "correcta": "La trompa",
+      "incorrectas": [
+        "La pata",
+        "La antena"
+      ],
+      "explicacion": "La trompa de la mariposa se desenrolla para tomar líquidos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave puede nadar bajo el agua usando las alas como remos?",
+      "correcta": "Pingüino",
+      "incorrectas": [
+        "Gorrión",
+        "Avestruz"
+      ],
+      "explicacion": "El pingüino se impulsa bajo el agua con sus alas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué forma tienen las pupilas del gato cuando hay mucha luz?",
+      "correcta": "De raya vertical",
+      "incorrectas": [
+        "De cuadrado",
+        "De estrella"
+      ],
+      "explicacion": "Con mucha luz, la pupila del gato se estrecha en vertical.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal lleva a menudo el alimento a sus mejillas antes de guardarlo?",
+      "correcta": "Hámster",
+      "incorrectas": [
+        "Conejo",
+        "Gato"
+      ],
+      "explicacion": "El hámster transporta comida en unas bolsas de las mejillas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave pone sus huevos en nidos de otras aves?",
+      "correcta": "Cuco común",
+      "incorrectas": [
+        "Pingüino emperador",
+        "Gallina doméstica"
+      ],
+      "explicacion": "La hembra del cuco común deja sus huevos en nidos de otras aves.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cuántos tentáculos largos tiene un calamar, además de sus ocho brazos?",
+      "correcta": "Dos",
+      "incorrectas": [
+        "Cuatro",
+        "Ocho"
+      ],
+      "explicacion": "Los calamares tienen ocho brazos y dos tentáculos más largos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué tienen los pulpos en los brazos para agarrarse?",
+      "correcta": "Ventosas",
+      "incorrectas": [
+        "Pezuñas",
+        "Plumas"
+      ],
+      "explicacion": "Las ventosas permiten al pulpo sujetarse y explorar.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal mueve la cola de lado a lado para avanzar: la sardina o el delfín?",
+      "correcta": "La sardina",
+      "incorrectas": [
+        "El delfín"
+      ],
+      "explicacion": "La sardina mueve la cola a los lados y el delfín la mueve arriba y abajo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene ojos en el extremo de sus tentáculos largos?",
+      "correcta": "Caracol de jardín",
+      "incorrectas": [
+        "Caballo",
+        "Gallina"
+      ],
+      "explicacion": "El caracol de jardín tiene los ojos en los extremos de sus tentáculos más largos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Dónde pasa su vida una libélula antes de tener alas?",
+      "correcta": "En el agua",
+      "incorrectas": [
+        "Dentro de un árbol",
+        "Bajo el hielo polar"
+      ],
+      "explicacion": "La joven libélula vive en el agua antes de convertirse en adulta.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué hacen muchas polillas adultas con las alas al posarse?",
+      "correcta": "Las pliegan sobre el cuerpo",
+      "incorrectas": [
+        "Las guardan bajo el suelo",
+        "Las enrollan como un tubo"
+      ],
+      "explicacion": "Muchas polillas descansan con las alas plegadas sobre el cuerpo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene una lengua muy larga y pegajosa para recoger hormigas?",
+      "correcta": "Oso hormiguero",
+      "incorrectas": [
+        "Oso polar",
+        "Caballo"
+      ],
+      "explicacion": "El oso hormiguero recoge pequeños insectos con su lengua pegajosa.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave suele construir su nido con barro bajo los tejados?",
+      "correcta": "Avión común",
+      "incorrectas": [
+        "Avestruz",
+        "Pingüino"
+      ],
+      "explicacion": "El avión común pega bolitas de barro para construir su nido.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué son las barbas de una ballena como la ballena azul?",
+      "correcta": "Láminas para filtrar comida",
+      "incorrectas": [
+        "Pelos de la cara",
+        "Dientes de piedra"
+      ],
+      "explicacion": "Las barbas cuelgan de la mandíbula superior y filtran el alimento.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué hacen muchas cigüeñas con el pico para producir su sonido de golpeteo?",
+      "correcta": "Lo abren y cierran",
+      "incorrectas": [
+        "Lo meten en barro",
+        "Lo frotan con hojas"
+      ],
+      "explicacion": "El golpeteo del pico de las cigüeñas se llama crotoreo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal roe con sus dientes delanteros: el ratón o el pato?",
+      "correcta": "El ratón",
+      "incorrectas": [
+        "El pato"
+      ],
+      "explicacion": "Los incisivos del ratón crecen continuamente y los usa para roer.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal puede mover los ojos por separado?",
+      "correcta": "Camaleón",
+      "incorrectas": [
+        "Caballo",
+        "Conejo"
+      ],
+      "explicacion": "El camaleón puede orientar sus ojos en direcciones distintas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Dónde llevan las tortugas sus costillas?",
+      "correcta": "Unidas al caparazón",
+      "incorrectas": [
+        "Dentro de las patas",
+        "En la cola"
+      ],
+      "explicacion": "Las costillas forman parte del caparazón de las tortugas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene una lengua bífida, partida en dos puntas?",
+      "correcta": "Serpiente",
+      "incorrectas": [
+        "Paloma",
+        "Oveja"
+      ],
+      "explicacion": "La lengua bífida recoge partículas que ayudan a la serpiente a explorar olores.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué diferencia al dromedario del camello bactriano?",
+      "correcta": "Tiene una joroba",
+      "incorrectas": [
+        "Tiene dos colas",
+        "Tiene alas"
+      ],
+      "explicacion": "El dromedario tiene una joroba y el camello bactriano tiene dos.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué hacen las hormigas con sus antenas cuando se encuentran?",
+      "correcta": "Se tocan",
+      "incorrectas": [
+        "Las sueltan",
+        "Las esconden bajo tierra"
+      ],
+      "explicacion": "Las antenas ayudan a las hormigas a intercambiar información.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene alas transparentes y un cuerpo largo, y vuela cerca de estanques?",
+      "correcta": "Libélula adulta",
+      "incorrectas": [
+        "Lombriz",
+        "Caracol"
+      ],
+      "explicacion": "Las libélulas adultas vuelan con dos pares de alas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal puede quedarse quieto en el aire batiendo las alas frente a una flor?",
+      "correcta": "Colibrí",
+      "incorrectas": [
+        "Avestruz",
+        "Pingüino"
+      ],
+      "explicacion": "El colibrí puede mantener el vuelo en un mismo lugar.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal cubierto de pelo vive cerca de ríos de América del Sur y parece un roedor gigante?",
+      "correcta": "Capibara",
+      "incorrectas": [
+        "Morsa",
+        "Rinoceronte"
+      ],
+      "explicacion": "El capibara es un roedor que vive cerca del agua en América del Sur.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene un pico ancho como el de un pato y el cuerpo cubierto de pelo?",
+      "correcta": "Ornitorrinco",
+      "incorrectas": [
+        "Ganso",
+        "Nutria"
+      ],
+      "explicacion": "El ornitorrinco combina pelo con un pico ancho y plano.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué grupo de animales tiene el cuerpo dividido en cabeza, tórax y abdomen?",
+      "correcta": "Los insectos",
+      "incorrectas": [
+        "Las aves",
+        "Los peces"
+      ],
+      "explicacion": "El cuerpo de los insectos tiene tres regiones principales.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Cómo se llama un pez muy joven?",
+      "correcta": "Alevín",
+      "incorrectas": [
+        "Potro",
+        "Cordero"
+      ],
+      "explicacion": "Un alevín es un pez muy joven.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal hace sonar sus alas al rozarlas para cantar: el grillo o la hormiga?",
+      "correcta": "El grillo",
+      "incorrectas": [
+        "La hormiga"
+      ],
+      "explicacion": "Muchos grillos machos producen su canto frotando las alas.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal lleva una coraza de placas articuladas sobre la espalda?",
+      "correcta": "Armadillo",
+      "incorrectas": [
+        "Nutria",
+        "Cabra"
+      ],
+      "explicacion": "El armadillo tiene una coraza de placas que cubre su cuerpo.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué ave tiene dos dedos hacia delante y dos hacia atrás para agarrarse a las ramas?",
+      "correcta": "Loro",
+      "incorrectas": [
+        "Pato",
+        "Gallina"
+      ],
+      "explicacion": "Los loros se agarran a las ramas con dos dedos a cada lado.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene un cuerno largo en espiral que en realidad es un diente?",
+      "correcta": "Narval",
+      "incorrectas": [
+        "Morsa",
+        "Foca"
+      ],
+      "explicacion": "El largo colmillo del narval es un diente que crece hacia fuera.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué pez puede inflar el cuerpo al llenarlo de agua?",
+      "correcta": "Pez globo",
+      "incorrectas": [
+        "Sardina",
+        "Caballito de mar"
+      ],
+      "explicacion": "El pez globo puede aumentar de tamaño tragando agua.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal tiene orejas muy grandes que le ayudan a perder calor en el desierto?",
+      "correcta": "Fénec",
+      "incorrectas": [
+        "Nutria",
+        "Oso polar"
+      ],
+      "explicacion": "Las orejas grandes del fénec ayudan a liberar calor.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal usa una larga cola para mantener el equilibrio al saltar de rama en rama?",
+      "correcta": "Ardilla",
+      "incorrectas": [
+        "Oveja",
+        "Rana"
+      ],
+      "explicacion": "La cola ayuda a la ardilla a equilibrarse al moverse.",
+      "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué hace la mantis con sus patas delanteras cuando está quieta?",
+      "correcta": "Las mantiene dobladas",
+      "incorrectas": [
+        "Las convierte en alas",
+        "Las guarda en una concha"
+      ],
+      "explicacion": "Las patas delanteras de la mantis se doblan bajo la cabeza.",
+      "dibujo": "🐾"
+    }
+  ]
+}

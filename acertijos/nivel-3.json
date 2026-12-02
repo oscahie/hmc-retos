@@ -222,6 +222,906 @@
       ],
       "explicacion": "La palabra «mal» siempre se escribe m-a-l.",
       "dibujo": "✏️"
+    },
+    {
+      "pregunta": "Puedes elegir una camiseta roja o azul y un pantalón largo o corto. ¿Cuántos conjuntos distintos puedes formar con una camiseta y un pantalón?",
+      "correcta": "4",
+      "incorrectas": [
+        "2",
+        "3"
+      ],
+      "explicacion": "Cada una de las dos camisetas puede combinarse con los dos pantalones."
+    },
+    {
+      "pregunta": "En un grupo, 5 niños pintan y 4 cantan; 2 hacen ambas cosas. Si todos hacen alguna de esas actividades, ¿cuántos niños hay?",
+      "correcta": "7",
+      "incorrectas": [
+        "9",
+        "11"
+      ],
+      "explicacion": "Al sumar cinco y cuatro, los dos que hacen ambas cosas se cuentan dos veces."
+    },
+    {
+      "pregunta": "Repartes 14 fichas entre 4 niños, dando a todos lo mismo y sin partir fichas. ¿Cuántas sobran tras dar el máximo posible?",
+      "correcta": "2",
+      "incorrectas": [
+        "3",
+        "4"
+      ],
+      "explicacion": "Cada niño recibe tres fichas y quedan dos sin repartir."
+    },
+    {
+      "pregunta": "En una tienda de juguete, cada pegatina cuesta 1 ficha y por cada tres que eliges solo pagas dos. ¿Cuántas fichas pagas por seis pegatinas?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "6"
+      ],
+      "explicacion": "Los dos grupos de tres pegatinas cuestan dos fichas cada uno."
+    },
+    {
+      "pregunta": "Hay que transportar 10 muñecos en cajas donde caben como máximo 4 muñecos. ¿Cuál es el menor número de cajas necesario?",
+      "correcta": "3",
+      "incorrectas": [
+        "2",
+        "4"
+      ],
+      "explicacion": "En dos cajas solo caben ocho muñecos, así que hace falta una tercera."
+    },
+    {
+      "pregunta": "Tres relojes de arena tardan 5 minutos cada uno en vaciarse. Los giras a la vez. ¿Cuánto tardan en terminar los tres?",
+      "correcta": "5 minutos",
+      "incorrectas": [
+        "15 minutos",
+        "3 minutos"
+      ],
+      "explicacion": "Los tres cuentan el tiempo a la vez, sin esperar unos por otros."
+    },
+    {
+      "pregunta": "Eva tiene 7 años y su hermana tiene 10. Cuando Eva tenga 9, ¿cuántos años tendrá su hermana?",
+      "correcta": "12",
+      "incorrectas": [
+        "10",
+        "14"
+      ],
+      "explicacion": "La diferencia entre las edades de las hermanas sigue siendo de tres años."
+    },
+    {
+      "pregunta": "Una cinta recta tiene una marca en cada extremo y otras dos marcas entre ellas. ¿En cuántos tramos queda dividida?",
+      "correcta": "3",
+      "incorrectas": [
+        "2",
+        "4"
+      ],
+      "explicacion": "Cuatro marcas ordenadas delimitan tres tramos entre ellas."
+    },
+    {
+      "pregunta": "En un tablero debes avanzar 3 casillas hacia la derecha y 2 hacia arriba. No puedes ir en diagonal. ¿Cuántos pasos necesitas como mínimo?",
+      "correcta": "5",
+      "incorrectas": [
+        "3",
+        "6"
+      ],
+      "explicacion": "Necesitas tres pasos horizontales y dos verticales, aunque cambies su orden."
+    },
+    {
+      "pregunta": "Pegas dos cubos por una cara completa. De sus 12 caras, ¿cuántas quedan sin pegar, contando también las de abajo?",
+      "correcta": "10",
+      "incorrectas": [
+        "11",
+        "8"
+      ],
+      "explicacion": "Las dos caras que se tocan quedan pegadas y las otras diez no."
+    },
+    {
+      "pregunta": "Rodeas una baldosa cuadrada de 3 centímetros de lado con una cinta. Sin dejar sobrante, ¿cuánta cinta necesitas?",
+      "correcta": "12 centímetros",
+      "incorrectas": [
+        "6 centímetros",
+        "9 centímetros"
+      ],
+      "explicacion": "La cinta recorre los cuatro lados de tres centímetros."
+    },
+    {
+      "pregunta": "Cubres un rectángulo con 3 filas de 4 pegatinas cuadradas, sin huecos ni solapamientos. ¿Cuántas pegatinas usas?",
+      "correcta": "12",
+      "incorrectas": [
+        "7",
+        "14"
+      ],
+      "explicacion": "Las tres filas contienen cuatro pegatinas cada una."
+    },
+    {
+      "pregunta": "Doblas una tarjeta por la mitad y pintas un punto húmedo en una cara interior. La cierras y el punto se copia enfrente. ¿Cómo quedan los dos puntos al abrir?",
+      "correcta": "A la misma distancia del pliegue",
+      "incorrectas": [
+        "Uno sobre el pliegue y otro lejos",
+        "En el mismo lado del pliegue"
+      ],
+      "explicacion": "Las caras enfrentadas sitúan los puntos a igual distancia del doblez."
+    },
+    {
+      "pregunta": "Un cuadrado sin marcas gira un cuarto de vuelta sobre su centro. ¿Cambia el contorno que ocupa sobre la mesa?",
+      "correcta": "No, coincide con el anterior",
+      "incorrectas": [
+        "Sí, se convierte en triángulo",
+        "Sí, se hace más ancho"
+      ],
+      "explicacion": "El cuadrado coincide consigo mismo después de un cuarto de vuelta."
+    },
+    {
+      "pregunta": "Un cartón triangular tiene una esquina pintada. Doblas esa esquina hacia dentro sin cortarla. ¿Sigue unido al cartón el trozo pintado?",
+      "correcta": "Sí, está doblado",
+      "incorrectas": [
+        "No, ya está separado",
+        "Solo si lo pegas"
+      ],
+      "explicacion": "Doblar cambia la posición del cartón, pero no lo separa como un corte."
+    },
+    {
+      "pregunta": "Dibujas un cuadrado y una línea recta de arriba abajo por su centro. ¿Cuántos rectángulos pequeños de igual tamaño obtienes?",
+      "correcta": "2",
+      "incorrectas": [
+        "3",
+        "4"
+      ],
+      "explicacion": "La línea central divide el cuadrado en dos rectángulos iguales."
+    },
+    {
+      "pregunta": "Ana, Bea y Clara llevan una cinta cada una: roja, verde o azul, todas distintas. Ana lleva roja y Bea no lleva verde. ¿Cuál lleva Clara?",
+      "correcta": "Verde",
+      "incorrectas": [
+        "Roja",
+        "Azul"
+      ],
+      "explicacion": "Bea tiene que llevar azul, así que para Clara queda verde."
+    },
+    {
+      "pregunta": "En un juego, una estrella vale dos lunas y cada luna vale tres soles. ¿Cuántos soles vale una estrella?",
+      "correcta": "6",
+      "incorrectas": [
+        "5",
+        "3"
+      ],
+      "explicacion": "Las dos lunas de una estrella valen tres soles cada una."
+    },
+    {
+      "pregunta": "Dos cajas guardan 8 cuentas en total. Una tiene dos cuentas más que la otra. ¿Cuántas tiene la que guarda menos?",
+      "correcta": "3",
+      "incorrectas": [
+        "2",
+        "4"
+      ],
+      "explicacion": "Tres cuentas en una caja y cinco en la otra suman ocho y se diferencian en dos."
+    },
+    {
+      "pregunta": "En un mercado de juguete pagas con una ficha de valor 10 por algo que cuesta 6. ¿Qué cambio debes recibir?",
+      "correcta": "Valor 4",
+      "incorrectas": [
+        "Valor 6",
+        "Valor 16"
+      ],
+      "explicacion": "El precio y el cambio deben sumar el valor que entregaste."
+    },
+    {
+      "pregunta": "Quieren guardar 9 calcetines de muñeco en parejas, sin dejar ninguno solo. ¿Pueden hacerlo?",
+      "correcta": "No, queda uno sin pareja",
+      "incorrectas": [
+        "Sí, salen cuatro parejas completas",
+        "Sí, salen nueve parejas"
+      ],
+      "explicacion": "Nueve es impar, así que después de formar cuatro parejas queda un calcetín."
+    },
+    {
+      "pregunta": "Irene tiene tres lápices y Hugo tiene cuatro. ¿Podemos saber quién tiene el lápiz más largo sin verlos ni conocer sus medidas?",
+      "correcta": "No, falta conocer sus longitudes",
+      "incorrectas": [
+        "Sí, Hugo",
+        "Sí, Irene"
+      ],
+      "explicacion": "Tener más lápices no nos dice cuánto mide cada uno."
+    },
+    {
+      "pregunta": "Cuatro sillas están igualmente separadas en círculo. Al dar una vuelta pasas por roja, azul, verde y amarilla, en ese orden. ¿Qué silla queda enfrente de la roja?",
+      "correcta": "La verde",
+      "incorrectas": [
+        "La azul",
+        "La amarilla"
+      ],
+      "explicacion": "En un círculo de cuatro puestos, enfrente está el que se encuentra dos puestos después."
+    },
+    {
+      "pregunta": "En una fila están Leo, Inés y Dani, en ese orden. Leo y Dani intercambian sus lugares. ¿Quién queda primero?",
+      "correcta": "Dani",
+      "incorrectas": [
+        "Leo",
+        "Inés"
+      ],
+      "explicacion": "Al intercambiarse los dos extremos, Dani ocupa el primer lugar de Leo."
+    },
+    {
+      "pregunta": "El turno se repite siempre así: Alba, Bruno, Carla. Después de Carla juega Alba otra vez. ¿A quién le toca en el quinto turno?",
+      "correcta": "Bruno",
+      "incorrectas": [
+        "Alba",
+        "Carla"
+      ],
+      "explicacion": "Los cinco primeros turnos son Alba, Bruno, Carla, Alba y Bruno."
+    },
+    {
+      "pregunta": "Tienes dibujo de las 4 a las 5 y música de las 6 a las 7. ¿Qué hora entera queda libre entre ambas actividades?",
+      "correcta": "De las 5 a las 6",
+      "incorrectas": [
+        "De las 4 a las 5",
+        "De las 6 a las 7"
+      ],
+      "explicacion": "Dibujo termina a las cinco y música empieza una hora después."
+    },
+    {
+      "pregunta": "El taller empieza a las 6 y el camino dura media hora. ¿A qué hora debes salir para llegar justo al empezar?",
+      "correcta": "A las cinco y media",
+      "incorrectas": [
+        "A las seis y media",
+        "A las cinco"
+      ],
+      "explicacion": "Hay que restar la media hora del camino a la hora de comienzo."
+    },
+    {
+      "pregunta": "Un tren de juguete pasa a las 4, a las 4 y cuarto y a las 4 y media. Llegas a las 4 y cinco. ¿Cuánto esperas al siguiente?",
+      "correcta": "10 minutos",
+      "incorrectas": [
+        "5 minutos",
+        "15 minutos"
+      ],
+      "explicacion": "Desde las cuatro y cinco hasta las cuatro y cuarto pasan diez minutos."
+    },
+    {
+      "pregunta": "Un cuento grabado empieza a las once y media de la noche y dura una hora. ¿A qué hora termina?",
+      "correcta": "A las doce y media de la madrugada",
+      "incorrectas": [
+        "A las once y media",
+        "A la una y media"
+      ],
+      "explicacion": "Media hora llega hasta medianoche y la otra media llega a las doce y media de la madrugada."
+    },
+    {
+      "pregunta": "Hoy cumple 8 años Julia. ¿Cuántos años tenía ayer?",
+      "correcta": "7",
+      "incorrectas": [
+        "8",
+        "9"
+      ],
+      "explicacion": "El día anterior a cumplir ocho años todavía tenía siete."
+    },
+    {
+      "pregunta": "El club de dibujo abre lunes y jueves. El de baile abre martes y jueves. ¿Qué día puedes encontrar abiertos los dos?",
+      "correcta": "Jueves",
+      "incorrectas": [
+        "Lunes",
+        "Martes"
+      ],
+      "explicacion": "El jueves aparece en los dos horarios."
+    },
+    {
+      "pregunta": "Dos personas necesitan pegar su trabajo durante 3 minutos cada una y solo hay una barra que deben usar por separado. ¿Cuánto tardan como mínimo entre las dos?",
+      "correcta": "6 minutos",
+      "incorrectas": [
+        "3 minutos",
+        "9 minutos"
+      ],
+      "explicacion": "Con una sola barra se turnan: tres minutos primero y tres después."
+    },
+    {
+      "pregunta": "La madre de Leo es hija de Marta. ¿Qué es Marta para Leo?",
+      "correcta": "Su abuela",
+      "incorrectas": [
+        "Su hermana",
+        "Su hija"
+      ],
+      "explicacion": "La madre de la madre de Leo es su abuela."
+    },
+    {
+      "pregunta": "En un juego gana quien suma más puntos. Eva suma 8, Luis suma 8 y Nora suma 6. ¿Quién queda en primer lugar?",
+      "correcta": "Eva y Luis empatados",
+      "incorrectas": [
+        "Solo Eva",
+        "Solo Nora"
+      ],
+      "explicacion": "Los dos resultados más altos son iguales, así que comparten el primer puesto."
+    },
+    {
+      "pregunta": "En un juego, una cesta azul da 2 puntos y una roja da 1. Logras dos azules y una roja. ¿Cuántos puntos consigues?",
+      "correcta": "5",
+      "incorrectas": [
+        "3",
+        "6"
+      ],
+      "explicacion": "Las dos cestas azules suman cuatro puntos y la roja añade uno."
+    },
+    {
+      "pregunta": "Para superar una prueba debes tocar tres campanas distintas. Tocas tres veces la campana roja y ninguna otra. ¿Has superado la prueba?",
+      "correcta": "No, faltan otras dos campanas",
+      "incorrectas": [
+        "Sí, has dado tres toques",
+        "Sí, porque repetiste la roja"
+      ],
+      "explicacion": "Repetir una campana no cuenta como tocar tres campanas diferentes."
+    },
+    {
+      "pregunta": "En un dibujo hay un círculo grande y otro pequeño. Amplías todo el dibujo al doble. ¿Cuál de los dos queda más grande?",
+      "correcta": "El que ya era grande",
+      "incorrectas": [
+        "El que era pequeño",
+        "Ahora son iguales"
+      ],
+      "explicacion": "Al ampliar ambos por igual, se conserva cuál de ellos es mayor."
+    },
+    {
+      "pregunta": "Con las tarjetas 2 y 7 formas un número de dos cifras usando ambas una vez. ¿Cuál es el mayor que puedes formar?",
+      "correcta": "72",
+      "incorrectas": [
+        "27",
+        "77"
+      ],
+      "explicacion": "La cifra mayor va en el lugar de las decenas para obtener el número mayor."
+    },
+    {
+      "pregunta": "Una máquina muestra tres cifras: cuatro, cero y dos, en ese orden. ¿Qué número muestra?",
+      "correcta": "402",
+      "incorrectas": [
+        "42",
+        "420"
+      ],
+      "explicacion": "El cero ocupa el lugar de las decenas entre el cuatro y el dos."
+    },
+    {
+      "pregunta": "Una máquina duplica las fichas que metes y después añade una. Si salen 9, ¿cuántas metiste?",
+      "correcta": "4",
+      "incorrectas": [
+        "5",
+        "8"
+      ],
+      "explicacion": "Quitando la ficha añadida quedan ocho, que son el doble de cuatro."
+    },
+    {
+      "pregunta": "Tienes 8 fichas para comprar material. Una hoja cuesta 3 y un lápiz cuesta 2. ¿Qué compra puedes pagar?",
+      "correcta": "Dos hojas y un lápiz",
+      "incorrectas": [
+        "Tres hojas",
+        "Una hoja y tres lápices"
+      ],
+      "explicacion": "Dos hojas y un lápiz cuestan ocho fichas, y las otras compras cuestan nueve."
+    },
+    {
+      "pregunta": "Un hueco rectangular mide 2 casillas de ancho y 3 de alto. Una pieza mide 3 de ancho y 2 de alto. ¿Cómo puede encajar sin doblarse?",
+      "correcta": "Girándola un cuarto de vuelta",
+      "incorrectas": [
+        "Poniéndola en la misma orientación",
+        "Girándola una vuelta entera"
+      ],
+      "explicacion": "Un cuarto de vuelta intercambia el ancho y el alto de la pieza."
+    },
+    {
+      "pregunta": "Dibujas un cuadrado y lo divides en cuatro cuadrados iguales con una cruz. Contando el grande y los pequeños, ¿cuántos cuadrados hay?",
+      "correcta": "5",
+      "incorrectas": [
+        "4",
+        "6"
+      ],
+      "explicacion": "Hay cuatro cuadrados pequeños y un cuadrado grande que los contiene."
+    },
+    {
+      "pregunta": "Alineas tres fichas de pie, una detrás de otra, del mismo tamaño. Desde delante solo ves la primera. ¿Cuántas hay realmente?",
+      "correcta": "3",
+      "incorrectas": [
+        "1",
+        "No queda ninguna"
+      ],
+      "explicacion": "Las fichas de detrás siguen estando aunque la primera las oculte."
+    },
+    {
+      "pregunta": "En un camino de dominó, el extremo libre tiene 4 puntos. Debes unir una ficha con 4 y 6 puntos. ¿Qué número quedará en el nuevo extremo?",
+      "correcta": "6",
+      "incorrectas": [
+        "4",
+        "10"
+      ],
+      "explicacion": "La mitad con cuatro se une al extremo y queda libre la mitad con seis."
+    },
+    {
+      "pregunta": "En un dado de este juego las caras opuestas suman 7. Si arriba hay un 2, ¿qué número hay abajo?",
+      "correcta": "5",
+      "incorrectas": [
+        "2",
+        "6"
+      ],
+      "explicacion": "El número opuesto al dos tiene que completar siete."
+    },
+    {
+      "pregunta": "Debes elegir una ficha que sea roja y redonda. Hay un círculo rojo, un cuadrado rojo y un círculo azul. ¿Cuál cumple las dos pistas?",
+      "correcta": "El círculo rojo",
+      "incorrectas": [
+        "El cuadrado rojo",
+        "El círculo azul"
+      ],
+      "explicacion": "Solo el círculo rojo cumple a la vez la forma y el color pedidos."
+    },
+    {
+      "pregunta": "Una nota dice: «Todas estas fichas son verdes». Ves nueve verdes y una roja. ¿Es correcta la nota?",
+      "correcta": "No, la roja la contradice",
+      "incorrectas": [
+        "Sí, porque hay más verdes",
+        "Sí, si la roja es pequeña"
+      ],
+      "explicacion": "Basta una ficha de otro color para que no sean todas verdes."
+    },
+    {
+      "pregunta": "Una máquina transforma un círculo en un cuadrado y un cuadrado en un triángulo. Metes un círculo y vuelves a meter lo que sale. ¿Qué sale la segunda vez?",
+      "correcta": "Un triángulo",
+      "incorrectas": [
+        "Un círculo",
+        "Un cuadrado"
+      ],
+      "explicacion": "El círculo se transforma primero en cuadrado y el cuadrado después en triángulo."
+    },
+    {
+      "pregunta": "Un robot sigue la última orden que recibe antes de arrancar. Le dices «gira», luego «salta» y al final «para». ¿Qué hará al arrancar?",
+      "correcta": "Pararse",
+      "incorrectas": [
+        "Girar",
+        "Saltar"
+      ],
+      "explicacion": "La regla de este robot da prioridad a la última orden recibida."
+    },
+    {
+      "pregunta": "Dos tartas iguales se reparten por separado: una en tres trozos iguales y otra en seis. ¿De cuál sale más grande cada trozo?",
+      "correcta": "De la dividida en tres",
+      "incorrectas": [
+        "De la dividida en seis",
+        "Salen iguales"
+      ],
+      "explicacion": "Al repartir el mismo tamaño entre menos trozos, cada trozo es mayor."
+    },
+    {
+      "pregunta": "Un mosaico tiene cinco partes iguales y ya has pintado cuatro. ¿Qué parte del mosaico queda sin pintar?",
+      "correcta": "Una quinta parte",
+      "incorrectas": [
+        "Cuatro quintas partes",
+        "La mitad"
+      ],
+      "explicacion": "De las cinco partes iguales solo falta una."
+    },
+    {
+      "pregunta": "Una mezcla para cuatro figuras necesita dos vasos de arena. Manteniendo la receta, ¿cuántos vasos necesitas para ocho figuras?",
+      "correcta": "4 vasos",
+      "incorrectas": [
+        "2 vasos",
+        "8 vasos"
+      ],
+      "explicacion": "Para hacer el doble de figuras necesitas el doble de arena."
+    },
+    {
+      "pregunta": "Tres cajas tienen 2, 4 y 6 cuentas. Juntas todas las cuentas y las repartes por igual entre las tres cajas. ¿Cuántas quedan en cada una?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "6"
+      ],
+      "explicacion": "Las doce cuentas se reparten en tres grupos iguales de cuatro."
+    },
+    {
+      "pregunta": "Una estación de juguete registra temperaturas de 12, 15 y 20 grados durante el día. ¿Cuántos grados separan la menor de la mayor?",
+      "correcta": "8 grados",
+      "incorrectas": [
+        "5 grados",
+        "32 grados"
+      ],
+      "explicacion": "La diferencia entre veinte y doce es de ocho grados."
+    },
+    {
+      "pregunta": "Pones un lápiz sobre una regla. Una punta coincide con el 2 y la otra con el 9, en centímetros. ¿Cuánto mide el lápiz?",
+      "correcta": "7 centímetros",
+      "incorrectas": [
+        "9 centímetros",
+        "11 centímetros"
+      ],
+      "explicacion": "La longitud se obtiene restando las marcas de sus dos extremos."
+    },
+    {
+      "pregunta": "Pones dos tiras de 5 centímetros en línea, pero un extremo tapa 2 centímetros de la otra tira. ¿Cuánto mide el conjunto de punta a punta?",
+      "correcta": "8 centímetros",
+      "incorrectas": [
+        "10 centímetros",
+        "12 centímetros"
+      ],
+      "explicacion": "Los dos centímetros superpuestos solo se cuentan una vez en la longitud total."
+    },
+    {
+      "pregunta": "En un reloj de agujas, la aguja larga da una vuelta completa en una hora. En ese tiempo, ¿la corta da también una vuelta completa?",
+      "correcta": "No, avanza solo parte de la vuelta",
+      "incorrectas": [
+        "Sí, da una vuelta completa",
+        "No, da doce vueltas completas"
+      ],
+      "explicacion": "La aguja corta tarda doce horas en completar su vuelta."
+    },
+    {
+      "pregunta": "Dos dibujos deben terminarse a las 6. A una persona le quedan 10 minutos y a otra 20. Si ambas empiezan ahora a las 5 y media, ¿quién puede acabar a tiempo?",
+      "correcta": "Las dos",
+      "incorrectas": [
+        "Solo la de diez minutos",
+        "Ninguna"
+      ],
+      "explicacion": "Hasta las seis quedan treinta minutos, suficientes para cualquiera de las dos."
+    },
+    {
+      "pregunta": "Quieres distinguir dos cintas que miden casi igual: una 10 centímetros y otra 10 centímetros y 2 milímetros. ¿Qué regla ayuda más?",
+      "correcta": "Una con marcas de milímetros",
+      "incorrectas": [
+        "Una con solo marcas de metros",
+        "Una sin marcas"
+      ],
+      "explicacion": "Las marcas de milímetros permiten ver diferencias pequeñas de longitud."
+    },
+    {
+      "pregunta": "Tres varillas miden 2, 2 y 5 centímetros. ¿Puedes unirlas por las puntas para cerrar un triángulo sin doblarlas?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí, queda un triángulo grande",
+        "Sí, queda un triángulo pequeño"
+      ],
+      "explicacion": "Las dos cortas juntas no alcanzan la longitud de la larga para cerrar la figura."
+    },
+    {
+      "pregunta": "Tres caras de un cubo se encuentran en una misma esquina. ¿Cómo llamamos a ese punto de encuentro?",
+      "correcta": "Vértice",
+      "incorrectas": [
+        "Centro de una cara",
+        "Lado de un círculo"
+      ],
+      "explicacion": "En un cubo, tres caras se juntan en cada vértice."
+    },
+    {
+      "pregunta": "Apoyas la base redonda de un cilindro en pintura y la estampas en papel, sin moverla de lado. ¿Qué forma deja?",
+      "correcta": "Círculo",
+      "incorrectas": [
+        "Triángulo",
+        "Estrella"
+      ],
+      "explicacion": "La base circular del cilindro deja una huella con forma de círculo."
+    },
+    {
+      "pregunta": "Tres zonas de un dibujo comparten bordes: cada una toca las otras dos. Quieres que las zonas vecinas tengan colores distintos. ¿Cuál es el menor número de colores necesario?",
+      "correcta": "3",
+      "incorrectas": [
+        "1",
+        "2"
+      ],
+      "explicacion": "Cada zona toca a las otras dos, así que las tres necesitan colores diferentes."
+    },
+    {
+      "pregunta": "Sacas una ficha sin mirar y todas son igual de fáciles de sacar. ¿Qué bolsa da más posibilidades de obtener roja?",
+      "correcta": "La de cinco rojas y una azul",
+      "incorrectas": [
+        "La de una roja y cinco azules",
+        "Las dos por igual"
+      ],
+      "explicacion": "Con el mismo total de fichas, más fichas rojas dan más posibilidades de sacar una."
+    },
+    {
+      "pregunta": "Una bolsa contiene dos fichas rojas y una azul. Sacas la azul y la dejas fuera. ¿Qué color tendrá cualquier ficha que saques después?",
+      "correcta": "Rojo",
+      "incorrectas": [
+        "Azul",
+        "Puede ser verde"
+      ],
+      "explicacion": "Al sacar la única azul, dentro solo quedan las dos rojas."
+    },
+    {
+      "pregunta": "En un juego salen estos dibujos: sol, nube, sol, luna, sol. ¿Qué dibujo ha salido más veces?",
+      "correcta": "Sol",
+      "incorrectas": [
+        "Nube",
+        "Luna"
+      ],
+      "explicacion": "El sol aparece tres veces y los otros dibujos solo una vez cada uno."
+    },
+    {
+      "pregunta": "Una moneda de juego puede caer en estrella o círculo en cada lanzamiento. Ha salido estrella tres veces. ¿Está obligada a salir círculo la siguiente?",
+      "correcta": "No, puede repetirse estrella",
+      "incorrectas": [
+        "Sí, siempre toca cambiar",
+        "Sí, porque ya salió tres veces"
+      ],
+      "explicacion": "Los lanzamientos no siguen un turno obligatorio entre las dos caras."
+    },
+    {
+      "pregunta": "Ordenas primero todas las fichas rojas y luego las azules. Dentro de cada color, van de menor a mayor. ¿Qué va primero: una roja grande o una azul pequeña?",
+      "correcta": "La roja grande",
+      "incorrectas": [
+        "La azul pequeña",
+        "Las dos ocupan el mismo sitio"
+      ],
+      "explicacion": "La regla coloca antes el color rojo y solo después compara tamaños dentro de ese color."
+    },
+    {
+      "pregunta": "Piensas un número del 1 al 7. Puedo preguntar si es mayor, menor o igual a un número. ¿Por cuál conviene empezar para dejar como máximo tres posibilidades si no acierto?",
+      "correcta": "Por el 4",
+      "incorrectas": [
+        "Por el 1",
+        "Por el 7"
+      ],
+      "explicacion": "El cuatro divide los otros números en dos grupos de tres."
+    },
+    {
+      "pregunta": "Hay cuatro fichas. En cada turno se retiran una o dos y gana quien coge la última. Empiezas tú. ¿Cuántas retiras para poder ganar después haga lo que haga la otra persona?",
+      "correcta": "Una",
+      "incorrectas": [
+        "Dos",
+        "Las cuatro"
+      ],
+      "explicacion": "Al dejar tres, la otra persona deja una o dos y podrás coger las últimas."
+    },
+    {
+      "pregunta": "Un laberinto se divide en dos caminos. El rojo acaba en una pared y no permite girar; el verde llega a la salida. Si no puedes retroceder, ¿por cuál empiezas?",
+      "correcta": "Por el verde",
+      "incorrectas": [
+        "Por el rojo",
+        "Da igual cualquiera"
+      ],
+      "explicacion": "Elegir el camino sin salida te impediría terminar al no poder volver atrás."
+    },
+    {
+      "pregunta": "Para hacer una tarjeta debes dibujar antes de decorar y decorar antes de guardarla. ¿Qué orden cumple ambas condiciones?",
+      "correcta": "Dibujar, decorar, guardar",
+      "incorrectas": [
+        "Decorar, guardar, dibujar",
+        "Guardar, dibujar, decorar"
+      ],
+      "explicacion": "El dibujo tiene que estar antes de la decoración y esta antes de guardar la tarjeta."
+    },
+    {
+      "pregunta": "En un mostrador se atiende por orden de llegada. Esperan Eva y Leo. Llega Nora después. Si nadie se va antes, ¿a quién atienden antes que a Nora?",
+      "correcta": "A Eva y a Leo",
+      "incorrectas": [
+        "Solo a Eva",
+        "A nadie"
+      ],
+      "explicacion": "Quienes llegaron antes conservan su turno delante de Nora."
+    },
+    {
+      "pregunta": "Apilas tres platos: primero el azul, después el rojo y encima el verde. Solo puedes sacar platos desde arriba. ¿Cuál sale el último?",
+      "correcta": "El azul",
+      "incorrectas": [
+        "El rojo",
+        "El verde"
+      ],
+      "explicacion": "El plato colocado primero queda abajo y sale después de los demás."
+    },
+    {
+      "pregunta": "Dos equipos recogen cuentas. El primero tiene dos personas y recoge seis; el segundo tiene cuatro y recoge ocho. Reparten dentro de cada equipo por igual. ¿Quién recibe más cuentas?",
+      "correcta": "Cada persona del primer equipo",
+      "incorrectas": [
+        "Cada persona del segundo equipo",
+        "Todos reciben lo mismo"
+      ],
+      "explicacion": "En el primero tocan tres cuentas por persona y en el segundo tocan dos."
+    },
+    {
+      "pregunta": "Tienes un molde rígido que copia una mano derecha, con su palma y su dorso. Sin deformarlo, ¿basta con girarlo para convertirlo en una mano izquierda?",
+      "correcta": "No, son formas en espejo",
+      "incorrectas": [
+        "Sí, con una vuelta completa",
+        "Sí, con dos vueltas completas"
+      ],
+      "explicacion": "Girar una forma rígida no la convierte en su imagen en espejo."
+    },
+    {
+      "pregunta": "Hay tres asientos en fila. Para dejar al menos un asiento vacío entre cada dos personas, ¿cuántas pueden sentarse como máximo?",
+      "correcta": "2",
+      "incorrectas": [
+        "3",
+        "1"
+      ],
+      "explicacion": "Pueden ocuparse los dos extremos dejando libre el asiento central."
+    },
+    {
+      "pregunta": "Ana y Leo se miran de frente. Una pelota queda a la derecha de Ana. ¿Queda también a la derecha de Leo?",
+      "correcta": "No, queda a su izquierda",
+      "incorrectas": [
+        "Sí, a su derecha",
+        "Queda detrás de los dos"
+      ],
+      "explicacion": "Al mirarse de frente, sus lados derecho e izquierdo apuntan en sentidos contrarios."
+    },
+    {
+      "pregunta": "Un robot mira hacia la puerta y la ventana queda a su derecha. Gira a la derecha y avanza recto. ¿Hacia qué se dirige?",
+      "correcta": "Hacia la ventana",
+      "incorrectas": [
+        "Hacia la puerta",
+        "Hacia el lado contrario a la ventana"
+      ],
+      "explicacion": "El giro pone al robot mirando hacia donde antes tenía su lado derecho."
+    },
+    {
+      "pregunta": "Para ir de casa al taller puedes ir directo en 8 minutos o pasar por la plaza: 3 minutos hasta ella y 4 más hasta el taller. ¿Qué ruta tarda menos?",
+      "correcta": "La que pasa por la plaza",
+      "incorrectas": [
+        "La directa",
+        "Tardan lo mismo"
+      ],
+      "explicacion": "La ruta por la plaza suma siete minutos, uno menos que la directa."
+    },
+    {
+      "pregunta": "Hay tres islas de juguete: A está unida a B por un puente y C no tiene ninguno. ¿Dónde añades un solo puente para poder ir andando entre las tres?",
+      "correcta": "Entre B y C",
+      "incorrectas": [
+        "Entre A y B otra vez",
+        "Dentro de C, sin llegar a otra isla"
+      ],
+      "explicacion": "Un puente desde C hasta una de las otras islas la conecta con el grupo."
+    },
+    {
+      "pregunta": "Un camino va de la casa al árbol y del árbol a la fuente; no hay más conexiones. Empiezas en el árbol. ¿Puedes visitar la casa y la fuente sin pasar otra vez por el árbol?",
+      "correcta": "No",
+      "incorrectas": [
+        "Sí, empezando por la casa",
+        "Sí, empezando por la fuente"
+      ],
+      "explicacion": "Para pasar de un extremo al otro tendrías que cruzar de nuevo el árbol."
+    },
+    {
+      "pregunta": "Dos muñecos están separados por seis casillas y avanzan uno hacia el otro. En cada turno, uno avanza dos casillas y el otro una. ¿Tras cuántos turnos se encuentran?",
+      "correcta": "2",
+      "incorrectas": [
+        "3",
+        "6"
+      ],
+      "explicacion": "En cada turno reducen juntos tres casillas de separación."
+    },
+    {
+      "pregunta": "Un tren de juguete mide dos casillas y un puente mide tres. Cuando la cabeza empieza a entrar, ¿cuántas casillas debe avanzar para que salga también la cola?",
+      "correcta": "5",
+      "incorrectas": [
+        "3",
+        "2"
+      ],
+      "explicacion": "La cabeza recorre las tres casillas del puente y las dos que mide el tren."
+    },
+    {
+      "pregunta": "Quieres probar si una rampa más alta hace llegar más lejos al mismo coche. ¿Qué conviene cambiar entre las pruebas?",
+      "correcta": "Solo la altura de la rampa",
+      "incorrectas": [
+        "La rampa y también el coche",
+        "El coche y también el suelo"
+      ],
+      "explicacion": "Al cambiar una sola cosa resulta más fácil estudiar su efecto."
+    },
+    {
+      "pregunta": "Alba guarda una ficha en la caja azul y sale. Bea la pasa a la roja sin que Alba lo vea. Si nadie la avisa, ¿en qué caja cree Alba que sigue la ficha?",
+      "correcta": "En la azul",
+      "incorrectas": [
+        "En la roja",
+        "En una verde"
+      ],
+      "explicacion": "Alba todavía cree que la ficha está donde ella la dejó."
+    },
+    {
+      "pregunta": "Una clave tiene tres cifras que deben sumar 10. Las dos primeras son 4 y 3. ¿Cuál debe ser la última?",
+      "correcta": "3",
+      "incorrectas": [
+        "4",
+        "7"
+      ],
+      "explicacion": "Las dos primeras suman siete y faltan tres para completar diez."
+    },
+    {
+      "pregunta": "El modelo de un código es 2413. Las copias dicen 2413, 2431 y 2143. ¿Cuál reproduce exactamente el modelo?",
+      "correcta": "2413",
+      "incorrectas": [
+        "2431",
+        "2143"
+      ],
+      "explicacion": "Para copiar un código hay que conservar tanto sus cifras como su orden."
+    },
+    {
+      "pregunta": "Una puerta necesita un código de dos dibujos. Eva sabe el primero y Leo sabe el segundo. Ninguno sabe el del otro. ¿Qué necesitan para formar el código completo?",
+      "correcta": "Juntar la información de ambos",
+      "incorrectas": [
+        "Repetir dos veces el dibujo de Eva",
+        "Repetir dos veces el dibujo de Leo"
+      ],
+      "explicacion": "Cada persona conoce una parte diferente del código completo."
+    },
+    {
+      "pregunta": "Un monedero tiene una moneda de un euro y otro tiene dos monedas de cincuenta céntimos. ¿Cuál guarda más dinero?",
+      "correcta": "Guardan lo mismo",
+      "incorrectas": [
+        "El de dos monedas",
+        "El de una moneda"
+      ],
+      "explicacion": "Dos monedas de cincuenta céntimos suman un euro, aunque sean más monedas."
+    },
+    {
+      "pregunta": "El lunes escribes una nota que dice «Abre el regalo mañana». El martes vuelves a leerla. Según la nota original, ¿qué día debes abrirlo?",
+      "correcta": "El martes",
+      "incorrectas": [
+        "El miércoles",
+        "Cada día que la leas"
+      ],
+      "explicacion": "Mañana se refiere al día después de cuando escribiste la indicación del lunes."
+    },
+    {
+      "pregunta": "El reloj de una sala va dos horas adelantado respecto al reloj que marca bien. Si el de la sala señala las 5, ¿qué hora es en realidad?",
+      "correcta": "Las 3",
+      "incorrectas": [
+        "Las 5",
+        "Las 7"
+      ],
+      "explicacion": "Para corregir un adelanto de dos horas hay que restarlas de la hora mostrada."
+    },
+    {
+      "pregunta": "El libro es de Nora. Se lo presta a Leo durante dos días y Leo lo guarda en su mochila. ¿De quién sigue siendo el libro?",
+      "correcta": "De Nora",
+      "incorrectas": [
+        "De Leo",
+        "De los dos por igual"
+      ],
+      "explicacion": "Prestar permite usar algo durante un tiempo sin cambiar quién es su dueño."
+    },
+    {
+      "pregunta": "Para elegir tela te enseñan un trocito cortado de una cortina. El trocito mide diez centímetros. ¿Demuestra eso que la cortina entera mide diez centímetros?",
+      "correcta": "No, es solo una muestra",
+      "incorrectas": [
+        "Sí, mide lo mismo que el trocito",
+        "Sí, si ambos son del mismo color"
+      ],
+      "explicacion": "Una muestra enseña una parte del material y no el tamaño del objeto entero."
+    },
+    {
+      "pregunta": "Con tres cuadrados iguales haces una fila recta. Después los colocas en forma de L, sin solaparlos. ¿Qué ocurre con la superficie cubierta?",
+      "correcta": "Sigue siendo la misma",
+      "incorrectas": [
+        "Aumenta por formar una esquina",
+        "Se reduce a dos cuadrados"
+      ],
+      "explicacion": "Los mismos tres cuadrados cubren la misma superficie aunque cambie la forma del conjunto."
+    },
+    {
+      "pregunta": "Formas un cuadrado con cuatro palitos. Quieres añadir otro cuadrado igual pegado a un lado del primero y compartir ese lado. ¿Cuántos palitos nuevos necesitas?",
+      "correcta": "3",
+      "incorrectas": [
+        "4",
+        "8"
+      ],
+      "explicacion": "El segundo cuadrado aprovecha un lado ya colocado y solo necesita otros tres."
+    },
+    {
+      "pregunta": "Un robot debe dar dos pasos hacia arriba y uno a la derecha, en el orden que elijas. ¿Cuántos órdenes distintos hay para esos tres pasos?",
+      "correcta": "3",
+      "incorrectas": [
+        "2",
+        "6"
+      ],
+      "explicacion": "El paso a la derecha puede ir primero, segundo o tercero, y los otros dos son iguales."
+    },
+    {
+      "pregunta": "Una excursión de juguete tiene diez minutos caminando, cinco descansando y otros diez caminando. ¿Cuánto tiempo pasa desde el inicio hasta el final?",
+      "correcta": "25 minutos",
+      "incorrectas": [
+        "20 minutos",
+        "15 minutos"
+      ],
+      "explicacion": "El tiempo total incluye tanto las dos caminatas como el descanso intermedio."
+    },
+    {
+      "pregunta": "Dos bolsas tienen cada una entre tres y cinco cuentas. Sin abrirlas, ¿cuál es el menor total posible entre las dos?",
+      "correcta": "6",
+      "incorrectas": [
+        "3",
+        "10"
+      ],
+      "explicacion": "El menor total ocurre cuando cada bolsa contiene su mínimo de tres cuentas."
     }
   ]
 }
