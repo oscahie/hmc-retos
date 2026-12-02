@@ -4,7 +4,7 @@
     {"id": "acertijos", "nombre": "Acertijos", "icono": "🤔", "niveles": 4, "voz_hasta": 2, "inicio": {"alex": 1, "abril": 2}},
     {"id": "verdad-o-mentira", "nombre": "¿Verdad o mentira?", "icono": "🤥", "niveles": 3, "voz_hasta": 2, "inicio": {"alex": 1, "abril": 2}},
     {"id": "animales", "nombre": "Animales", "icono": "🐾", "niveles": 3, "voz_hasta": 1, "inicio": {"alex": 1, "abril": 2}},
-    {"id": "ingles-practica", "nombre": "Inglés: palabras y frases", "icono": "💬", "niveles": 3, "voz_hasta": 2, "inicio": {"alex": 1, "abril": 2}},
-    {"id": "euskera", "nombre": "Euskera", "icono": "🗣️", "niveles": 3, "voz_hasta": 2, "inicio": {"alex": 1, "abril": 1}}
+    {"id": "ingles", "nombre": "Inglés", "icono": "🇬🇧", "tipo": "vocabulario", "idioma": "inglés", "niveles": 3, "voz_hasta": 0, "inicio": {"alex": 1, "abril": 1}},
+    {"id": "euskera", "nombre": "Euskera", "icono": "🟢", "tipo": "vocabulario", "idioma": "euskera", "niveles": 3, "voz_hasta": 0, "inicio": {"alex": 1, "abril": 1}}
   ]
 }

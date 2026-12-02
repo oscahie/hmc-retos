@@ -2,906 +2,506 @@
   "nivel": 1,
   "nombre": "Primeras palabras",
   "edad": "5-6",
-  "preguntas": [
-    {
-      "pregunta": "Hablando de colores, ¿cómo se dice «rojo» en euskera?",
-      "correcta": "gorri",
-      "incorrectas": [
-        "hori",
-        "beltz"
-      ],
-      "explicacion": "En euskera, «gorri» significa «rojo»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿qué significa «urdin» en euskera?",
-      "correcta": "azul",
-      "incorrectas": [
-        "verde",
-        "blanco"
-      ],
-      "explicacion": "En euskera, «urdin» significa «azul»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿cómo se dice «amarillo» en euskera?",
-      "correcta": "hori",
-      "incorrectas": [
-        "beltz",
-        "gris"
-      ],
-      "explicacion": "En euskera, «hori» significa «amarillo»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿qué significa «berde» en euskera?",
-      "correcta": "verde",
-      "incorrectas": [
-        "blanco",
-        "marrón"
-      ],
-      "explicacion": "En euskera, «berde» significa «verde»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿cómo se dice «negro» en euskera?",
-      "correcta": "beltz",
-      "incorrectas": [
-        "gris",
-        "arrosa"
-      ],
-      "explicacion": "En euskera, «beltz» significa «negro»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿qué significa «zuri» en euskera?",
-      "correcta": "blanco",
-      "incorrectas": [
-        "marrón",
-        "naranja"
-      ],
-      "explicacion": "En euskera, «zuri» significa «blanco»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿cómo se dice «gris» en euskera?",
-      "correcta": "gris",
-      "incorrectas": [
-        "arrosa",
-        "more"
-      ],
-      "explicacion": "En euskera, «gris» significa «gris»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿qué significa «marroi» en euskera?",
-      "correcta": "marrón",
-      "incorrectas": [
-        "naranja",
-        "rojo"
-      ],
-      "explicacion": "En euskera, «marroi» significa «marrón»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿cómo se dice «rosa» en euskera?",
-      "correcta": "arrosa",
-      "incorrectas": [
-        "more",
-        "urdin"
-      ],
-      "explicacion": "En euskera, «arrosa» significa «rosa»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿qué significa «laranja» en euskera?",
-      "correcta": "naranja",
-      "incorrectas": [
-        "rojo",
-        "amarillo"
-      ],
-      "explicacion": "En euskera, «laranja» significa «naranja»."
-    },
-    {
-      "pregunta": "Hablando de colores, ¿cómo se dice «morado» en euskera?",
-      "correcta": "more",
-      "incorrectas": [
-        "urdin",
-        "berde"
-      ],
-      "explicacion": "En euskera, «more» significa «morado»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «zero» en euskera?",
-      "correcta": "cero",
-      "incorrectas": [
-        "dos",
-        "cuatro"
-      ],
-      "explicacion": "En euskera, «zero» significa «cero»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «uno» en euskera?",
-      "correcta": "bat",
-      "incorrectas": [
-        "hiru",
-        "bost"
-      ],
-      "explicacion": "En euskera, «bat» significa «uno»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «bi» en euskera?",
-      "correcta": "dos",
-      "incorrectas": [
-        "cuatro",
-        "seis"
-      ],
-      "explicacion": "En euskera, «bi» significa «dos»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «tres» en euskera?",
-      "correcta": "hiru",
-      "incorrectas": [
-        "bost",
-        "zazpi"
-      ],
-      "explicacion": "En euskera, «hiru» significa «tres»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «lau» en euskera?",
-      "correcta": "cuatro",
-      "incorrectas": [
-        "seis",
-        "ocho"
-      ],
-      "explicacion": "En euskera, «lau» significa «cuatro»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «cinco» en euskera?",
-      "correcta": "bost",
-      "incorrectas": [
-        "zazpi",
-        "bederatzi"
-      ],
-      "explicacion": "En euskera, «bost» significa «cinco»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «sei» en euskera?",
-      "correcta": "seis",
-      "incorrectas": [
-        "ocho",
-        "diez"
-      ],
-      "explicacion": "En euskera, «sei» significa «seis»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «siete» en euskera?",
-      "correcta": "zazpi",
-      "incorrectas": [
-        "bederatzi",
-        "hamaika"
-      ],
-      "explicacion": "En euskera, «zazpi» significa «siete»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «zortzi» en euskera?",
-      "correcta": "ocho",
-      "incorrectas": [
-        "diez",
-        "doce"
-      ],
-      "explicacion": "En euskera, «zortzi» significa «ocho»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «nueve» en euskera?",
-      "correcta": "bederatzi",
-      "incorrectas": [
-        "hamaika",
-        "hamahiru"
-      ],
-      "explicacion": "En euskera, «bederatzi» significa «nueve»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «hamar» en euskera?",
-      "correcta": "diez",
-      "incorrectas": [
-        "doce",
-        "catorce"
-      ],
-      "explicacion": "En euskera, «hamar» significa «diez»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «once» en euskera?",
-      "correcta": "hamaika",
-      "incorrectas": [
-        "hamahiru",
-        "hamabost"
-      ],
-      "explicacion": "En euskera, «hamaika» significa «once»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «hamabi» en euskera?",
-      "correcta": "doce",
-      "incorrectas": [
-        "catorce",
-        "dieciséis"
-      ],
-      "explicacion": "En euskera, «hamabi» significa «doce»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «trece» en euskera?",
-      "correcta": "hamahiru",
-      "incorrectas": [
-        "hamabost",
-        "hamazazpi"
-      ],
-      "explicacion": "En euskera, «hamahiru» significa «trece»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «hamalau» en euskera?",
-      "correcta": "catorce",
-      "incorrectas": [
-        "dieciséis",
-        "dieciocho"
-      ],
-      "explicacion": "En euskera, «hamalau» significa «catorce»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «quince» en euskera?",
-      "correcta": "hamabost",
-      "incorrectas": [
-        "hamazazpi",
-        "hemeretzi"
-      ],
-      "explicacion": "En euskera, «hamabost» significa «quince»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «hamasei» en euskera?",
-      "correcta": "dieciséis",
-      "incorrectas": [
-        "dieciocho",
-        "veinte"
-      ],
-      "explicacion": "En euskera, «hamasei» significa «dieciséis»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «diecisiete» en euskera?",
-      "correcta": "hamazazpi",
-      "incorrectas": [
-        "hemeretzi",
-        "zero"
-      ],
-      "explicacion": "En euskera, «hamazazpi» significa «diecisiete»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «hemezortzi» en euskera?",
-      "correcta": "dieciocho",
-      "incorrectas": [
-        "veinte",
-        "uno"
-      ],
-      "explicacion": "En euskera, «hemezortzi» significa «dieciocho»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿cómo se dice «diecinueve» en euskera?",
-      "correcta": "hemeretzi",
-      "incorrectas": [
-        "zero",
-        "bi"
-      ],
-      "explicacion": "En euskera, «hemeretzi» significa «diecinueve»."
-    },
-    {
-      "pregunta": "Hablando de números, ¿qué significa «hogei» en euskera?",
-      "correcta": "veinte",
-      "incorrectas": [
-        "uno",
-        "tres"
-      ],
-      "explicacion": "En euskera, «hogei» significa «veinte»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «perro» en euskera?",
-      "correcta": "txakur",
-      "incorrectas": [
-        "behi",
-        "ardi"
-      ],
-      "explicacion": "En euskera, «txakur» significa «perro»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «katu» en euskera?",
-      "correcta": "gato",
-      "incorrectas": [
-        "caballo",
-        "cerdo"
-      ],
-      "explicacion": "En euskera, «katu» significa «gato»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «vaca» en euskera?",
-      "correcta": "behi",
-      "incorrectas": [
-        "ardi",
-        "oilo"
-      ],
-      "explicacion": "En euskera, «behi» significa «vaca»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «zaldi» en euskera?",
-      "correcta": "caballo",
-      "incorrectas": [
-        "cerdo",
-        "gallo"
-      ],
-      "explicacion": "En euskera, «zaldi» significa «caballo»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «oveja» en euskera?",
-      "correcta": "ardi",
-      "incorrectas": [
-        "oilo",
-        "ahate"
-      ],
-      "explicacion": "En euskera, «ardi» significa «oveja»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «txerri» en euskera?",
-      "correcta": "cerdo",
-      "incorrectas": [
-        "gallo",
-        "conejo"
-      ],
-      "explicacion": "En euskera, «txerri» significa «cerdo»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «gallina» en euskera?",
-      "correcta": "oilo",
-      "incorrectas": [
-        "ahate",
-        "sagu"
-      ],
-      "explicacion": "En euskera, «oilo» significa «gallina»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «oilar» en euskera?",
-      "correcta": "gallo",
-      "incorrectas": [
-        "conejo",
-        "pájaro"
-      ],
-      "explicacion": "En euskera, «oilar» significa «gallo»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «pato» en euskera?",
-      "correcta": "ahate",
-      "incorrectas": [
-        "sagu",
-        "arrain"
-      ],
-      "explicacion": "En euskera, «ahate» significa «pato»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «untxi» en euskera?",
-      "correcta": "conejo",
-      "incorrectas": [
-        "pájaro",
-        "hormiga"
-      ],
-      "explicacion": "En euskera, «untxi» significa «conejo»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «ratón» en euskera?",
-      "correcta": "sagu",
-      "incorrectas": [
-        "arrain",
-        "erle"
-      ],
-      "explicacion": "En euskera, «sagu» significa «ratón»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «txori» en euskera?",
-      "correcta": "pájaro",
-      "incorrectas": [
-        "hormiga",
-        "mariposa"
-      ],
-      "explicacion": "En euskera, «txori» significa «pájaro»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «pez» en euskera?",
-      "correcta": "arrain",
-      "incorrectas": [
-        "erle",
-        "armiarma"
-      ],
-      "explicacion": "En euskera, «arrain» significa «pez»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «inurri» en euskera?",
-      "correcta": "hormiga",
-      "incorrectas": [
-        "mariposa",
-        "rana"
-      ],
-      "explicacion": "En euskera, «inurri» significa «hormiga»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «abeja» en euskera?",
-      "correcta": "erle",
-      "incorrectas": [
-        "armiarma",
-        "dortoka"
-      ],
-      "explicacion": "En euskera, «erle» significa «abeja»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «tximeleta» en euskera?",
-      "correcta": "mariposa",
-      "incorrectas": [
-        "rana",
-        "elefante"
-      ],
-      "explicacion": "En euskera, «tximeleta» significa «mariposa»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «araña» en euskera?",
-      "correcta": "armiarma",
-      "incorrectas": [
-        "dortoka",
-        "txakur"
-      ],
-      "explicacion": "En euskera, «armiarma» significa «araña»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «igel» en euskera?",
-      "correcta": "rana",
-      "incorrectas": [
-        "elefante",
-        "gato"
-      ],
-      "explicacion": "En euskera, «igel» significa «rana»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿cómo se dice «tortuga» en euskera?",
-      "correcta": "dortoka",
-      "incorrectas": [
-        "txakur",
-        "behi"
-      ],
-      "explicacion": "En euskera, «dortoka» significa «tortuga»."
-    },
-    {
-      "pregunta": "Hablando de animales, ¿qué significa «elefante» en euskera?",
-      "correcta": "elefante",
-      "incorrectas": [
-        "gato",
-        "caballo"
-      ],
-      "explicacion": "En euskera, «elefante» significa «elefante»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «cabeza» en euskera?",
-      "correcta": "buru",
-      "incorrectas": [
-        "belarri",
-        "aho"
-      ],
-      "explicacion": "En euskera, «buru» significa «cabeza»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «begi» en euskera?",
-      "correcta": "ojo",
-      "incorrectas": [
-        "nariz",
-        "lengua"
-      ],
-      "explicacion": "En euskera, «begi» significa «ojo»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «oreja» en euskera?",
-      "correcta": "belarri",
-      "incorrectas": [
-        "aho",
-        "hortz"
-      ],
-      "explicacion": "En euskera, «belarri» significa «oreja»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «sudur» en euskera?",
-      "correcta": "nariz",
-      "incorrectas": [
-        "lengua",
-        "mano"
-      ],
-      "explicacion": "En euskera, «sudur» significa «nariz»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «boca» en euskera?",
-      "correcta": "aho",
-      "incorrectas": [
-        "hortz",
-        "hatz"
-      ],
-      "explicacion": "En euskera, «aho» significa «boca»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «mihi» en euskera?",
-      "correcta": "lengua",
-      "incorrectas": [
-        "mano",
-        "pie"
-      ],
-      "explicacion": "En euskera, «mihi» significa «lengua»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «diente» en euskera?",
-      "correcta": "hortz",
-      "incorrectas": [
-        "hatz",
-        "hanka"
-      ],
-      "explicacion": "En euskera, «hortz» significa «diente»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «esku» en euskera?",
-      "correcta": "mano",
-      "incorrectas": [
-        "pie",
-        "brazo"
-      ],
-      "explicacion": "En euskera, «esku» significa «mano»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «dedo» en euskera?",
-      "correcta": "hatz",
-      "incorrectas": [
-        "hanka",
-        "ile"
-      ],
-      "explicacion": "En euskera, «hatz» significa «dedo»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «oin» en euskera?",
-      "correcta": "pie",
-      "incorrectas": [
-        "brazo",
-        "espalda"
-      ],
-      "explicacion": "En euskera, «oin» significa «pie»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «pierna» en euskera?",
-      "correcta": "hanka",
-      "incorrectas": [
-        "ile",
-        "sabel"
-      ],
-      "explicacion": "En euskera, «hanka» significa «pierna»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «beso» en euskera?",
-      "correcta": "brazo",
-      "incorrectas": [
-        "espalda",
-        "cuello"
-      ],
-      "explicacion": "En euskera, «beso» significa «brazo»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «pelo» en euskera?",
-      "correcta": "ile",
-      "incorrectas": [
-        "sabel",
-        "belaun"
-      ],
-      "explicacion": "En euskera, «ile» significa «pelo»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «bizkar» en euskera?",
-      "correcta": "espalda",
-      "incorrectas": [
-        "cuello",
-        "cara"
-      ],
-      "explicacion": "En euskera, «bizkar» significa «espalda»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «barriga» en euskera?",
-      "correcta": "sabel",
-      "incorrectas": [
-        "belaun",
-        "buru"
-      ],
-      "explicacion": "En euskera, «sabel» significa «barriga»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «lepo» en euskera?",
-      "correcta": "cuello",
-      "incorrectas": [
-        "cara",
-        "ojo"
-      ],
-      "explicacion": "En euskera, «lepo» significa «cuello»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿cómo se dice «rodilla» en euskera?",
-      "correcta": "belaun",
-      "incorrectas": [
-        "buru",
-        "belarri"
-      ],
-      "explicacion": "En euskera, «belaun» significa «rodilla»."
-    },
-    {
-      "pregunta": "Hablando del cuerpo humano, ¿qué significa «aurpegi» en euskera?",
-      "correcta": "cara",
-      "incorrectas": [
-        "ojo",
-        "nariz"
-      ],
-      "explicacion": "En euskera, «aurpegi» significa «cara»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿cómo se dice «padre» en euskera?",
-      "correcta": "aita",
-      "incorrectas": [
-        "aitona",
-        "familia"
-      ],
-      "explicacion": "En euskera, «aita» significa «padre»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿qué significa «ama» en euskera?",
-      "correcta": "madre",
-      "incorrectas": [
-        "abuela",
-        "hijo"
-      ],
-      "explicacion": "En euskera, «ama» significa «madre»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿cómo se dice «abuelo» en euskera?",
-      "correcta": "aitona",
-      "incorrectas": [
-        "familia",
-        "alaba"
-      ],
-      "explicacion": "En euskera, «aitona» significa «abuelo»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿qué significa «amona» en euskera?",
-      "correcta": "abuela",
-      "incorrectas": [
-        "hijo",
-        "chica"
-      ],
-      "explicacion": "En euskera, «amona» significa «abuela»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿cómo se dice «familia» en euskera?",
-      "correcta": "familia",
-      "incorrectas": [
-        "alaba",
-        "mutil"
-      ],
-      "explicacion": "En euskera, «familia» significa «familia»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿qué significa «seme» en euskera?",
-      "correcta": "hijo",
-      "incorrectas": [
-        "abuela",
-        "padre"
-      ],
-      "explicacion": "En euskera, «seme» significa «hijo»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿cómo se dice «hija» en euskera?",
-      "correcta": "alaba",
-      "incorrectas": [
-        "mutil",
-        "aita"
-      ],
-      "explicacion": "En euskera, «alaba» significa «hija»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿qué significa «neska» en euskera?",
-      "correcta": "chica",
-      "incorrectas": [
-        "abuelo",
-        "madre"
-      ],
-      "explicacion": "En euskera, «neska» significa «chica»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿cómo se dice «chico» en euskera?",
-      "correcta": "mutil",
-      "incorrectas": [
-        "aita",
-        "aitona"
-      ],
-      "explicacion": "En euskera, «mutil» significa «chico»."
-    },
-    {
-      "pregunta": "Hablando de personas, ¿qué significa «ume» en euskera?",
-      "correcta": "niño o niña",
-      "incorrectas": [
-        "madre",
-        "abuela"
-      ],
-      "explicacion": "En euskera, «ume» significa «niño o niña»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «casa» en euskera?",
-      "correcta": "etxe",
-      "incorrectas": [
-        "aulki",
-        "leiho"
-      ],
-      "explicacion": "En euskera, «etxe» significa «casa»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «mahai» en euskera?",
-      "correcta": "mesa",
-      "incorrectas": [
-        "puerta",
-        "cama"
-      ],
-      "explicacion": "En euskera, «mahai» significa «mesa»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «silla» en euskera?",
-      "correcta": "aulki",
-      "incorrectas": [
-        "leiho",
-        "liburu"
-      ],
-      "explicacion": "En euskera, «aulki» significa «silla»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «ate» en euskera?",
-      "correcta": "puerta",
-      "incorrectas": [
-        "cama",
-        "lápiz"
-      ],
-      "explicacion": "En euskera, «ate» significa «puerta»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «ventana» en euskera?",
-      "correcta": "leiho",
-      "incorrectas": [
-        "liburu",
-        "borragoma"
-      ],
-      "explicacion": "En euskera, «leiho» significa «ventana»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «ohe» en euskera?",
-      "correcta": "cama",
-      "incorrectas": [
-        "lápiz",
-        "cuaderno"
-      ],
-      "explicacion": "En euskera, «ohe» significa «cama»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «libro» en euskera?",
-      "correcta": "liburu",
-      "incorrectas": [
-        "borragoma",
-        "poltsa"
-      ],
-      "explicacion": "En euskera, «liburu» significa «libro»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «arkatz» en euskera?",
-      "correcta": "lápiz",
-      "incorrectas": [
-        "cuaderno",
-        "llave"
-      ],
-      "explicacion": "En euskera, «arkatz» significa «lápiz»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «goma de borrar» en euskera?",
-      "correcta": "borragoma",
-      "incorrectas": [
-        "poltsa",
-        "pilota"
-      ],
-      "explicacion": "En euskera, «borragoma» significa «goma de borrar»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «koaderno» en euskera?",
-      "correcta": "cuaderno",
-      "incorrectas": [
-        "llave",
-        "juguete"
-      ],
-      "explicacion": "En euskera, «koaderno» significa «cuaderno»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «bolsa» en euskera?",
-      "correcta": "poltsa",
-      "incorrectas": [
-        "pilota",
-        "kutxa"
-      ],
-      "explicacion": "En euskera, «poltsa» significa «bolsa»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «giltza» en euskera?",
-      "correcta": "llave",
-      "incorrectas": [
-        "juguete",
-        "coche"
-      ],
-      "explicacion": "En euskera, «giltza» significa «llave»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «pelota» en euskera?",
-      "correcta": "pilota",
-      "incorrectas": [
-        "kutxa",
-        "bizikleta"
-      ],
-      "explicacion": "En euskera, «pilota» significa «pelota»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «jostailu» en euskera?",
-      "correcta": "juguete",
-      "incorrectas": [
-        "coche",
-        "reloj"
-      ],
-      "explicacion": "En euskera, «jostailu» significa «juguete»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «caja» en euskera?",
-      "correcta": "kutxa",
-      "incorrectas": [
-        "bizikleta",
-        "motxila"
-      ],
-      "explicacion": "En euskera, «kutxa» significa «caja»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «auto» en euskera?",
-      "correcta": "coche",
-      "incorrectas": [
-        "reloj",
-        "espejo"
-      ],
-      "explicacion": "En euskera, «auto» significa «coche»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «bicicleta» en euskera?",
-      "correcta": "bizikleta",
-      "incorrectas": [
-        "motxila",
-        "etxe"
-      ],
-      "explicacion": "En euskera, «bizikleta» significa «bicicleta»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «erloju» en euskera?",
-      "correcta": "reloj",
-      "incorrectas": [
-        "espejo",
-        "mesa"
-      ],
-      "explicacion": "En euskera, «erloju» significa «reloj»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿cómo se dice «mochila» en euskera?",
-      "correcta": "motxila",
-      "incorrectas": [
-        "etxe",
-        "aulki"
-      ],
-      "explicacion": "En euskera, «motxila» significa «mochila»."
-    },
-    {
-      "pregunta": "Hablando de objetos cotidianos, ¿qué significa «ispilu» en euskera?",
-      "correcta": "espejo",
-      "incorrectas": [
-        "mesa",
-        "puerta"
-      ],
-      "explicacion": "En euskera, «ispilu» significa «espejo»."
+  "palabras": [
+    {
+      "es": "rojo",
+      "palabra": "gorri",
+      "tema": "colores"
+    },
+    {
+      "es": "azul",
+      "palabra": "urdin",
+      "tema": "colores"
+    },
+    {
+      "es": "amarillo",
+      "palabra": "hori",
+      "tema": "colores"
+    },
+    {
+      "es": "verde",
+      "palabra": "berde",
+      "tema": "colores"
+    },
+    {
+      "es": "negro",
+      "palabra": "beltz",
+      "tema": "colores"
+    },
+    {
+      "es": "blanco",
+      "palabra": "zuri",
+      "tema": "colores"
+    },
+    {
+      "es": "gris",
+      "palabra": "gris",
+      "tema": "colores"
+    },
+    {
+      "es": "marrón",
+      "palabra": "marroi",
+      "tema": "colores"
+    },
+    {
+      "es": "rosa",
+      "palabra": "arrosa",
+      "tema": "colores"
+    },
+    {
+      "es": "naranja",
+      "palabra": "laranja",
+      "tema": "colores"
+    },
+    {
+      "es": "morado",
+      "palabra": "more",
+      "tema": "colores"
+    },
+    {
+      "es": "cero",
+      "palabra": "zero",
+      "tema": "números"
+    },
+    {
+      "es": "uno",
+      "palabra": "bat",
+      "tema": "números"
+    },
+    {
+      "es": "dos",
+      "palabra": "bi",
+      "tema": "números"
+    },
+    {
+      "es": "tres",
+      "palabra": "hiru",
+      "tema": "números"
+    },
+    {
+      "es": "cuatro",
+      "palabra": "lau",
+      "tema": "números"
+    },
+    {
+      "es": "cinco",
+      "palabra": "bost",
+      "tema": "números"
+    },
+    {
+      "es": "seis",
+      "palabra": "sei",
+      "tema": "números"
+    },
+    {
+      "es": "siete",
+      "palabra": "zazpi",
+      "tema": "números"
+    },
+    {
+      "es": "ocho",
+      "palabra": "zortzi",
+      "tema": "números"
+    },
+    {
+      "es": "nueve",
+      "palabra": "bederatzi",
+      "tema": "números"
+    },
+    {
+      "es": "diez",
+      "palabra": "hamar",
+      "tema": "números"
+    },
+    {
+      "es": "once",
+      "palabra": "hamaika",
+      "tema": "números"
+    },
+    {
+      "es": "doce",
+      "palabra": "hamabi",
+      "tema": "números"
+    },
+    {
+      "es": "trece",
+      "palabra": "hamahiru",
+      "tema": "números"
+    },
+    {
+      "es": "catorce",
+      "palabra": "hamalau",
+      "tema": "números"
+    },
+    {
+      "es": "quince",
+      "palabra": "hamabost",
+      "tema": "números"
+    },
+    {
+      "es": "dieciséis",
+      "palabra": "hamasei",
+      "tema": "números"
+    },
+    {
+      "es": "diecisiete",
+      "palabra": "hamazazpi",
+      "tema": "números"
+    },
+    {
+      "es": "dieciocho",
+      "palabra": "hemezortzi",
+      "tema": "números"
+    },
+    {
+      "es": "diecinueve",
+      "palabra": "hemeretzi",
+      "tema": "números"
+    },
+    {
+      "es": "veinte",
+      "palabra": "hogei",
+      "tema": "números"
+    },
+    {
+      "es": "perro",
+      "palabra": "txakur",
+      "tema": "animales"
+    },
+    {
+      "es": "gato",
+      "palabra": "katu",
+      "tema": "animales"
+    },
+    {
+      "es": "vaca",
+      "palabra": "behi",
+      "tema": "animales"
+    },
+    {
+      "es": "caballo",
+      "palabra": "zaldi",
+      "tema": "animales"
+    },
+    {
+      "es": "oveja",
+      "palabra": "ardi",
+      "tema": "animales"
+    },
+    {
+      "es": "cerdo",
+      "palabra": "txerri",
+      "tema": "animales"
+    },
+    {
+      "es": "gallina",
+      "palabra": "oilo",
+      "tema": "animales"
+    },
+    {
+      "es": "gallo",
+      "palabra": "oilar",
+      "tema": "animales"
+    },
+    {
+      "es": "pato",
+      "palabra": "ahate",
+      "tema": "animales"
+    },
+    {
+      "es": "conejo",
+      "palabra": "untxi",
+      "tema": "animales"
+    },
+    {
+      "es": "ratón",
+      "palabra": "sagu",
+      "tema": "animales"
+    },
+    {
+      "es": "pájaro",
+      "palabra": "txori",
+      "tema": "animales"
+    },
+    {
+      "es": "pez",
+      "palabra": "arrain",
+      "tema": "animales"
+    },
+    {
+      "es": "hormiga",
+      "palabra": "inurri",
+      "tema": "animales"
+    },
+    {
+      "es": "abeja",
+      "palabra": "erle",
+      "tema": "animales"
+    },
+    {
+      "es": "mariposa",
+      "palabra": "tximeleta",
+      "tema": "animales"
+    },
+    {
+      "es": "araña",
+      "palabra": "armiarma",
+      "tema": "animales"
+    },
+    {
+      "es": "rana",
+      "palabra": "igel",
+      "tema": "animales"
+    },
+    {
+      "es": "tortuga",
+      "palabra": "dortoka",
+      "tema": "animales"
+    },
+    {
+      "es": "elefante",
+      "palabra": "elefante",
+      "tema": "animales"
+    },
+    {
+      "es": "cabeza",
+      "palabra": "buru",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "ojo",
+      "palabra": "begi",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "oreja",
+      "palabra": "belarri",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "nariz",
+      "palabra": "sudur",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "boca",
+      "palabra": "aho",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "lengua",
+      "palabra": "mihi",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "diente",
+      "palabra": "hortz",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "mano",
+      "palabra": "esku",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "dedo",
+      "palabra": "hatz",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "pie",
+      "palabra": "oin",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "pierna",
+      "palabra": "hanka",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "brazo",
+      "palabra": "beso",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "pelo",
+      "palabra": "ile",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "espalda",
+      "palabra": "bizkar",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "barriga",
+      "palabra": "sabel",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "cuello",
+      "palabra": "lepo",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "rodilla",
+      "palabra": "belaun",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "cara",
+      "palabra": "aurpegi",
+      "tema": "cuerpo humano"
+    },
+    {
+      "es": "padre",
+      "palabra": "aita",
+      "tema": "personas"
+    },
+    {
+      "es": "madre",
+      "palabra": "ama",
+      "tema": "personas"
+    },
+    {
+      "es": "abuelo",
+      "palabra": "aitona",
+      "tema": "personas"
+    },
+    {
+      "es": "abuela",
+      "palabra": "amona",
+      "tema": "personas"
+    },
+    {
+      "es": "familia",
+      "palabra": "familia",
+      "tema": "personas"
+    },
+    {
+      "es": "hijo",
+      "palabra": "seme",
+      "tema": "personas"
+    },
+    {
+      "es": "hija",
+      "palabra": "alaba",
+      "tema": "personas"
+    },
+    {
+      "es": "chica",
+      "palabra": "neska",
+      "tema": "personas"
+    },
+    {
+      "es": "chico",
+      "palabra": "mutil",
+      "tema": "personas"
+    },
+    {
+      "es": "niño o niña",
+      "palabra": "ume",
+      "tema": "personas"
+    },
+    {
+      "es": "casa",
+      "palabra": "etxe",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "mesa",
+      "palabra": "mahai",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "silla",
+      "palabra": "aulki",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "puerta",
+      "palabra": "ate",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "ventana",
+      "palabra": "leiho",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "cama",
+      "palabra": "ohe",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "libro",
+      "palabra": "liburu",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "lápiz",
+      "palabra": "arkatz",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "goma de borrar",
+      "palabra": "borragoma",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "cuaderno",
+      "palabra": "koaderno",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "bolsa",
+      "palabra": "poltsa",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "llave",
+      "palabra": "giltza",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "pelota",
+      "palabra": "pilota",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "juguete",
+      "palabra": "jostailu",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "caja",
+      "palabra": "kutxa",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "coche",
+      "palabra": "auto",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "bicicleta",
+      "palabra": "bizikleta",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "reloj",
+      "palabra": "erloju",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "mochila",
+      "palabra": "motxila",
+      "tema": "objetos cotidianos"
+    },
+    {
+      "es": "espejo",
+      "palabra": "ispilu",
+      "tema": "objetos cotidianos"
     }
   ]
 }

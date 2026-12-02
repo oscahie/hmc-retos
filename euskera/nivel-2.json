@@ -2,906 +2,506 @@
   "nivel": 2,
   "nombre": "Palabras del día a día",
   "edad": "6-8",
-  "preguntas": [
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «pan» en euskera?",
-      "correcta": "ogi",
-      "incorrectas": [
-        "ur",
-        "arrautza"
-      ],
-      "explicacion": "En euskera, «ogi» significa «pan»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «esne» en euskera?",
-      "correcta": "leche",
-      "incorrectas": [
-        "queso",
-        "manzana"
-      ],
-      "explicacion": "En euskera, «esne» significa «leche»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «agua» en euskera?",
-      "correcta": "ur",
-      "incorrectas": [
-        "arrautza",
-        "udare"
-      ],
-      "explicacion": "En euskera, «ur» significa «agua»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «gazta» en euskera?",
-      "correcta": "queso",
-      "incorrectas": [
-        "manzana",
-        "plátano"
-      ],
-      "explicacion": "En euskera, «gazta» significa «queso»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «huevo» en euskera?",
-      "correcta": "arrautza",
-      "incorrectas": [
-        "udare",
-        "limoi"
-      ],
-      "explicacion": "En euskera, «arrautza» significa «huevo»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «sagar» en euskera?",
-      "correcta": "manzana",
-      "incorrectas": [
-        "plátano",
-        "uva"
-      ],
-      "explicacion": "En euskera, «sagar» significa «manzana»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «pera» en euskera?",
-      "correcta": "udare",
-      "incorrectas": [
-        "limoi",
-        "marrubi"
-      ],
-      "explicacion": "En euskera, «udare» significa «pera»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «platano» en euskera?",
-      "correcta": "plátano",
-      "incorrectas": [
-        "uva",
-        "tomate"
-      ],
-      "explicacion": "En euskera, «platano» significa «plátano»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «limón» en euskera?",
-      "correcta": "limoi",
-      "incorrectas": [
-        "marrubi",
-        "azenario"
-      ],
-      "explicacion": "En euskera, «limoi» significa «limón»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «mahats» en euskera?",
-      "correcta": "uva",
-      "incorrectas": [
-        "tomate",
-        "patata"
-      ],
-      "explicacion": "En euskera, «mahats» significa «uva»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «fresa» en euskera?",
-      "correcta": "marrubi",
-      "incorrectas": [
-        "azenario",
-        "arroz"
-      ],
-      "explicacion": "En euskera, «marrubi» significa «fresa»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «tomate» en euskera?",
-      "correcta": "tomate",
-      "incorrectas": [
-        "patata",
-        "sal"
-      ],
-      "explicacion": "En euskera, «tomate» significa «tomate»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «zanahoria» en euskera?",
-      "correcta": "azenario",
-      "incorrectas": [
-        "arroz",
-        "azukre"
-      ],
-      "explicacion": "En euskera, «azenario» significa «zanahoria»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «patata» en euskera?",
-      "correcta": "patata",
-      "incorrectas": [
-        "sal",
-        "mantequilla"
-      ],
-      "explicacion": "En euskera, «patata» significa «patata»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «arroz» en euskera?",
-      "correcta": "arroz",
-      "incorrectas": [
-        "azukre",
-        "ezti"
-      ],
-      "explicacion": "En euskera, «arroz» significa «arroz»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «gatz» en euskera?",
-      "correcta": "sal",
-      "incorrectas": [
-        "mantequilla",
-        "yogur"
-      ],
-      "explicacion": "En euskera, «gatz» significa «sal»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «azúcar» en euskera?",
-      "correcta": "azukre",
-      "incorrectas": [
-        "ezti",
-        "ogi"
-      ],
-      "explicacion": "En euskera, «azukre» significa «azúcar»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «gurin» en euskera?",
-      "correcta": "mantequilla",
-      "incorrectas": [
-        "yogur",
-        "leche"
-      ],
-      "explicacion": "En euskera, «gurin» significa «mantequilla»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿cómo se dice «miel» en euskera?",
-      "correcta": "ezti",
-      "incorrectas": [
-        "ogi",
-        "ur"
-      ],
-      "explicacion": "En euskera, «ezti» significa «miel»."
-    },
-    {
-      "pregunta": "Hablando de alimentos, ¿qué significa «jogurt» en euskera?",
-      "correcta": "yogur",
-      "incorrectas": [
-        "leche",
-        "queso"
-      ],
-      "explicacion": "En euskera, «jogurt» significa «yogur»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿cómo se dice «camisa» en euskera?",
-      "correcta": "alkandora",
-      "incorrectas": [
-        "gona",
-        "jertse"
-      ],
-      "explicacion": "En euskera, «alkandora» significa «camisa»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿qué significa «galtzak» en euskera?",
-      "correcta": "pantalones",
-      "incorrectas": [
-        "vestido",
-        "abrigo"
-      ],
-      "explicacion": "En euskera, «galtzak» significa «pantalones»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿cómo se dice «falda» en euskera?",
-      "correcta": "gona",
-      "incorrectas": [
-        "jertse",
-        "zapata"
-      ],
-      "explicacion": "En euskera, «gona» significa «falda»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿qué significa «soineko» en euskera?",
-      "correcta": "vestido",
-      "incorrectas": [
-        "abrigo",
-        "calcetín"
-      ],
-      "explicacion": "En euskera, «soineko» significa «vestido»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿cómo se dice «jersey» en euskera?",
-      "correcta": "jertse",
-      "incorrectas": [
-        "zapata",
-        "eskularru"
-      ],
-      "explicacion": "En euskera, «jertse» significa «jersey»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿qué significa «beroki» en euskera?",
-      "correcta": "abrigo",
-      "incorrectas": [
-        "calcetín",
-        "gorro"
-      ],
-      "explicacion": "En euskera, «beroki» significa «abrigo»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿cómo se dice «zapato» en euskera?",
-      "correcta": "zapata",
-      "incorrectas": [
-        "eskularru",
-        "alkandora"
-      ],
-      "explicacion": "En euskera, «zapata» significa «zapato»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿qué significa «galtzerdi» en euskera?",
-      "correcta": "calcetín",
-      "incorrectas": [
-        "gorro",
-        "pantalones"
-      ],
-      "explicacion": "En euskera, «galtzerdi» significa «calcetín»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿cómo se dice «guante» en euskera?",
-      "correcta": "eskularru",
-      "incorrectas": [
-        "alkandora",
-        "gona"
-      ],
-      "explicacion": "En euskera, «eskularru» significa «guante»."
-    },
-    {
-      "pregunta": "Hablando de ropa, ¿qué significa «txano» en euskera?",
-      "correcta": "gorro",
-      "incorrectas": [
-        "pantalones",
-        "vestido"
-      ],
-      "explicacion": "En euskera, «txano» significa «gorro»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿cómo se dice «escuela» en euskera?",
-      "correcta": "eskola",
-      "incorrectas": [
-        "denda",
-        "plaza"
-      ],
-      "explicacion": "En euskera, «eskola» significa «escuela»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿qué significa «parke» en euskera?",
-      "correcta": "parque",
-      "incorrectas": [
-        "calle",
-        "playa"
-      ],
-      "explicacion": "En euskera, «parke» significa «parque»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿cómo se dice «tienda» en euskera?",
-      "correcta": "denda",
-      "incorrectas": [
-        "plaza",
-        "mendi"
-      ],
-      "explicacion": "En euskera, «denda» significa «tienda»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿qué significa «kale» en euskera?",
-      "correcta": "calle",
-      "incorrectas": [
-        "playa",
-        "bosque"
-      ],
-      "explicacion": "En euskera, «kale» significa «calle»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿cómo se dice «plaza» en euskera?",
-      "correcta": "plaza",
-      "incorrectas": [
-        "mendi",
-        "ibai"
-      ],
-      "explicacion": "En euskera, «plaza» significa «plaza»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿qué significa «hondartza» en euskera?",
-      "correcta": "playa",
-      "incorrectas": [
-        "bosque",
-        "mar"
-      ],
-      "explicacion": "En euskera, «hondartza» significa «playa»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿cómo se dice «montaña» en euskera?",
-      "correcta": "mendi",
-      "incorrectas": [
-        "ibai",
-        "eskola"
-      ],
-      "explicacion": "En euskera, «mendi» significa «montaña»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿qué significa «baso» en euskera?",
-      "correcta": "bosque",
-      "incorrectas": [
-        "mar",
-        "parque"
-      ],
-      "explicacion": "En euskera, «baso» significa «bosque»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿cómo se dice «río» en euskera?",
-      "correcta": "ibai",
-      "incorrectas": [
-        "eskola",
-        "denda"
-      ],
-      "explicacion": "En euskera, «ibai» significa «río»."
-    },
-    {
-      "pregunta": "Hablando de lugares, ¿qué significa «itsaso» en euskera?",
-      "correcta": "mar",
-      "incorrectas": [
-        "parque",
-        "calle"
-      ],
-      "explicacion": "En euskera, «itsaso» significa «mar»."
-    },
-    {
-      "pregunta": "Hablando de cómo son las cosas, ¿cómo se dice «grande» en euskera?",
-      "correcta": "handi",
-      "incorrectas": [
-        "luze",
-        "bero"
-      ],
-      "explicacion": "En euskera, «handi» significa «grande»."
-    },
-    {
-      "pregunta": "Hablando de cómo son las cosas, ¿qué significa «txiki» en euskera?",
-      "correcta": "pequeño",
-      "incorrectas": [
-        "corto",
-        "frío"
-      ],
-      "explicacion": "En euskera, «txiki» significa «pequeño»."
-    },
-    {
-      "pregunta": "Hablando de la longitud, ¿cómo se dice «largo» en euskera?",
-      "correcta": "luze",
-      "incorrectas": [
-        "bero",
-        "berri"
-      ],
-      "explicacion": "En euskera, «luze» significa «largo»."
-    },
-    {
-      "pregunta": "Hablando de la longitud, ¿qué significa «labur» en euskera?",
-      "correcta": "corto",
-      "incorrectas": [
-        "frío",
-        "viejo"
-      ],
-      "explicacion": "En euskera, «labur» significa «corto»."
-    },
-    {
-      "pregunta": "Hablando de la temperatura, ¿cómo se dice «caliente» en euskera?",
-      "correcta": "bero",
-      "incorrectas": [
-        "berri",
-        "garbi"
-      ],
-      "explicacion": "En euskera, «bero» significa «caliente»."
-    },
-    {
-      "pregunta": "Hablando de la temperatura, ¿qué significa «hotz» en euskera?",
-      "correcta": "frío",
-      "incorrectas": [
-        "viejo",
-        "sucio"
-      ],
-      "explicacion": "En euskera, «hotz» significa «frío»."
-    },
-    {
-      "pregunta": "Hablando de cómo es un objeto, ¿cómo se dice «nuevo» en euskera?",
-      "correcta": "berri",
-      "incorrectas": [
-        "garbi",
-        "handi"
-      ],
-      "explicacion": "En euskera, «berri» significa «nuevo»."
-    },
-    {
-      "pregunta": "Hablando de cómo es un objeto, ¿qué significa «zahar» en euskera?",
-      "correcta": "viejo",
-      "incorrectas": [
-        "sucio",
-        "pequeño"
-      ],
-      "explicacion": "En euskera, «zahar» significa «viejo»."
-    },
-    {
-      "pregunta": "Hablando de cómo son las cosas, ¿cómo se dice «limpio» en euskera?",
-      "correcta": "garbi",
-      "incorrectas": [
-        "handi",
-        "luze"
-      ],
-      "explicacion": "En euskera, «garbi» significa «limpio»."
-    },
-    {
-      "pregunta": "Hablando de cómo son las cosas, ¿qué significa «zikin» en euskera?",
-      "correcta": "sucio",
-      "incorrectas": [
-        "pequeño",
-        "corto"
-      ],
-      "explicacion": "En euskera, «zikin» significa «sucio»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿cómo se dice «comer» en euskera?",
-      "correcta": "jan",
-      "incorrectas": [
-        "lo egin",
-        "korrika egin"
-      ],
-      "explicacion": "En euskera, «jan» significa «comer»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿qué significa «edan» en euskera?",
-      "correcta": "beber",
-      "incorrectas": [
-        "andar",
-        "estar"
-      ],
-      "explicacion": "En euskera, «edan» significa «beber»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿cómo se dice «dormir» en euskera?",
-      "correcta": "lo egin",
-      "incorrectas": [
-        "korrika egin",
-        "izan"
-      ],
-      "explicacion": "En euskera, «lo egin» significa «dormir»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿qué significa «ibili» en euskera?",
-      "correcta": "andar",
-      "incorrectas": [
-        "estar",
-        "ir"
-      ],
-      "explicacion": "En euskera, «ibili» significa «andar»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿cómo se dice «correr» en euskera?",
-      "correcta": "korrika egin",
-      "incorrectas": [
-        "izan",
-        "etorri"
-      ],
-      "explicacion": "En euskera, «korrika egin» significa «correr»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿qué significa «egon» en euskera?",
-      "correcta": "estar",
-      "incorrectas": [
-        "ir",
-        "ver"
-      ],
-      "explicacion": "En euskera, «egon» significa «estar»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿cómo se dice «ser» en euskera?",
-      "correcta": "izan",
-      "incorrectas": [
-        "etorri",
-        "entzun"
-      ],
-      "explicacion": "En euskera, «izan» significa «ser»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿qué significa «joan» en euskera?",
-      "correcta": "ir",
-      "incorrectas": [
-        "ver",
-        "leer"
-      ],
-      "explicacion": "En euskera, «joan» significa «ir»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿cómo se dice «venir» en euskera?",
-      "correcta": "etorri",
-      "incorrectas": [
-        "entzun",
-        "idatzi"
-      ],
-      "explicacion": "En euskera, «etorri» significa «venir»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿qué significa «ikusi» en euskera?",
-      "correcta": "ver",
-      "incorrectas": [
-        "leer",
-        "dibujar"
-      ],
-      "explicacion": "En euskera, «ikusi» significa «ver»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿cómo se dice «oír» en euskera?",
-      "correcta": "entzun",
-      "incorrectas": [
-        "idatzi",
-        "abestu"
-      ],
-      "explicacion": "En euskera, «entzun» significa «oír»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿qué significa «irakurri» en euskera?",
-      "correcta": "leer",
-      "incorrectas": [
-        "dibujar",
-        "comer"
-      ],
-      "explicacion": "En euskera, «irakurri» significa «leer»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿cómo se dice «escribir» en euskera?",
-      "correcta": "idatzi",
-      "incorrectas": [
-        "abestu",
-        "edan"
-      ],
-      "explicacion": "En euskera, «idatzi» significa «escribir»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿qué significa «marraztu» en euskera?",
-      "correcta": "dibujar",
-      "incorrectas": [
-        "comer",
-        "dormir"
-      ],
-      "explicacion": "En euskera, «marraztu» significa «dibujar»."
-    },
-    {
-      "pregunta": "Hablando de acciones, ¿cómo se dice «cantar» en euskera?",
-      "correcta": "abestu",
-      "incorrectas": [
-        "edan",
-        "ibili"
-      ],
-      "explicacion": "En euskera, «abestu» significa «cantar»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿qué significa «egun» en euskera?",
-      "correcta": "día",
-      "incorrectas": [
-        "mañana",
-        "semana"
-      ],
-      "explicacion": "En euskera, «egun» significa «día»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿cómo se dice «noche» en euskera?",
-      "correcta": "gau",
-      "incorrectas": [
-        "arratsalde",
-        "hilabete"
-      ],
-      "explicacion": "En euskera, «gau» significa «noche»."
-    },
-    {
-      "pregunta": "Hablando de la primera parte del día, ¿qué significa «goiz» en euskera?",
-      "correcta": "mañana",
-      "incorrectas": [
-        "semana",
-        "año"
-      ],
-      "explicacion": "«Goiz» es la mañana, la primera parte del día; «mañana» como el día siguiente es «bihar»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿cómo se dice «tarde» en euskera?",
-      "correcta": "arratsalde",
-      "incorrectas": [
-        "hilabete",
-        "gaur"
-      ],
-      "explicacion": "En euskera, «arratsalde» significa «tarde»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿qué significa «aste» en euskera?",
-      "correcta": "semana",
-      "incorrectas": [
-        "año",
-        "ayer"
-      ],
-      "explicacion": "En euskera, «aste» significa «semana»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿cómo se dice «mes» en euskera?",
-      "correcta": "hilabete",
-      "incorrectas": [
-        "gaur",
-        "euri"
-      ],
-      "explicacion": "En euskera, «hilabete» significa «mes»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿qué significa «urte» en euskera?",
-      "correcta": "año",
-      "incorrectas": [
-        "ayer",
-        "día"
-      ],
-      "explicacion": "En euskera, «urte» significa «año»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿cómo se dice «hoy» en euskera?",
-      "correcta": "gaur",
-      "incorrectas": [
-        "euri",
-        "gau"
-      ],
-      "explicacion": "En euskera, «gaur» significa «hoy»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿qué significa «atzo» en euskera?",
-      "correcta": "ayer",
-      "incorrectas": [
-        "día",
-        "mañana"
-      ],
-      "explicacion": "En euskera, «atzo» significa «ayer»."
-    },
-    {
-      "pregunta": "Hablando del tiempo, ¿cómo se dice «lluvia» en euskera?",
-      "correcta": "euri",
-      "incorrectas": [
-        "gau",
-        "arratsalde"
-      ],
-      "explicacion": "En euskera, «euri» significa «lluvia»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿qué significa «koilara» en euskera?",
-      "correcta": "cuchara",
-      "incorrectas": [
-        "plato",
-        "taza"
-      ],
-      "explicacion": "En euskera, «koilara» significa «cuchara»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿cómo se dice «tenedor» en euskera?",
-      "correcta": "sardexka",
-      "incorrectas": [
-        "edalontzi",
-        "paper"
-      ],
-      "explicacion": "En euskera, «sardexka» significa «tenedor»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿qué significa «plater» en euskera?",
-      "correcta": "plato",
-      "incorrectas": [
-        "taza",
-        "hoja de papel"
-      ],
-      "explicacion": "En euskera, «plater» significa «plato»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿cómo se dice «vaso» en euskera?",
-      "correcta": "edalontzi",
-      "incorrectas": [
-        "paper",
-        "klarion"
-      ],
-      "explicacion": "En euskera, «edalontzi» significa «vaso»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿qué significa «katilu» en euskera?",
-      "correcta": "taza",
-      "incorrectas": [
-        "hoja de papel",
-        "cuadro"
-      ],
-      "explicacion": "En euskera, «katilu» significa «taza»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿cómo se dice «papel» en euskera?",
-      "correcta": "paper",
-      "incorrectas": [
-        "klarion",
-        "oihal"
-      ],
-      "explicacion": "En euskera, «paper» significa «papel»."
-    },
-    {
-      "pregunta": "Hablando del material del cole, ¿qué significa «orri» en euskera?",
-      "correcta": "hoja de papel",
-      "incorrectas": [
-        "cuadro",
-        "cuerda"
-      ],
-      "explicacion": "En euskera, «orri» significa «hoja de papel»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿cómo se dice «tiza» en euskera?",
-      "correcta": "klarion",
-      "incorrectas": [
-        "oihal",
-        "panpina"
-      ],
-      "explicacion": "En euskera, «klarion» significa «tiza»."
-    },
-    {
-      "pregunta": "Hablando de una pintura, ¿qué significa «koadro» en euskera?",
-      "correcta": "cuadro",
-      "incorrectas": [
-        "cuerda",
-        "tobogán"
-      ],
-      "explicacion": "En euskera, «koadro» significa «cuadro»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿cómo se dice «tela» en euskera?",
-      "correcta": "oihal",
-      "incorrectas": [
-        "panpina",
-        "zabu"
-      ],
-      "explicacion": "En euskera, «oihal» significa «tela»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿qué significa «soka» en euskera?",
-      "correcta": "cuerda",
-      "incorrectas": [
-        "tobogán",
-        "tren"
-      ],
-      "explicacion": "En euskera, «soka» significa «cuerda»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿cómo se dice «muñeca» en euskera?",
-      "correcta": "panpina",
-      "incorrectas": [
-        "zabu",
-        "koilara"
-      ],
-      "explicacion": "En euskera, «panpina» significa «muñeca»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿qué significa «txirrista» en euskera?",
-      "correcta": "tobogán",
-      "incorrectas": [
-        "tren",
-        "tenedor"
-      ],
-      "explicacion": "En euskera, «txirrista» significa «tobogán»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿cómo se dice «columpio» en euskera?",
-      "correcta": "zabu",
-      "incorrectas": [
-        "koilara",
-        "plater"
-      ],
-      "explicacion": "En euskera, «zabu» significa «columpio»."
-    },
-    {
-      "pregunta": "Hablando de objetos, ¿qué significa «tren» en euskera?",
-      "correcta": "tren",
-      "incorrectas": [
-        "tenedor",
-        "vaso"
-      ],
-      "explicacion": "En euskera, «tren» significa «tren»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿cómo se dice «sol» en euskera?",
-      "correcta": "eguzki",
-      "incorrectas": [
-        "izar",
-        "elur"
-      ],
-      "explicacion": "En euskera, «eguzki» significa «sol»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿qué significa «ilargi» en euskera?",
-      "correcta": "luna",
-      "incorrectas": [
-        "nube",
-        "viento"
-      ],
-      "explicacion": "En euskera, «ilargi» significa «luna»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿cómo se dice «estrella» en euskera?",
-      "correcta": "izar",
-      "incorrectas": [
-        "elur",
-        "lore"
-      ],
-      "explicacion": "En euskera, «izar» significa «estrella»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿qué significa «hodei» en euskera?",
-      "correcta": "nube",
-      "incorrectas": [
-        "viento",
-        "árbol"
-      ],
-      "explicacion": "En euskera, «hodei» significa «nube»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿cómo se dice «nieve» en euskera?",
-      "correcta": "elur",
-      "incorrectas": [
-        "lore",
-        "hosto"
-      ],
-      "explicacion": "En euskera, «elur» significa «nieve»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿qué significa «haize» en euskera?",
-      "correcta": "viento",
-      "incorrectas": [
-        "árbol",
-        "piedra"
-      ],
-      "explicacion": "En euskera, «haize» significa «viento»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿cómo se dice «flor» en euskera?",
-      "correcta": "lore",
-      "incorrectas": [
-        "hosto",
-        "eguzki"
-      ],
-      "explicacion": "En euskera, «lore» significa «flor»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿qué significa «zuhaitz» en euskera?",
-      "correcta": "árbol",
-      "incorrectas": [
-        "piedra",
-        "luna"
-      ],
-      "explicacion": "En euskera, «zuhaitz» significa «árbol»."
-    },
-    {
-      "pregunta": "Hablando de las partes de un árbol, ¿cómo se dice «hoja de árbol» en euskera?",
-      "correcta": "hosto",
-      "incorrectas": [
-        "eguzki",
-        "izar"
-      ],
-      "explicacion": "En euskera, «hosto» significa «hoja de árbol»."
-    },
-    {
-      "pregunta": "Hablando de naturaleza, ¿qué significa «harri» en euskera?",
-      "correcta": "piedra",
-      "incorrectas": [
-        "luna",
-        "nube"
-      ],
-      "explicacion": "En euskera, «harri» significa «piedra»."
+  "palabras": [
+    {
+      "es": "pan",
+      "palabra": "ogi",
+      "tema": "alimentos"
+    },
+    {
+      "es": "leche",
+      "palabra": "esne",
+      "tema": "alimentos"
+    },
+    {
+      "es": "agua",
+      "palabra": "ur",
+      "tema": "alimentos"
+    },
+    {
+      "es": "queso",
+      "palabra": "gazta",
+      "tema": "alimentos"
+    },
+    {
+      "es": "huevo",
+      "palabra": "arrautza",
+      "tema": "alimentos"
+    },
+    {
+      "es": "manzana",
+      "palabra": "sagar",
+      "tema": "alimentos"
+    },
+    {
+      "es": "pera",
+      "palabra": "udare",
+      "tema": "alimentos"
+    },
+    {
+      "es": "plátano",
+      "palabra": "platano",
+      "tema": "alimentos"
+    },
+    {
+      "es": "limón",
+      "palabra": "limoi",
+      "tema": "alimentos"
+    },
+    {
+      "es": "uva",
+      "palabra": "mahats",
+      "tema": "alimentos"
+    },
+    {
+      "es": "fresa",
+      "palabra": "marrubi",
+      "tema": "alimentos"
+    },
+    {
+      "es": "tomate",
+      "palabra": "tomate",
+      "tema": "alimentos"
+    },
+    {
+      "es": "zanahoria",
+      "palabra": "azenario",
+      "tema": "alimentos"
+    },
+    {
+      "es": "patata",
+      "palabra": "patata",
+      "tema": "alimentos"
+    },
+    {
+      "es": "arroz",
+      "palabra": "arroz",
+      "tema": "alimentos"
+    },
+    {
+      "es": "sal",
+      "palabra": "gatz",
+      "tema": "alimentos"
+    },
+    {
+      "es": "azúcar",
+      "palabra": "azukre",
+      "tema": "alimentos"
+    },
+    {
+      "es": "mantequilla",
+      "palabra": "gurin",
+      "tema": "alimentos"
+    },
+    {
+      "es": "miel",
+      "palabra": "ezti",
+      "tema": "alimentos"
+    },
+    {
+      "es": "yogur",
+      "palabra": "jogurt",
+      "tema": "alimentos"
+    },
+    {
+      "es": "camisa",
+      "palabra": "alkandora",
+      "tema": "ropa"
+    },
+    {
+      "es": "pantalones",
+      "palabra": "galtzak",
+      "tema": "ropa"
+    },
+    {
+      "es": "falda",
+      "palabra": "gona",
+      "tema": "ropa"
+    },
+    {
+      "es": "vestido",
+      "palabra": "soineko",
+      "tema": "ropa"
+    },
+    {
+      "es": "jersey",
+      "palabra": "jertse",
+      "tema": "ropa"
+    },
+    {
+      "es": "abrigo",
+      "palabra": "beroki",
+      "tema": "ropa"
+    },
+    {
+      "es": "zapato",
+      "palabra": "zapata",
+      "tema": "ropa"
+    },
+    {
+      "es": "calcetín",
+      "palabra": "galtzerdi",
+      "tema": "ropa"
+    },
+    {
+      "es": "guante",
+      "palabra": "eskularru",
+      "tema": "ropa"
+    },
+    {
+      "es": "gorro",
+      "palabra": "txano",
+      "tema": "ropa"
+    },
+    {
+      "es": "escuela",
+      "palabra": "eskola",
+      "tema": "lugares"
+    },
+    {
+      "es": "parque",
+      "palabra": "parke",
+      "tema": "lugares"
+    },
+    {
+      "es": "tienda",
+      "palabra": "denda",
+      "tema": "lugares"
+    },
+    {
+      "es": "calle",
+      "palabra": "kale",
+      "tema": "lugares"
+    },
+    {
+      "es": "plaza",
+      "palabra": "plaza",
+      "tema": "lugares"
+    },
+    {
+      "es": "playa",
+      "palabra": "hondartza",
+      "tema": "lugares"
+    },
+    {
+      "es": "montaña",
+      "palabra": "mendi",
+      "tema": "lugares"
+    },
+    {
+      "es": "bosque",
+      "palabra": "baso",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "río",
+      "palabra": "ibai",
+      "tema": "lugares"
+    },
+    {
+      "es": "mar",
+      "palabra": "itsaso",
+      "tema": "lugares"
+    },
+    {
+      "es": "grande",
+      "palabra": "handi",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "pequeño",
+      "palabra": "txiki",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "largo",
+      "palabra": "luze",
+      "tema": "longitud"
+    },
+    {
+      "es": "corto",
+      "palabra": "labur",
+      "tema": "longitud"
+    },
+    {
+      "es": "caliente",
+      "palabra": "bero",
+      "tema": "temperatura"
+    },
+    {
+      "es": "frío",
+      "palabra": "hotz",
+      "tema": "temperatura"
+    },
+    {
+      "es": "nuevo",
+      "palabra": "berri",
+      "tema": "cómo es un objeto"
+    },
+    {
+      "es": "viejo",
+      "palabra": "zahar",
+      "tema": "cómo es un objeto"
+    },
+    {
+      "es": "limpio",
+      "palabra": "garbi",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "sucio",
+      "palabra": "zikin",
+      "tema": "cómo son las cosas"
+    },
+    {
+      "es": "comer",
+      "palabra": "jan",
+      "tema": "acciones"
+    },
+    {
+      "es": "beber",
+      "palabra": "edan",
+      "tema": "acciones"
+    },
+    {
+      "es": "dormir",
+      "palabra": "lo egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "andar",
+      "palabra": "ibili",
+      "tema": "acciones"
+    },
+    {
+      "es": "correr",
+      "palabra": "korrika egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "estar",
+      "palabra": "egon",
+      "tema": "acciones"
+    },
+    {
+      "es": "ser",
+      "palabra": "izan",
+      "tema": "acciones"
+    },
+    {
+      "es": "ir",
+      "palabra": "joan",
+      "tema": "acciones"
+    },
+    {
+      "es": "venir",
+      "palabra": "etorri",
+      "tema": "acciones"
+    },
+    {
+      "es": "ver",
+      "palabra": "ikusi",
+      "tema": "acciones"
+    },
+    {
+      "es": "oír",
+      "palabra": "entzun",
+      "tema": "acciones"
+    },
+    {
+      "es": "leer",
+      "palabra": "irakurri",
+      "tema": "acciones"
+    },
+    {
+      "es": "escribir",
+      "palabra": "idatzi",
+      "tema": "acciones"
+    },
+    {
+      "es": "dibujar",
+      "palabra": "marraztu",
+      "tema": "acciones"
+    },
+    {
+      "es": "cantar",
+      "palabra": "abestu",
+      "tema": "acciones"
+    },
+    {
+      "es": "día",
+      "palabra": "egun",
+      "tema": "tiempo"
+    },
+    {
+      "es": "noche",
+      "palabra": "gau",
+      "tema": "tiempo"
+    },
+    {
+      "es": "mañana",
+      "palabra": "goiz",
+      "tema": "primera parte del día"
+    },
+    {
+      "es": "tarde",
+      "palabra": "arratsalde",
+      "tema": "tiempo"
+    },
+    {
+      "es": "semana",
+      "palabra": "aste",
+      "tema": "tiempo"
+    },
+    {
+      "es": "mes",
+      "palabra": "hilabete",
+      "tema": "tiempo"
+    },
+    {
+      "es": "año",
+      "palabra": "urte",
+      "tema": "tiempo"
+    },
+    {
+      "es": "hoy",
+      "palabra": "gaur",
+      "tema": "tiempo"
+    },
+    {
+      "es": "ayer",
+      "palabra": "atzo",
+      "tema": "tiempo"
+    },
+    {
+      "es": "lluvia",
+      "palabra": "euri",
+      "tema": "tiempo"
+    },
+    {
+      "es": "cuchara",
+      "palabra": "koilara",
+      "tema": "objetos"
+    },
+    {
+      "es": "tenedor",
+      "palabra": "sardexka",
+      "tema": "objetos"
+    },
+    {
+      "es": "plato",
+      "palabra": "plater",
+      "tema": "objetos"
+    },
+    {
+      "es": "vaso",
+      "palabra": "edalontzi",
+      "tema": "objetos"
+    },
+    {
+      "es": "taza",
+      "palabra": "katilu",
+      "tema": "objetos"
+    },
+    {
+      "es": "papel",
+      "palabra": "paper",
+      "tema": "objetos"
+    },
+    {
+      "es": "hoja de papel",
+      "palabra": "orri",
+      "tema": "material del cole"
+    },
+    {
+      "es": "tiza",
+      "palabra": "klarion",
+      "tema": "objetos"
+    },
+    {
+      "es": "cuadro",
+      "palabra": "koadro",
+      "tema": "una pintura"
+    },
+    {
+      "es": "tela",
+      "palabra": "oihal",
+      "tema": "objetos"
+    },
+    {
+      "es": "cuerda",
+      "palabra": "soka",
+      "tema": "objetos"
+    },
+    {
+      "es": "muñeca",
+      "palabra": "panpina",
+      "tema": "objetos"
+    },
+    {
+      "es": "tobogán",
+      "palabra": "txirrista",
+      "tema": "objetos"
+    },
+    {
+      "es": "columpio",
+      "palabra": "zabu",
+      "tema": "objetos"
+    },
+    {
+      "es": "tren",
+      "palabra": "tren",
+      "tema": "objetos"
+    },
+    {
+      "es": "sol",
+      "palabra": "eguzki",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "luna",
+      "palabra": "ilargi",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "estrella",
+      "palabra": "izar",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "nube",
+      "palabra": "hodei",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "nieve",
+      "palabra": "elur",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "viento",
+      "palabra": "haize",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "flor",
+      "palabra": "lore",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "árbol",
+      "palabra": "zuhaitz",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "hoja de árbol",
+      "palabra": "hosto",
+      "tema": "partes de un árbol"
+    },
+    {
+      "es": "piedra",
+      "palabra": "harri",
+      "tema": "naturaleza"
     }
   ]
 }

@@ -20,12 +20,27 @@ for (const b of retos?.bancos ?? []) {
   need(Number.isInteger(b.niveles) && b.niveles > 0, `${at}: "niveles" debe ser un número`);
   let files = [];
   try { files = readdirSync(b.id).filter((f) => /^nivel-\d+\.json$/.test(f)); } catch { errors.push(`${at}: no existe la carpeta ${b.id}/`); }
+  if (b.tipo !== undefined) need(b.tipo === 'vocabulario', `${at}: "tipo" solo puede ser "vocabulario"`);
+  if (b.tipo === 'vocabulario') need(str(b.idioma), `${at}: falta "idioma" (por ejemplo "inglés")`);
+  const words = new Map();
   need(files.length === b.niveles, `${at}: dice ${b.niveles} niveles pero hay ${files.length} ficheros nivel-N.json`);
   for (let n = 1; n <= b.niveles; n++) {
     const p = `${b.id}/nivel-${n}.json`, d = read(p);
     if (!d) continue;
     need(d.nivel === n, `${p}: "nivel" debe ser ${n}`);
     need(str(d.nombre), `${p}: falta "nombre"`);
+    if (b.tipo === 'vocabulario') {
+      // Listas de palabras: la app hace las preguntas y los repasos.
+      need(Array.isArray(d.palabras) && d.palabras.length >= 8, `${p}: hacen falta al menos 8 palabras`);
+      (d.palabras ?? []).forEach((w, j) => {
+        const at = `${p} palabra ${j + 1} («${w.palabra ?? '?'}»)`;
+        need(str(w.es) && str(w.palabra), `${at}: faltan "es" o "palabra"`);
+        const k = String(w.palabra).toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+        if (words.has(k)) errors.push(`${at}: ya está en ${words.get(k)}`); else words.set(k, p);
+      });
+      total += d.palabras?.length ?? 0;
+      continue;
+    }
     need(Array.isArray(d.preguntas) && d.preguntas.length >= 7, `${p}: hacen falta al menos 7 preguntas`);
     const seen = new Set();
     (d.preguntas ?? []).forEach((q, j) => {
@@ -71,4 +86,4 @@ if (cu) {
 }
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(`OK: ${retos.bancos.length} bancos con ${total} preguntas, ${cu.curiosidades.length} curiosidades, inglés y lógica.`);
+console.log(`OK: ${retos.bancos.length} bancos con ${total} preguntas y palabras, ${cu.curiosidades.length} curiosidades, inglés y lógica.`);

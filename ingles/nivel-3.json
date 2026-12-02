@@ -1,0 +1,414 @@
+{
+  "nivel": 3,
+  "nombre": "Frases para el día a día",
+  "edad": "7-8",
+  "palabras": [
+    {
+      "es": "Hola.",
+      "palabra": "Hello."
+    },
+    {
+      "es": "Buenos días.",
+      "palabra": "Good morning."
+    },
+    {
+      "es": "Buenas tardes.",
+      "palabra": "Good afternoon."
+    },
+    {
+      "es": "Encantado de conocerte.",
+      "palabra": "Nice to meet you",
+      "nota": "al conocer a alguien"
+    },
+    {
+      "es": "Buenas noches",
+      "palabra": "Good night.",
+      "nota": "al ir a dormir"
+    },
+    {
+      "es": "Hasta mañana.",
+      "palabra": "See you tomorrow."
+    },
+    {
+      "es": "Hasta pronto.",
+      "palabra": "See you soon."
+    },
+    {
+      "es": "¡Bienvenido!",
+      "palabra": "Welcome!"
+    },
+    {
+      "es": "Gracias.",
+      "palabra": "Thank you."
+    },
+    {
+      "es": "De nada.",
+      "palabra": "You're welcome."
+    },
+    {
+      "es": "Por favor.",
+      "palabra": "Please."
+    },
+    {
+      "es": "Lo siento.",
+      "palabra": "I'm sorry."
+    },
+    {
+      "es": "Perdona",
+      "palabra": "Excuse me.",
+      "nota": "para llamar la atención"
+    },
+    {
+      "es": "¡Bien hecho!",
+      "palabra": "Well done!",
+      "nota": "al felicitar por un trabajo"
+    },
+    {
+      "es": "¿Cómo estás?",
+      "palabra": "How are you?"
+    },
+    {
+      "es": "¿Cómo te llamas?",
+      "palabra": "What's your name?"
+    },
+    {
+      "es": "Me llamo Ana.",
+      "palabra": "My name is Ana."
+    },
+    {
+      "es": "¿Cuántos años tienes?",
+      "palabra": "How old are you?"
+    },
+    {
+      "es": "Tengo siete años.",
+      "palabra": "I'm seven years old."
+    },
+    {
+      "es": "¿Dónde vives?",
+      "palabra": "Where do you live?"
+    },
+    {
+      "es": "¿De dónde eres?",
+      "palabra": "Where are you from?"
+    },
+    {
+      "es": "¿Quién es esa persona?",
+      "palabra": "Who's that?"
+    },
+    {
+      "es": "¿Qué es esto?",
+      "palabra": "What is this?"
+    },
+    {
+      "es": "¿Cuál es tu juego favorito?",
+      "palabra": "What's your favourite game?"
+    },
+    {
+      "es": "¿Qué estás haciendo?",
+      "palabra": "What are you doing?"
+    },
+    {
+      "es": "¿Adónde vas?",
+      "palabra": "Where are you going?"
+    },
+    {
+      "es": "¿De quién es esta bolsa?",
+      "palabra": "Whose bag is this?"
+    },
+    {
+      "es": "¿Qué hora es?",
+      "palabra": "What time is it?"
+    },
+    {
+      "es": "¿Qué día es hoy?",
+      "palabra": "What day is it today?"
+    },
+    {
+      "es": "¿Cuántos libros hay?",
+      "palabra": "How many books are there?"
+    },
+    {
+      "es": "¿Cuánto cuesta?",
+      "palabra": "How much is it?",
+      "nota": "para preguntar el precio"
+    },
+    {
+      "es": "¿Por qué te ríes?",
+      "palabra": "Why are you laughing?"
+    },
+    {
+      "es": "¿Cuándo es tu cumpleaños?",
+      "palabra": "When is your birthday?"
+    },
+    {
+      "es": "¿Cuál quieres?",
+      "palabra": "Which one do you want?"
+    },
+    {
+      "es": "¿Puedes ayudarme?",
+      "palabra": "Can you help me?"
+    },
+    {
+      "es": "No lo entiendo.",
+      "palabra": "I don't understand."
+    },
+    {
+      "es": "¿Puedes repetirlo, por favor?",
+      "palabra": "Can you say that again, please?"
+    },
+    {
+      "es": "Habla despacio, por favor.",
+      "palabra": "Please speak slowly."
+    },
+    {
+      "es": "¿Cómo se escribe tu nombre?",
+      "palabra": "How do you spell your name?"
+    },
+    {
+      "es": "¿Qué significa esta palabra?",
+      "palabra": "What does this word mean?"
+    },
+    {
+      "es": "Abre tu libro.",
+      "palabra": "Open your book."
+    },
+    {
+      "es": "Cierra la puerta.",
+      "palabra": "Close the door."
+    },
+    {
+      "es": "Si llueve, jugaremos dentro.",
+      "palabra": "If it rains, we’ll play indoors."
+    },
+    {
+      "es": "No hace falta que te des prisa.",
+      "palabra": "You don’t have to hurry"
+    },
+    {
+      "es": "Escucha con atención.",
+      "palabra": "Listen carefully."
+    },
+    {
+      "es": "Mira la pizarra.",
+      "palabra": "Look at the board."
+    },
+    {
+      "es": "Levanta la mano.",
+      "palabra": "Put your hand up."
+    },
+    {
+      "es": "Escribe tu nombre.",
+      "palabra": "Write your name."
+    },
+    {
+      "es": "Lee la frase.",
+      "palabra": "Read the sentence."
+    },
+    {
+      "es": "Dibuja un círculo.",
+      "palabra": "Draw a circle."
+    },
+    {
+      "es": "Colorea la estrella.",
+      "palabra": "Colour the star."
+    },
+    {
+      "es": "Cuenta hasta diez.",
+      "palabra": "Count to ten."
+    },
+    {
+      "es": "Trabajad en parejas.",
+      "palabra": "Work in pairs."
+    },
+    {
+      "es": "Espera tu turno.",
+      "palabra": "Wait your turn."
+    },
+    {
+      "es": "Es hora de recoger.",
+      "palabra": "It's time to tidy up."
+    },
+    {
+      "es": "Guarda los lápices.",
+      "palabra": "Put the pencils away."
+    },
+    {
+      "es": "Ven aquí.",
+      "palabra": "Come here."
+    },
+    {
+      "es": "Sígueme.",
+      "palabra": "Follow me."
+    },
+    {
+      "es": "Forma una fila.",
+      "palabra": "Line up."
+    },
+    {
+      "es": "Inténtalo otra vez.",
+      "palabra": "Try again."
+    },
+    {
+      "es": "Tengo hambre.",
+      "palabra": "I'm hungry."
+    },
+    {
+      "es": "Tengo sed.",
+      "palabra": "I'm thirsty."
+    },
+    {
+      "es": "Tengo frío.",
+      "palabra": "I'm cold."
+    },
+    {
+      "es": "Estoy cansado.",
+      "palabra": "I'm tired."
+    },
+    {
+      "es": "Estoy contento.",
+      "palabra": "I'm happy."
+    },
+    {
+      "es": "Me aburro.",
+      "palabra": "I'm bored."
+    },
+    {
+      "es": "Estoy listo.",
+      "palabra": "I'm ready."
+    },
+    {
+      "es": "Necesito un descanso.",
+      "palabra": "I need a break."
+    },
+    {
+      "es": "Me gustaría un poco de agua.",
+      "palabra": "I'd like some water."
+    },
+    {
+      "es": "¿Puedo ir al baño, por favor?",
+      "palabra": "Can I go to the toilet, please?"
+    },
+    {
+      "es": "¿Puedo entrar?",
+      "palabra": "Can I come in?"
+    },
+    {
+      "es": "¿Me prestas tu lápiz?",
+      "palabra": "Can I borrow your pencil?"
+    },
+    {
+      "es": "¿Puedo sentarme aquí?",
+      "palabra": "Can I sit here?"
+    },
+    {
+      "es": "¿Puedes pasarme el pan, por favor?",
+      "palabra": "Can you pass me the bread, please?"
+    },
+    {
+      "es": "Me gustan las fresas.",
+      "palabra": "I like strawberries."
+    },
+    {
+      "es": "No me gustan las cebollas.",
+      "palabra": "I don't like onions."
+    },
+    {
+      "es": "Prefiero este.",
+      "palabra": "I prefer this one."
+    },
+    {
+      "es": "¿Te apetece jugar?",
+      "palabra": "Would you like to play?"
+    },
+    {
+      "es": "Vamos a leer juntos.",
+      "palabra": "Let's read together."
+    },
+    {
+      "es": "Es mi turno.",
+      "palabra": "It's my turn."
+    },
+    {
+      "es": "¿Puedo unirme a vosotros?",
+      "palabra": "Can I join you?"
+    },
+    {
+      "es": "Vamos a compartir.",
+      "palabra": "Let's share."
+    },
+    {
+      "es": "Estoy de acuerdo.",
+      "palabra": "I agree."
+    },
+    {
+      "es": "No lo sé.",
+      "palabra": "I don't know."
+    },
+    {
+      "es": "No pasa nada",
+      "palabra": "That's all right.",
+      "nota": "al aceptar unas disculpas"
+    },
+    {
+      "es": "Aquí tienes.",
+      "palabra": "Here you are",
+      "nota": "al dar algo a otra persona"
+    },
+    {
+      "es": "Ten cuidado.",
+      "palabra": "Be careful."
+    },
+    {
+      "es": "Silencio, por favor.",
+      "palabra": "Be quiet, please."
+    },
+    {
+      "es": "Date prisa.",
+      "palabra": "Hurry up."
+    },
+    {
+      "es": "Ve más despacio.",
+      "palabra": "Slow down."
+    },
+    {
+      "es": "Gira a la izquierda.",
+      "palabra": "Turn left."
+    },
+    {
+      "es": "Sigue recto.",
+      "palabra": "Go straight on."
+    },
+    {
+      "es": "Está debajo de la mesa.",
+      "palabra": "It's under the table."
+    },
+    {
+      "es": "Estoy de camino.",
+      "palabra": "I'm on my way."
+    },
+    {
+      "es": "Me levanto por la mañana.",
+      "palabra": "I get up in the morning."
+    },
+    {
+      "es": "Desayuno en casa.",
+      "palabra": "I have breakfast at home."
+    },
+    {
+      "es": "Voy andando al colegio.",
+      "palabra": "I walk to school."
+    },
+    {
+      "es": "Me cepillo los dientes antes de acostarme.",
+      "palabra": "I brush my teeth before bed."
+    },
+    {
+      "es": "¿Has terminado?",
+      "palabra": "Have you finished?"
+    },
+    {
+      "es": "Todavía no.",
+      "palabra": "Not yet."
+    }
+  ]
+}

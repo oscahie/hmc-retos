@@ -1,0 +1,715 @@
+{
+  "nivel": 1,
+  "nombre": "Palabras cotidianas",
+  "edad": "5-6",
+  "palabras": [
+    {
+      "es": "perro",
+      "palabra": "dog",
+      "dibujo": "🐶",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "gato",
+      "palabra": "cat",
+      "dibujo": "🐱",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "pez",
+      "palabra": "fish",
+      "dibujo": "🐟",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "pájaro",
+      "palabra": "bird",
+      "dibujo": "🐦",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "caballo",
+      "palabra": "horse",
+      "dibujo": "🐴",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "vaca",
+      "palabra": "cow",
+      "dibujo": "🐮",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "cerdo",
+      "palabra": "pig",
+      "dibujo": "🐷",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "ratón",
+      "palabra": "mouse",
+      "dibujo": "🐭",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "león",
+      "palabra": "lion",
+      "dibujo": "🦁",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "elefante",
+      "palabra": "elephant",
+      "dibujo": "🐘",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "oso",
+      "palabra": "bear",
+      "dibujo": "🐻",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "rana",
+      "palabra": "frog",
+      "dibujo": "🐸",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "manzana",
+      "palabra": "apple",
+      "dibujo": "🍎",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "plátano",
+      "palabra": "banana",
+      "dibujo": "🍌",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "naranja",
+      "palabra": "orange",
+      "dibujo": "🍊",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "fresa",
+      "palabra": "strawberry",
+      "dibujo": "🍓",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "leche",
+      "palabra": "milk",
+      "dibujo": "🥛",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "pan",
+      "palabra": "bread",
+      "dibujo": "🍞",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "agua",
+      "palabra": "water",
+      "dibujo": "💧",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "huevo",
+      "palabra": "egg",
+      "dibujo": "🥚",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "casa",
+      "palabra": "house",
+      "dibujo": "🏠",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "coche",
+      "palabra": "car",
+      "dibujo": "🚗",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "libro",
+      "palabra": "book",
+      "dibujo": "📖",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "pelota",
+      "palabra": "ball",
+      "dibujo": "⚽",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "sol",
+      "palabra": "sun",
+      "dibujo": "☀️",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "luna",
+      "palabra": "moon",
+      "dibujo": "🌙",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "estrella",
+      "palabra": "star",
+      "dibujo": "⭐",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "árbol",
+      "palabra": "tree",
+      "dibujo": "🌳",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "flor",
+      "palabra": "flower",
+      "dibujo": "🌸",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "ojo",
+      "palabra": "eye",
+      "dibujo": "👁️",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "mano",
+      "palabra": "hand",
+      "dibujo": "✋",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "nariz",
+      "palabra": "nose",
+      "dibujo": "👃",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "oreja",
+      "palabra": "ear",
+      "dibujo": "👂",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "pie",
+      "palabra": "foot",
+      "dibujo": "🦶",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "silla",
+      "palabra": "chair",
+      "dibujo": "🪑",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "cama",
+      "palabra": "bed",
+      "dibujo": "🛏️",
+      "tema": "animales y cosas"
+    },
+    {
+      "es": "rojo",
+      "palabra": "red",
+      "dibujo": "🔴",
+      "tema": "colores"
+    },
+    {
+      "es": "azul",
+      "palabra": "blue",
+      "dibujo": "🔵",
+      "tema": "colores"
+    },
+    {
+      "es": "verde",
+      "palabra": "green",
+      "dibujo": "🟢",
+      "tema": "colores"
+    },
+    {
+      "es": "amarillo",
+      "palabra": "yellow",
+      "dibujo": "🟡",
+      "tema": "colores"
+    },
+    {
+      "es": "morado",
+      "palabra": "purple",
+      "dibujo": "🟣",
+      "tema": "colores"
+    },
+    {
+      "es": "negro",
+      "palabra": "black",
+      "dibujo": "⚫",
+      "tema": "colores"
+    },
+    {
+      "es": "blanco",
+      "palabra": "white",
+      "dibujo": "⚪",
+      "tema": "colores"
+    },
+    {
+      "es": "conejo",
+      "palabra": "rabbit"
+    },
+    {
+      "es": "pato",
+      "palabra": "duck",
+      "tema": "animales"
+    },
+    {
+      "es": "oveja",
+      "palabra": "sheep"
+    },
+    {
+      "es": "cabra",
+      "palabra": "goat",
+      "tema": "animales"
+    },
+    {
+      "es": "gallina",
+      "palabra": "hen"
+    },
+    {
+      "es": "jirafa",
+      "palabra": "giraffe",
+      "tema": "animales"
+    },
+    {
+      "es": "cebra",
+      "palabra": "zebra"
+    },
+    {
+      "es": "mono",
+      "palabra": "monkey",
+      "tema": "animales"
+    },
+    {
+      "es": "pingüino",
+      "palabra": "penguin"
+    },
+    {
+      "es": "tortuga acuática",
+      "palabra": "turtle",
+      "tema": "animales"
+    },
+    {
+      "es": "zorro",
+      "palabra": "fox"
+    },
+    {
+      "es": "búho",
+      "palabra": "owl",
+      "tema": "animales"
+    },
+    {
+      "es": "tigre",
+      "palabra": "tiger"
+    },
+    {
+      "es": "abeja",
+      "palabra": "bee",
+      "tema": "animales"
+    },
+    {
+      "es": "mariposa",
+      "palabra": "butterfly"
+    },
+    {
+      "es": "hormiga",
+      "palabra": "ant",
+      "tema": "animales"
+    },
+    {
+      "es": "caracol",
+      "palabra": "snail"
+    },
+    {
+      "es": "araña",
+      "palabra": "spider",
+      "tema": "animales"
+    },
+    {
+      "es": "burro",
+      "palabra": "donkey"
+    },
+    {
+      "es": "delfín",
+      "palabra": "dolphin",
+      "tema": "animales"
+    },
+    {
+      "es": "cabeza",
+      "palabra": "head"
+    },
+    {
+      "es": "brazo",
+      "palabra": "arm",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "pierna",
+      "palabra": "leg"
+    },
+    {
+      "es": "boca",
+      "palabra": "mouth",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "diente",
+      "palabra": "tooth"
+    },
+    {
+      "es": "pelo",
+      "palabra": "hair",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "rodilla",
+      "palabra": "knee"
+    },
+    {
+      "es": "codo",
+      "palabra": "elbow",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "espalda",
+      "palabra": "back"
+    },
+    {
+      "es": "cuello",
+      "palabra": "neck",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "barriga",
+      "palabra": "tummy"
+    },
+    {
+      "es": "hombro",
+      "palabra": "shoulder",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "mamá",
+      "palabra": "mum"
+    },
+    {
+      "es": "papá",
+      "palabra": "dad",
+      "tema": "personas"
+    },
+    {
+      "es": "hermana",
+      "palabra": "sister"
+    },
+    {
+      "es": "hermano",
+      "palabra": "brother",
+      "tema": "personas"
+    },
+    {
+      "es": "abuela",
+      "palabra": "grandma"
+    },
+    {
+      "es": "abuelo",
+      "palabra": "grandpa",
+      "tema": "personas"
+    },
+    {
+      "es": "bebé",
+      "palabra": "baby"
+    },
+    {
+      "es": "amigo",
+      "palabra": "friend",
+      "tema": "personas"
+    },
+    {
+      "es": "profe",
+      "palabra": "teacher"
+    },
+    {
+      "es": "niño o niña",
+      "palabra": "child",
+      "tema": "personas"
+    },
+    {
+      "es": "sombrero",
+      "palabra": "hat"
+    },
+    {
+      "es": "gorra",
+      "palabra": "cap",
+      "tema": "ropa"
+    },
+    {
+      "es": "abrigo",
+      "palabra": "coat"
+    },
+    {
+      "es": "jersey",
+      "palabra": "jumper",
+      "tema": "ropa"
+    },
+    {
+      "es": "pantalones",
+      "palabra": "trousers"
+    },
+    {
+      "es": "falda",
+      "palabra": "skirt",
+      "tema": "ropa"
+    },
+    {
+      "es": "vestido",
+      "palabra": "dress"
+    },
+    {
+      "es": "camiseta",
+      "palabra": "T-shirt",
+      "tema": "ropa"
+    },
+    {
+      "es": "calcetines",
+      "palabra": "socks"
+    },
+    {
+      "es": "zapatos",
+      "palabra": "shoes",
+      "tema": "ropa"
+    },
+    {
+      "es": "bota",
+      "palabra": "boot"
+    },
+    {
+      "es": "bufanda",
+      "palabra": "scarf",
+      "tema": "ropa"
+    },
+    {
+      "es": "guantes",
+      "palabra": "gloves"
+    },
+    {
+      "es": "pijama",
+      "palabra": "pyjamas",
+      "tema": "ropa"
+    },
+    {
+      "es": "pera",
+      "palabra": "pear"
+    },
+    {
+      "es": "uvas",
+      "palabra": "grapes",
+      "tema": "comida"
+    },
+    {
+      "es": "limón",
+      "palabra": "lemon"
+    },
+    {
+      "es": "sandía",
+      "palabra": "watermelon",
+      "tema": "comida"
+    },
+    {
+      "es": "melocotón",
+      "palabra": "peach"
+    },
+    {
+      "es": "cereza",
+      "palabra": "cherry",
+      "tema": "comida"
+    },
+    {
+      "es": "piña",
+      "palabra": "pineapple"
+    },
+    {
+      "es": "zanahoria",
+      "palabra": "carrot",
+      "tema": "comida"
+    },
+    {
+      "es": "patata",
+      "palabra": "potato"
+    },
+    {
+      "es": "tomate",
+      "palabra": "tomato",
+      "tema": "comida"
+    },
+    {
+      "es": "guisantes",
+      "palabra": "peas"
+    },
+    {
+      "es": "queso",
+      "palabra": "cheese",
+      "tema": "comida"
+    },
+    {
+      "es": "yogur",
+      "palabra": "yoghurt"
+    },
+    {
+      "es": "tarta",
+      "palabra": "cake",
+      "tema": "comida"
+    },
+    {
+      "es": "helado",
+      "palabra": "ice cream"
+    },
+    {
+      "es": "arroz",
+      "palabra": "rice",
+      "tema": "comida"
+    },
+    {
+      "es": "zumo",
+      "palabra": "juice"
+    },
+    {
+      "es": "sopa",
+      "palabra": "soup",
+      "tema": "comida"
+    },
+    {
+      "es": "sal",
+      "palabra": "salt"
+    },
+    {
+      "es": "azúcar",
+      "palabra": "sugar",
+      "tema": "comida"
+    },
+    {
+      "es": "lápiz",
+      "palabra": "pencil"
+    },
+    {
+      "es": "bolígrafo",
+      "palabra": "pen",
+      "tema": "objetos"
+    },
+    {
+      "es": "goma de borrar",
+      "palabra": "rubber"
+    },
+    {
+      "es": "regla",
+      "palabra": "ruler",
+      "tema": "objetos"
+    },
+    {
+      "es": "mochila del cole",
+      "palabra": "schoolbag"
+    },
+    {
+      "es": "estuche",
+      "palabra": "pencil case",
+      "tema": "objetos"
+    },
+    {
+      "es": "pupitre",
+      "palabra": "desk"
+    },
+    {
+      "es": "mesa",
+      "palabra": "table",
+      "tema": "objetos"
+    },
+    {
+      "es": "puerta",
+      "palabra": "door"
+    },
+    {
+      "es": "ventana",
+      "palabra": "window",
+      "tema": "objetos"
+    },
+    {
+      "es": "sofá",
+      "palabra": "sofa"
+    },
+    {
+      "es": "lámpara",
+      "palabra": "lamp",
+      "tema": "objetos"
+    },
+    {
+      "es": "taza",
+      "palabra": "cup"
+    },
+    {
+      "es": "plato",
+      "palabra": "plate",
+      "tema": "objetos"
+    },
+    {
+      "es": "cuchara",
+      "palabra": "spoon"
+    },
+    {
+      "es": "tenedor",
+      "palabra": "fork",
+      "tema": "objetos"
+    },
+    {
+      "es": "botella",
+      "palabra": "bottle"
+    },
+    {
+      "es": "toalla",
+      "palabra": "towel",
+      "tema": "objetos"
+    },
+    {
+      "es": "muñeca",
+      "palabra": "doll"
+    },
+    {
+      "es": "osito de peluche",
+      "palabra": "teddy bear",
+      "tema": "objetos"
+    },
+    {
+      "es": "cometa",
+      "palabra": "kite"
+    },
+    {
+      "es": "puzle de piezas",
+      "palabra": "puzzle",
+      "tema": "objetos"
+    },
+    {
+      "es": "bicicleta",
+      "palabra": "bicycle"
+    },
+    {
+      "es": "tren",
+      "palabra": "train",
+      "tema": "objetos"
+    }
+  ]
+}

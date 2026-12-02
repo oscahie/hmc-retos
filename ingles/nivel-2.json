@@ -1,0 +1,425 @@
+{
+  "nivel": 2,
+  "nombre": "Acciones y palabras",
+  "edad": "6-8",
+  "palabras": [
+    {
+      "es": "correr",
+      "palabra": "run"
+    },
+    {
+      "es": "caminar",
+      "palabra": "walk"
+    },
+    {
+      "es": "saltar",
+      "palabra": "jump"
+    },
+    {
+      "es": "nadar",
+      "palabra": "swim"
+    },
+    {
+      "es": "cantar",
+      "palabra": "sing"
+    },
+    {
+      "es": "bailar",
+      "palabra": "dance"
+    },
+    {
+      "es": "leer",
+      "palabra": "read"
+    },
+    {
+      "es": "escribir",
+      "palabra": "write"
+    },
+    {
+      "es": "dibujar",
+      "palabra": "draw"
+    },
+    {
+      "es": "pintar",
+      "palabra": "paint",
+      "nota": "como acción"
+    },
+    {
+      "es": "escuchar",
+      "palabra": "listen"
+    },
+    {
+      "es": "hablar",
+      "palabra": "speak"
+    },
+    {
+      "es": "comer",
+      "palabra": "eat"
+    },
+    {
+      "es": "beber",
+      "palabra": "drink",
+      "nota": "como acción"
+    },
+    {
+      "es": "dormir",
+      "palabra": "sleep"
+    },
+    {
+      "es": "despertarse",
+      "palabra": "wake up"
+    },
+    {
+      "es": "sentarse",
+      "palabra": "sit down"
+    },
+    {
+      "es": "levantarse",
+      "palabra": "stand up"
+    },
+    {
+      "es": "abrir",
+      "palabra": "open",
+      "nota": "como acción"
+    },
+    {
+      "es": "cerrar",
+      "palabra": "close",
+      "nota": "como acción"
+    },
+    {
+      "es": "dar",
+      "palabra": "give"
+    },
+    {
+      "es": "coger",
+      "palabra": "take"
+    },
+    {
+      "es": "encontrar",
+      "palabra": "find"
+    },
+    {
+      "es": "buscar",
+      "palabra": "look for"
+    },
+    {
+      "es": "jugar",
+      "palabra": "play"
+    },
+    {
+      "es": "ayudar",
+      "palabra": "help",
+      "nota": "como acción"
+    },
+    {
+      "es": "lavar",
+      "palabra": "wash"
+    },
+    {
+      "es": "ordenar",
+      "palabra": "tidy",
+      "nota": "como acción"
+    },
+    {
+      "es": "cocinar",
+      "palabra": "cook"
+    },
+    {
+      "es": "cortar",
+      "palabra": "cut",
+      "nota": "como acción"
+    },
+    {
+      "es": "contar",
+      "palabra": "count",
+      "nota": "al contar objetos"
+    },
+    {
+      "es": "trepar",
+      "palabra": "climb"
+    },
+    {
+      "es": "lanzar",
+      "palabra": "throw"
+    },
+    {
+      "es": "atrapar",
+      "palabra": "catch",
+      "nota": "como acción"
+    },
+    {
+      "es": "chutar",
+      "palabra": "kick"
+    },
+    {
+      "es": "sonreír",
+      "palabra": "smile",
+      "nota": "como acción"
+    },
+    {
+      "es": "reír",
+      "palabra": "laugh"
+    },
+    {
+      "es": "pensar",
+      "palabra": "think"
+    },
+    {
+      "es": "aprender",
+      "palabra": "learn"
+    },
+    {
+      "es": "compartir",
+      "palabra": "share",
+      "nota": "como acción"
+    },
+    {
+      "es": "grande",
+      "palabra": "big"
+    },
+    {
+      "es": "pequeño",
+      "palabra": "small"
+    },
+    {
+      "es": "alto",
+      "palabra": "tall"
+    },
+    {
+      "es": "corto",
+      "palabra": "short"
+    },
+    {
+      "es": "largo",
+      "palabra": "long"
+    },
+    {
+      "es": "rápido",
+      "palabra": "fast"
+    },
+    {
+      "es": "lento",
+      "palabra": "slow"
+    },
+    {
+      "es": "contento",
+      "palabra": "happy"
+    },
+    {
+      "es": "triste",
+      "palabra": "sad"
+    },
+    {
+      "es": "cansado",
+      "palabra": "tired"
+    },
+    {
+      "es": "con hambre",
+      "palabra": "hungry"
+    },
+    {
+      "es": "con sed",
+      "palabra": "thirsty"
+    },
+    {
+      "es": "caliente",
+      "palabra": "hot"
+    },
+    {
+      "es": "frío",
+      "palabra": "cold"
+    },
+    {
+      "es": "templado",
+      "palabra": "warm",
+      "tema": "temperatura"
+    },
+    {
+      "es": "limpio",
+      "palabra": "clean"
+    },
+    {
+      "es": "sucio",
+      "palabra": "dirty"
+    },
+    {
+      "es": "mojado",
+      "palabra": "wet"
+    },
+    {
+      "es": "seco",
+      "palabra": "dry"
+    },
+    {
+      "es": "suave",
+      "palabra": "soft"
+    },
+    {
+      "es": "duro",
+      "palabra": "hard"
+    },
+    {
+      "es": "pesado",
+      "palabra": "heavy"
+    },
+    {
+      "es": "ligero",
+      "palabra": "light"
+    },
+    {
+      "es": "fuerte",
+      "palabra": "loud"
+    },
+    {
+      "es": "silencioso",
+      "palabra": "quiet"
+    },
+    {
+      "es": "dentro de",
+      "palabra": "in",
+      "nota": "para indicar una posición"
+    },
+    {
+      "es": "encima de",
+      "palabra": "on"
+    },
+    {
+      "es": "debajo de",
+      "palabra": "under",
+      "nota": "para indicar una posición"
+    },
+    {
+      "es": "detrás de",
+      "palabra": "behind",
+      "nota": "para indicar una posición"
+    },
+    {
+      "es": "delante de",
+      "palabra": "in front of",
+      "nota": "para indicar una posición"
+    },
+    {
+      "es": "al lado de",
+      "palabra": "next to",
+      "nota": "para indicar una posición"
+    },
+    {
+      "es": "entre",
+      "palabra": "between",
+      "nota": "para indicar una posición"
+    },
+    {
+      "es": "cerca de",
+      "palabra": "near"
+    },
+    {
+      "es": "lejos",
+      "palabra": "far"
+    },
+    {
+      "es": "aquí",
+      "palabra": "here"
+    },
+    {
+      "es": "lluvia",
+      "palabra": "rain"
+    },
+    {
+      "es": "nieve",
+      "palabra": "snow"
+    },
+    {
+      "es": "viento",
+      "palabra": "wind"
+    },
+    {
+      "es": "nube",
+      "palabra": "cloud"
+    },
+    {
+      "es": "cielo",
+      "palabra": "sky"
+    },
+    {
+      "es": "mar",
+      "palabra": "sea"
+    },
+    {
+      "es": "río",
+      "palabra": "river"
+    },
+    {
+      "es": "montaña",
+      "palabra": "mountain"
+    },
+    {
+      "es": "playa",
+      "palabra": "beach"
+    },
+    {
+      "es": "bosque",
+      "palabra": "forest"
+    },
+    {
+      "es": "hierba",
+      "palabra": "grass"
+    },
+    {
+      "es": "hoja",
+      "palabra": "leaf"
+    },
+    {
+      "es": "piedra",
+      "palabra": "stone"
+    },
+    {
+      "es": "soleado",
+      "palabra": "sunny"
+    },
+    {
+      "es": "nublado",
+      "palabra": "cloudy"
+    },
+    {
+      "es": "colegio",
+      "palabra": "school"
+    },
+    {
+      "es": "parque",
+      "palabra": "park"
+    },
+    {
+      "es": "tienda",
+      "palabra": "shop"
+    },
+    {
+      "es": "biblioteca",
+      "palabra": "library"
+    },
+    {
+      "es": "hospital",
+      "palabra": "hospital"
+    },
+    {
+      "es": "granja",
+      "palabra": "farm"
+    },
+    {
+      "es": "zoológico",
+      "palabra": "zoo"
+    },
+    {
+      "es": "estación",
+      "palabra": "station"
+    },
+    {
+      "es": "cine",
+      "palabra": "cinema"
+    },
+    {
+      "es": "zona de juegos",
+      "palabra": "playground"
+    }
+  ]
+}
