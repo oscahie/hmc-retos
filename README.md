@@ -2,17 +2,33 @@
 
 Contenido de los retos diarios de la sección «Descubre» del panel de casa. La tablet descarga estos ficheros una vez al día; si no hay conexión usa la última copia buena.
 
-Las mates, los números, las series, la lógica, el tiempo y el inglés se generan en la app (aquí solo está su vocabulario). Lo demás son **bancos de preguntas por niveles**:
+Las mates, los números, las series, la lógica, el tiempo y los ejercicios de inglés con dibujos se generan en la app (aquí solo está su vocabulario). Además hay **bancos de preguntas por niveles**, incluidos los nuevos retos de traducción de inglés y euskera:
 
 | Fichero | Qué contiene |
 |---|---|
 | `retos.json` | La lista de bancos. Cada uno es un reto más en la tablet. |
-| `saber/`, `acertijos/`, `verdad-o-mentira/`, `animales/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
+| `saber/`, `acertijos/`, `verdad-o-mentira/`, `animales/`, `ingles-practica/`, `euskera/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
 | `ingles.json` | Vocabulario y colores (dibujo, castellano, inglés). |
 | `logica.json` | Grupos para «¿Cuál no es del grupo?» (`facil` para los primeros niveles) y parejas («va con»). |
 | `curiosidades.json` | Tarjetas «¿Sabías que…?», con `edad` (5 = vale para Álex, 7 = para mayores). |
 
 Cada día salen 6 retos por niño, turnándose entre todos los temas. Cada niño tiene su nivel en cada tema y sube o baja solo según cómo le va.
+
+## Idiomas
+
+`ingles-practica/` y `euskera/` tienen **300 preguntas cada uno**, repartidas en tres niveles de 100. Cada pregunta ofrece tres opciones y una explicación; la mitad de cada nivel traduce del castellano al idioma y la otra mitad en sentido contrario.
+
+| Nivel | Inglés: palabras y frases | Euskera |
+|---|---|---|
+| 1 | Vocabulario cotidiano: animales, cuerpo, familia, ropa, comida y objetos. | Primeras palabras: colores, números del 0 al 20, animales, cuerpo, familia y objetos. |
+| 2 | Acciones, adjetivos, posiciones, naturaleza y lugares. | Alimentos, ropa, lugares, acciones y vocabulario del entorno. |
+| 3 | Frases del cole y de la vida diaria, preguntas, peticiones y algunas estructuras más complejas. | Calendario, posiciones, estados y acciones, más 40 expresiones cortas para saludar, presentarse y pedir cosas. |
+
+La progresión de euskera se mantiene en principiante; las edades son orientativas y conviene elegir el nivel por conocimiento del idioma. Álex empieza inglés en el nivel 1 y Abril en el 2; ambos empiezan euskera en el 1. Los dos primeros niveles usan respuestas de hasta tres palabras, para los retos con voz.
+
+El banco de inglés tiene un identificador propio, `ingles-practica`, y complementa el vocabulario de `ingles.json` con objetivos nuevos. Cuando una variante o un sentido puede causar dudas, se indica el contexto, por ejemplo el inglés británico de «jumper». En euskera se usan formas de diccionario, normalmente sin artículo; en las frases aparecen las formas que necesita cada oración.
+
+Referencias para revisar el vocabulario y los usos: [British Council: juegos de vocabulario infantil](https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games), [Cambridge: rubber](https://dictionary.cambridge.org/us/dictionary/english-spanish/rubber), [Elhuyar: goiz](https://hiztegiak.elhuyar.eus/eu_es/goiz), [Elhuyar: gose](https://hiztegiak.elhuyar.eus/eu_es/gose), [Elhuyar: klarion](https://hiztegiak.elhuyar.eus/eu_es/klarion), [HABE: preguntas para conocer datos personales](https://www.ikasbil.eus/documents/20928/15491399/4-%20Bai%2C%20esan-%20-%20Ikaslearena.pdf), [Ayuntamiento de Aretxabaleta: ropa y expresiones habituales](https://www.aretxabaleta.eus/eu/merkatare/hiztegiak/jantzi-dendak?set_language=eu) y [Ayuntamiento de Oñati: Gure Katona, columna de euskera batua](https://www.xn--oati-gqa.eus/eu/udala/argitalpenak/gure-katona_herrikoa-batua-gaztelania-bat-eginda.pdf).
 
 ## Añadir preguntas
 

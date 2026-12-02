@@ -1,0 +1,907 @@
+{
+  "nivel": 3,
+  "nombre": "Frases y rutinas",
+  "edad": "6-8",
+  "preguntas": [
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «lunes» en euskera?",
+      "correcta": "astelehena",
+      "incorrectas": [
+        "asteazkena",
+        "ostirala"
+      ],
+      "explicacion": "En euskera, «astelehena» significa «lunes»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «asteartea» en euskera?",
+      "correcta": "martes",
+      "incorrectas": [
+        "jueves",
+        "sábado"
+      ],
+      "explicacion": "En euskera, «asteartea» significa «martes»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «miércoles» en euskera?",
+      "correcta": "asteazkena",
+      "incorrectas": [
+        "ostirala",
+        "igandea"
+      ],
+      "explicacion": "En euskera, «asteazkena» significa «miércoles»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «osteguna» en euskera?",
+      "correcta": "jueves",
+      "incorrectas": [
+        "sábado",
+        "fin de semana"
+      ],
+      "explicacion": "En euskera, «osteguna» significa «jueves»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «viernes» en euskera?",
+      "correcta": "ostirala",
+      "incorrectas": [
+        "igandea",
+        "urtarrila"
+      ],
+      "explicacion": "En euskera, «ostirala» significa «viernes»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «larunbata» en euskera?",
+      "correcta": "sábado",
+      "incorrectas": [
+        "fin de semana",
+        "febrero"
+      ],
+      "explicacion": "En euskera, «larunbata» significa «sábado»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «domingo» en euskera?",
+      "correcta": "igandea",
+      "incorrectas": [
+        "urtarrila",
+        "martxoa"
+      ],
+      "explicacion": "En euskera, «igandea» significa «domingo»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «asteburua» en euskera?",
+      "correcta": "fin de semana",
+      "incorrectas": [
+        "febrero",
+        "abril"
+      ],
+      "explicacion": "En euskera, «asteburua» significa «fin de semana»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «enero» en euskera?",
+      "correcta": "urtarrila",
+      "incorrectas": [
+        "martxoa",
+        "maiatza"
+      ],
+      "explicacion": "En euskera, «urtarrila» significa «enero»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «otsaila» en euskera?",
+      "correcta": "febrero",
+      "incorrectas": [
+        "abril",
+        "junio"
+      ],
+      "explicacion": "En euskera, «otsaila» significa «febrero»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «marzo» en euskera?",
+      "correcta": "martxoa",
+      "incorrectas": [
+        "maiatza",
+        "uztaila"
+      ],
+      "explicacion": "En euskera, «martxoa» significa «marzo»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «apirila» en euskera?",
+      "correcta": "abril",
+      "incorrectas": [
+        "junio",
+        "agosto"
+      ],
+      "explicacion": "En euskera, «apirila» significa «abril»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «mayo» en euskera?",
+      "correcta": "maiatza",
+      "incorrectas": [
+        "uztaila",
+        "iraila"
+      ],
+      "explicacion": "En euskera, «maiatza» significa «mayo»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «ekaina» en euskera?",
+      "correcta": "junio",
+      "incorrectas": [
+        "agosto",
+        "octubre"
+      ],
+      "explicacion": "En euskera, «ekaina» significa «junio»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «julio» en euskera?",
+      "correcta": "uztaila",
+      "incorrectas": [
+        "iraila",
+        "azaroa"
+      ],
+      "explicacion": "En euskera, «uztaila» significa «julio»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «abuztua» en euskera?",
+      "correcta": "agosto",
+      "incorrectas": [
+        "octubre",
+        "diciembre"
+      ],
+      "explicacion": "En euskera, «abuztua» significa «agosto»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «septiembre» en euskera?",
+      "correcta": "iraila",
+      "incorrectas": [
+        "azaroa",
+        "udaberria"
+      ],
+      "explicacion": "En euskera, «iraila» significa «septiembre»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «urria» en euskera?",
+      "correcta": "octubre",
+      "incorrectas": [
+        "diciembre",
+        "verano"
+      ],
+      "explicacion": "En euskera, «urria» significa «octubre»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «noviembre» en euskera?",
+      "correcta": "azaroa",
+      "incorrectas": [
+        "udaberria",
+        "udazkena"
+      ],
+      "explicacion": "En euskera, «azaroa» significa «noviembre»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «abendua» en euskera?",
+      "correcta": "diciembre",
+      "incorrectas": [
+        "verano",
+        "invierno"
+      ],
+      "explicacion": "En euskera, «abendua» significa «diciembre»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «primavera» en euskera?",
+      "correcta": "udaberria",
+      "incorrectas": [
+        "udazkena",
+        "astelehena"
+      ],
+      "explicacion": "En euskera, «udaberria» significa «primavera»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «uda» en euskera?",
+      "correcta": "verano",
+      "incorrectas": [
+        "invierno",
+        "martes"
+      ],
+      "explicacion": "En euskera, «uda» significa «verano»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿cómo se dice «otoño» en euskera?",
+      "correcta": "udazkena",
+      "incorrectas": [
+        "astelehena",
+        "asteazkena"
+      ],
+      "explicacion": "En euskera, «udazkena» significa «otoño»."
+    },
+    {
+      "pregunta": "Hablando del calendario, ¿qué significa «negua» en euskera?",
+      "correcta": "invierno",
+      "incorrectas": [
+        "martes",
+        "jueves"
+      ],
+      "explicacion": "En euskera, «negua» significa «invierno»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿cómo se dice «aquí» en euskera?",
+      "correcta": "hemen",
+      "incorrectas": [
+        "goian",
+        "barruan"
+      ],
+      "explicacion": "En euskera, «hemen» significa «aquí»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿qué significa «han» en euskera?",
+      "correcta": "allí",
+      "incorrectas": [
+        "abajo",
+        "fuera"
+      ],
+      "explicacion": "En euskera, «han» significa «allí»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿cómo se dice «arriba» en euskera?",
+      "correcta": "goian",
+      "incorrectas": [
+        "barruan",
+        "aurrean"
+      ],
+      "explicacion": "En euskera, «goian» significa «arriba»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿qué significa «behean» en euskera?",
+      "correcta": "abajo",
+      "incorrectas": [
+        "fuera",
+        "detrás"
+      ],
+      "explicacion": "En euskera, «behean» significa «abajo»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿cómo se dice «dentro» en euskera?",
+      "correcta": "barruan",
+      "incorrectas": [
+        "aurrean",
+        "eskuinean"
+      ],
+      "explicacion": "En euskera, «barruan» significa «dentro»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿qué significa «kanpoan» en euskera?",
+      "correcta": "fuera",
+      "incorrectas": [
+        "detrás",
+        "a la izquierda"
+      ],
+      "explicacion": "En euskera, «kanpoan» significa «fuera»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿cómo se dice «delante» en euskera?",
+      "correcta": "aurrean",
+      "incorrectas": [
+        "eskuinean",
+        "hemen"
+      ],
+      "explicacion": "En euskera, «aurrean» significa «delante»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿qué significa «atzean» en euskera?",
+      "correcta": "detrás",
+      "incorrectas": [
+        "a la izquierda",
+        "allí"
+      ],
+      "explicacion": "En euskera, «atzean» significa «detrás»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿cómo se dice «a la derecha» en euskera?",
+      "correcta": "eskuinean",
+      "incorrectas": [
+        "hemen",
+        "goian"
+      ],
+      "explicacion": "En euskera, «eskuinean» significa «a la derecha»."
+    },
+    {
+      "pregunta": "Hablando de dónde está algo, ¿qué significa «ezkerrean» en euskera?",
+      "correcta": "a la izquierda",
+      "incorrectas": [
+        "allí",
+        "abajo"
+      ],
+      "explicacion": "En euskera, «ezkerrean» significa «a la izquierda»."
+    },
+    {
+      "pregunta": "Hablando de cómo nos sentimos, ¿cómo se dice «contento» en euskera?",
+      "correcta": "pozik",
+      "incorrectas": [
+        "nekatuta",
+        "egarri"
+      ],
+      "explicacion": "En euskera, «pozik» significa «contento»."
+    },
+    {
+      "pregunta": "Hablando de cómo nos sentimos, ¿qué significa «triste» en euskera?",
+      "correcta": "triste",
+      "incorrectas": [
+        "hambre",
+        "tímido"
+      ],
+      "explicacion": "En euskera, «triste» significa «triste»."
+    },
+    {
+      "pregunta": "Hablando de cómo nos sentimos, ¿cómo se dice «cansado» en euskera?",
+      "correcta": "nekatuta",
+      "incorrectas": [
+        "egarri",
+        "pozik"
+      ],
+      "explicacion": "En euskera, «nekatuta» significa «cansado»."
+    },
+    {
+      "pregunta": "Hablando de cómo nos sentimos, ¿qué significa «gose» en euskera?",
+      "correcta": "hambre",
+      "incorrectas": [
+        "tímido",
+        "triste"
+      ],
+      "explicacion": "En euskera, «gose» significa «hambre»."
+    },
+    {
+      "pregunta": "Hablando de cómo nos sentimos, ¿cómo se dice «sed» en euskera?",
+      "correcta": "egarri",
+      "incorrectas": [
+        "pozik",
+        "nekatuta"
+      ],
+      "explicacion": "En euskera, «egarri» significa «sed»."
+    },
+    {
+      "pregunta": "Hablando de cómo nos sentimos, ¿qué significa «lotsati» en euskera?",
+      "correcta": "tímido",
+      "incorrectas": [
+        "triste",
+        "hambre"
+      ],
+      "explicacion": "En euskera, «lotsati» significa «tímido»."
+    },
+    {
+      "pregunta": "Hablando de acciones, ¿cómo se dice «ganar» en euskera?",
+      "correcta": "irabazi",
+      "incorrectas": [
+        "hautatu",
+        "itxi"
+      ],
+      "explicacion": "En euskera, «irabazi» significa «ganar»."
+    },
+    {
+      "pregunta": "Hablando de acciones, ¿qué significa «galdu» en euskera?",
+      "correcta": "perder",
+      "incorrectas": [
+        "abrir",
+        "coger"
+      ],
+      "explicacion": "En euskera, «galdu» significa «perder»."
+    },
+    {
+      "pregunta": "Hablando de acciones, ¿cómo se dice «elegir» en euskera?",
+      "correcta": "hautatu",
+      "incorrectas": [
+        "itxi",
+        "eman"
+      ],
+      "explicacion": "En euskera, «hautatu» significa «elegir»."
+    },
+    {
+      "pregunta": "Hablando de acciones, ¿qué significa «ireki» en euskera?",
+      "correcta": "abrir",
+      "incorrectas": [
+        "coger",
+        "limpiar"
+      ],
+      "explicacion": "En euskera, «ireki» significa «abrir»."
+    },
+    {
+      "pregunta": "Hablando de acciones, ¿cómo se dice «cerrar» en euskera?",
+      "correcta": "itxi",
+      "incorrectas": [
+        "eman",
+        "prestatu"
+      ],
+      "explicacion": "En euskera, «itxi» significa «cerrar»."
+    },
+    {
+      "pregunta": "Hablando de acciones con objetos, ¿qué significa «hartu» en euskera?",
+      "correcta": "coger",
+      "incorrectas": [
+        "limpiar",
+        "aprender"
+      ],
+      "explicacion": "En euskera, «hartu» significa «coger»."
+    },
+    {
+      "pregunta": "Hablando de acciones, ¿cómo se dice «dar» en euskera?",
+      "correcta": "eman",
+      "incorrectas": [
+        "prestatu",
+        "irabazi"
+      ],
+      "explicacion": "En euskera, «eman» significa «dar»."
+    },
+    {
+      "pregunta": "Hablando de tareas de casa, ¿qué significa «garbitu» en euskera?",
+      "correcta": "limpiar",
+      "incorrectas": [
+        "aprender",
+        "perder"
+      ],
+      "explicacion": "En euskera, «garbitu» significa «limpiar»."
+    },
+    {
+      "pregunta": "Hablando de acciones, ¿cómo se dice «preparar» en euskera?",
+      "correcta": "prestatu",
+      "incorrectas": [
+        "irabazi",
+        "hautatu"
+      ],
+      "explicacion": "En euskera, «prestatu» significa «preparar»."
+    },
+    {
+      "pregunta": "Hablando de acciones, ¿qué significa «ikasi» en euskera?",
+      "correcta": "aprender",
+      "incorrectas": [
+        "perder",
+        "abrir"
+      ],
+      "explicacion": "En euskera, «ikasi» significa «aprender»."
+    },
+    {
+      "pregunta": "Hablando de una habitación de casa, ¿cómo se dice «baño» en euskera?",
+      "correcta": "komun",
+      "incorrectas": [
+        "logela",
+        "lorategi"
+      ],
+      "explicacion": "En euskera, «komun» significa «baño»."
+    },
+    {
+      "pregunta": "Hablando de lugares y transportes, ¿qué significa «sukalde» en euskera?",
+      "correcta": "cocina",
+      "incorrectas": [
+        "salón",
+        "camino"
+      ],
+      "explicacion": "En euskera, «sukalde» significa «cocina»."
+    },
+    {
+      "pregunta": "Hablando de lugares y transportes, ¿cómo se dice «dormitorio» en euskera?",
+      "correcta": "logela",
+      "incorrectas": [
+        "lorategi",
+        "zubi"
+      ],
+      "explicacion": "En euskera, «logela» significa «dormitorio»."
+    },
+    {
+      "pregunta": "Hablando de lugares y transportes, ¿qué significa «egongela» en euskera?",
+      "correcta": "salón",
+      "incorrectas": [
+        "camino",
+        "piscina"
+      ],
+      "explicacion": "En euskera, «egongela» significa «salón»."
+    },
+    {
+      "pregunta": "Hablando de lugares y transportes, ¿cómo se dice «jardín» en euskera?",
+      "correcta": "lorategi",
+      "incorrectas": [
+        "zubi",
+        "liburutegi"
+      ],
+      "explicacion": "En euskera, «lorategi» significa «jardín»."
+    },
+    {
+      "pregunta": "Hablando de un lugar por el que caminar, ¿qué significa «bide» en euskera?",
+      "correcta": "camino",
+      "incorrectas": [
+        "piscina",
+        "autobús"
+      ],
+      "explicacion": "En euskera, «bide» significa «camino»."
+    },
+    {
+      "pregunta": "Hablando de lugares y transportes, ¿cómo se dice «puente» en euskera?",
+      "correcta": "zubi",
+      "incorrectas": [
+        "liburutegi",
+        "komun"
+      ],
+      "explicacion": "En euskera, «zubi» significa «puente»."
+    },
+    {
+      "pregunta": "Hablando de lugares y transportes, ¿qué significa «igerileku» en euskera?",
+      "correcta": "piscina",
+      "incorrectas": [
+        "autobús",
+        "cocina"
+      ],
+      "explicacion": "En euskera, «igerileku» significa «piscina»."
+    },
+    {
+      "pregunta": "Hablando de lugares y transportes, ¿cómo se dice «biblioteca» en euskera?",
+      "correcta": "liburutegi",
+      "incorrectas": [
+        "komun",
+        "logela"
+      ],
+      "explicacion": "En euskera, «liburutegi» significa «biblioteca»."
+    },
+    {
+      "pregunta": "Hablando de lugares y transportes, ¿qué significa «autobus» en euskera?",
+      "correcta": "autobús",
+      "incorrectas": [
+        "cocina",
+        "salón"
+      ],
+      "explicacion": "En euskera, «autobus» significa «autobús»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¡Hola!» en euskera?",
+      "correcta": "Kaixo!",
+      "incorrectas": [
+        "Arratsalde on!",
+        "Eskerrik asko!"
+      ],
+      "explicacion": "«Kaixo!» significa «¡Hola!» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Agur!» en euskera?",
+      "correcta": "¡Adiós!",
+      "incorrectas": [
+        "¡Hola!",
+        "¡Por favor!"
+      ],
+      "explicacion": "«Agur!» significa «¡Adiós!» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¡Buenos días!» en euskera?",
+      "correcta": "Egun on!",
+      "incorrectas": [
+        "Gero arte!",
+        "Mesedez."
+      ],
+      "explicacion": "«Egun on!» significa «¡Buenos días!» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Arratsalde on!» en euskera?",
+      "correcta": "¡Buenas tardes!",
+      "incorrectas": [
+        "¡Gracias!",
+        "¡Hasta luego!"
+      ],
+      "explicacion": "«Arratsalde on!» significa «¡Buenas tardes!» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¡Buenas noches!» en euskera?",
+      "correcta": "Gabon!",
+      "incorrectas": [
+        "Eskerrik asko!",
+        "Bai."
+      ],
+      "explicacion": "«Gabon!» significa «¡Buenas noches!» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Gero arte!» en euskera?",
+      "correcta": "¡Hasta luego!",
+      "incorrectas": [
+        "¡Buenos días!",
+        "¡Gracias!"
+      ],
+      "explicacion": "«Gero arte!» significa «¡Hasta luego!» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¡Hasta mañana!» en euskera?",
+      "correcta": "Bihar arte!",
+      "incorrectas": [
+        "Mesedez.",
+        "Zer moduz?"
+      ],
+      "explicacion": "«Bihar arte!» significa «¡Hasta mañana!» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Eskerrik asko!» en euskera?",
+      "correcta": "¡Muchas gracias!",
+      "incorrectas": [
+        "¡Buenas noches!",
+        "¡Hasta luego!"
+      ],
+      "explicacion": "«Eskerrik asko!» significa «¡Muchas gracias!» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «De nada.» en euskera?",
+      "correcta": "Ez horregatik.",
+      "incorrectas": [
+        "Bai.",
+        "Nola duzu izena?"
+      ],
+      "explicacion": "«Ez horregatik.» significa «De nada.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Mesedez.» en euskera?",
+      "correcta": "Por favor.",
+      "incorrectas": [
+        "De nada.",
+        "Hasta luego."
+      ],
+      "explicacion": "«Mesedez.» significa «Por favor.» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «Perdona.» en euskera?",
+      "correcta": "Barkatu.",
+      "incorrectas": [
+        "Zer moduz?",
+        "Zenbat urte dituzu?"
+      ],
+      "explicacion": "«Barkatu.» significa «Perdona.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Bai.» en euskera?",
+      "correcta": "Sí.",
+      "incorrectas": [
+        "No.",
+        "Adiós."
+      ],
+      "explicacion": "«Bai.» significa «Sí.» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «No.» en euskera?",
+      "correcta": "Ez.",
+      "incorrectas": [
+        "Nola duzu izena?",
+        "Non bizi zara?"
+      ],
+      "explicacion": "«Ez.» significa «No.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Zer moduz?» en euskera?",
+      "correcta": "¿Qué tal?",
+      "incorrectas": [
+        "¿Cómo te llamas?",
+        "¿Dónde vives?"
+      ],
+      "explicacion": "«Zer moduz?» significa «¿Qué tal?» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «Bien.» en euskera?",
+      "correcta": "Ondo.",
+      "incorrectas": [
+        "Zenbat urte dituzu?",
+        "Ez dut ulertzen."
+      ],
+      "explicacion": "«Ondo.» significa «Bien.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Nola duzu izena?» en euskera?",
+      "correcta": "¿Cómo te llamas?",
+      "incorrectas": [
+        "¿Cuántos años tienes?",
+        "¿Dónde vives?"
+      ],
+      "explicacion": "«Nola duzu izena?» significa «¿Cómo te llamas?» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «Mi nombre es Ana.» en euskera?",
+      "correcta": "Nire izena Ana da.",
+      "incorrectas": [
+        "Non bizi zara?",
+        "Poliki, mesedez."
+      ],
+      "explicacion": "«Nire izena Ana da.» significa «Mi nombre es Ana.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Zenbat urte dituzu?» en euskera?",
+      "correcta": "¿Cuántos años tienes?",
+      "incorrectas": [
+        "¿Cómo te llamas?",
+        "¿Qué quieres?"
+      ],
+      "explicacion": "«Zenbat urte dituzu?» significa «¿Cuántos años tienes?» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «Tengo siete años.» en euskera?",
+      "correcta": "Zazpi urte ditut.",
+      "incorrectas": [
+        "Ez dut ulertzen.",
+        "Non dago komuna?"
+      ],
+      "explicacion": "«Zazpi urte ditut.» significa «Tengo siete años.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Non bizi zara?» en euskera?",
+      "correcta": "¿Dónde vives?",
+      "incorrectas": [
+        "¿Cómo estás?",
+        "¿Qué quieres?"
+      ],
+      "explicacion": "«Non bizi zara?» significa «¿Dónde vives?» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «Vivo en Bilbao.» en euskera?",
+      "correcta": "Bilbon bizi naiz.",
+      "incorrectas": [
+        "Poliki, mesedez.",
+        "Hau liburu bat da."
+      ],
+      "explicacion": "«Bilbon bizi naiz.» significa «Vivo en Bilbao.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Ez dut ulertzen.» en euskera?",
+      "correcta": "No entiendo.",
+      "incorrectas": [
+        "No quiero.",
+        "No lo sé."
+      ],
+      "explicacion": "«Ez dut ulertzen.» significa «No entiendo.» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «Otra vez, por favor.» en euskera?",
+      "correcta": "Berriro, mesedez.",
+      "incorrectas": [
+        "Non dago komuna?",
+        "Zer nahi duzu?"
+      ],
+      "explicacion": "«Berriro, mesedez.» significa «Otra vez, por favor.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Poliki, mesedez.» en euskera?",
+      "correcta": "Despacio, por favor.",
+      "incorrectas": [
+        "Otra vez, por favor.",
+        "Ayuda, por favor."
+      ],
+      "explicacion": "«Poliki, mesedez.» significa «Despacio, por favor.» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «Ayuda, por favor.» en euskera?",
+      "correcta": "Lagundu, mesedez.",
+      "incorrectas": [
+        "Hau liburu bat da.",
+        "Gustatzen zait."
+      ],
+      "explicacion": "«Lagundu, mesedez.» significa «Ayuda, por favor.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Non dago komuna?» en euskera?",
+      "correcta": "¿Dónde está el baño?",
+      "incorrectas": [
+        "¿Dónde está la cocina?",
+        "¿Dónde está la biblioteca?"
+      ],
+      "explicacion": "«Non dago komuna?» significa «¿Dónde está el baño?» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¿Qué es esto?» en euskera?",
+      "correcta": "Zer da hau?",
+      "incorrectas": [
+        "Zer nahi duzu?",
+        "Etxean nago."
+      ],
+      "explicacion": "«Zer da hau?» significa «¿Qué es esto?» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Hau liburu bat da.» en euskera?",
+      "correcta": "Esto es un libro.",
+      "incorrectas": [
+        "Esto es una mesa.",
+        "Eso es una silla."
+      ],
+      "explicacion": "«Hau liburu bat da.» significa «Esto es un libro.» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¿Quién eres tú?» en euskera?",
+      "correcta": "Nor zara zu?",
+      "incorrectas": [
+        "Gustatzen zait.",
+        "Zatoz!"
+      ],
+      "explicacion": "«Nor zara zu?» significa «¿Quién eres tú?» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Zer nahi duzu?» en euskera?",
+      "correcta": "¿Qué quieres?",
+      "incorrectas": [
+        "¿Cómo te llamas?",
+        "¿Qué día es?"
+      ],
+      "explicacion": "«Zer nahi duzu?» significa «¿Qué quieres?» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «Quiero agua.» en euskera?",
+      "correcta": "Ura nahi dut.",
+      "incorrectas": [
+        "Etxean nago.",
+        "Tori!"
+      ],
+      "explicacion": "«Ura nahi dut.» significa «Quiero agua.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Gustatzen zait.» en euskera?",
+      "correcta": "Me gusta.",
+      "incorrectas": [
+        "No me gusta.",
+        "No entiendo."
+      ],
+      "explicacion": "«Gustatzen zait.» significa «Me gusta.» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «No me gusta.» en euskera?",
+      "correcta": "Ez zait gustatzen.",
+      "incorrectas": [
+        "Zatoz!",
+        "Ondo pasa!"
+      ],
+      "explicacion": "«Ez zait gustatzen.» significa «No me gusta.» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Etxean nago.» en euskera?",
+      "correcta": "Estoy en casa.",
+      "incorrectas": [
+        "Voy a casa.",
+        "Vengo de casa."
+      ],
+      "explicacion": "«Etxean nago.» significa «Estoy en casa.» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¡Vamos!» en euskera?",
+      "correcta": "Goazen!",
+      "incorrectas": [
+        "Tori!",
+        "Agur!"
+      ],
+      "explicacion": "«Goazen!» significa «¡Vamos!» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Zatoz!» en euskera?",
+      "correcta": "¡Ven!",
+      "incorrectas": [
+        "¡Vamos!",
+        "¡Espera!"
+      ],
+      "explicacion": "«Zatoz!» significa «¡Ven!» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¡Espera!» en euskera?",
+      "correcta": "Itxaron!",
+      "incorrectas": [
+        "Ondo pasa!",
+        "Arratsalde on!"
+      ],
+      "explicacion": "«Itxaron!» significa «¡Espera!» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Tori!» en euskera?",
+      "correcta": "¡Toma!",
+      "incorrectas": [
+        "¡Gracias!",
+        "¡Adiós!"
+      ],
+      "explicacion": "«Tori!» significa «¡Toma!» en euskera."
+    },
+    {
+      "pregunta": "¿Cómo se dice «¡Felicidades!» en euskera?",
+      "correcta": "Zorionak!",
+      "incorrectas": [
+        "Agur!",
+        "Gero arte!"
+      ],
+      "explicacion": "«Zorionak!» significa «¡Felicidades!» en euskera."
+    },
+    {
+      "pregunta": "¿Qué significa «Ondo pasa!» en euskera?",
+      "correcta": "¡Pásalo bien!",
+      "incorrectas": [
+        "¡Espera aquí!",
+        "¡Ven mañana!"
+      ],
+      "explicacion": "«Ondo pasa!» significa «¡Pásalo bien!» en euskera."
+    }
+  ]
+}

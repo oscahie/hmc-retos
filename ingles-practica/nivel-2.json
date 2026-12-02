@@ -1,0 +1,907 @@
+{
+  "nivel": 2,
+  "nombre": "Acciones y palabras",
+  "edad": "6-8",
+  "preguntas": [
+    {
+      "pregunta": "¿Cómo se dice «correr» en inglés?",
+      "correcta": "run",
+      "incorrectas": [
+        "write",
+        "speak"
+      ],
+      "explicacion": "«run» significa «correr»."
+    },
+    {
+      "pregunta": "¿Qué significa «walk» en castellano?",
+      "correcta": "caminar",
+      "incorrectas": [
+        "dibujar",
+        "comer"
+      ],
+      "explicacion": "«walk» significa «caminar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «saltar» en inglés?",
+      "correcta": "jump",
+      "incorrectas": [
+        "paint",
+        "drink"
+      ],
+      "explicacion": "«jump» significa «saltar»."
+    },
+    {
+      "pregunta": "¿Qué significa «swim» en castellano?",
+      "correcta": "nadar",
+      "incorrectas": [
+        "escuchar",
+        "dormir"
+      ],
+      "explicacion": "«swim» significa «nadar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «cantar» en inglés?",
+      "correcta": "sing",
+      "incorrectas": [
+        "speak",
+        "wake up"
+      ],
+      "explicacion": "«sing» significa «cantar»."
+    },
+    {
+      "pregunta": "¿Qué significa «dance» en castellano?",
+      "correcta": "bailar",
+      "incorrectas": [
+        "comer",
+        "sentarse"
+      ],
+      "explicacion": "«dance» significa «bailar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «leer» en inglés?",
+      "correcta": "read",
+      "incorrectas": [
+        "drink",
+        "stand up"
+      ],
+      "explicacion": "«read» significa «leer»."
+    },
+    {
+      "pregunta": "¿Qué significa «write» en castellano?",
+      "correcta": "escribir",
+      "incorrectas": [
+        "dormir",
+        "abrir"
+      ],
+      "explicacion": "«write» significa «escribir»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «dibujar» en inglés?",
+      "correcta": "draw",
+      "incorrectas": [
+        "wake up",
+        "close"
+      ],
+      "explicacion": "«draw» significa «dibujar»."
+    },
+    {
+      "pregunta": "¿Qué significa «paint» en castellano, como acción?",
+      "correcta": "pintar",
+      "incorrectas": [
+        "sentarse",
+        "dar"
+      ],
+      "explicacion": "«paint» significa «pintar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «escuchar» en inglés?",
+      "correcta": "listen",
+      "incorrectas": [
+        "stand up",
+        "take"
+      ],
+      "explicacion": "«listen» significa «escuchar»."
+    },
+    {
+      "pregunta": "¿Qué significa «speak» en castellano?",
+      "correcta": "hablar",
+      "incorrectas": [
+        "abrir",
+        "encontrar"
+      ],
+      "explicacion": "«speak» significa «hablar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «comer» en inglés?",
+      "correcta": "eat",
+      "incorrectas": [
+        "close",
+        "look for"
+      ],
+      "explicacion": "«eat» significa «comer»."
+    },
+    {
+      "pregunta": "¿Qué significa «drink» en castellano, como acción?",
+      "correcta": "beber",
+      "incorrectas": [
+        "dar",
+        "jugar"
+      ],
+      "explicacion": "«drink» significa «beber»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «dormir» en inglés?",
+      "correcta": "sleep",
+      "incorrectas": [
+        "take",
+        "help"
+      ],
+      "explicacion": "«sleep» significa «dormir»."
+    },
+    {
+      "pregunta": "¿Qué significa «wake up» en castellano?",
+      "correcta": "despertarse",
+      "incorrectas": [
+        "encontrar",
+        "lavar"
+      ],
+      "explicacion": "«wake up» significa «despertarse»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «sentarse» en inglés?",
+      "correcta": "sit down",
+      "incorrectas": [
+        "look for",
+        "tidy"
+      ],
+      "explicacion": "«sit down» significa «sentarse»."
+    },
+    {
+      "pregunta": "¿Qué significa «stand up» en castellano?",
+      "correcta": "levantarse",
+      "incorrectas": [
+        "jugar",
+        "cocinar"
+      ],
+      "explicacion": "«stand up» significa «levantarse»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «abrir» en inglés, como acción?",
+      "correcta": "open",
+      "incorrectas": [
+        "help",
+        "cut"
+      ],
+      "explicacion": "«open» significa «abrir»."
+    },
+    {
+      "pregunta": "¿Qué significa «close» en castellano, como acción?",
+      "correcta": "cerrar",
+      "incorrectas": [
+        "lavar",
+        "contar"
+      ],
+      "explicacion": "«close» significa «cerrar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «dar» en inglés?",
+      "correcta": "give",
+      "incorrectas": [
+        "tidy",
+        "climb"
+      ],
+      "explicacion": "«give» significa «dar»."
+    },
+    {
+      "pregunta": "¿Qué significa «take» en castellano, en «take a card»?",
+      "correcta": "coger",
+      "incorrectas": [
+        "cocinar",
+        "lanzar"
+      ],
+      "explicacion": "«take» significa «coger» en la expresión «take a card»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «encontrar» en inglés?",
+      "correcta": "find",
+      "incorrectas": [
+        "cut",
+        "catch"
+      ],
+      "explicacion": "«find» significa «encontrar»."
+    },
+    {
+      "pregunta": "¿Qué significa «look for» en castellano?",
+      "correcta": "buscar",
+      "incorrectas": [
+        "contar",
+        "chutar"
+      ],
+      "explicacion": "«look for» significa «buscar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «jugar» en inglés?",
+      "correcta": "play",
+      "incorrectas": [
+        "climb",
+        "smile"
+      ],
+      "explicacion": "«play» significa «jugar»."
+    },
+    {
+      "pregunta": "¿Qué significa «help» en castellano, como acción?",
+      "correcta": "ayudar",
+      "incorrectas": [
+        "lanzar",
+        "reír"
+      ],
+      "explicacion": "«help» significa «ayudar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «lavar» en inglés?",
+      "correcta": "wash",
+      "incorrectas": [
+        "catch",
+        "think"
+      ],
+      "explicacion": "«wash» significa «lavar»."
+    },
+    {
+      "pregunta": "¿Qué significa «tidy» en castellano, como acción?",
+      "correcta": "ordenar",
+      "incorrectas": [
+        "chutar",
+        "aprender"
+      ],
+      "explicacion": "«tidy» significa «ordenar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «cocinar» en inglés?",
+      "correcta": "cook",
+      "incorrectas": [
+        "smile",
+        "share"
+      ],
+      "explicacion": "«cook» significa «cocinar»."
+    },
+    {
+      "pregunta": "¿Qué significa «cut» en castellano, como acción?",
+      "correcta": "cortar",
+      "incorrectas": [
+        "reír",
+        "correr"
+      ],
+      "explicacion": "«cut» significa «cortar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «contar» en inglés, al contar objetos?",
+      "correcta": "count",
+      "incorrectas": [
+        "think",
+        "walk"
+      ],
+      "explicacion": "«count» significa «contar»."
+    },
+    {
+      "pregunta": "¿Qué significa «climb» en castellano?",
+      "correcta": "trepar",
+      "incorrectas": [
+        "aprender",
+        "saltar"
+      ],
+      "explicacion": "«climb» significa «trepar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «lanzar» en inglés?",
+      "correcta": "throw",
+      "incorrectas": [
+        "share",
+        "swim"
+      ],
+      "explicacion": "«throw» significa «lanzar»."
+    },
+    {
+      "pregunta": "¿Qué significa «catch» en castellano, como acción?",
+      "correcta": "atrapar",
+      "incorrectas": [
+        "correr",
+        "cantar"
+      ],
+      "explicacion": "«catch» significa «atrapar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «chutar» en inglés, al jugar al fútbol?",
+      "correcta": "kick",
+      "incorrectas": [
+        "walk",
+        "dance"
+      ],
+      "explicacion": "«kick» significa «chutar» cuando golpeamos un balón con el pie."
+    },
+    {
+      "pregunta": "¿Qué significa «smile» en castellano, como acción?",
+      "correcta": "sonreír",
+      "incorrectas": [
+        "saltar",
+        "leer"
+      ],
+      "explicacion": "«smile» significa «sonreír»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «reír» en inglés?",
+      "correcta": "laugh",
+      "incorrectas": [
+        "swim",
+        "write"
+      ],
+      "explicacion": "«laugh» significa «reír»."
+    },
+    {
+      "pregunta": "¿Qué significa «think» en castellano?",
+      "correcta": "pensar",
+      "incorrectas": [
+        "cantar",
+        "dibujar"
+      ],
+      "explicacion": "«think» significa «pensar»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «aprender» en inglés?",
+      "correcta": "learn",
+      "incorrectas": [
+        "dance",
+        "paint"
+      ],
+      "explicacion": "«learn» significa «aprender»."
+    },
+    {
+      "pregunta": "¿Qué significa «share» en castellano, como acción?",
+      "correcta": "compartir",
+      "incorrectas": [
+        "leer",
+        "escuchar"
+      ],
+      "explicacion": "«share» significa «compartir»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «grande» en inglés?",
+      "correcta": "big",
+      "incorrectas": [
+        "happy",
+        "thirsty"
+      ],
+      "explicacion": "«big» significa «grande»."
+    },
+    {
+      "pregunta": "¿Qué significa «small» en castellano?",
+      "correcta": "pequeño",
+      "incorrectas": [
+        "triste",
+        "caliente"
+      ],
+      "explicacion": "«small» significa «pequeño»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «alto» en inglés, para hablar de la altura de una persona?",
+      "correcta": "tall",
+      "incorrectas": [
+        "tired",
+        "cold"
+      ],
+      "explicacion": "«tall» significa «alto» cuando hablamos de la altura de una persona."
+    },
+    {
+      "pregunta": "¿Qué significa «short» en castellano, para hablar del largo de una cuerda?",
+      "correcta": "corto",
+      "incorrectas": [
+        "con hambre",
+        "templado"
+      ],
+      "explicacion": "«short» significa «corto» cuando hablamos de longitud."
+    },
+    {
+      "pregunta": "¿Cómo se dice «largo» en inglés, para hablar del largo de una cuerda?",
+      "correcta": "long",
+      "incorrectas": [
+        "thirsty",
+        "clean"
+      ],
+      "explicacion": "«long» significa «largo»."
+    },
+    {
+      "pregunta": "¿Qué significa «fast» en castellano?",
+      "correcta": "rápido",
+      "incorrectas": [
+        "caliente",
+        "sucio"
+      ],
+      "explicacion": "«fast» significa «rápido»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «lento» en inglés?",
+      "correcta": "slow",
+      "incorrectas": [
+        "cold",
+        "wet"
+      ],
+      "explicacion": "«slow» significa «lento»."
+    },
+    {
+      "pregunta": "¿Qué significa «happy» en castellano?",
+      "correcta": "contento",
+      "incorrectas": [
+        "templado",
+        "seco"
+      ],
+      "explicacion": "«happy» significa «contento»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «triste» en inglés?",
+      "correcta": "sad",
+      "incorrectas": [
+        "clean",
+        "soft"
+      ],
+      "explicacion": "«sad» significa «triste»."
+    },
+    {
+      "pregunta": "¿Qué significa «tired» en castellano?",
+      "correcta": "cansado",
+      "incorrectas": [
+        "sucio",
+        "duro"
+      ],
+      "explicacion": "«tired» significa «cansado»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «con hambre» en inglés?",
+      "correcta": "hungry",
+      "incorrectas": [
+        "wet",
+        "heavy"
+      ],
+      "explicacion": "«hungry» significa «con hambre»."
+    },
+    {
+      "pregunta": "¿Qué significa «thirsty» en castellano?",
+      "correcta": "con sed",
+      "incorrectas": [
+        "seco",
+        "ligero"
+      ],
+      "explicacion": "«thirsty» significa «con sed»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «caliente» en inglés?",
+      "correcta": "hot",
+      "incorrectas": [
+        "soft",
+        "loud"
+      ],
+      "explicacion": "«hot» significa «caliente»."
+    },
+    {
+      "pregunta": "¿Qué significa «cold» en castellano?",
+      "correcta": "frío",
+      "incorrectas": [
+        "duro",
+        "silencioso"
+      ],
+      "explicacion": "«cold» significa «frío»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «templado» en inglés, al hablar de temperatura?",
+      "correcta": "warm",
+      "incorrectas": [
+        "heavy",
+        "big"
+      ],
+      "explicacion": "«warm» significa «templado» para una temperatura moderadamente caliente."
+    },
+    {
+      "pregunta": "¿Qué significa «clean» en castellano?",
+      "correcta": "limpio",
+      "incorrectas": [
+        "ligero",
+        "pequeño"
+      ],
+      "explicacion": "«clean» significa «limpio»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «sucio» en inglés?",
+      "correcta": "dirty",
+      "incorrectas": [
+        "loud",
+        "tall"
+      ],
+      "explicacion": "«dirty» significa «sucio»."
+    },
+    {
+      "pregunta": "¿Qué significa «wet» en castellano?",
+      "correcta": "mojado",
+      "incorrectas": [
+        "silencioso",
+        "corto"
+      ],
+      "explicacion": "«wet» significa «mojado»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «seco» en inglés?",
+      "correcta": "dry",
+      "incorrectas": [
+        "big",
+        "long"
+      ],
+      "explicacion": "«dry» significa «seco»."
+    },
+    {
+      "pregunta": "¿Qué significa «soft» en castellano, para hablar del tacto de una tela?",
+      "correcta": "suave",
+      "incorrectas": [
+        "pequeño",
+        "rápido"
+      ],
+      "explicacion": "«soft» significa «suave»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «duro» en inglés, para hablar de un material?",
+      "correcta": "hard",
+      "incorrectas": [
+        "tall",
+        "slow"
+      ],
+      "explicacion": "«hard» significa «duro»."
+    },
+    {
+      "pregunta": "¿Qué significa «heavy» en castellano, para hablar del peso?",
+      "correcta": "pesado",
+      "incorrectas": [
+        "corto",
+        "contento"
+      ],
+      "explicacion": "«heavy» significa «pesado»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «ligero» en inglés, para hablar del peso?",
+      "correcta": "light",
+      "incorrectas": [
+        "long",
+        "sad"
+      ],
+      "explicacion": "«light» significa «ligero» cuando hablamos del peso."
+    },
+    {
+      "pregunta": "¿Qué significa «loud» en castellano, para hablar del volumen de un sonido?",
+      "correcta": "fuerte",
+      "incorrectas": [
+        "rápido",
+        "cansado"
+      ],
+      "explicacion": "«loud» significa «fuerte» cuando hablamos de un sonido."
+    },
+    {
+      "pregunta": "¿Cómo se dice «silencioso» en inglés, para describir un lugar sin ruido?",
+      "correcta": "quiet",
+      "incorrectas": [
+        "slow",
+        "hungry"
+      ],
+      "explicacion": "«quiet» significa «silencioso»."
+    },
+    {
+      "pregunta": "¿Qué significa «in» en castellano, para indicar una posición?",
+      "correcta": "dentro de",
+      "incorrectas": [
+        "debajo de",
+        "detrás de"
+      ],
+      "explicacion": "«in» significa «dentro de»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «encima de» en inglés, para hablar de algo apoyado sobre una mesa?",
+      "correcta": "on",
+      "incorrectas": [
+        "between",
+        "under"
+      ],
+      "explicacion": "«on» significa «encima de» cuando algo se apoya sobre una superficie."
+    },
+    {
+      "pregunta": "¿Qué significa «under» en castellano, para indicar una posición?",
+      "correcta": "debajo de",
+      "incorrectas": [
+        "delante de",
+        "encima de"
+      ],
+      "explicacion": "«under» significa «debajo de»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «detrás de» en inglés, para indicar una posición?",
+      "correcta": "behind",
+      "incorrectas": [
+        "in",
+        "in front of"
+      ],
+      "explicacion": "«behind» significa «detrás de»."
+    },
+    {
+      "pregunta": "¿Qué significa «in front of» en castellano, para indicar una posición?",
+      "correcta": "delante de",
+      "incorrectas": [
+        "debajo de",
+        "detrás de"
+      ],
+      "explicacion": "«in front of» significa «delante de»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «al lado de» en inglés, para indicar una posición?",
+      "correcta": "next to",
+      "incorrectas": [
+        "under",
+        "in"
+      ],
+      "explicacion": "«next to» significa «al lado de»."
+    },
+    {
+      "pregunta": "¿Qué significa «between» en castellano, para indicar una posición?",
+      "correcta": "entre",
+      "incorrectas": [
+        "encima de",
+        "detrás de"
+      ],
+      "explicacion": "«between» significa «entre»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «cerca de» en inglés, para hablar de distancia?",
+      "correcta": "near",
+      "incorrectas": [
+        "under",
+        "far"
+      ],
+      "explicacion": "«near» significa «cerca de»."
+    },
+    {
+      "pregunta": "¿Qué significa «far» en castellano, para hablar de distancia?",
+      "correcta": "lejos",
+      "incorrectas": [
+        "cerca de",
+        "dentro de"
+      ],
+      "explicacion": "«far» significa «lejos»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «aquí» en inglés, para indicar un lugar?",
+      "correcta": "here",
+      "incorrectas": [
+        "behind",
+        "between"
+      ],
+      "explicacion": "«here» significa «aquí»."
+    },
+    {
+      "pregunta": "¿Qué significa «rain» en castellano, como nombre de lo que cae de las nubes?",
+      "correcta": "lluvia",
+      "incorrectas": [
+        "montaña",
+        "hoja"
+      ],
+      "explicacion": "«rain» significa «lluvia»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «nieve» en inglés, como nombre de lo que cae del cielo?",
+      "correcta": "snow",
+      "incorrectas": [
+        "beach",
+        "stone"
+      ],
+      "explicacion": "«snow» significa «nieve»."
+    },
+    {
+      "pregunta": "¿Qué significa «wind» en castellano, como nombre del aire que se mueve?",
+      "correcta": "viento",
+      "incorrectas": [
+        "bosque",
+        "lluvia"
+      ],
+      "explicacion": "«wind» significa «viento»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «nube» en inglés?",
+      "correcta": "cloud",
+      "incorrectas": [
+        "grass",
+        "snow"
+      ],
+      "explicacion": "«cloud» significa «nube»."
+    },
+    {
+      "pregunta": "¿Qué significa «sky» en castellano?",
+      "correcta": "cielo",
+      "incorrectas": [
+        "hoja",
+        "viento"
+      ],
+      "explicacion": "«sky» significa «cielo»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «mar» en inglés?",
+      "correcta": "sea",
+      "incorrectas": [
+        "stone",
+        "cloud"
+      ],
+      "explicacion": "«sea» significa «mar»."
+    },
+    {
+      "pregunta": "¿Qué significa «river» en castellano?",
+      "correcta": "río",
+      "incorrectas": [
+        "lluvia",
+        "cielo"
+      ],
+      "explicacion": "«river» significa «río»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «montaña» en inglés?",
+      "correcta": "mountain",
+      "incorrectas": [
+        "snow",
+        "sea"
+      ],
+      "explicacion": "«mountain» significa «montaña»."
+    },
+    {
+      "pregunta": "¿Qué significa «beach» en castellano?",
+      "correcta": "playa",
+      "incorrectas": [
+        "viento",
+        "río"
+      ],
+      "explicacion": "«beach» significa «playa»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «bosque» en inglés?",
+      "correcta": "forest",
+      "incorrectas": [
+        "cloud",
+        "mountain"
+      ],
+      "explicacion": "«forest» significa «bosque»."
+    },
+    {
+      "pregunta": "¿Qué significa «grass» en castellano?",
+      "correcta": "hierba",
+      "incorrectas": [
+        "cielo",
+        "playa"
+      ],
+      "explicacion": "«grass» significa «hierba»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «hoja» en inglés, para hablar de una planta?",
+      "correcta": "leaf",
+      "incorrectas": [
+        "sea",
+        "forest"
+      ],
+      "explicacion": "«leaf» significa «hoja» cuando hablamos de una planta."
+    },
+    {
+      "pregunta": "¿Qué significa «stone» en castellano?",
+      "correcta": "piedra",
+      "incorrectas": [
+        "río",
+        "hierba"
+      ],
+      "explicacion": "«stone» significa «piedra»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «soleado» en inglés?",
+      "correcta": "sunny",
+      "incorrectas": [
+        "rainy",
+        "snowy"
+      ],
+      "explicacion": "«sunny» significa «soleado»."
+    },
+    {
+      "pregunta": "¿Qué significa «cloudy» en castellano?",
+      "correcta": "nublado",
+      "incorrectas": [
+        "lluvioso",
+        "nevado"
+      ],
+      "explicacion": "«cloudy» significa «nublado»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «colegio» en inglés?",
+      "correcta": "school",
+      "incorrectas": [
+        "station",
+        "park"
+      ],
+      "explicacion": "«school» significa «colegio»."
+    },
+    {
+      "pregunta": "¿Qué significa «park» en castellano, como nombre de un lugar?",
+      "correcta": "parque",
+      "incorrectas": [
+        "cine",
+        "tienda"
+      ],
+      "explicacion": "«park» significa «parque»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «tienda» en inglés, como nombre de un lugar?",
+      "correcta": "shop",
+      "incorrectas": [
+        "playground",
+        "library"
+      ],
+      "explicacion": "«shop» significa «tienda»."
+    },
+    {
+      "pregunta": "¿Qué significa «library» en castellano?",
+      "correcta": "biblioteca",
+      "incorrectas": [
+        "colegio",
+        "hospital"
+      ],
+      "explicacion": "«library» significa «biblioteca»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «hospital» en inglés?",
+      "correcta": "hospital",
+      "incorrectas": [
+        "park",
+        "farm"
+      ],
+      "explicacion": "«hospital» significa «hospital»."
+    },
+    {
+      "pregunta": "¿Qué significa «farm» en castellano?",
+      "correcta": "granja",
+      "incorrectas": [
+        "tienda",
+        "zoológico"
+      ],
+      "explicacion": "«farm» significa «granja»."
+    },
+    {
+      "pregunta": "¿Cómo se dice «zoológico» en inglés?",
+      "correcta": "zoo",
+      "incorrectas": [
+        "library",
+        "station"
+      ],
+      "explicacion": "«zoo» significa «zoológico»."
+    },
+    {
+      "pregunta": "¿Qué significa «station» en castellano, para hablar de un lugar donde paran los trenes?",
+      "correcta": "estación",
+      "incorrectas": [
+        "hospital",
+        "cine"
+      ],
+      "explicacion": "«station» significa «estación» cuando hablamos de trenes."
+    },
+    {
+      "pregunta": "¿Cómo se dice «cine» en inglés?",
+      "correcta": "cinema",
+      "incorrectas": [
+        "farm",
+        "playground"
+      ],
+      "explicacion": "«cinema» significa «cine»."
+    },
+    {
+      "pregunta": "¿Qué significa «playground» en castellano?",
+      "correcta": "zona de juegos",
+      "incorrectas": [
+        "zoológico",
+        "colegio"
+      ],
+      "explicacion": "«playground» significa «zona de juegos»."
+    }
+  ]
+}
