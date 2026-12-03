@@ -12,6 +12,7 @@ Las mates, los números, las series, la lógica y el tiempo se generan en la app
 | `ingles.json` | Antiguo; ya no se usa (se mantiene para versiones viejas de la app). |
 | `logica.json` | Grupos para «¿Cuál no es del grupo?» (`facil` para los primeros niveles) y parejas («va con»). |
 | `curiosidades.json` | Tarjetas «¿Sabías que…?», con `edad` (5 = vale para Álex, 7 = para mayores). |
+| `efemerides.json` | 1.064 tarjetas informativas: entre 2 y 5 por fecha, incluido el 29 de febrero. Edades 5–15. [Formato, fuentes y licencia](docs/efemerides.md). Preparado para integrar en Descubre. |
 
 Cada día salen 6 retos por niño, turnándose entre todos los temas. Cada niño tiene su nivel en cada tema y sube o baja solo según cómo le va.
 

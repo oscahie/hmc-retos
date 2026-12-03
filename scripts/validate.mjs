@@ -1,5 +1,6 @@
 // Comprueba que todo el contenido está bien formado. Uso: node scripts/validate.mjs
 import { readFileSync, readdirSync } from 'node:fs';
+import { validarEfemerides } from './validate-efemerides.mjs';
 
 const errors = [];
 const read = (p) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch (e) { errors.push(`${p}: no es JSON válido (${e.message})`); return null; } };
@@ -85,5 +86,9 @@ if (cu) {
   (cu.curiosidades ?? []).forEach((c, j) => need(str(c.dibujo) && str(c.texto) && (c.edad === undefined || Number.isInteger(c.edad)), `curiosidades.json [${j}]: faltan dibujo/texto (edad, si está, es un número)`));
 }
 
+// Banco anual de información (no se registra como banco de preguntas en retos.json).
+const ef = read('efemerides.json');
+errors.push(...validarEfemerides(ef));
+
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(`OK: ${retos.bancos.length} bancos con ${total} preguntas y palabras, ${cu.curiosidades.length} curiosidades, inglés y lógica.`);
+console.log(`OK: ${retos.bancos.length} bancos con ${total} preguntas y palabras, ${cu.curiosidades.length} curiosidades, inglés, lógica y ${ef.efemerides.length} efemérides.`);
