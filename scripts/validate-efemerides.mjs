@@ -20,22 +20,25 @@ export function validarEfemerides(banco) {
   const ids = new Set();
   const textos = new Set();
   const cobertura = new Map();
-  need(banco?.version === 1, 'versión desconocida');
+  need(banco?.version === 2, 'versión desconocida');
   need(banco?.idioma === 'es-ES', 'idioma incorrecto');
   need(banco?.licencia === 'CC-BY-SA-4.0', 'falta licencia');
-  need(banco?.cobertura?.minimoPorFecha === 2 && banco?.cobertura?.incluye29Febrero === true, 'la cobertura debe exigir dos entradas y el 29 de febrero');
+  need(banco?.cobertura?.minimoPorFecha === 1 && banco?.cobertura?.incluye29Febrero === true, 'la cobertura debe exigir al menos una entrada y el 29 de febrero');
+  need(banco?.revisionEditorial?.completa === true && banco?.revisionEditorial?.fechas === 366, 'falta revisión editorial anual completa');
   need(Array.isArray(banco?.efemerides), 'falta lista de efemérides');
   for (const [i, e] of (Array.isArray(banco?.efemerides) ? banco.efemerides : []).entries()) {
     const at = `[${i}] ${e?.id ?? '?'}`;
     if (!e || typeof e !== 'object') { need(false, `${at}: entrada inválida`); continue; }
-    need(str(e.id) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.id), `${at}: id inválido`);
+    need(str(e.id) && /^[a-z0-9áéíóúüñ]+(?:-[a-z0-9áéíóúüñ]+)*$/.test(e.id), `${at}: id inválido`);
     need(!ids.has(e.id), `${at}: id repetido`); ids.add(e.id);
     need(fechas.has(e.fecha), `${at}: fecha inexistente (MM-DD)`);
     need(['dia', 'hecho', 'nacimiento'].includes(e.tipo), `${at}: tipo inválido`);
     need(Number.isInteger(e.edad) && e.edad >= 5 && e.edad <= 15, `${at}: edad fuera de 5–15`);
     need(str(e.titulo) && str(e.texto) && str(e.tema) && str(e.dibujo), `${at}: faltan título/texto/tema/dibujo`);
-    need(e.more === undefined || str(e.more), `${at}: detalle vacío`);
-    need(e.tipo === 'dia' ? e.year === undefined : Number.isInteger(e.year) && e.year >= 1 && e.year <= 2026, `${at}: año incorrecto`);
+    need(str(e.more) && e.more.length <= 450 && e.texto.length <= 230, `${at}: texto o detalle demasiado largo o vacío`);
+    need(str(e.interesInfantil), `${at}: falta interés infantil`);
+    if (e.tipo === 'nacimiento') need(['persona-muy-conocida', 'aportacion-comprensible'].includes(e.seleccionInfantil?.criterio) && str(e.seleccionInfantil?.ancla) && str(e.seleccionInfantil?.motivo), `${at}: falta aportación infantil justificada`);
+    need(e.tipo === 'dia' ? e.year == null : Number.isInteger(e.year) && e.year >= 1 && e.year <= 2026, `${at}: año incorrecto`);
     if (e.tipo !== 'dia' && e.fecha === '02-29') need(e.year % 4 === 0 && (e.year % 100 !== 0 || e.year % 400 === 0), `${at}: 29 de febrero en año no bisiesto`);
     need(e.fechaReferencia === undefined || e.fechaReferencia === 'UTC', `${at}: referencia temporal desconocida`);
     need(e.calendario === undefined || e.calendario === 'gregoriano', `${at}: calendario desconocido`);
@@ -52,7 +55,7 @@ export function validarEfemerides(banco) {
     }
     cobertura.set(e.fecha, (cobertura.get(e.fecha) ?? 0) + 1);
   }
-  for (const fecha of fechas) need((cobertura.get(fecha) ?? 0) >= 2, `${fecha}: necesita al menos dos entradas distintas`);
+  for (const fecha of fechas) need((cobertura.get(fecha) ?? 0) >= 1, `${fecha}: necesita al menos una entrada`);
   return errores;
 }
 
@@ -60,5 +63,5 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const banco = JSON.parse(readFileSync('efemerides.json', 'utf8'));
   const errores = validarEfemerides(banco);
   if (errores.length) { console.error(errores.join('\n')); process.exitCode = 1; }
-  else console.log(`OK: ${banco.efemerides.length} efemérides, al menos dos por fecha en los 366 días.`);
+  else console.log(`OK: ${banco.efemerides.length} efemérides, al menos una por fecha en los 366 días.`);
 }

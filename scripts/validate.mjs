@@ -1,3 +1,4 @@
+import { validarVisuales } from './validate-efemerides-visuales.mjs';
 // Comprueba que todo el contenido está bien formado. Uso: node scripts/validate.mjs
 import { readFileSync, readdirSync } from 'node:fs';
 import { validarEfemerides } from './validate-efemerides.mjs';
@@ -91,4 +92,6 @@ const ef = read('efemerides.json');
 errors.push(...validarEfemerides(ef));
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+const visualErrors = validarVisuales(read('efemerides-visuales.json'), ef, src => readFileSync(new URL('../' + src.slice(1), import.meta.url)));
+if (visualErrors.length) { console.error(visualErrors.join('\n')); process.exit(1); }
 console.log(`OK: ${retos.bancos.length} bancos con ${total} preguntas y palabras, ${cu.curiosidades.length} curiosidades, inglés, lógica y ${ef.efemerides.length} efemérides.`);
