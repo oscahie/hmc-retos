@@ -9,7 +9,6 @@ Las mates, los números, las series, la lógica y el tiempo se generan en la app
 | `retos.json` | La lista de bancos. Cada uno es un reto más en la tablet. |
 | `saber/`, `acertijos/`, `verdad-o-mentira/`, `animales/` | Un `nivel-N.json` por nivel, con `nombre`, `edad` orientativa y `preguntas`. |
 | `ingles/`, `euskera/` | Idiomas: listas de palabras por nivel (`"tipo": "vocabulario"`). La app hace las preguntas y los repasos espaciados (ver `AGENTS.md`). |
-| `ingles.json` | Antiguo; ya no se usa (se mantiene para versiones viejas de la app). |
 | `logica.json` | Grupos para «¿Cuál no es del grupo?» (`facil` para los primeros niveles) y parejas («va con»). |
 | `curiosidades.json` | Tarjetas «¿Sabías que…?», con `edad` (5 = vale para Álex, 7 = para mayores). |
 | `efemerides.json` | 503 tarjetas informativas revisadas e ilustradas: entre 1 y 3 por fecha, incluido el 29 de febrero. Edades 5–15. [Formato, fuentes y licencia](docs/efemerides.md). Integrado en Descubre; imágenes locales y atribuciones en `efemerides-visuales.json`. |
@@ -41,7 +40,7 @@ Cada fichero `nivel-N.json` conserva `nivel`, `nombre` y `edad`, y tiene una lis
 
 La progresión de euskera se mantiene en principiante; las edades son orientativas y conviene elegir el nivel por conocimiento del idioma. Ambos niños empiezan los idiomas en el nivel 1. Los bancos de vocabulario llevan `voz_hasta: 0`; la app gestiona el aprendizaje por grupos de ocho palabras y los repasos espaciados descritos en `AGENTS.md`.
 
-`ingles.json` se conserva para versiones antiguas de la app; el contenido nuevo se añade a `ingles/`. Cuando una variante o un sentido puede causar dudas, se aclara en la entrada. En euskera se usan formas de diccionario, normalmente sin artículo; en las frases aparecen las formas que necesita cada oración.
+Cuando una variante o un sentido puede causar dudas, se aclara en la entrada. En euskera se usan formas de diccionario, normalmente sin artículo; en las frases aparecen las formas que necesita cada oración.
 
 Referencias para revisar el vocabulario y los usos: [British Council: juegos de vocabulario infantil](https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games), [Cambridge: rubber](https://dictionary.cambridge.org/us/dictionary/english-spanish/rubber), [Elhuyar: goiz](https://hiztegiak.elhuyar.eus/eu_es/goiz), [Elhuyar: gose](https://hiztegiak.elhuyar.eus/eu_es/gose), [Elhuyar: klarion](https://hiztegiak.elhuyar.eus/eu_es/klarion), [HABE: preguntas para conocer datos personales](https://www.ikasbil.eus/documents/20928/15491399/4-%20Bai%2C%20esan-%20-%20Ikaslearena.pdf), [Ayuntamiento de Aretxabaleta: ropa y expresiones habituales](https://www.aretxabaleta.eus/eu/merkatare/hiztegiak/jantzi-dendak?set_language=eu) [Elhuyar: orrazi](https://hiztegiak.elhuyar.eus/eu_es/orrazi), [Elhuyar: mertxika](https://hiztegiak.elhuyar.eus/eu_es/mertxika), [Instituto Etxepare: diccionario visual básico](https://www.etxepare.eus/media/uploads/euskera/relacionados/irudi_bidezko_hiztegia1.pdf) y [Ayuntamiento de Oñati: Gure Katona, columna de euskera batua](https://www.xn--oati-gqa.eus/eu/udala/argitalpenak/gure-katona_herrikoa-batua-gaztelania-bat-eginda.pdf).
 

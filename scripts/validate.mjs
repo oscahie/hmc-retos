@@ -62,14 +62,6 @@ for (const b of retos?.bancos ?? []) {
   }
 }
 
-// Inglés
-const en = read('ingles.json');
-if (en) for (const k of ['vocabulario', 'colores']) {
-  need(Array.isArray(en[k]) && en[k].length >= 8, `ingles.json: "${k}" necesita al menos 8 palabras`);
-  (en[k] ?? []).forEach((w, j) => need(str(w.dibujo) && str(w.es) && str(w.en), `ingles.json ${k}[${j}]: faltan dibujo/es/en`));
-  need(new Set((en[k] ?? []).map((w) => w.en)).size === (en[k] ?? []).length, `ingles.json: palabras en inglés repetidas en "${k}"`);
-}
-
 // Lógica
 const lo = read('logica.json');
 if (lo) {
@@ -94,4 +86,4 @@ errors.push(...validarEfemerides(ef));
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 const visualErrors = validarVisuales(read('efemerides-visuales.json'), ef, src => readFileSync(new URL('../' + src.slice(1), import.meta.url)));
 if (visualErrors.length) { console.error(visualErrors.join('\n')); process.exit(1); }
-console.log(`OK: ${retos.bancos.length} bancos con ${total} preguntas y palabras, ${cu.curiosidades.length} curiosidades, inglés, lógica y ${ef.efemerides.length} efemérides.`);
+console.log(`OK: ${retos.bancos.length} bancos con ${total} preguntas y palabras, ${cu.curiosidades.length} curiosidades, lógica y ${ef.efemerides.length} efemérides.`);
