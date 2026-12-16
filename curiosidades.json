@@ -214,6 +214,291 @@
       "dibujo": "🌈",
       "texto": "Para ver un arcoíris producido por el Sol, mira con el Sol a tu espalda.",
       "edad": 7
+    },
+    {
+      "dibujo": "🐘",
+      "texto": "Los elefantes usan la trompa para beber, oler y coger cosas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦎",
+      "texto": "Algunas lagartijas pueden soltar la cola, y después les vuelve a crecer.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐶",
+      "texto": "Los perros notan muchísimos olores que nosotros no podemos oler.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍌",
+      "texto": "Los plátanos crecen en racimos y se van curvando hacia arriba, buscando la luz.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐣",
+      "texto": "Los pollitos rompen el cascarón con el pico para salir del huevo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦇",
+      "texto": "Los murciélagos duermen colgados boca abajo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦢",
+      "texto": "Los cisnes recién nacidos no son blancos: tienen las plumas grises o marrones.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦩",
+      "texto": "Los flamencos suelen descansar apoyados en una sola pata.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦅",
+      "texto": "Las águilas ven desde muy lejos, mucho mejor que nosotros.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥜",
+      "texto": "Los cacahuetes crecen bajo tierra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐘",
+      "texto": "Los elefantes son tan pesados que no pueden saltar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦁",
+      "texto": "Los leones pasan gran parte del día descansando y durmiendo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐻",
+      "texto": "Muchos osos pasan el invierno durmiendo en su guarida.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍉",
+      "texto": "La sandía tiene tanta agua que casi toda ella es agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐸",
+      "texto": "Algunas ranas saltan muchas veces más lejos que el largo de su cuerpo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐕",
+      "texto": "Los perros se refrescan sacando la lengua y jadeando.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐠",
+      "texto": "La mayoría de los peces no tienen párpados: duermen con los ojos abiertos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦒",
+      "texto": "Las jirafas tienen una lengua tan larga que pueden limpiarse las orejas con ella.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦦",
+      "texto": "Las nutrias marinas tienen un pelo tan espeso que no pasan frío en el agua helada.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦕",
+      "texto": "Algunos dinosaurios eran más pequeños que una gallina.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦘",
+      "texto": "Un canguro recién nacido es tan pequeño como una judía.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐼",
+      "texto": "Un osito panda recién nacido pesa más o menos lo mismo que una manzana.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐇",
+      "texto": "Los dientes de los conejos no dejan de crecer en toda su vida.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐻‍❄️",
+      "texto": "Debajo de su pelo blanco, la piel de los osos polares es negra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦒",
+      "texto": "El cuello de una jirafa tiene siete huesos, los mismos que el nuestro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐘",
+      "texto": "Los elefantes se avisan con sonidos tan graves que nosotros no podemos oírlos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪐",
+      "texto": "Saturno pesa tan poco para lo grande que es que flotaría en una bañera gigante llena de agua.",
+      "edad": 7
+    },
+    {
+      "dibujo": "⚡",
+      "texto": "Un rayo está mucho más caliente que la superficie del Sol.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💧",
+      "texto": "Casi tres cuartas partes de la superficie de la Tierra están cubiertas de agua.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👶",
+      "texto": "Los bebés nacen con más huesos que los adultos: algunos se van uniendo al crecer.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👃",
+      "texto": "Con la nariz tapada la comida sabe menos, porque el olfato nos ayuda a notar los sabores.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦥",
+      "texto": "Los perezosos se mueven tan despacio que en su pelo crecen algas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐋",
+      "texto": "Las ballenas jorobadas cantan canciones que pueden durar muchos minutos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌳",
+      "texto": "Las raíces de un árbol pueden extenderse bajo tierra más allá de la sombra de su copa.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥕",
+      "texto": "Hace siglos, la mayoría de las zanahorias eran moradas o amarillas, no naranjas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍅",
+      "texto": "Para los botánicos, el tomate es un fruto, porque guarda las semillas dentro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍍",
+      "texto": "Una piña tarda más de un año en crecer.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏜️",
+      "texto": "Las pirámides de Egipto se construyeron hace más de 4.000 años.",
+      "edad": 7
+    },
+    {
+      "dibujo": "✈️",
+      "texto": "Los aviones grandes vuelan más alto que la cima del Everest.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐚",
+      "texto": "Si te acercas una caracola al oído oyes algo parecido al mar, pero es el ruido de alrededor que resuena dentro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌠",
+      "texto": "Las estrellas fugaces no son estrellas: son trocitos de roca que brillan al atravesar el aire muy deprisa.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦋",
+      "texto": "Las mariposas monarca viajan miles de kilómetros cada año.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌙",
+      "texto": "Desde la Tierra siempre vemos la misma cara de la Luna.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍄",
+      "texto": "Las setas no son plantas: pertenecen a otro grupo de seres vivos, los hongos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦆",
+      "texto": "Las plumas de los patos casi no se mojan porque las untan con una grasa que fabrican ellos mismos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍯",
+      "texto": "La miel bien guardada puede durar muchísimos años sin estropearse.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐟",
+      "texto": "Los salmones nadan río arriba para volver al lugar donde nacieron.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🕸️",
+      "texto": "El hilo de las telarañas es muy resistente para lo finísimo que es.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐦",
+      "texto": "Las golondrinas viajan a países más cálidos cuando aquí llega el frío.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌲",
+      "texto": "Los pinos no pierden las hojas en invierno: siguen verdes todo el año.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔇",
+      "texto": "En el espacio no se oye nada, porque allí no hay aire que lleve el sonido.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💎",
+      "texto": "El diamante es el material natural más duro que se conoce.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "Las mareas suben y bajan sobre todo porque la Luna atrae el agua del mar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌏",
+      "texto": "Cuando aquí es de día, en otros lugares del mundo es de noche.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔭",
+      "texto": "La luz de algunas estrellas que vemos salió de ellas hace muchísimos años.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌽",
+      "texto": "Cada pelito de una mazorca de maíz está unido a un grano.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐦",
+      "texto": "Las aves son parientes de los dinosaurios.",
+      "edad": 7
     }
   ]
 }
