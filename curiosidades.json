@@ -17,7 +17,7 @@
     },
     {
       "dibujo": "🦩",
-      "texto": "Los flamencos son rosas por lo que comen: gambitas y algas.",
+      "texto": "Los flamencos se vuelven rosas gracias a los colores que hay en las algas y los animalitos que comen.",
       "edad": 5
     },
     {
@@ -137,7 +137,7 @@
     },
     {
       "dibujo": "🌻",
-      "texto": "Los girasoles jóvenes giran para mirar al sol.",
+      "texto": "Los girasoles jóvenes siguen al Sol de día y por la noche vuelven a mirar hacia donde va a salir.",
       "edad": 5
     },
     {
@@ -217,7 +217,7 @@
     },
     {
       "dibujo": "🐘",
-      "texto": "Los elefantes usan la trompa para beber, oler y coger cosas.",
+      "texto": "Los elefantes llenan la trompa de agua y luego se la echan en la boca para beber.",
       "edad": 5
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "dibujo": "🍌",
-      "texto": "Los plátanos crecen en racimos y se van curvando hacia arriba, buscando la luz.",
+      "texto": "En el racimo, las puntas de muchos plátanos se curvan hacia arriba mientras crecen.",
       "edad": 5
     },
     {
@@ -247,7 +247,7 @@
     },
     {
       "dibujo": "🦢",
-      "texto": "Los cisnes recién nacidos no son blancos: tienen las plumas grises o marrones.",
+      "texto": "Algunas crías de cisne nacen cubiertas de pelusa gris y de mayores tienen plumas blancas.",
       "edad": 5
     },
     {
@@ -277,12 +277,12 @@
     },
     {
       "dibujo": "🐻",
-      "texto": "Muchos osos pasan el invierno durmiendo en su guarida.",
+      "texto": "Muchos osos pasan el invierno en su guarida y pueden estar meses sin comer.",
       "edad": 5
     },
     {
       "dibujo": "🍉",
-      "texto": "La sandía tiene tanta agua que casi toda ella es agua.",
+      "texto": "De cada diez cucharadas de sandía, unas nueve son agua.",
       "edad": 5
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "dibujo": "🦦",
-      "texto": "Las nutrias marinas tienen un pelo tan espeso que no pasan frío en el agua helada.",
+      "texto": "El pelo de las nutrias marinas guarda burbujitas de aire que las ayudan a mantenerse calientes.",
       "edad": 5
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "dibujo": "🦒",
-      "texto": "El cuello de una jirafa tiene siete huesos, los mismos que el nuestro.",
+      "texto": "Aunque es larguísimo, el cuello de una jirafa tiene siete vértebras, igual que el nuestro.",
       "edad": 7
     },
     {
@@ -347,12 +347,12 @@
     },
     {
       "dibujo": "🪐",
-      "texto": "Saturno pesa tan poco para lo grande que es que flotaría en una bañera gigante llena de agua.",
+      "texto": "Saturno tiene la densidad media más baja de los ocho planetas. Incluso es menor que la del agua.",
       "edad": 7
     },
     {
       "dibujo": "⚡",
-      "texto": "Un rayo está mucho más caliente que la superficie del Sol.",
+      "texto": "El aire por el que pasa un rayo puede calentarse varias veces más que la superficie visible del Sol.",
       "edad": 7
     },
     {
@@ -372,7 +372,7 @@
     },
     {
       "dibujo": "🦥",
-      "texto": "Los perezosos se mueven tan despacio que en su pelo crecen algas.",
+      "texto": "En el pelo de algunos perezosos crecen algas diminutas que les dan un tono verdoso y les ayudan a confundirse con las hojas.",
       "edad": 7
     },
     {
@@ -387,27 +387,27 @@
     },
     {
       "dibujo": "🥕",
-      "texto": "Hace siglos, la mayoría de las zanahorias eran moradas o amarillas, no naranjas.",
+      "texto": "Mucho antes de que se hicieran populares las zanahorias naranjas, ya se cultivaban variedades moradas y amarillas.",
       "edad": 7
     },
     {
       "dibujo": "🍅",
-      "texto": "Para los botánicos, el tomate es un fruto, porque guarda las semillas dentro.",
+      "texto": "Para los botánicos, el tomate es un fruto porque se forma a partir del ovario de la flor, la parte donde crecen las semillas.",
       "edad": 7
     },
     {
       "dibujo": "🍍",
-      "texto": "Una piña tarda más de un año en crecer.",
+      "texto": "Desde que se planta la corona de hojas de una piña hasta que da otra piña pueden pasar más de dos años.",
       "edad": 7
     },
     {
-      "dibujo": "🏜️",
-      "texto": "Las pirámides de Egipto se construyeron hace más de 4.000 años.",
+      "dibujo": "🔺",
+      "texto": "Las tres grandes pirámides de Guiza, en Egipto, se construyeron hace más de 4.000 años.",
       "edad": 7
     },
     {
       "dibujo": "✈️",
-      "texto": "Los aviones grandes vuelan más alto que la cima del Everest.",
+      "texto": "Muchos aviones de pasajeros viajan a más de diez kilómetros de altura, por encima de la cima del Everest.",
       "edad": 7
     },
     {
@@ -417,17 +417,17 @@
     },
     {
       "dibujo": "🌠",
-      "texto": "Las estrellas fugaces no son estrellas: son trocitos de roca que brillan al atravesar el aire muy deprisa.",
+      "texto": "Las estrellas fugaces son destellos que aparecen cuando granitos de polvo o roca del espacio entran a toda velocidad en la atmósfera.",
       "edad": 7
     },
     {
       "dibujo": "🦋",
-      "texto": "Las mariposas monarca viajan miles de kilómetros cada año.",
+      "texto": "Algunas mariposas monarca viajan miles de kilómetros desde Canadá hasta México para pasar allí el invierno.",
       "edad": 7
     },
     {
-      "dibujo": "🌙",
-      "texto": "Desde la Tierra siempre vemos la misma cara de la Luna.",
+      "dibujo": "🌕",
+      "texto": "La Luna tarda lo mismo en girar sobre sí misma que en dar una vuelta a la Tierra. Por eso vemos casi siempre la misma cara.",
       "edad": 7
     },
     {
@@ -447,7 +447,7 @@
     },
     {
       "dibujo": "🐟",
-      "texto": "Los salmones nadan río arriba para volver al lugar donde nacieron.",
+      "texto": "Muchos salmones usan el olfato para reconocer el río donde nacieron y remontarlo años después.",
       "edad": 7
     },
     {
@@ -462,17 +462,17 @@
     },
     {
       "dibujo": "🌲",
-      "texto": "Los pinos no pierden las hojas en invierno: siguen verdes todo el año.",
+      "texto": "Los pinos renuevan sus hojas poco a poco. Mientras unas caen, otras siguen verdes, incluso en invierno.",
       "edad": 7
     },
     {
-      "dibujo": "🔇",
-      "texto": "En el espacio no se oye nada, porque allí no hay aire que lleve el sonido.",
+      "dibujo": "🧑‍🚀",
+      "texto": "El sonido necesita algo que vibre, como el aire. En el vacío del espacio los astronautas usan la radio para hablar entre ellos.",
       "edad": 7
     },
     {
       "dibujo": "💎",
-      "texto": "El diamante es el material natural más duro que se conoce.",
+      "texto": "El diamante es tan duro que puede rayar el vidrio. Aun así, un golpe puede partirlo porque dureza y resistencia a los golpes son cosas distintas.",
       "edad": 7
     },
     {
@@ -492,12 +492,3162 @@
     },
     {
       "dibujo": "🌽",
-      "texto": "Cada pelito de una mazorca de maíz está unido a un grano.",
+      "texto": "Cada hilo de una mazorca de maíz recoge polen para un posible grano. Si no recibe polen, queda un hueco en la fila.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦖",
+      "texto": "Las aves son dinosaurios que han llegado hasta nuestros días. Algunos de sus parientes de hace millones de años ya tenían plumas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌙",
+      "texto": "A veces puedes ver la Luna en pleno día.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌍",
+      "texto": "Mientras estás en la cama, viajas con la Tierra alrededor del Sol.",
+      "edad": 5
+    },
+    {
+      "dibujo": "⭐",
+      "texto": "El Sol es la estrella que tenemos más cerca.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌕",
+      "texto": "Las manchas oscuras de la Luna son grandes llanuras de roca.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪐",
+      "texto": "A veces, los anillos de Saturno se ven casi de canto y parecen una raya finísima.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🚀",
+      "texto": "Un cohete puede despegar aunque no tenga alas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌌",
+      "texto": "En una noche sin farolas se ven muchas más estrellas que en la ciudad.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌞",
+      "texto": "En el norte de Noruega hay días de verano en los que el Sol nunca se esconde.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🤖",
+      "texto": "En Marte hay huellas de ruedas de robots que han viajado hasta allí.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌑",
+      "texto": "En la Luna, el cielo se ve negro incluso de día.",
+      "edad": 5
+    },
+    {
+      "dibujo": "☄️",
+      "texto": "Hay cometas que tienen dos colas a la vez.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌟",
+      "texto": "Desde la cima de una montaña sigues viendo las estrellas como puntitos, de lo lejos que están.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧑‍🚀",
+      "texto": "En la estación espacial, los astronautas duermen en sacos sujetos a la pared.",
+      "edad": 5
+    },
+    {
+      "dibujo": "💧",
+      "texto": "En la estación espacial, las gotas de agua flotan como bolitas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌎",
+      "texto": "Desde la Luna se puede ver cómo giran los continentes de la Tierra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌋",
+      "texto": "En Marte hay un volcán mucho más alto que cualquier montaña de la Tierra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪨",
+      "texto": "Hay rocas de la Luna en museos de la Tierra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌠",
+      "texto": "En algunas noches de agosto se ven muchas estrellas fugaces. Se llaman perseidas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🛰️",
+      "texto": "Algunos puntos de luz que cruzan el cielo son máquinas que dan vueltas a la Tierra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌗",
+      "texto": "La Luna sigue siendo redonda aunque veamos solo un trocito iluminado.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌐",
+      "texto": "En un globo terráqueo puedes pasar de Asia a América cruzando el océano Pacífico.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪐",
+      "texto": "Hay planetas que tienen muchas lunas y otros que no tienen ninguna.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌅",
+      "texto": "La luz del amanecer llega al cielo antes de que asome el Sol.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🔭",
+      "texto": "Con un telescopio se pueden ver montañas en la Luna.",
+      "edad": 5
+    },
+    {
+      "dibujo": "⭐",
+      "texto": "Las estrellas que parecen formar dibujos pueden estar muy lejos unas de otras.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌧️",
+      "texto": "A veces llueve en una acera y en la de enfrente todavía no.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌫️",
+      "texto": "En la niebla pueden quedar gotitas de agua pegadas a tus pestañas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "❄️",
+      "texto": "La nieve recién caída hace que los pasos suenen más suaves.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌬️",
+      "texto": "El viento puede llevar arena de África hasta España.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌈",
+      "texto": "A veces se ven dos arcoíris juntos. El de fuera tiene los colores al revés.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "Los cubitos de hielo pueden pegarse unos a otros dentro del congelador.",
+      "edad": 5
+    },
+    {
+      "dibujo": "☁️",
+      "texto": "Una nube puede parecer quieta y aun así cambiar de forma por dentro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌦️",
+      "texto": "A veces se ve un arcoíris en las gotitas de una fuente.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌲",
+      "texto": "En la montaña puede nevar mientras en el pueblo de abajo llueve.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌡️",
+      "texto": "En la misma playa, la arena seca suele calentarse al sol antes que el agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎏",
+      "texto": "Una manga de viento se hincha como un calcetín y señala hacia dónde sopla el aire.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "El viento puede hacer olas hasta en un charco.",
+      "edad": 5
+    },
+    {
+      "dibujo": "💦",
+      "texto": "Las gotitas de fuera de un vaso frío vienen del agua que hay en el aire.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌂",
+      "texto": "Bajo un árbol puede seguir goteando cuando ya ha dejado de llover.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👕",
+      "texto": "La ropa mojada también se seca a la sombra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌨️",
+      "texto": "Los copos grandes pueden ser muchos cristales de nieve pegados.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌱",
+      "texto": "En las mañanas frescas, la hierba puede amanecer mojada aunque no haya llovido.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌤️",
+      "texto": "Las nubes hacen sombras que viajan por el suelo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌅",
+      "texto": "Al ponerse el Sol, tu sombra puede ser mucho más larga que tú.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏔️",
+      "texto": "En algunas montañas hay nieve incluso en verano.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌪️",
+      "texto": "A veces el viento hace girar las hojas secas en pequeños remolinos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌧️",
+      "texto": "Al caer en un charco, una gota puede hacer saltar otra gotita hacia arriba.",
+      "edad": 5
+    },
+    {
+      "dibujo": "☀️",
+      "texto": "Una piedra al sol puede estar mucho más caliente que el aire de alrededor.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌨️",
+      "texto": "Una bola de granizo puede tener capas de hielo como las de una cebolla.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥶",
+      "texto": "Cuando hace frío, el agua de tu aliento forma una nubecita de gotas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏝️",
+      "texto": "Hay islas que nacen cuando un volcán crece desde el fondo del mar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏜️",
+      "texto": "En algunos desiertos hay más piedras que arena.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌋",
+      "texto": "Cuando la lava se enfría, se convierte en roca.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐚",
+      "texto": "Hay playas con arena hecha de trocitos de conchas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏞️",
+      "texto": "Dos arroyos pequeños pueden juntarse y formar un río más grande.",
+      "edad": 5
+    },
+    {
+      "dibujo": "💧",
+      "texto": "Algunos ríos recorren parte de su camino por debajo de la tierra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏔️",
+      "texto": "En lo alto de algunas montañas hay restos de animales que vivían en el mar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "Algunos icebergs tienen la parte de arriba tan plana que parecen mesas gigantes.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "En el fondo del mar hay montañas y valles.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪨",
+      "texto": "Hay piedras con agujeritos llenos de aire que flotan en el agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏖️",
+      "texto": "Hay playas de arena negra cerca de algunos volcanes.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌍",
+      "texto": "En el polo norte hay mar bajo el hielo. En el polo sur hay tierra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🗺️",
+      "texto": "En los mapas, la isla de Sicilia parece una pelota junto a la punta de la bota de Italia.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌋",
+      "texto": "En Lanzarote hay viñas que crecen en hoyos de tierra volcánica.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "El agua de un río puede ser dulce aunque no lleve azúcar. Tiene muy poca sal.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧂",
+      "texto": "En las salinas se deja secar el agua del mar para recoger la sal.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪨",
+      "texto": "Las piedras que ruedan por el río se van quedando lisas y redondas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏜️",
+      "texto": "El viento mueve la arena y puede cambiar de sitio una duna entera.",
+      "edad": 5
+    },
+    {
+      "dibujo": "💎",
+      "texto": "Dentro de algunas piedras huecas crecen cristales brillantes.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏞️",
+      "texto": "Hay lagos que llenan el hueco de un antiguo volcán.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌳",
+      "texto": "Un bosque puede crecer en una isla en medio de un lago.",
+      "edad": 5
+    },
+    {
+      "dibujo": "⛰️",
+      "texto": "Una cascada puede quedar escondida dentro de una cueva.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌉",
+      "texto": "En Bilbao, el agua de la ría sube y baja con el mar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧭",
+      "texto": "La punta de una brújula puede seguir señalando el norte aunque gires la caja.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌐",
+      "texto": "Para volver al punto de partida en el ecuador podrías viajar siempre hacia el este.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌻",
+      "texto": "El centro de un girasol está lleno de flores pequeñitas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌼",
+      "texto": "Las flores amarillas del diente de león se cierran por la noche.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌷",
+      "texto": "Un tulipán guarda comida bajo tierra en una especie de cebolla llamada bulbo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌱",
+      "texto": "De una lenteja húmeda puede salir una raíz antes de que asome ninguna hoja.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍂",
+      "texto": "Bajo las hojas secas del bosque hay bichitos que las van deshaciendo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌲",
+      "texto": "En muchos pinos, las hojas salen juntas en grupitos de dos o más.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌵",
+      "texto": "Algunos cactus abren flores enormes que duran una sola noche.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌴",
+      "texto": "Un coco puede viajar por el mar y brotar en otra playa.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌿",
+      "texto": "La hiedra se agarra a las paredes con pequeñas raíces.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍁",
+      "texto": "Las semillas del arce dan vueltas al caer como las aspas de un helicóptero.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌺",
+      "texto": "Hay flores que se abren al caer la noche.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌳",
+      "texto": "Un árbol puede volver a echar ramas de un tocón, el trozo que queda al cortarlo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪷",
+      "texto": "Las hojas de algunos nenúfares flotan y sus raíces llegan al fondo del estanque.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌾",
+      "texto": "El bambú es pariente de la hierba del jardín.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌱",
+      "texto": "La planta llamada mimosa sensitiva pliega las hojas cuando algo las toca.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌹",
+      "texto": "Las rosas silvestres pueden dar unos frutos rojos llamados escaramujos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌰",
+      "texto": "Una castaña crece dentro de una bola verde con pinchos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍄",
+      "texto": "La mayor parte de muchos hongos está escondida bajo tierra como una red de hilos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌿",
+      "texto": "Los helechos nuevos se desenrollan como una trompa de elefante.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌱",
+      "texto": "Las fresas pueden sacar plantas nuevas de unos tallos que se arrastran por el suelo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌼",
+      "texto": "Al salir de una flor, una abeja puede llevar polvo amarillo pegado al pelo. Es polen.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌱",
+      "texto": "Al brotar, una judía puede levantar del suelo las dos mitades de la semilla.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌳",
+      "texto": "El alcornoque vuelve a fabricar corcho después de que se lo quiten con cuidado.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌸",
+      "texto": "En muchos almendros salen las flores antes que las hojas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌲",
+      "texto": "Cuando se mojan, muchas piñas de pino se cierran.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥕",
+      "texto": "Si cortas una zanahoria en rodajas, verás un círculo de otro tono en el centro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥦",
+      "texto": "Cada bolita verde del brócoli es una flor que aún no se ha abierto.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍿",
+      "texto": "El maíz de las palomitas tiene un poquito de agua dentro. Al calentarse, lo hace estallar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍫",
+      "texto": "El chocolate empieza en las semillas de un fruto que crece en el tronco del cacao.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥖",
+      "texto": "Las burbujas de gas que hace la levadura dejan agujeritos en el pan.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🫒",
+      "texto": "Las aceitunas verdes y las negras pueden salir del mismo árbol.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍇",
+      "texto": "Una uva se encoge y se arruga al secarse. Así se hace una pasa.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍅",
+      "texto": "Hay tomates maduros de color amarillo, verde y hasta morado.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥔",
+      "texto": "Los puntitos de una patata se llaman ojos. De ellos pueden salir tallos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥥",
+      "texto": "El agua de coco ya está dentro del coco cuando lo abres.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍎",
+      "texto": "Al cortar una manzana por la mitad de lado a lado, aparece una estrella en el centro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧀",
+      "texto": "Se puede hacer queso con leche de oveja, de cabra o de vaca.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍊",
+      "texto": "La piel de la naranja guarda aceite que huele a naranja.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍚",
+      "texto": "El arroz se hincha al cocerse porque recoge agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍌",
+      "texto": "La planta que da plátanos parece un árbol, pero su tronco está hecho de hojas apretadas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌽",
+      "texto": "Una misma mazorca puede tener granos de muchos colores.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍯",
+      "texto": "Algunos tipos de miel se llenan de granitos de azúcar y se ponen casi sólidos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧈",
+      "texto": "Al batir nata durante mucho rato se puede hacer mantequilla.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥬",
+      "texto": "Un repollo es un montón de hojas muy juntas, unas dentro de otras.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍐",
+      "texto": "Algunas peras se recogen duras y se ablandan fuera del árbol.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🫛",
+      "texto": "Al secarse, algunas vainas se abren de golpe y lanzan sus semillas lejos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥒",
+      "texto": "Muchos pepinillos en vinagre son pepinos que se recogen cuando aún son pequeños.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥞",
+      "texto": "También se puede hacer harina con garbanzos o con arroz.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍋",
+      "texto": "Hay limones que están maduros aunque tengan la piel verde.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍞",
+      "texto": "Al tostar el pan cambia de color y aparecen olores nuevos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐧",
+      "texto": "Muchos pingüinos se tumban de barriga para deslizarse por la nieve.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦆",
+      "texto": "Los patos abren los dedos al nadar. La piel que los une les sirve de remo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦜",
+      "texto": "Muchos loros sujetan la comida con una pata y se la llevan al pico.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦉",
+      "texto": "Los dos penachos que parecen orejas en la cabeza de algunos búhos son plumas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐣",
+      "texto": "Los pollitos pueden piar desde dentro del huevo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦩",
+      "texto": "Las crías de flamenco tienen el pico casi recto. Se curva al crecer.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪶",
+      "texto": "Al ahuecar las plumas, los pájaros guardan aire calentito junto al cuerpo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐦",
+      "texto": "Los mirlos pueden cantar antes de que salga el Sol.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪺",
+      "texto": "El pájaro sastre junta los bordes de las hojas con fibras de plantas para hacer su nido.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐦",
+      "texto": "El pájaro carpintero se apoya en la cola cuando trepa por un tronco.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦚",
+      "texto": "El pavo real macho puede hacer temblar sus plumas y producir un sonido al enseñarlas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪿",
+      "texto": "Cuando los gansos vuelan en grupo, a veces dibujan una uve en el cielo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦢",
+      "texto": "Los cisnes pueden meter el cuello en el agua para buscar plantas en el fondo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦅",
+      "texto": "Los buitres aprovechan el aire caliente que sube para volar sin mover las alas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐦",
+      "texto": "Hay pájaros que se bañan en polvo y luego se sacuden.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪺",
+      "texto": "Los nidos de cigüeña pueden crecer cada año porque las cigüeñas les añaden más ramas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦤",
+      "texto": "El kiwi es un ave con plumas que parecen pelos y vive en Nueva Zelanda.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥚",
+      "texto": "Un huevo de avestruz es tan grande que dentro cabría más de una docena de huevos de gallina.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐦",
+      "texto": "Los huevos de los colibríes más pequeños tienen el tamaño de un grano de café.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦜",
+      "texto": "El pico del tucán es enorme, pero por dentro tiene muchos huecos y pesa poco.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🕊️",
+      "texto": "Algunas palomas encuentran el camino a casa desde muy lejos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐔",
+      "texto": "Las gallinas escarban con las patas para encontrar comida bajo las hojas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦆",
+      "texto": "Un pato puede descansar a flote con el pico escondido entre las plumas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐦",
+      "texto": "Los cuervos pueden aprender a abrir cajas para sacar comida.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪶",
+      "texto": "Los pájaros cambian sus plumas por otras nuevas. Ese cambio se llama muda.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐙",
+      "texto": "Un pulpo puede abrir la tapa de un bote con sus brazos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐠",
+      "texto": "Algunos peces se esconden en la arena y dejan solo los ojos fuera.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐳",
+      "texto": "Las ballenas sacan la parte de arriba de la cabeza del agua para respirar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐬",
+      "texto": "Algunos delfines juegan con anillos de burbujas que hacen bajo el agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦀",
+      "texto": "El cangrejo ermitaño cambia de concha cuando la suya se le queda pequeña.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐴",
+      "texto": "Los caballitos de mar se agarran a las plantas enrollando la cola.",
+      "edad": 5
+    },
+    {
+      "dibujo": "⭐",
+      "texto": "Las estrellas de mar caminan con muchos piececitos que tienen por debajo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦭",
+      "texto": "Las focas usan los bigotes para notar cómo se mueve el agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐟",
+      "texto": "Hay peces que pueden avanzar por el barro apoyándose en las aletas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪸",
+      "texto": "Los corales pueden construir arrecifes tan grandes que se ven desde el espacio.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐢",
+      "texto": "Una tortuga marina deja en la arena huellas que parecen de tractor.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦑",
+      "texto": "Los calamares pueden salir disparados al echar un chorro de agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐡",
+      "texto": "El pez globo puede hincharse hasta parecer una pelota.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐋",
+      "texto": "La ballena azul es tan larga que puede medir más que dos autobuses en fila.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐚",
+      "texto": "Algunas almejas se entierran en la arena con un pie que parece una lengua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦐",
+      "texto": "Al crecer, una gamba se quita la cubierta dura que lleva por fuera.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐸",
+      "texto": "A los renacuajos de rana les salen primero las patas de atrás.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦦",
+      "texto": "Las nutrias marinas flotan boca arriba y se apoyan la comida en la barriga.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦛",
+      "texto": "Los hipopótamos pueden asomar solo los ojos, las orejas y la nariz por encima del agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪼",
+      "texto": "Las medusas avanzan al encoger y abrir su cuerpo como un paraguas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐟",
+      "texto": "Las rayas parecen volar bajo el agua con sus grandes aletas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦈",
+      "texto": "Algunos tiburones ponen huevos dentro de unas fundas que parecen bolsitas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐠",
+      "texto": "En los arrecifes hay pececillos que limpian la boca de peces mucho más grandes.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐊",
+      "texto": "Los cocodrilos pueden cerrar los agujeros de la nariz al meterse en el agua.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦫",
+      "texto": "Los castores hacen barreras de ramas y barro que forman estanques.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐜",
+      "texto": "Muchas hormigas dejan un camino de olor que las demás pueden seguir.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐝",
+      "texto": "Las abejas tienen dos pares de alas que pueden engancharse como si fueran una sola pareja.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦋",
+      "texto": "Las alas de las mariposas están cubiertas de escamas como las tejas de un tejado.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐞",
+      "texto": "Las mariquitas esconden las alas con las que vuelan debajo de dos tapas duras.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🕷️",
+      "texto": "Las arañas pueden sentir en las patas que su tela se mueve.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐌",
+      "texto": "Algunos caracoles llevan los ojos en la punta de dos cuernitos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪱",
+      "texto": "Una lombriz tiene pelitos duros que la ayudan a agarrarse a la tierra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦗",
+      "texto": "Muchos grillos cantan frotando un ala contra la otra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "✨",
+      "texto": "Las luciérnagas encienden una lucecita en la parte de atrás del cuerpo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐛",
+      "texto": "El gusano de seda come hojas de un árbol llamado morera.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐜",
+      "texto": "En un hormiguero hay túneles y salas para cuidar a las crías.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦋",
+      "texto": "Algunas mariposas beben agua con sales de los charcos de barro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐝",
+      "texto": "En un panal de abejas, las celdillas de cera tienen seis lados y encajan sin dejar huecos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪲",
+      "texto": "Los escarabajos peloteros empujan bolas de caca que les sirven de comida.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍃",
+      "texto": "El insecto hoja se parece tanto a una hoja que hasta tiene rayitas como las de las plantas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐛",
+      "texto": "Las cochinillas de bola se enrollan y esconden todas las patas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦟",
+      "texto": "El zumbido de un mosquito viene de sus alas al moverse.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪰",
+      "texto": "Las moscas pueden andar por el techo gracias a unas almohadillas pegajosas en las patas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🕸️",
+      "texto": "Las gotitas de rocío hacen que se vean mejor los hilos de una telaraña.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦗",
+      "texto": "En muchos saltamontes, los oídos están a los lados de la barriga.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐞",
+      "texto": "También hay mariquitas amarillas con puntos negros.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦋",
+      "texto": "Muchas mariposas enrollan la trompa con la que beben como si fuera una espiral.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐝",
+      "texto": "En una colmena hay abejas que mueven las alas para hacer correr el aire.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐛",
+      "texto": "Algunas orugas avanzan doblando el cuerpo como un puente y estirándolo otra vez.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪲",
+      "texto": "El escarabajo rinoceronte macho tiene un cuerno que parece el de un rinoceronte.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👃",
+      "texto": "Tu nariz calienta un poco el aire que entra al respirar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👀",
+      "texto": "Las pestañas de arriba suelen ser más largas que las de abajo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👂",
+      "texto": "Las orejas tienen curvas que ayudan a recoger los sonidos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦷",
+      "texto": "Debajo de muchos dientes de leche ya se están formando los siguientes.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👅",
+      "texto": "La lengua empuja la comida entre las muelas para que puedas masticarla.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👍",
+      "texto": "El pulgar tiene un hueso menos que cada uno de los otros dedos de la mano.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦶",
+      "texto": "Al dar un paso, los dedos de los pies ayudan a empujarte hacia delante.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧠",
+      "texto": "Al soñar, a veces mueves los ojos muy deprisa bajo los párpados cerrados.",
+      "edad": 5
+    },
+    {
+      "dibujo": "❤️",
+      "texto": "El corazón se encuentra en el centro del pecho, un poco hacia la izquierda.",
+      "edad": 5
+    },
+    {
+      "dibujo": "💪",
+      "texto": "Al doblar el brazo para levantar algo, un músculo se acorta y se pone más gordito.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🖐️",
+      "texto": "Las uñas de las manos suelen crecer más deprisa que las de los pies.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👀",
+      "texto": "Cuando hay poca luz, el círculo negro del ojo se hace más grande.",
+      "edad": 5
+    },
+    {
+      "dibujo": "💇",
+      "texto": "El pelo crece desde la raíz, que está escondida bajo la piel.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦴",
+      "texto": "Al coger aire, las costillas se levantan un poquito.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👄",
+      "texto": "Para decir la efe, los dientes de arriba rozan el labio de abajo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👣",
+      "texto": "La piel de la planta del pie es mucho más gruesa que la que cubre los ojos al cerrarlos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🤲",
+      "texto": "Las puntas de los dedos notan detalles pequeños que cuesta sentir con el codo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👀",
+      "texto": "Al pestañear cerramos los ojos tan poco tiempo que casi nunca lo notamos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥱",
+      "texto": "A veces basta con ver a otra persona bostezar para que te entren ganas de bostezar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🗣️",
+      "texto": "Al hablar, algo vibra en tu garganta. Se nota con la mano al decir «aaaa».",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦷",
+      "texto": "Al sonreír en un espejo puedes ver que los colmillos acaban en punta.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🫁",
+      "texto": "Cuando coges aire, el pecho se ensancha para que los pulmones se llenen.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🦵",
+      "texto": "La rodilla tiene un hueso por delante que se mueve al doblar la pierna.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧍",
+      "texto": "Por la mañana puedes medir un poquito más que antes de irte a dormir.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👐",
+      "texto": "Al pasar un rato en el agua, las yemas de los dedos se llenan de arruguitas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥁",
+      "texto": "Si pones granitos de arroz sobre un tambor, saltan cuando suena el tambor.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎸",
+      "texto": "Puedes tocar una guitarra con los dedos o con una pieza pequeña llamada púa.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎹",
+      "texto": "Las teclas negras de un piano forman grupos de dos y de tres.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎺",
+      "texto": "En una trompeta, el aire recorre un tubo largo y doblado.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎻",
+      "texto": "El arco de un violín suele llevar pelos de la cola de un caballo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎵",
+      "texto": "Puedes hacer música con tu cuerpo dando palmas, chasqueando los dedos y marcando el ritmo con los pies.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪇",
+      "texto": "Dentro de unas maracas puede haber semillas que suenan al chocar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎼",
+      "texto": "En un pentagrama, las notas se dibujan en cinco líneas y en los huecos que hay entre ellas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎤",
+      "texto": "En una habitación vacía las voces suelen retumbar más que en una llena de muebles.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎶",
+      "texto": "Al soplar por el borde de una botella vacía puede sonar una nota musical.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪈",
+      "texto": "En una flauta de pan, los tubos cortos dan sonidos más agudos que los largos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎨",
+      "texto": "Con pintura roja y blanca puedes hacer un montón de rosas distintos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🖌️",
+      "texto": "En una acuarela, el blanco del papel se ve a través de la pintura.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🖍️",
+      "texto": "La cera de una pintura hace que las gotas de agua resbalen sobre el dibujo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🖼️",
+      "texto": "Las piezas de un mosaico se llaman teselas y pueden ser de piedra o de vidrio.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎭",
+      "texto": "En un teatro de sombras, el muñeco parece más grande al acercarlo a la luz.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎬",
+      "texto": "Muchos dibujos animados son dibujos un poco distintos que vemos muy deprisa, uno detrás de otro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "📚",
+      "texto": "La parte de un libro que ves cuando está de pie en la estantería se llama lomo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧶",
+      "texto": "Se puede hacer hilo con la lana de las ovejas y también con el pelo de las alpacas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏺",
+      "texto": "Una vasija de barro se vuelve dura al cocerla en un horno especial.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🖐️",
+      "texto": "Las dos manos pueden dejar huellas que parecen mirarse en un espejo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎨",
+      "texto": "Con puntitos de muchos colores se puede pintar un paisaje que se ve mejor desde lejos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪞",
+      "texto": "Un espejo frente a otro puede hacer que una habitación parezca repetirse muchas veces.",
+      "edad": 5
+    },
+    {
+      "dibujo": "📷",
+      "texto": "En una foto hecha de noche, las luces de coches en marcha pueden salir como rayas largas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎪",
+      "texto": "Un mimo puede contar un cuento sin decir ni una palabra, solo con gestos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎳",
+      "texto": "Los diez bolos se colocan en cuatro filas. Primero va uno, detrás dos, luego tres y al final cuatro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎲",
+      "texto": "En un dado corriente, las caras con un número impar de puntos llevan un punto en el centro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🟦",
+      "texto": "Un cuadrado sigue siendo un cuadrado aunque lo apoyes sobre una esquina.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍕",
+      "texto": "Con tres cortes rectos que pasen por el centro de una pizza puedes hacer seis porciones.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🔺",
+      "texto": "Con tres palitos iguales solo puedes hacer un tipo de triángulo. Sus tres esquinas son iguales.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "En un cubo hay ocho esquinas. Cuatro miran hacia arriba y cuatro hacia abajo si lo apoyas en una cara.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧱",
+      "texto": "Puedes tapar todo un suelo con baldosas cuadradas sin dejar huecos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🛞",
+      "texto": "La parte de la rueda de la bici por donde entra el aire se llama válvula.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧩",
+      "texto": "En un puzle rectangular, las piezas de las esquinas tienen dos bordes rectos que se tocan.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧦",
+      "texto": "Con tres calcetines de solo dos colores, seguro que tienes dos del mismo color.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🕛",
+      "texto": "En un reloj de agujas, el seis está justo enfrente del doce y el tres enfrente del nueve.",
+      "edad": 5
+    },
+    {
+      "dibujo": "📅",
+      "texto": "Si hoy es lunes, dentro de catorce días también será lunes.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪙",
+      "texto": "Cinco monedas de dos céntimos valen tanto como una sola de diez.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧮",
+      "texto": "Puedes contar de dos en dos mirando los zapatos de una fila de personas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🖐️",
+      "texto": "Si doblas un dedo de cada mano, quedan ocho dedos estirados.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🔤",
+      "texto": "«Reconocer» se lee igual si empiezas por la última letra y vas hacia atrás.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐈",
+      "texto": "La palabra «gato» también sirve para nombrar una herramienta que levanta coches.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐄",
+      "texto": "«Vaca» y «baca» suenan igual. Una da leche y la otra sirve para llevar cosas en el techo del coche.",
+      "edad": 5
+    },
+    {
+      "dibujo": "📖",
+      "texto": "La palabra «paraguas» esconde otras dos palabras, «para» y «aguas».",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐭",
+      "texto": "Un ratón puede ser un animal o servir para mover la flecha de un ordenador.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "Si le pones una hache delante a «ola», ¡ya tienes un saludo!",
+      "edad": 5
+    },
+    {
+      "dibujo": "🍐",
+      "texto": "Si quitas la primera letra de «pera», queda «era».",
+      "edad": 5
+    },
+    {
+      "dibujo": "🔠",
+      "texto": "En «murciélago» aparecen las cinco vocales, una vez cada una.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐾",
+      "texto": "A un grupo de lobos lo llamamos manada y a uno de peces lo podemos llamar banco.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🐈",
+      "texto": "Si cambias la primera letra de «gato» por una pe, el gato se convierte en pato.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🚲",
+      "texto": "Muchas bicis hacen un ruidito de clics cuando las ruedas giran y dejas de pedalear.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🛴",
+      "texto": "Un patinete sigue avanzando un rato aunque dejes de empujar con el pie.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🚂",
+      "texto": "Las ruedas de muchos trenes tienen un borde que ayuda a que sigan sobre los raíles.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🚢",
+      "texto": "Un barco de acero puede flotar porque su casco deja mucho espacio para el aire.",
+      "edad": 5
+    },
+    {
+      "dibujo": "✈️",
+      "texto": "Desde la ventanilla de un avión puedes ver las nubes por debajo de ti.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🚁",
+      "texto": "Un helicóptero puede quedarse en el mismo sitio en el aire con las aspas girando.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎈",
+      "texto": "El aire caliente pesa menos que el mismo espacio lleno de aire frío. Eso ayuda a subir a los globos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🛗",
+      "texto": "Algunos ascensores tienen un gran peso que baja cuando la cabina sube.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🚦",
+      "texto": "Algunos semáforos hacen sonidos para avisar a quienes no ven las luces.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧲",
+      "texto": "Un imán puede mover un clip de hierro a través de una hoja de papel.",
+      "edad": 5
+    },
+    {
+      "dibujo": "👟",
+      "texto": "Los cordones de los zapatos llevan puntas duras para que sea más fácil pasarlos por los agujeros.",
+      "edad": 5
+    },
+    {
+      "dibujo": "✏️",
+      "texto": "Dentro de un lápiz de escribir hay una barrita hecha con grafito y arcilla.",
+      "edad": 5
+    },
+    {
+      "dibujo": "📎",
+      "texto": "Un clip de los de metal está hecho con un solo trocito de alambre doblado varias veces.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧽",
+      "texto": "Una esponja mojada suelta agua al apretarla porque se hacen pequeños los huecos donde la guarda.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🫧",
+      "texto": "Las pompas de jabón salen redondas incluso si soplas por un aro cuadrado.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥄",
+      "texto": "Al mirarte en la parte de fuera de una cuchara brillante, te ves más pequeño.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🔦",
+      "texto": "Cuando enciendes una linterna bajo una manta fina, parte de la luz puede atravesar la tela.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪟",
+      "texto": "En una ventana de noche puedes ver tu cara si hay más luz dentro que fuera.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏠",
+      "texto": "Las tejas de un tejado se montan unas sobre otras para que la lluvia resbale hacia abajo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧻",
+      "texto": "Las gotas de agua se extienden por el papel de cocina y pueden subir por él.",
+      "edad": 5
+    },
+    {
+      "dibujo": "📦",
+      "texto": "Para guardar una caja de cartón se puede dejar plana deshaciendo los dobleces.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧹",
+      "texto": "Las cerdas de una escoba se doblan para llegar a los huecos del suelo.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🕶️",
+      "texto": "Las gafas de sol dejan pasar solo una parte de la luz que llega a ellas.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧤",
+      "texto": "Un guante de lana guarda aire entre sus hilos y ayuda a mantener la mano caliente.",
+      "edad": 5
+    },
+    {
+      "dibujo": "📱",
+      "texto": "La pantalla de muchos móviles gira el dibujo al poner el móvil de lado.",
+      "edad": 5
+    },
+    {
+      "dibujo": "⚽",
+      "texto": "Un balón de fútbol clásico tiene piezas negras de cinco lados y blancas de seis.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏀",
+      "texto": "Un balón de baloncesto se aplasta un poquito al tocar el suelo y recupera su forma al botar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎾",
+      "texto": "Los pelitos de una pelota de tenis ayudan a frenarla en el aire.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏊",
+      "texto": "En la piscina el cuerpo se siente más ligero porque el agua empuja hacia arriba.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🚴",
+      "texto": "En una bici para dos llamada tándem, dos personas pueden pedalear a la vez.",
+      "edad": 5
+    },
+    {
+      "dibujo": "⛸️",
+      "texto": "Los patines de hielo de baile tienen dientecitos en la punta para ayudar a saltar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🛝",
+      "texto": "En un tobogán, una tela que resbala mucho te deja bajar más deprisa.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪁",
+      "texto": "Una cometa puede quedarse en el aire sin que corras si sopla suficiente viento.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🤸",
+      "texto": "En una rueda lateral, las manos tocan el suelo primero una y luego la otra.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏓",
+      "texto": "Una pelota de pimpón está hueca por dentro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎳",
+      "texto": "Al tirar un bolo, ese bolo puede tirar otros como si fueran fichas de dominó.",
+      "edad": 5
+    },
+    {
+      "dibujo": "♟️",
+      "texto": "Al empezar una partida de ajedrez, cada reina está en una casilla de su mismo color.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🪀",
+      "texto": "El hilo de un yoyó se enrolla al subir y se desenrolla al bajar.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🟦",
+      "texto": "En la rayuela, la piedra marca una casilla que hay que saltarse.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🛶",
+      "texto": "Un remo empuja el agua hacia atrás y la barca avanza.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏟️",
+      "texto": "En una pista de carreras, la calle de fuera da una vuelta más larga que la de dentro.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥅",
+      "texto": "La red de una portería se mueve y se estira al frenar el balón.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🥏",
+      "texto": "Un disco de juguete suele volar mejor si va girando.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧗",
+      "texto": "Los escaladores se ponen un polvo blanco en las manos para que el sudor les haga resbalar menos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🎿",
+      "texto": "Los esquís reparten tu peso para que te hundas menos en la nieve.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🏸",
+      "texto": "La pelota con falda del bádminton se llama volante y suele volar con la punta por delante.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🤹",
+      "texto": "En los malabares con tres pelotas, a veces hay dos pelotas en el aire y solo una en la mano.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🩰",
+      "texto": "Las zapatillas de punta de ballet tienen una parte dura que sujeta los dedos.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🧩",
+      "texto": "Un dominó del cero al seis tiene una ficha con las dos mitades en blanco.",
+      "edad": 5
+    },
+    {
+      "dibujo": "🛹",
+      "texto": "Al inclinar la tabla de un monopatín hacia un lado, sus ruedas giran para tomar la curva.",
+      "edad": 5
+    },
+    {
+      "dibujo": "☀️",
+      "texto": "La luz del Sol parece blanca, pero un prisma de cristal puede separarla en una franja de colores.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌟",
+      "texto": "Venus puede verse al amanecer o al anochecer. Por eso se le llama lucero del alba o de la tarde, aunque es el mismo planeta.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌅",
+      "texto": "En Mercurio, de un mediodía al siguiente pasan unos 176 días terrestres. ¡Da dos vueltas al Sol en ese tiempo!",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌍",
+      "texto": "El eje de la Tierra está inclinado. Por eso en diciembre llega más luz al sur de nuestro planeta que al norte.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌑",
+      "texto": "En un eclipse solar, la Luna pasa entre la Tierra y el Sol y su sombra recorre parte de nuestro planeta.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌕",
+      "texto": "La Luna puede verse rojiza durante un eclipse lunar. La atmósfera terrestre desvía hacia ella parte de la luz roja del Sol.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔭",
+      "texto": "Un telescopio grande recoge más luz que nuestros ojos. Así permite ver objetos que brillan muy poco.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪐",
+      "texto": "Urano gira casi tumbado. En cada uno de sus polos hay unos 42 años terrestres seguidos de luz y otros tantos de oscuridad.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌀",
+      "texto": "La Gran Mancha Roja de Júpiter es una tormenta gigantesca que se observa desde hace más de cien años.",
+      "edad": 7
+    },
+    {
+      "dibujo": "⏱️",
+      "texto": "Júpiter es el planeta más grande del sistema solar y el que gira más rápido. Una vuelta le lleva unas diez horas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌋",
+      "texto": "Ío, una luna de Júpiter, tiene cientos de volcanes. Los tirones de la gravedad de otros astros calientan su interior.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "Bajo la cubierta de hielo de Europa, una luna de Júpiter, hay indicios de un enorme océano de agua líquida.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪨",
+      "texto": "Entre Marte y Júpiter hay un cinturón de asteroides. Están tan separados que una nave puede cruzarlo sin ver ninguno de cerca.",
+      "edad": 7
+    },
+    {
+      "dibujo": "☄️",
+      "texto": "El Sol lanza un viento de partículas que empuja la cola de gas de un cometa. Por eso esa cola apunta en dirección contraria al Sol.",
+      "edad": 7
+    },
+    {
+      "dibujo": "⭐",
+      "texto": "La estrella que vemos más brillante por la noche se llama Sirio. Tiene una compañera mucho más pequeña que apenas se ve.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌌",
+      "texto": "La Vía Láctea parece una franja en el cielo porque vemos el disco de nuestra galaxia desde dentro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🛰️",
+      "texto": "Un satélite en órbita está cayendo hacia la Tierra. Avanza tan deprisa hacia delante que va siguiendo la curva del planeta.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧑‍🚀",
+      "texto": "Quienes viven en la Estación Espacial Internacional pueden ver unos 16 amaneceres en 24 horas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪨",
+      "texto": "En la Antártida se buscan meteoritos sobre el hielo. Las rocas oscuras destacan allí mucho más que en un suelo de piedras.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌟",
+      "texto": "La Estrella Polar parece casi quieta porque está muy cerca del punto al que apunta el eje norte de la Tierra.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💫",
+      "texto": "Hay parejas de estrellas que giran alrededor de un punto común. Con nuestros ojos, algunas parecen una sola estrella.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📡",
+      "texto": "Las señales de radio viajan a la velocidad de la luz. Un mensaje desde Marte tarda varios minutos en llegar a la Tierra.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌒",
+      "texto": "Vemos fases en la Luna porque, al dar vueltas a la Tierra, cambia la parte iluminada que queda hacia nosotros.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔴",
+      "texto": "Marte tiene dos lunas pequeñas e irregulares. Se llaman Fobos y Deimos y parecen patatas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪐",
+      "texto": "En Neptuno, el año dura unos 165 años terrestres. Desde que se descubrió en 1846 hasta 2011 solo completó una órbita.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌦️",
+      "texto": "Las gotas de lluvia pequeñas son casi esféricas. Las grandes se aplanan por abajo al chocar con el aire.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌈",
+      "texto": "Desde un avión a veces se ve un arcoíris circular completo. Desde el suelo suele quedar oculta la parte de abajo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "☁️",
+      "texto": "El aire que sube se expande y se enfría. Si lleva bastante vapor de agua, pueden aparecer nubes.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌬️",
+      "texto": "La brisa del mar suele soplar hacia la playa de día. El aire sobre la tierra se calienta y sube, y el del mar ocupa su sitio.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌩️",
+      "texto": "El trueno puede retumbar varios segundos porque el sonido de distintos tramos del rayo llega a nuestros oídos en momentos diferentes.",
+      "edad": 7
+    },
+    {
+      "dibujo": "⚡",
+      "texto": "El trueno nace cuando el aire calentado por un rayo se expande de golpe y produce una onda de sonido.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌫️",
+      "texto": "En un valle puede acumularse aire frío de noche. Por eso al amanecer a veces hace más frío abajo que en la ladera.",
+      "edad": 7
+    },
+    {
+      "dibujo": "❄️",
+      "texto": "Los cristales de hielo de las nubes altas pueden formar un anillo de luz alrededor de la Luna. Se llama halo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌧️",
+      "texto": "A veces la lluvia se evapora antes de tocar tierra. Desde lejos se ven cortinas que cuelgan de una nube.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "La escarcha puede aparecer cuando el vapor de agua del aire se convierte directamente en hielo sobre una superficie fría.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌪️",
+      "texto": "En el centro de muchos huracanes hay una zona bastante tranquila. Se llama ojo y está rodeada de vientos muy fuertes.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌐",
+      "texto": "Los huracanes giran en sentidos opuestos al norte y al sur del ecuador por el giro de la Tierra.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌤️",
+      "texto": "El cielo se ve azul porque el aire desvía la luz azul del Sol en muchas direcciones con más facilidad que la roja.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌇",
+      "texto": "Al atardecer la luz atraviesa más aire hasta llegar a nosotros. Por el camino se dispersa mucho azul y destacan los tonos rojizos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌡️",
+      "texto": "La temperatura del aire se mide a la sombra y con ventilación. Al sol, el propio termómetro se calentaría de más.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌲",
+      "texto": "Los árboles refrescan la calle también a través de sus hojas. Al evaporarse el agua que liberan, se lleva parte del calor.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💨",
+      "texto": "En la cima de una montaña, el aire aprieta menos que al nivel del mar porque queda menos aire por encima.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌦️",
+      "texto": "Un milímetro de lluvia equivale a un litro de agua repartido sobre un metro cuadrado.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌨️",
+      "texto": "Un mismo cubo de nieve puede pesar muy distinto según lo apretados que estén los copos y cuánta agua líquida contenga.",
+      "edad": 7
+    },
+    {
+      "dibujo": "✈️",
+      "texto": "Las líneas blancas que dejan muchos aviones son nubes de cristales de hielo que se forman en el aire frío.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌦️",
+      "texto": "Dos laderas de la misma montaña pueden tener climas distintos. En España, la que mira al sur suele recibir más horas de sol.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧭",
+      "texto": "Los vientos reciben el nombre del lugar de donde vienen. Un viento del norte viaja hacia el sur.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎈",
+      "texto": "Los globos meteorológicos llevan instrumentos que miden el aire a distintas alturas y envían los datos por radio.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌞",
+      "texto": "La Tierra pasa más cerca del Sol a principios de enero, en pleno invierno de España.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "La nieve blanca refleja mucha luz del Sol. Al fundirse deja al descubierto suelo más oscuro que absorbe más calor.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌍",
+      "texto": "Los continentes se mueven unos centímetros al año sobre enormes piezas de la capa exterior de la Tierra llamadas placas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🗺️",
+      "texto": "Hace millones de años muchos continentes estaban unidos en uno enorme al que llamamos Pangea.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌋",
+      "texto": "En las islas volcánicas hay túneles de lava. La parte de arriba se endureció mientras la roca líquida seguía corriendo por debajo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏔️",
+      "texto": "El Himalaya sigue creciendo en algunas zonas porque la placa de la India continúa empujando contra la de Eurasia.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪨",
+      "texto": "En el granito se pueden distinguir a simple vista varios minerales. Los granitos transparentes o grises suelen ser de cuarzo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌀",
+      "texto": "Algunas rocas guardan las conchas en espiral de animales marinos llamados ammonites que vivieron en tiempos de los dinosaurios.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦕",
+      "texto": "Una huella también puede ser un fósil. Varias huellas seguidas dan pistas sobre la longitud del paso de un dinosaurio.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💎",
+      "texto": "El grafito del lápiz y el diamante están hechos de carbono. Sus átomos se ordenan de formas distintas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💧",
+      "texto": "En una cueva, el agua puede dejar minerales gota a gota. Las estalactitas crecen desde el techo y las estalagmitas desde el suelo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏞️",
+      "texto": "En las curvas de muchos ríos, el agua desgasta la orilla de fuera y deja arena en la de dentro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏝️",
+      "texto": "Un río puede construir tierra nueva en su desembocadura al dejar allí arena y barro. Así se forman muchos deltas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏔️",
+      "texto": "Un glaciar puede transportar rocas enormes. Cuando el hielo se derrite, las deja muy lejos del lugar donde las recogió.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "El agua de mar suele empezar a congelarse cerca de dos grados bajo cero. La sal disuelta dificulta que se forme hielo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "Algunos icebergs se vuelcan al derretirse. Cuando el hielo pierde su forma, la parte que estaba arriba puede quedar bajo el agua.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "En alta mar, una ola puede viajar muy lejos mientras el agua de la superficie se mueve sobre todo en pequeños círculos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌑",
+      "texto": "A más de mil metros de profundidad en el océano apenas llega luz del Sol. Muchos animales de allí fabrican su propia luz.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐚",
+      "texto": "Muchos granos de arena de las playas son diminutos cristales de cuarzo que resistieron el desgaste de las rocas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧂",
+      "texto": "Hay lagos mucho más salados que el mar. Si el agua solo sale al evaporarse, las sales se quedan y se acumulan.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚰",
+      "texto": "Gran parte del agua dulce líquida del planeta está bajo tierra, en grietas y en huecos entre granos de roca.",
+      "edad": 7
+    },
+    {
+      "dibujo": "❄️",
+      "texto": "En la Antártida se extraen cilindros de hielo con burbujas atrapadas. Dentro hay muestras del aire de hace miles de años.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌐",
+      "texto": "En un mapa plano del mundo siempre se deforma algo. Es como intentar extender la piel de una naranja sin romperla ni estirarla.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧭",
+      "texto": "Las líneas que van de polo a polo en un globo terráqueo se llaman meridianos. Todas se juntan en los dos extremos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🕛",
+      "texto": "En Canarias el reloj marca una hora menos que en Madrid, aunque los dos lugares pertenecen a España.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "En Gibraltar se cruzan dos corrientes. Cerca de la superficie entra agua del Atlántico y por debajo sale agua más salada del Mediterráneo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🗺️",
+      "texto": "En los Pirineos hay un pequeño territorio español rodeado de Francia. Se llama Llívia y pertenece a la provincia de Girona.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌿",
+      "texto": "En las hojas hay poros diminutos llamados estomas. Se abren y se cierran para regular el paso de gases y de vapor de agua.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍁",
+      "texto": "El amarillo de muchas hojas ya está ahí en verano. En otoño se ve mejor al desaparecer la clorofila, que es verde.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌱",
+      "texto": "Una semilla puede empezar a crecer a oscuras porque lleva una reserva de alimento para los primeros días.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌵",
+      "texto": "Las espinas de muchos cactus son hojas transformadas. El tallo verde se encarga de captar luz para fabricar alimento.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌲",
+      "texto": "En muchos árboles, un anillo ancho del tronco señala un año de mucho crecimiento. Uno estrecho puede ser señal de sequía.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍄",
+      "texto": "Algunos hongos rodean las raíces de los árboles con hilos finísimos. Les dan agua y minerales y reciben azúcares a cambio.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌸",
+      "texto": "En muchas flores hay dibujos que solo se ven con luz ultravioleta. Las abejas pueden verlos y seguirlos hasta el néctar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪴",
+      "texto": "La planta atrapamoscas suele cerrar su trampa tras dos toques seguidos en unos pelos sensibles del interior.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌳",
+      "texto": "Gran parte del carbono de la madera viene del aire. Las hojas captan dióxido de carbono y usan la luz para fabricar azúcares.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍍",
+      "texto": "Cada una de las muchas flores de una planta de piña forma un pequeño fruto. Todos se unen en la piña que comemos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌾",
+      "texto": "El arroz y el trigo son parientes. Las dos plantas son hierbas y sus granos son frutos secos con una semilla dentro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌰",
+      "texto": "La cáscara dura de una nuez protege la semilla. La parte arrugada que comemos guarda alimento para que brote un nogal.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌱",
+      "texto": "La punta de una raíz detecta la dirección de la gravedad. Si la semilla se gira, la raíz puede curvarse para seguir hacia abajo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪵",
+      "texto": "En un tronco grueso, la mayor parte del agua sube por la madera más joven, cerca de la corteza.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪴",
+      "texto": "Algunas orquídeas crecen sobre ramas altas para recibir más luz. Usan el árbol como soporte y toman agua de la lluvia.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍃",
+      "texto": "El eucalipto desprende un olor intenso porque sus hojas guardan aceite en bolsitas diminutas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍊",
+      "texto": "Cada gajo de una naranja está lleno de bolsitas diminutas que guardan el zumo. Se ven al separar la piel fina del gajo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥜",
+      "texto": "El anacardo crece colgando del extremo de una parte carnosa que parece una manzana.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌶️",
+      "texto": "Los pimientos verdes y rojos pueden ser de la misma variedad. Al madurar, algunos pasan del verde al rojo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🫘",
+      "texto": "En las raíces de las judías hay bultitos donde viven bacterias que convierten el nitrógeno del aire en alimento útil para la planta.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌊",
+      "texto": "Las praderas de posidonia del Mediterráneo están hechas de plantas con raíces y flores que viven bajo el mar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪴",
+      "texto": "Las plantas de los manglares viven junto al mar. Algunas tienen raíces que asoman del barro para captar oxígeno.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍂",
+      "texto": "Un liquen puede parecer una mancha de pintura en una roca. En él viven juntos un hongo y algas o bacterias que captan la luz.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌻",
+      "texto": "El aceite de girasol se obtiene de las pipas. La planta guardó allí energía para que empezara a crecer una nueva planta.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌿",
+      "texto": "Los musgos pueden recoger agua por toda su superficie. Muchos vuelven a ponerse verdes después de secarse y recibir lluvia.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦆",
+      "texto": "El ornitorrinco pone huevos y alimenta a sus crías con leche. La leche sale por pequeños poros de la piel.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦘",
+      "texto": "Al caminar despacio, un canguro grande apoya la cola en el suelo y se impulsa con ella como si fuera una quinta pata.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐘",
+      "texto": "Los elefantes africanos de sabana tienen dos puntas como dedos al final de la trompa. Los elefantes asiáticos tienen una.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦇",
+      "texto": "Muchos murciélagos calculan la distancia a los objetos por el tiempo que tarda en volver el eco de sus sonidos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐬",
+      "texto": "Algunos delfines tienen un silbido propio. Otros pueden imitarlo para llamar su atención.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐋",
+      "texto": "Algunas ballenas jorobadas soplan burbujas alrededor de los peces. La cortina de burbujas ayuda a mantenerlos juntos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐙",
+      "texto": "Los pulpos tienen tres corazones. Dos envían sangre a las branquias y el otro la reparte por el resto del cuerpo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦑",
+      "texto": "La sangre de los calamares se vuelve azul al recoger oxígeno. La sustancia que lo transporta contiene cobre.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐧",
+      "texto": "Los pingüinos tienen unas glándulas cerca de los ojos que eliminan parte de la sal que tragan al comer en el mar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦎",
+      "texto": "Un camaleón puede mirar en dos direcciones distintas y después apuntar los dos ojos hacia el mismo insecto.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐍",
+      "texto": "Las serpientes recogen partículas de olor con la lengua y las llevan a un órgano que tienen en el techo de la boca.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐢",
+      "texto": "En muchas tortugas marinas, la temperatura de la arena durante el desarrollo de los huevos influye en cuántas crías serán hembras.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐝",
+      "texto": "La abeja de la miel indica dónde hay flores con un baile. El ángulo de su recorrido da la dirección respecto al Sol.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐜",
+      "texto": "Las hormigas cortadoras usan trozos de hojas para cultivar un hongo del que se alimenta la colonia.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦋",
+      "texto": "En la crisálida de una mariposa se forman alas y cambian muchas partes del cuerpo, incluida la boca con la que comía hojas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐚",
+      "texto": "Una ostra puede envolver un cuerpo extraño en capas de nácar, el material brillante del interior de su concha. Así nacen algunas perlas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦀",
+      "texto": "En los cangrejos, las pinzas son un par de patas transformadas. Las usan como herramientas para sujetar y partir comida.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐟",
+      "texto": "Muchos peces marinos beben agua de mar y expulsan el exceso de sal a través de unas células especiales de las branquias.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐠",
+      "texto": "Los peces tienen una fila de sensores en los costados. Con ella notan que el agua se mueve al acercarse otro pez.",
       "edad": 7
     },
     {
       "dibujo": "🐦",
-      "texto": "Las aves son parientes de los dinosaurios.",
+      "texto": "En algunas aves, el aire recorre los pulmones en el mismo sentido al inspirar y al espirar gracias a unas bolsas de aire.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦉",
+      "texto": "Las plumas de vuelo de muchas lechuzas tienen bordes como peines diminutos que ayudan a reducir el ruido al volar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦓",
+      "texto": "Los caballos y las cebras caminan sobre un solo dedo en cada pata. El casco protege la punta de ese dedo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐼",
+      "texto": "El panda gigante sujeta el bambú con una especie de pulgar extra formado por un hueso de la muñeca.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦒",
+      "texto": "El corazón de la jirafa tiene paredes musculosas. Necesita impulsar la sangre con mucha presión para que llegue a la cabeza.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐕",
+      "texto": "Los perros oyen sonidos tan agudos que quedan fuera de lo que podemos oír las personas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👂",
+      "texto": "En el oído interno hay tres conductos curvos llenos de líquido. Ayudan al cerebro a notar cómo gira la cabeza.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👁️",
+      "texto": "Cada ojo tiene un punto ciego donde sale el nervio que lleva información al cerebro. El otro ojo suele cubrir ese hueco.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👀",
+      "texto": "Los dos ojos ven imágenes un poco distintas. Al combinarlas, el cerebro puede calcular mejor a qué distancia están las cosas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧠",
+      "texto": "Al practicar una melodía muchas veces, cambian las conexiones del cerebro y cada vez cuesta menos mover los dedos a tiempo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👅",
+      "texto": "Los pequeños órganos que detectan los sabores se llaman botones gustativos. Muchos están dentro de los bultitos de la lengua.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦷",
+      "texto": "El esmalte que recubre los dientes es la parte más dura del cuerpo humano. Debajo hay una capa más blanda llamada dentina.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🫁",
+      "texto": "Dentro de los pulmones hay millones de bolsitas llamadas alvéolos. Allí el oxígeno del aire pasa a la sangre.",
+      "edad": 7
+    },
+    {
+      "dibujo": "❤️",
+      "texto": "Entre los latidos, el corazón se relaja y vuelve a llenarse de sangre. Unas válvulas hacen que la sangre siga el camino correcto.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🩸",
+      "texto": "Los glóbulos rojos llevan oxígeno gracias a una sustancia que contiene hierro. Se llama hemoglobina y da su color a la sangre.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦴",
+      "texto": "Dentro de muchos huesos hay un tejido blando llamado médula ósea. Allí se fabrican las células de la sangre.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💪",
+      "texto": "Muchos músculos trabajan por parejas. Al doblar el codo tira sobre todo el bíceps y al estirarlo tira el tríceps.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧍",
+      "texto": "Entre los huesos de la columna hay discos flexibles que amortiguan los pasos y permiten doblar la espalda.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🦶",
+      "texto": "Los arcos de los pies pueden aplanarse un poco al pisar y recuperar su forma al levantar el pie, como un muelle.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🤲",
+      "texto": "Las huellas de dos gemelos idénticos son diferentes. En su dibujo influyen pequeños cambios durante el crecimiento antes de nacer.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💧",
+      "texto": "El sudor enfría la piel cuando se evapora. Si el aire ya está muy húmedo, le cuesta más evaporarse.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "Cuando hace frío podemos tiritar. Esos movimientos rápidos de los músculos producen calor.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🗣️",
+      "texto": "Tu voz grabada puede sonarte rara. Al hablar también la oyes por las vibraciones que viajan por los huesos de tu cabeza.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👃",
+      "texto": "Una fosa nasal suele dejar pasar más aire que la otra. A lo largo del día se van turnando sin que lo notes.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👂",
+      "texto": "Para saber de dónde viene un sonido, el cerebro compara cuándo llega a cada oído y con qué intensidad se oye en cada uno.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌙",
+      "texto": "En la retina hay células llamadas bastones que funcionan con muy poca luz, pero no distinguen colores.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥪",
+      "texto": "La digestión del pan empieza en la boca. La saliva contiene una sustancia que empieza a dividir el almidón en azúcares más pequeños.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍽️",
+      "texto": "El intestino delgado tiene por dentro millones de salientes diminutos. Así dispone de más superficie para recoger nutrientes.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧠",
+      "texto": "Al leer, los ojos avanzan a pequeños saltos y se detienen brevemente. En esas pausas recogemos buena parte de la información.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🖐️",
+      "texto": "Muchos músculos que mueven los dedos están en el antebrazo. Tiran de los dedos mediante unos cordones llamados tendones.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👟",
+      "texto": "Para mantener el equilibrio, el cerebro combina lo que ves con señales del oído interno, los músculos y las articulaciones.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧮",
+      "texto": "Si sumas los números del 1 al 10, puedes hacer cinco parejas que suman 11. El total es 55.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔢",
+      "texto": "Si sumas las cifras de 123 obtienes seis. Como seis es múltiplo de tres, también lo es 123. El truco sirve para cualquier número de varias cifras.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧩",
+      "texto": "El número 2 es el único número primo par. Todos los pares mayores tienen al menos tres divisores distintos, el 1, el 2 y ellos mismos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "➕",
+      "texto": "Al sumar dos números impares siempre sale un número par. La unidad que sobra en cada uno forma una pareja con la otra.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🟩",
+      "texto": "Si duplicas el lado de una alfombra cuadrada, en la nueva caben cuatro alfombras de las antiguas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔺",
+      "texto": "Un triángulo dibujado en un papel plano tiene tres ángulos que juntos suman media vuelta, es decir, 180 grados.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📐",
+      "texto": "Las dos diagonales de un cuadrado se cruzan justo por la mitad y forman cuatro triángulos iguales.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "Un cubo tiene doce aristas. Son los bordes donde se juntan sus seis caras, y cada borde pertenece a dos caras.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍕",
+      "texto": "Un tercio de pizza es más que un cuarto de esa misma pizza. Al repartir entre menos personas, a cada una le toca más.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📏",
+      "texto": "El borde de cualquier círculo mide un poco más de tres veces su diámetro. Esa proporción se llama pi.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🕒",
+      "texto": "En un reloj de agujas, a las tres y media la aguja corta está justo a mitad de camino entre el tres y el cuatro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📆",
+      "texto": "En un año de 365 días caben 52 semanas y sobra un día. Por eso el siguiente año empieza un día de la semana más tarde.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎲",
+      "texto": "Con dos dados normales es más fácil sumar siete que sumar doce. Hay seis maneras de sacar siete y solo una de sacar doce.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪙",
+      "texto": "Si lanzas una moneda equilibrada y sale cara tres veces, en el siguiente lanzamiento la probabilidad de cara sigue siendo la mitad.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👕",
+      "texto": "Si colocas tres camisetas distintas en fila, hay seis órdenes posibles. Para cada primera camiseta hay dos maneras de poner las demás.",
+      "edad": 7
+    },
+    {
+      "dibujo": "♟️",
+      "texto": "Un tablero de ajedrez tiene 64 casillas, pero hay más de 64 cuadrados si cuentas también los que abarcan varias casillas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧱",
+      "texto": "Dos patios con el mismo perímetro pueden tener áreas distintas. Uno de tres por tres metros tiene más espacio que uno de dos por cuatro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔢",
+      "texto": "Si escribes los números del 1 al 100, usas veinte veces la cifra 9. En el 99 cuenta dos veces.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🖐️",
+      "texto": "Cinco personas que se saludan una vez por pareja se dan diez apretones de manos. Cada saludo cuenta para dos personas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧭",
+      "texto": "En un plano a escala uno a cien, un centímetro en el dibujo representa un metro en la realidad.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📦",
+      "texto": "En una caja de diez centímetros de lado por dentro cabe un litro justo si la caja tiene forma de cubo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪜",
+      "texto": "La serie 1, 1, 2, 3, 5, 8 continúa con 13. Desde el tercer número, cada uno es la suma de los dos anteriores.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪞",
+      "texto": "Un círculo tiene tantos ejes de simetría como líneas rectas puedas trazar por su centro. ¡Son infinitos!",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪢",
+      "texto": "Una cinta con media vuelta y los extremos pegados tiene una sola cara. Se llama cinta de Möbius y puedes recorrerla entera con un lápiz.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📅",
+      "texto": "Si en una clase hay trece personas, al menos dos cumplen años en el mismo mes. Solo hay doce meses para repartir.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧲",
+      "texto": "Al partir un imán de barra por la mitad se forman dos imanes más pequeños. Cada uno tiene de nuevo un polo norte y uno sur.",
+      "edad": 7
+    },
+    {
+      "dibujo": "⚙️",
+      "texto": "Dos ruedas dentadas que encajan giran en sentidos contrarios. Si una tiene el doble de dientes, da una vuelta mientras la otra da dos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚲",
+      "texto": "En una bici, un plato pequeño delante y un piñón grande detrás hacen más fácil subir cuestas, aunque avances menos por pedalada.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🛞",
+      "texto": "Los surcos de los neumáticos ayudan a apartar el agua para que la goma siga en contacto con el suelo mojado.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌉",
+      "texto": "Muchos puentes dejan pequeños espacios entre sus tramos. Así pueden alargarse cuando hace calor sin empujarse demasiado.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏗️",
+      "texto": "En las grúas se ven muchos triángulos porque una estructura de tres barras rígidas mantiene su forma aunque las uniones puedan girar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚪",
+      "texto": "Una puerta se abre con menos esfuerzo si empujas cerca del pomo que si lo haces junto a las bisagras.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🛠️",
+      "texto": "Un tornillo se parece a una rampa enrollada alrededor de un cilindro. Cada vuelta lo hace avanzar un poco.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🛗",
+      "texto": "Una polea fija permite levantar una carga tirando de una cuerda hacia abajo. Cambia la dirección del tirón.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚢",
+      "texto": "En agua salada, un barco queda un poco más alto que en agua dulce. El mismo volumen de agua salada pesa más y lo sostiene mejor.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🛩️",
+      "texto": "El ala de un avión en vuelo desvía aire hacia abajo. Al mismo tiempo, el aire empuja el ala hacia arriba.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚆",
+      "texto": "Muchos trenes eléctricos devuelven electricidad a la red al frenar. Sus motores pasan a funcionar como generadores.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💡",
+      "texto": "En una bombilla de filamento, un hilo muy fino se calienta tanto con el paso de la corriente que emite luz.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔋",
+      "texto": "Una pila transforma energía química en energía eléctrica cuando se conecta a un circuito cerrado.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌞",
+      "texto": "Los paneles solares que producen electricidad también funcionan en días nublados, aunque suelen generar menos energía.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💨",
+      "texto": "Un aerogenerador convierte el giro de las aspas en electricidad. En su interior hay un generador movido por el viento.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💧",
+      "texto": "En una central hidroeléctrica, el agua hace girar una rueda con palas llamada turbina que mueve un generador.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📷",
+      "texto": "En una cámara, la lente forma una imagen invertida sobre un sensor. La cámara la coloca del derecho para enseñártela.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔍",
+      "texto": "Una lupa puede concentrar los rayos de luz porque sus caras curvas cambian la dirección en que viajan al atravesar el cristal.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏊",
+      "texto": "El fondo de una piscina parece más cerca de la superficie de lo que está. La luz se desvía al salir del agua hacia el aire.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪞",
+      "texto": "Si un rayo de luz llega a un espejo con cierta inclinación, sale reflejado con la misma inclinación hacia el otro lado.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🫧",
+      "texto": "Los colores de una pompa cambian al hacerse más fina. Se mezclan los reflejos de las dos caras de la capa de agua jabonosa.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥫",
+      "texto": "Al abrir un refresco baja la presión dentro del envase y parte del gas disuelto en el líquido se escapa en forma de burbujas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍲",
+      "texto": "En lo alto de una montaña, el agua hierve a menos temperatura que junto al mar. Por eso algunas comidas tardan más en cocerse.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧊",
+      "texto": "Una cuchara de metal parece más fría que una de madera a la misma temperatura porque el metal recoge más deprisa el calor de tu mano.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💻",
+      "texto": "Un bit puede valer cero o uno. Con ocho bits, que forman un byte, se pueden hacer 256 combinaciones distintas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📱",
+      "texto": "Al mirar de cerca muchas pantallas se ven puntitos de luz roja, verde y azul. Al variar su brillo aparecen otros colores.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📸",
+      "texto": "Una foto digital está dividida en pequeños cuadrados llamados píxeles. Al ampliarla mucho puedes llegar a distinguirlos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎤",
+      "texto": "Un micrófono convierte las vibraciones del aire en señales eléctricas. Un altavoz hace el camino contrario.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎧",
+      "texto": "Algunos auriculares producen ondas de sonido que se combinan con el ruido exterior y reducen lo que llega a tus oídos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌍",
+      "texto": "Gran parte de los mensajes de internet que cruzan océanos viajan por cables tendidos en el fondo del mar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "💡",
+      "texto": "La fibra óptica lleva información mediante pulsos de luz que viajan por hilos finísimos de vidrio o plástico.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🛰️",
+      "texto": "Para calcular dónde estás, el GPS del móvil mide cuánto tardan en llegar señales de varios satélites.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📡",
+      "texto": "Un radar envía ondas de radio y recoge su eco. Así puede averiguar a qué distancia está un avión aunque haya nubes.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🛒",
+      "texto": "Las barras negras y los huecos blancos de un código de supermercado forman un número que identifica el producto.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔳",
+      "texto": "En un código QR normal, tres esquinas tienen cuadrados grandes. La que queda libre ayuda a saber cómo está girado el dibujo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🖨️",
+      "texto": "Una impresora de color puede crear muchos tonos mezclando puntos de tinta azul verdosa, rosa intenso, amarilla y negra.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧱",
+      "texto": "Una impresora 3D puede construir una figura poniendo capas de material una encima de otra, siguiendo un dibujo del ordenador.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎮",
+      "texto": "Muchos mandos de videojuegos vibran gracias a un motor que hace girar una pieza con el peso desplazado hacia un lado.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🤖",
+      "texto": "Para un robot, un sensor es una forma de recoger información. Algunos miden la distancia a la pared enviando sonidos muy agudos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🖱️",
+      "texto": "Un ratón óptico compara muchas imágenes de la mesa que tiene debajo para calcular hacia dónde lo has movido.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📲",
+      "texto": "La pantalla de muchos móviles detecta el dedo porque al acercarse cambia un poquito el campo eléctrico de la pantalla.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧑‍💻",
+      "texto": "Para buscar un nombre en una lista ordenada, el ordenador puede mirar primero en medio. Así descarta media lista en un solo paso.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧑‍💻",
+      "texto": "Un bucle permite que un programa repita una instrucción. Así puede dibujar cien círculos sin escribir cien veces la misma orden.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎞️",
+      "texto": "Un vídeo de diez segundos grabado a treinta imágenes por segundo contiene trescientas imágenes.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🕹️",
+      "texto": "En un videojuego, el ordenador puede comprobar si dos personajes se tocan usando cajas invisibles que rodean sus cuerpos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌐",
+      "texto": "Un navegador puede montar una página con piezas que llegan por separado, como el texto, las imágenes y las reglas de diseño.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📦",
+      "texto": "Al viajar por internet, un archivo se puede dividir en paquetes pequeños que se vuelven a juntar al llegar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🕰️",
+      "texto": "Un reloj de cuarzo mide el tiempo contando las vibraciones muy regulares de un cristal diminuto.",
+      "edad": 7
+    },
+    {
+      "dibujo": "⌨️",
+      "texto": "El nombre del teclado QWERTY viene de las seis primeras letras de su fila superior de letras, leídas de izquierda a derecha.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏺",
+      "texto": "En la antigua Mesopotamia se escribía apretando la punta de una caña sobre arcilla blanda. Las marcas tenían forma de cuña.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📜",
+      "texto": "En Egipto se hacían hojas para escribir cruzando tiras del tallo de una planta llamada papiro y prensándolas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🗿",
+      "texto": "La piedra de Rosetta lleva un mismo mensaje en tres escrituras. La versión en griego ayudó a entender los jeroglíficos egipcios.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏛️",
+      "texto": "En los arcos romanos, las piedras se apoyan unas en otras. La pieza central de arriba se llama clave.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚰",
+      "texto": "Los acueductos romanos llevaban agua desde manantiales hasta ciudades. Una pendiente muy suave permitía que avanzara sola.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🛤️",
+      "texto": "Bajo algunas calzadas romanas había varias capas de piedras de distintos tamaños. Ayudaban a mantener firme el camino.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🕰️",
+      "texto": "Un reloj de sol puede marcar una hora distinta a la de casa. En Galicia y Cataluña usamos la misma hora, aunque en Cataluña el Sol sale antes.",
+      "edad": 7
+    },
+    {
+      "dibujo": "⏳",
+      "texto": "Algunos relojes antiguos medían el tiempo por el nivel del agua que salía lentamente de un recipiente. Se llaman clepsidras.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📚",
+      "texto": "En muchos libros medievales, la primera letra de una página era enorme y llevaba dibujos de plantas, animales o escenas del relato.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔠",
+      "texto": "En una imprenta de tipos móviles, cada letra es una pieza que se puede sacar y volver a usar en otra página.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧵",
+      "texto": "En los Andes se usaban cuerdas con nudos llamadas quipus para guardar información. La posición de los nudos podía indicar cantidades.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧭",
+      "texto": "Los navegantes de muchas islas del Pacífico aprendían a orientarse observando las estrellas, el oleaje y el vuelo de las aves.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚂",
+      "texto": "Las locomotoras de vapor calentaban agua. El vapor empujaba unas piezas que iban y venían y hacían girar las ruedas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚲",
+      "texto": "Algunas bicicletas antiguas tenían una rueda delantera enorme. Los pedales giraban con ella y así avanzaban más en cada vuelta.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌉",
+      "texto": "El Puente Bizkaia se inauguró en 1893. Su barquilla cuelga de una estructura muy alta para que los barcos puedan pasar entre Getxo y Portugalete.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏘️",
+      "texto": "En Venecia, muchos edificios se apoyan sobre pilotes de madera clavados en el suelo blando de la laguna.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏜️",
+      "texto": "En Granada, el agua llega a los jardines de la Alhambra por canales llamados acequias. La pendiente guía su recorrido.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🖐️",
+      "texto": "En algunas cuevas prehistóricas hay siluetas de manos. Se hicieron al soplar pigmento alrededor de una mano apoyada en la pared.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏺",
+      "texto": "Un trocito de cerámica puede dar pistas sobre la edad de un poblado. Los diseños y las formas cambiaban de una época a otra.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪵",
+      "texto": "Los anillos de una viga antigua pueden compararse con los de otros árboles para averiguar en qué años creció la madera.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📬",
+      "texto": "Antes del correo electrónico, algunos mensajes cruzaban el océano por telégrafo. Los cables submarinos llevaban señales eléctricas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📻",
+      "texto": "Las primeras radios domésticas permitieron que familias de distintas ciudades escucharan a la vez el mismo concierto en directo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📷",
+      "texto": "Las primeras fotografías necesitaban mucha luz y mucho tiempo. En retratos antiguos se usaban soportes para ayudar a quedarse quieto.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚇",
+      "texto": "El primer metro de Londres empezó a funcionar en 1863 con trenes de vapor que circulaban por túneles.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🗺️",
+      "texto": "En algunos mapas medievales, el este está arriba. Para encontrar el norte en esos mapas hay que mirar hacia la izquierda.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔤",
+      "texto": "El abecedario español tiene 27 letras. La che y la elle se escriben con dos letras cada una y se llaman dígrafos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📝",
+      "texto": "La rayita ondulada de la eñe se llama virgulilla. Hace siglos se usó para abreviar letras repetidas al copiar palabras a mano.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📖",
+      "texto": "La palabra «ojalá» viene de una expresión árabe. Hoy la usamos para decir que deseamos que algo ocurra.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌧️",
+      "texto": "En euskera, «euria» significa «la lluvia». En «euritakoa», que significa «el paraguas», puedes reconocer «euri».",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏠",
+      "texto": "En euskera, «etxe» significa casa y «etxeko» quiere decir «de casa». El trocito que indica «de» va al final.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👋",
+      "texto": "La lengua de signos tiene sus propias reglas para construir frases. También cuentan la expresión de la cara y el movimiento del cuerpo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🖐️",
+      "texto": "En el braille de seis puntos, cada signo ocupa dos columnas de tres posiciones. Los puntos en relieve se leen con los dedos.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧩",
+      "texto": "Al cambiar el orden de las letras de «letras» aparece «lastre». Las palabras que se forman así se llaman anagramas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎵",
+      "texto": "«Canto», «cantó» y «cantor» pertenecen a la misma familia de palabras. Una tilde o una letra cambia quién canta o cuándo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📚",
+      "texto": "«Sacapuntas» se escribe igual para uno que para varios. El artículo nos da la pista en «el sacapuntas» y «los sacapuntas».",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐱",
+      "texto": "En español, el gato hace «miau». En inglés se suele escribir «meow». Cada idioma imita los sonidos a su manera.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🐧",
+      "texto": "En «pingüino», los dos puntos sobre la u indican que se pronuncia. Ese signo se llama diéresis.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🔡",
+      "texto": "En «queso» y en «kilo», el mismo sonido inicial se escribe de dos maneras. En «casa» aparece una tercera.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🖋️",
+      "texto": "Una coma cambia el sentido de una frase. «No, espera» pide que alguien espere. «No espera» cuenta que alguien sigue adelante.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎭",
+      "texto": "Cuando decimos que alguien tiene un corazón de oro, usamos una metáfora. Imaginamos algo valioso para hablar de su bondad.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎨",
+      "texto": "En un dibujo en perspectiva, dos raíles paralelos parecen acercarse a lo lejos. El punto donde parecen juntarse se llama punto de fuga.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🖼️",
+      "texto": "En un fresco se pinta sobre una capa de cal todavía húmeda. Al endurecerse, el color queda unido a la pared.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🗿",
+      "texto": "Una escultura se puede hacer quitando material al tallar piedra o añadiéndolo al modelar barro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧵",
+      "texto": "En un telar, los hilos tensos se llaman urdimbre. El hilo que va cruzando por encima y por debajo forma la trama.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎻",
+      "texto": "Un violín y un violonchelo suelen tener cuatro cuerdas cada uno. Las del violonchelo son más largas y pueden dar notas más graves.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎹",
+      "texto": "El pedal de la derecha de un piano acústico levanta unas piezas de fieltro. Así las cuerdas siguen sonando al soltar las teclas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥁",
+      "texto": "Al tensar más la piel de un tambor, vibra más deprisa y da un sonido más agudo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎺",
+      "texto": "En un trombón de varas, al estirar la vara se alarga el camino del aire. Así se pueden tocar notas más graves.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎼",
+      "texto": "Si dos personas cantan la misma melodía y una empieza unos compases después que la otra, pueden formar un canon.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎶",
+      "texto": "Una nota que vibra el doble de veces por segundo que otra suena una octava más alta. Ambas reciben el mismo nombre.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎬",
+      "texto": "En el cine, la claqueta produce un golpe que se ve y se oye. Sirve para hacer coincidir la imagen con el sonido grabado aparte.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎥",
+      "texto": "Para animar una figura de plastilina se puede mover un poquito entre foto y foto. Al ver las fotos seguidas parece moverse sola.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎙️",
+      "texto": "En el cine, el sonido de unos pasos puede grabarse después de rodar, usando zapatos y un suelo parecido al de la escena.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎭",
+      "texto": "En un teatro, los bastidores son estructuras que sostienen decorados. Entre ellos pueden esperar los actores sin que el público los vea.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🪕",
+      "texto": "La caja hueca de una guitarra pone en movimiento más aire que una cuerda sola. Por eso se oye mejor al tocarla.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍞",
+      "texto": "El pan de masa madre crece gracias a levaduras y también contiene bacterias que producen ácidos. De ahí viene su sabor un poco ácido.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥛",
+      "texto": "Para hacer yogur, unas bacterias transforman parte del azúcar de la leche en ácido láctico. La leche se espesa y cambia de sabor.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧀",
+      "texto": "Los agujeros de algunos quesos aparecen cuando bacterias producen gas y se forman burbujas dentro de la masa.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍎",
+      "texto": "Una manzana cortada se oscurece porque algunas sustancias de sus células reaccionan con el oxígeno del aire.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍫",
+      "texto": "El chocolate se derrite en la boca porque la manteca de cacao se funde a una temperatura cercana a la del cuerpo.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥚",
+      "texto": "Al cocer un huevo, las proteínas de la clara cambian de forma y se unen en una red. Por eso pasa de transparente a blanca y firme.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥗",
+      "texto": "El aceite flota sobre el vinagre porque es menos denso. Al agitarlos se forman gotitas que con el tiempo vuelven a separarse.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍦",
+      "texto": "Al preparar helado se remueve la mezcla mientras se enfría. Así se forman cristales de hielo pequeños y queda más cremoso.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🧅",
+      "texto": "Cuando se corta una cebolla se mezclan sustancias que antes estaban separadas en sus células. Se forma un gas que nos hace llorar.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🥖",
+      "texto": "La corteza del pan se calienta más que la miga húmeda. Por eso se dora antes y tiene un sabor distinto.",
+      "edad": 7
+    },
+    {
+      "dibujo": "♻️",
+      "texto": "Al reciclar papel se separan sus fibras en agua. Con cada vuelta se acortan un poco y llega un momento en que hacen falta fibras nuevas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🍾",
+      "texto": "El vidrio de los envases se puede fundir muchas veces para fabricar otros envases. Separarlo por colores ayuda a mantener el tono.",
+      "edad": 7
+    },
+    {
+      "dibujo": "📦",
+      "texto": "Entre las dos caras lisas del cartón de una caja suele haber papel ondulado. Esas ondas le dan rigidez con poco peso.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🌳",
+      "texto": "El papel se fabrica con fibras de celulosa. También hay celulosa en el algodón de muchas camisetas.",
+      "edad": 7
+    },
+    {
+      "dibujo": "👖",
+      "texto": "En la tela vaquera azul se cruzan hilos teñidos con otros blancos. Por eso el interior de los vaqueros suele verse más claro.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏃",
+      "texto": "Una maratón mide 42 kilómetros y 195 metros. Dos medias maratones suman justo esa distancia.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏊",
+      "texto": "En las carreras de espalda de natación, los participantes toman la salida dentro del agua, agarrados al borde de la piscina.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏐",
+      "texto": "En voleibol de pista, cuando un equipo recupera el saque sus seis jugadores rotan una posición en el sentido de las agujas del reloj.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏀",
+      "texto": "En baloncesto, el tablero tiene un rectángulo dibujado encima del aro. Sus esquinas ayudan a apuntar en los tiros de cerca.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🎾",
+      "texto": "En tenis, después de un empate a cuarenta normalmente hay que ganar dos puntos seguidos para llevarse el juego.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏓",
+      "texto": "En el saque de tenis de mesa, la pelota debe botar primero en el lado de quien saca y luego en el del rival.",
+      "edad": 7
+    },
+    {
+      "dibujo": "♟️",
+      "texto": "En ajedrez, un alfil que empieza en una casilla blanca nunca llega a una negra. Moverse en diagonal conserva el color.",
+      "edad": 7
+    },
+    {
+      "dibujo": "⛸️",
+      "texto": "Al recoger los brazos durante una pirueta, un patinador puede girar más deprisa. Al abrirlos de nuevo, gira más despacio.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🚴",
+      "texto": "En una carrera de bicis, ir detrás de otro ciclista suele ahorrar energía porque llega menos aire de frente.",
+      "edad": 7
+    },
+    {
+      "dibujo": "🏃",
+      "texto": "En el salto de longitud se mide desde la línea de batida hasta la marca más cercana que deja el cuerpo en la arena al caer.",
       "edad": 7
     }
   ]
