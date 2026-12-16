@@ -64,7 +64,7 @@
       "explicacion": "La gallina pone huevos."
     },
     {
-      "pregunta": "¿Qué animal da leche?",
+      "pregunta": "¿Qué animal de granja se ordeña para obtener leche?",
       "correcta": "🐮",
       "incorrectas": [
         "🐔",
@@ -264,7 +264,7 @@
       "explicacion": "Un pez de acuario necesita una pecera adecuada con agua."
     },
     {
-      "pregunta": "¿Qué animal es muy lento?",
+      "pregunta": "¿Qué animal camina despacio con un caparazón duro en la espalda?",
       "correcta": "🐢",
       "incorrectas": [
         "🐆",
@@ -723,6 +723,1546 @@
         "Regla"
       ],
       "explicacion": "Las hojas de un cuaderno están unidas para que no se pierdan."
+    },
+    {
+      "pregunta": "¿Qué necesitas para abrir un candado con cerradura?",
+      "correcta": "Una llave",
+      "incorrectas": [
+        "Un timbre",
+        "Una percha",
+        "Un felpudo"
+      ],
+      "tema": "casa",
+      "explicacion": "Para abrir un candado con cerradura, usa una llave."
+    },
+    {
+      "pregunta": "¿Qué necesitas para avisar desde la puerta con un «rin»?",
+      "correcta": "Un timbre",
+      "incorrectas": [
+        "Una llave",
+        "Una percha",
+        "Un felpudo"
+      ],
+      "tema": "casa",
+      "explicacion": "Para avisar desde la puerta con un «rin», usa un timbre."
+    },
+    {
+      "pregunta": "¿Qué necesitas para colgar una camisa dentro del armario?",
+      "correcta": "Una percha",
+      "incorrectas": [
+        "Un timbre",
+        "Un felpudo",
+        "Una llave"
+      ],
+      "tema": "casa",
+      "explicacion": "Para colgar una camisa dentro del armario, usa una percha."
+    },
+    {
+      "pregunta": "¿Qué necesitas para limpiarte las suelas antes de entrar?",
+      "correcta": "Un felpudo",
+      "incorrectas": [
+        "Una llave",
+        "Una percha",
+        "Un timbre"
+      ],
+      "tema": "casa",
+      "explicacion": "Para limpiarte las suelas antes de entrar, usa un felpudo."
+    },
+    {
+      "pregunta": "¿Qué necesitas para tomar sopa?",
+      "correcta": "Una cuchara",
+      "incorrectas": [
+        "Un vaso",
+        "Una servilleta",
+        "Un tenedor"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para tomar sopa, usa una cuchara."
+    },
+    {
+      "pregunta": "¿Qué necesitas para pinchar un trozo de tortilla?",
+      "correcta": "Un tenedor",
+      "incorrectas": [
+        "Una servilleta",
+        "Un vaso",
+        "Una cuchara"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para pinchar un trozo de tortilla, usa un tenedor."
+    },
+    {
+      "pregunta": "¿Qué necesitas para beber agua del grifo?",
+      "correcta": "Un vaso",
+      "incorrectas": [
+        "Una servilleta",
+        "Una cuchara",
+        "Un tenedor"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para beber agua del grifo, usa un vaso."
+    },
+    {
+      "pregunta": "¿Qué necesitas para limpiarte la boca al comer?",
+      "correcta": "Una servilleta",
+      "incorrectas": [
+        "Una cuchara",
+        "Un tenedor",
+        "Un vaso"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para limpiarte la boca al comer, usa una servilleta."
+    },
+    {
+      "pregunta": "¿Qué necesitas para deshacer los nudos del pelo?",
+      "correcta": "Un peine",
+      "incorrectas": [
+        "Un cortauñas",
+        "Un espejo",
+        "Una toalla"
+      ],
+      "tema": "higiene",
+      "explicacion": "Para deshacer los nudos del pelo, usa un peine."
+    },
+    {
+      "pregunta": "¿Qué necesitas para secarte al salir de la ducha?",
+      "correcta": "Una toalla",
+      "incorrectas": [
+        "Un cortauñas",
+        "Un espejo",
+        "Un peine"
+      ],
+      "tema": "higiene",
+      "explicacion": "Para secarte al salir de la ducha, usa una toalla."
+    },
+    {
+      "pregunta": "¿Qué necesitas para verte la cara reflejada?",
+      "correcta": "Un espejo",
+      "incorrectas": [
+        "Un cortauñas",
+        "Un peine",
+        "Una toalla"
+      ],
+      "tema": "higiene",
+      "explicacion": "Para verte la cara reflejada, usa un espejo."
+    },
+    {
+      "pregunta": "¿Qué necesitas para recortar las uñas?",
+      "correcta": "Un cortauñas",
+      "incorrectas": [
+        "Una toalla",
+        "Un espejo",
+        "Un peine"
+      ],
+      "tema": "higiene",
+      "explicacion": "Para recortar las uñas, usa un cortauñas."
+    },
+    {
+      "pregunta": "¿Qué necesitas para apoyar la cabeza al dormir?",
+      "correcta": "Una almohada",
+      "incorrectas": [
+        "Un despertador",
+        "Una persiana",
+        "Una manta"
+      ],
+      "tema": "descanso",
+      "explicacion": "Para apoyar la cabeza al dormir, usa una almohada."
+    },
+    {
+      "pregunta": "¿Qué necesitas para taparte si tienes frío en el sofá?",
+      "correcta": "Una manta",
+      "incorrectas": [
+        "Una persiana",
+        "Un despertador",
+        "Una almohada"
+      ],
+      "tema": "descanso",
+      "explicacion": "Para taparte si tienes frío en el sofá, usa una manta."
+    },
+    {
+      "pregunta": "¿Qué necesitas para despertarte con una alarma?",
+      "correcta": "Un despertador",
+      "incorrectas": [
+        "Una almohada",
+        "Una manta",
+        "Una persiana"
+      ],
+      "tema": "descanso",
+      "explicacion": "Para despertarte con una alarma, usa un despertador."
+    },
+    {
+      "pregunta": "¿Qué necesitas para tapar la luz de la ventana?",
+      "correcta": "Una persiana",
+      "incorrectas": [
+        "Un despertador",
+        "Una manta",
+        "Una almohada"
+      ],
+      "tema": "descanso",
+      "explicacion": "Para tapar la luz de la ventana, usa una persiana."
+    },
+    {
+      "pregunta": "¿Qué necesitas para borrar una raya de lápiz?",
+      "correcta": "Una goma",
+      "incorrectas": [
+        "Pegamento",
+        "Un sacapuntas",
+        "Una regla"
+      ],
+      "tema": "escuela",
+      "explicacion": "Para borrar una raya de lápiz, usa una goma."
+    },
+    {
+      "pregunta": "¿Qué necesitas para afilar un lápiz?",
+      "correcta": "Un sacapuntas",
+      "incorrectas": [
+        "Pegamento",
+        "Una goma",
+        "Una regla"
+      ],
+      "tema": "escuela",
+      "explicacion": "Para afilar un lápiz, usa un sacapuntas."
+    },
+    {
+      "pregunta": "¿Qué necesitas para trazar una línea recta?",
+      "correcta": "Una regla",
+      "incorrectas": [
+        "Una goma",
+        "Un sacapuntas",
+        "Pegamento"
+      ],
+      "tema": "escuela",
+      "explicacion": "Para trazar una línea recta, usa una regla."
+    },
+    {
+      "pregunta": "¿Qué necesitas para unir dos cartulinas?",
+      "correcta": "Pegamento",
+      "incorrectas": [
+        "Un sacapuntas",
+        "Una regla",
+        "Una goma"
+      ],
+      "tema": "escuela",
+      "explicacion": "Para unir dos cartulinas, usa pegamento."
+    },
+    {
+      "pregunta": "¿Qué necesitas para llenar una botella de boca estrecha sin derramar agua?",
+      "correcta": "Un embudo",
+      "incorrectas": [
+        "Un colador",
+        "Un rodillo",
+        "Un rallador"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para llenar una botella de boca estrecha sin derramar agua, usa un embudo."
+    },
+    {
+      "pregunta": "¿Qué necesitas para separar los macarrones del agua?",
+      "correcta": "Un colador",
+      "incorrectas": [
+        "Un embudo",
+        "Un rallador",
+        "Un rodillo"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para separar los macarrones del agua, usa un colador."
+    },
+    {
+      "pregunta": "¿Qué necesitas para aplanar la masa de una pizza?",
+      "correcta": "Un rodillo",
+      "incorrectas": [
+        "Un colador",
+        "Un embudo",
+        "Un rallador"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para aplanar la masa de una pizza, usa un rodillo."
+    },
+    {
+      "pregunta": "¿Qué necesitas para hacer virutas de queso?",
+      "correcta": "Un rallador",
+      "incorrectas": [
+        "Un colador",
+        "Un rodillo",
+        "Un embudo"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para hacer virutas de queso, usa un rallador."
+    },
+    {
+      "pregunta": "¿Qué necesitas para regar las macetas?",
+      "correcta": "Una regadera",
+      "incorrectas": [
+        "Una carretilla",
+        "Un rastrillo",
+        "Una pala"
+      ],
+      "tema": "jardín",
+      "explicacion": "Para regar las macetas, usa una regadera."
+    },
+    {
+      "pregunta": "¿Qué necesitas para llevar tierra sobre una rueda?",
+      "correcta": "Una carretilla",
+      "incorrectas": [
+        "Una regadera",
+        "Una pala",
+        "Un rastrillo"
+      ],
+      "tema": "jardín",
+      "explicacion": "Para llevar tierra sobre una rueda, usa una carretilla."
+    },
+    {
+      "pregunta": "¿Qué necesitas para cavar en la arena?",
+      "correcta": "Una pala",
+      "incorrectas": [
+        "Una regadera",
+        "Un rastrillo",
+        "Una carretilla"
+      ],
+      "tema": "jardín",
+      "explicacion": "Para cavar en la arena, usa una pala."
+    },
+    {
+      "pregunta": "¿Qué necesitas para juntar hojas con muchos dientes?",
+      "correcta": "Un rastrillo",
+      "incorrectas": [
+        "Una pala",
+        "Una regadera",
+        "Una carretilla"
+      ],
+      "tema": "jardín",
+      "explicacion": "Para juntar hojas con muchos dientes, usa un rastrillo."
+    },
+    {
+      "pregunta": "¿Qué necesitas para flotar dentro de un aro en el agua?",
+      "correcta": "Un flotador",
+      "incorrectas": [
+        "Unas gafas",
+        "Una sombrilla",
+        "Unas aletas"
+      ],
+      "tema": "agua",
+      "explicacion": "Para flotar dentro de un aro en el agua, usa un flotador."
+    },
+    {
+      "pregunta": "¿Qué necesitas para ver bien bajo el agua en la piscina?",
+      "correcta": "Unas gafas",
+      "incorrectas": [
+        "Una sombrilla",
+        "Unas aletas",
+        "Un flotador"
+      ],
+      "tema": "agua",
+      "explicacion": "Para ver bien bajo el agua en la piscina, usa unas gafas."
+    },
+    {
+      "pregunta": "¿Qué necesitas para nadar con pies de pez?",
+      "correcta": "Unas aletas",
+      "incorrectas": [
+        "Un flotador",
+        "Unas gafas",
+        "Una sombrilla"
+      ],
+      "tema": "agua",
+      "explicacion": "Para nadar con pies de pez, usa unas aletas."
+    },
+    {
+      "pregunta": "¿Qué necesitas para tener sombra en la playa?",
+      "correcta": "Una sombrilla",
+      "incorrectas": [
+        "Unas aletas",
+        "Unas gafas",
+        "Un flotador"
+      ],
+      "tema": "agua",
+      "explicacion": "Para tener sombra en la playa, usa una sombrilla."
+    },
+    {
+      "pregunta": "¿Qué necesitas para alumbrar un rincón oscuro?",
+      "correcta": "Una linterna",
+      "incorrectas": [
+        "Un silbato",
+        "Una lupa",
+        "Una tienda portátil"
+      ],
+      "tema": "exploración",
+      "explicacion": "Para alumbrar un rincón oscuro, usa una linterna."
+    },
+    {
+      "pregunta": "¿Qué necesitas para dormir bajo techo de tela en el monte?",
+      "correcta": "Una tienda portátil",
+      "incorrectas": [
+        "Una linterna",
+        "Una lupa",
+        "Un silbato"
+      ],
+      "tema": "exploración",
+      "explicacion": "Para dormir bajo techo de tela en el monte, usa una tienda portátil."
+    },
+    {
+      "pregunta": "¿Qué necesitas para ver una hormiga más grande?",
+      "correcta": "Una lupa",
+      "incorrectas": [
+        "Un silbato",
+        "Una linterna",
+        "Una tienda portátil"
+      ],
+      "tema": "exploración",
+      "explicacion": "Para ver una hormiga más grande, usa una lupa."
+    },
+    {
+      "pregunta": "¿Qué necesitas para dar un pitido soplando?",
+      "correcta": "Un silbato",
+      "incorrectas": [
+        "Una linterna",
+        "Una lupa",
+        "Una tienda portátil"
+      ],
+      "tema": "exploración",
+      "explicacion": "Para dar un pitido soplando, usa un silbato."
+    },
+    {
+      "pregunta": "¿Qué necesitas para llevar los libros a la espalda?",
+      "correcta": "Una mochila",
+      "incorrectas": [
+        "Una cartera",
+        "Un estuche",
+        "Un sobre"
+      ],
+      "tema": "escuela",
+      "explicacion": "Para llevar los libros a la espalda, usa una mochila."
+    },
+    {
+      "pregunta": "¿Qué necesitas para guardar monedas y billetes?",
+      "correcta": "Una cartera",
+      "incorrectas": [
+        "Una mochila",
+        "Un estuche",
+        "Un sobre"
+      ],
+      "tema": "escuela",
+      "explicacion": "Para guardar monedas y billetes, usa una cartera."
+    },
+    {
+      "pregunta": "¿Qué necesitas para guardar los lápices juntos en la mochila?",
+      "correcta": "Un estuche",
+      "incorrectas": [
+        "Una cartera",
+        "Un sobre",
+        "Una mochila"
+      ],
+      "tema": "escuela",
+      "explicacion": "Para guardar los lápices juntos en la mochila, usa un estuche."
+    },
+    {
+      "pregunta": "¿Qué necesitas para mandar una carta por correo?",
+      "correcta": "Un sobre",
+      "incorrectas": [
+        "Una cartera",
+        "Un estuche",
+        "Una mochila"
+      ],
+      "tema": "escuela",
+      "explicacion": "Para mandar una carta por correo, usa un sobre."
+    },
+    {
+      "pregunta": "¿Dónde buscarías el lavabo?",
+      "correcta": "En el baño",
+      "incorrectas": [
+        "En la cocina",
+        "En el dormitorio",
+        "En el garaje"
+      ],
+      "tema": "casa",
+      "explicacion": "En el baño puedes encontrar el lavabo."
+    },
+    {
+      "pregunta": "¿Dónde buscarías el horno?",
+      "correcta": "En la cocina",
+      "incorrectas": [
+        "En el dormitorio",
+        "En el garaje",
+        "En el baño"
+      ],
+      "tema": "casa",
+      "explicacion": "En la cocina puedes encontrar el horno."
+    },
+    {
+      "pregunta": "¿Dónde buscarías la cama?",
+      "correcta": "En el dormitorio",
+      "incorrectas": [
+        "En la cocina",
+        "En el baño",
+        "En el garaje"
+      ],
+      "tema": "casa",
+      "explicacion": "En el dormitorio puedes encontrar la cama."
+    },
+    {
+      "pregunta": "¿Dónde buscarías el coche aparcado en casa?",
+      "correcta": "En el garaje",
+      "incorrectas": [
+        "En el dormitorio",
+        "En la cocina",
+        "En el baño"
+      ],
+      "tema": "casa",
+      "explicacion": "En el garaje puedes encontrar el coche aparcado en casa."
+    },
+    {
+      "pregunta": "¿Dónde buscarías castillos de arena junto al mar?",
+      "correcta": "En la playa",
+      "incorrectas": [
+        "En el bosque",
+        "En la montaña",
+        "En el parque"
+      ],
+      "tema": "naturaleza",
+      "explicacion": "En la playa puedes encontrar castillos de arena junto al mar."
+    },
+    {
+      "pregunta": "¿Dónde buscarías una cima nevada?",
+      "correcta": "En la montaña",
+      "incorrectas": [
+        "En la playa",
+        "En el parque",
+        "En el bosque"
+      ],
+      "tema": "naturaleza",
+      "explicacion": "En la montaña puedes encontrar una cima nevada."
+    },
+    {
+      "pregunta": "¿Dónde buscarías un montón de árboles juntos?",
+      "correcta": "En el bosque",
+      "incorrectas": [
+        "En el parque",
+        "En la playa",
+        "En la montaña"
+      ],
+      "tema": "naturaleza",
+      "explicacion": "En el bosque puedes encontrar un montón de árboles juntos."
+    },
+    {
+      "pregunta": "¿Dónde buscarías un columpio junto al tobogán?",
+      "correcta": "En el parque",
+      "incorrectas": [
+        "En el bosque",
+        "En la playa",
+        "En la montaña"
+      ],
+      "tema": "naturaleza",
+      "explicacion": "En el parque puedes encontrar un columpio junto al tobogán."
+    },
+    {
+      "pregunta": "¿Dónde buscarías una película en pantalla gigante?",
+      "correcta": "En el cine",
+      "incorrectas": [
+        "En el puerto",
+        "En la estación",
+        "En el aeropuerto"
+      ],
+      "tema": "viajes",
+      "explicacion": "En el cine puedes encontrar una película en pantalla gigante."
+    },
+    {
+      "pregunta": "¿Dónde buscarías un tren para viajar?",
+      "correcta": "En la estación",
+      "incorrectas": [
+        "En el puerto",
+        "En el cine",
+        "En el aeropuerto"
+      ],
+      "tema": "viajes",
+      "explicacion": "En la estación puedes encontrar un tren para viajar."
+    },
+    {
+      "pregunta": "¿Dónde buscarías aviones despegando?",
+      "correcta": "En el aeropuerto",
+      "incorrectas": [
+        "En el cine",
+        "En el puerto",
+        "En la estación"
+      ],
+      "tema": "viajes",
+      "explicacion": "En el aeropuerto puedes encontrar aviones despegando."
+    },
+    {
+      "pregunta": "¿Dónde buscarías barcos amarrados?",
+      "correcta": "En el puerto",
+      "incorrectas": [
+        "En el cine",
+        "En el aeropuerto",
+        "En la estación"
+      ],
+      "tema": "viajes",
+      "explicacion": "En el puerto puedes encontrar barcos amarrados."
+    },
+    {
+      "pregunta": "¿Dónde buscarías sardinas frescas?",
+      "correcta": "En la pescadería",
+      "incorrectas": [
+        "En la floristería",
+        "En la juguetería",
+        "En la heladería"
+      ],
+      "tema": "tiendas",
+      "explicacion": "En la pescadería puedes encontrar sardinas frescas."
+    },
+    {
+      "pregunta": "¿Dónde buscarías un ramo de rosas?",
+      "correcta": "En la floristería",
+      "incorrectas": [
+        "En la heladería",
+        "En la pescadería",
+        "En la juguetería"
+      ],
+      "tema": "tiendas",
+      "explicacion": "En la floristería puedes encontrar un ramo de rosas."
+    },
+    {
+      "pregunta": "¿Dónde buscarías un cucurucho de helado?",
+      "correcta": "En la heladería",
+      "incorrectas": [
+        "En la floristería",
+        "En la juguetería",
+        "En la pescadería"
+      ],
+      "tema": "tiendas",
+      "explicacion": "En la heladería puedes encontrar un cucurucho de helado."
+    },
+    {
+      "pregunta": "¿Dónde buscarías un tren de juguete?",
+      "correcta": "En la juguetería",
+      "incorrectas": [
+        "En la floristería",
+        "En la pescadería",
+        "En la heladería"
+      ],
+      "tema": "tiendas",
+      "explicacion": "En la juguetería puedes encontrar un tren de juguete."
+    },
+    {
+      "pregunta": "¿Dónde buscarías un establo con vacas?",
+      "correcta": "En una granja",
+      "incorrectas": [
+        "En un faro",
+        "En una escuela",
+        "En un circo"
+      ],
+      "tema": "lugares",
+      "explicacion": "En una granja puedes encontrar un establo con vacas."
+    },
+    {
+      "pregunta": "¿Dónde buscarías una luz que guía a los barcos?",
+      "correcta": "En un faro",
+      "incorrectas": [
+        "En una granja",
+        "En un circo",
+        "En una escuela"
+      ],
+      "tema": "lugares",
+      "explicacion": "En un faro puedes encontrar una luz que guía a los barcos."
+    },
+    {
+      "pregunta": "¿Dónde buscarías una pista de payasos?",
+      "correcta": "En un circo",
+      "incorrectas": [
+        "En una escuela",
+        "En una granja",
+        "En un faro"
+      ],
+      "tema": "lugares",
+      "explicacion": "En un circo puedes encontrar una pista de payasos."
+    },
+    {
+      "pregunta": "¿Dónde buscarías aulas con pupitres?",
+      "correcta": "En una escuela",
+      "incorrectas": [
+        "En un circo",
+        "En un faro",
+        "En una granja"
+      ],
+      "tema": "lugares",
+      "explicacion": "En una escuela puedes encontrar aulas con pupitres."
+    },
+    {
+      "pregunta": "¿Dónde buscarías un yogur frío?",
+      "correcta": "En la nevera",
+      "incorrectas": [
+        "En el armario",
+        "En el lavavajillas",
+        "En la lavadora"
+      ],
+      "tema": "casa",
+      "explicacion": "En la nevera puedes encontrar un yogur frío."
+    },
+    {
+      "pregunta": "¿Dónde buscarías ropa dando vueltas con jabón?",
+      "correcta": "En la lavadora",
+      "incorrectas": [
+        "En la nevera",
+        "En el armario",
+        "En el lavavajillas"
+      ],
+      "tema": "casa",
+      "explicacion": "En la lavadora puedes encontrar ropa dando vueltas con jabón."
+    },
+    {
+      "pregunta": "¿Dónde buscarías platos recién lavados a máquina?",
+      "correcta": "En el lavavajillas",
+      "incorrectas": [
+        "En el armario",
+        "En la nevera",
+        "En la lavadora"
+      ],
+      "tema": "casa",
+      "explicacion": "En el lavavajillas puedes encontrar platos recién lavados a máquina."
+    },
+    {
+      "pregunta": "¿Dónde buscarías camisas colgadas en perchas?",
+      "correcta": "En el armario",
+      "incorrectas": [
+        "En la nevera",
+        "En la lavadora",
+        "En el lavavajillas"
+      ],
+      "tema": "casa",
+      "explicacion": "En el armario puedes encontrar camisas colgadas en perchas."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo doblas a mitad de la pierna?",
+      "correcta": "La rodilla",
+      "incorrectas": [
+        "El codo",
+        "El tobillo",
+        "El cuello"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La rodilla se dobla al agacharte. Une el muslo con la parte baja de la pierna."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo doblas a mitad del brazo?",
+      "correcta": "El codo",
+      "incorrectas": [
+        "El cuello",
+        "La rodilla",
+        "El tobillo"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Al doblar el codo puedes acercar la mano a la boca."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo une la cabeza con el cuerpo?",
+      "correcta": "El cuello",
+      "incorrectas": [
+        "El codo",
+        "El tobillo",
+        "La rodilla"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El cuello une la cabeza con el cuerpo."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo une el pie con la pierna?",
+      "correcta": "El tobillo",
+      "incorrectas": [
+        "La rodilla",
+        "El cuello",
+        "El codo"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El tobillo une el pie con la pierna."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo está justo debajo de la boca?",
+      "correcta": "La barbilla",
+      "incorrectas": [
+        "La lengua",
+        "La frente",
+        "La oreja"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La barbilla está justo debajo de la boca."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo está encima de las cejas?",
+      "correcta": "La frente",
+      "incorrectas": [
+        "La barbilla",
+        "La oreja",
+        "La lengua"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La frente está encima de las cejas."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo puedes sacar por la boca?",
+      "correcta": "La lengua",
+      "incorrectas": [
+        "La oreja",
+        "La barbilla",
+        "La frente"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Al sacar la lengua puedes ver unos puntitos llamados papilas."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo asoma a un lado de la cabeza?",
+      "correcta": "La oreja",
+      "incorrectas": [
+        "La frente",
+        "La lengua",
+        "La barbilla"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La oreja asoma a un lado de la cabeza."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo levantas para decir «me gusta» con el puño cerrado?",
+      "correcta": "El pulgar",
+      "incorrectas": [
+        "El ombligo",
+        "La muñeca",
+        "El meñique"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El pulgar se separa de los demás dedos y te ayuda a agarrar cosas."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo es el dedo más pequeño de la mano?",
+      "correcta": "El meñique",
+      "incorrectas": [
+        "La muñeca",
+        "El ombligo",
+        "El pulgar"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El meñique es el dedo más pequeño de la mano."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo parece un botoncito en la barriga?",
+      "correcta": "El ombligo",
+      "incorrectas": [
+        "El meñique",
+        "El pulgar",
+        "La muñeca"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El ombligo parece un botoncito en la barriga."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo queda dentro de una pulsera?",
+      "correcta": "La muñeca",
+      "incorrectas": [
+        "El meñique",
+        "El ombligo",
+        "El pulgar"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La pulsera rodea la muñeca, donde la mano se une al brazo."
+    },
+    {
+      "pregunta": "¿Qué te pondrías en las manos para tocar la nieve?",
+      "correcta": "Guantes",
+      "incorrectas": [
+        "Una bufanda",
+        "Calcetines",
+        "Un cinturón"
+      ],
+      "tema": "ropa",
+      "explicacion": "Los guantes protegen los dedos del frío."
+    },
+    {
+      "pregunta": "¿Qué te pondrías alrededor del cuello en invierno?",
+      "correcta": "Una bufanda",
+      "incorrectas": [
+        "Calcetines",
+        "Guantes",
+        "Un cinturón"
+      ],
+      "tema": "ropa",
+      "explicacion": "La bufanda abriga el cuello."
+    },
+    {
+      "pregunta": "¿Qué te pondrías en los pies antes de calzarte?",
+      "correcta": "Calcetines",
+      "incorrectas": [
+        "Una bufanda",
+        "Un cinturón",
+        "Guantes"
+      ],
+      "tema": "ropa",
+      "explicacion": "Los calcetines protegen los pies del roce del zapato."
+    },
+    {
+      "pregunta": "¿Qué te pondrías para sujetar el pantalón?",
+      "correcta": "Un cinturón",
+      "incorrectas": [
+        "Calcetines",
+        "Guantes",
+        "Una bufanda"
+      ],
+      "tema": "ropa",
+      "explicacion": "Para sujetar el pantalón, usa un cinturón."
+    },
+    {
+      "pregunta": "¿Qué te pondrías para dormir en la cama?",
+      "correcta": "Un pijama",
+      "incorrectas": [
+        "Un chubasquero",
+        "Un bañador",
+        "Un delantal"
+      ],
+      "tema": "ropa",
+      "explicacion": "Para dormir en la cama, usa un pijama."
+    },
+    {
+      "pregunta": "¿Qué te pondrías para nadar en la piscina?",
+      "correcta": "Un bañador",
+      "incorrectas": [
+        "Un delantal",
+        "Un pijama",
+        "Un chubasquero"
+      ],
+      "tema": "ropa",
+      "explicacion": "Para nadar en la piscina, usa un bañador."
+    },
+    {
+      "pregunta": "¿Qué te pondrías para que la lluvia no te moje la camiseta?",
+      "correcta": "Un chubasquero",
+      "incorrectas": [
+        "Un delantal",
+        "Un bañador",
+        "Un pijama"
+      ],
+      "tema": "ropa",
+      "explicacion": "Para que la lluvia no te moje la camiseta, usa un chubasquero."
+    },
+    {
+      "pregunta": "¿Qué te pondrías para no manchar tu ropa en la cocina?",
+      "correcta": "Un delantal",
+      "incorrectas": [
+        "Un chubasquero",
+        "Un pijama",
+        "Un bañador"
+      ],
+      "tema": "ropa",
+      "explicacion": "Para no manchar tu ropa en la cocina, usa un delantal."
+    },
+    {
+      "pregunta": "¿Qué alimento tiene una piel que se pela en tiras y no tiene hueso grande?",
+      "correcta": "Un plátano",
+      "incorrectas": [
+        "Una piña",
+        "Una sandía",
+        "Una cereza"
+      ],
+      "tema": "fruta",
+      "explicacion": "Un plátano tiene una piel que se pela en tiras y no tiene hueso grande."
+    },
+    {
+      "pregunta": "¿Qué fruta suele ser grande, verde por fuera y roja por dentro?",
+      "correcta": "Una sandía",
+      "incorrectas": [
+        "Un plátano",
+        "Una piña",
+        "Una cereza"
+      ],
+      "tema": "fruta",
+      "explicacion": "Una sandía suele ser grande, verde por fuera y roja por dentro."
+    },
+    {
+      "pregunta": "¿Qué fruta es pequeña, roja y tiene un hueso y un rabito largo?",
+      "correcta": "Una cereza",
+      "incorrectas": [
+        "Un plátano",
+        "Una sandía",
+        "Una piña"
+      ],
+      "tema": "fruta",
+      "explicacion": "Una cereza es pequeña, roja y tiene un hueso y un rabito largo."
+    },
+    {
+      "pregunta": "¿Qué alimento tiene una corona de hojas duras?",
+      "correcta": "Una piña",
+      "incorrectas": [
+        "Un plátano",
+        "Una sandía",
+        "Una cereza"
+      ],
+      "tema": "fruta",
+      "explicacion": "Una piña tiene una corona de hojas duras."
+    },
+    {
+      "pregunta": "¿Qué alimento es amarillo y tiene zumo ácido?",
+      "correcta": "El limón",
+      "incorrectas": [
+        "El melocotón",
+        "La pera",
+        "El coco"
+      ],
+      "tema": "fruta",
+      "explicacion": "El limón es amarillo y tiene zumo ácido."
+    },
+    {
+      "pregunta": "¿Qué alimento tiene una cubierta dura con pelo y es blanco por dentro?",
+      "correcta": "El coco",
+      "incorrectas": [
+        "El limón",
+        "La pera",
+        "El melocotón"
+      ],
+      "tema": "fruta",
+      "explicacion": "El coco tiene una cubierta dura con pelo y es blanco por dentro."
+    },
+    {
+      "pregunta": "¿Qué alimento tiene piel de terciopelo y un hueso rugoso?",
+      "correcta": "El melocotón",
+      "incorrectas": [
+        "El limón",
+        "El coco",
+        "La pera"
+      ],
+      "tema": "fruta",
+      "explicacion": "El melocotón tiene piel de terciopelo y un hueso rugoso."
+    },
+    {
+      "pregunta": "¿Qué fruta suele ser más ancha por abajo y estrecha por arriba?",
+      "correcta": "La pera",
+      "incorrectas": [
+        "El melocotón",
+        "El limón",
+        "El coco"
+      ],
+      "tema": "fruta",
+      "explicacion": "La pera suele ser más ancha por abajo y estrecha por arriba."
+    },
+    {
+      "pregunta": "¿Qué alimento se corta en rebanadas para hacer tostadas?",
+      "correcta": "El pan",
+      "incorrectas": [
+        "El huevo",
+        "El arroz",
+        "El queso"
+      ],
+      "tema": "cocina",
+      "explicacion": "El pan se corta en rebanadas para hacer tostadas."
+    },
+    {
+      "pregunta": "¿Qué alimento tiene clara y yema?",
+      "correcta": "El huevo",
+      "incorrectas": [
+        "El queso",
+        "El arroz",
+        "El pan"
+      ],
+      "tema": "cocina",
+      "explicacion": "El huevo tiene clara y yema."
+    },
+    {
+      "pregunta": "¿Qué alimento se hace con leche y se puede rallar?",
+      "correcta": "El queso",
+      "incorrectas": [
+        "El pan",
+        "El huevo",
+        "El arroz"
+      ],
+      "tema": "cocina",
+      "explicacion": "El queso se hace con leche y se puede rallar."
+    },
+    {
+      "pregunta": "¿Qué alimento se usa en la paella?",
+      "correcta": "El arroz",
+      "incorrectas": [
+        "El queso",
+        "El huevo",
+        "El pan"
+      ],
+      "tema": "cocina",
+      "explicacion": "El arroz se usa en la paella."
+    },
+    {
+      "pregunta": "¿Qué alimento suele ser naranja y crece bajo tierra?",
+      "correcta": "La zanahoria",
+      "incorrectas": [
+        "El ajo",
+        "El brócoli",
+        "El pepino"
+      ],
+      "tema": "huerto",
+      "explicacion": "La zanahoria suele ser naranja y crece bajo tierra."
+    },
+    {
+      "pregunta": "¿Qué alimento parece un arbolito verde?",
+      "correcta": "El brócoli",
+      "incorrectas": [
+        "El ajo",
+        "El pepino",
+        "La zanahoria"
+      ],
+      "tema": "huerto",
+      "explicacion": "El brócoli parece un arbolito verde."
+    },
+    {
+      "pregunta": "¿Qué alimento tiene partes llamadas dientes?",
+      "correcta": "El ajo",
+      "incorrectas": [
+        "El pepino",
+        "La zanahoria",
+        "El brócoli"
+      ],
+      "tema": "huerto",
+      "explicacion": "El ajo tiene partes llamadas dientes."
+    },
+    {
+      "pregunta": "¿Qué alimento es largo, verde y crujiente y se come en ensalada?",
+      "correcta": "El pepino",
+      "incorrectas": [
+        "El ajo",
+        "El brócoli",
+        "La zanahoria"
+      ],
+      "tema": "huerto",
+      "explicacion": "El pepino es largo, verde y crujiente y se come en ensalada."
+    },
+    {
+      "pregunta": "¿Qué objeto puedes botar y encestar?",
+      "correcta": "La pelota",
+      "incorrectas": [
+        "La cometa",
+        "El yoyó",
+        "La comba"
+      ],
+      "tema": "juegos",
+      "explicacion": "Con la pelota puedes botar y encestar."
+    },
+    {
+      "pregunta": "¿Qué objeto sujetas por los extremos para saltar?",
+      "correcta": "La comba",
+      "incorrectas": [
+        "El yoyó",
+        "La cometa",
+        "La pelota"
+      ],
+      "tema": "juegos",
+      "explicacion": "Sujeta un extremo de la comba en cada mano y hazla girar para saltar."
+    },
+    {
+      "pregunta": "¿Qué objeto sube y baja por su cuerda en un dedo?",
+      "correcta": "El yoyó",
+      "incorrectas": [
+        "La cometa",
+        "La comba",
+        "La pelota"
+      ],
+      "tema": "juegos",
+      "explicacion": "El yoyó sube y baja por su cuerda en un dedo."
+    },
+    {
+      "pregunta": "¿Qué objeto vuela en el viento sujeta con un hilo?",
+      "correcta": "La cometa",
+      "incorrectas": [
+        "La comba",
+        "La pelota",
+        "El yoyó"
+      ],
+      "tema": "juegos",
+      "explicacion": "La cometa vuela en el viento sujeta con un hilo."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene puntitos en seis caras?",
+      "correcta": "El dado",
+      "incorrectas": [
+        "El puzle",
+        "El dominó",
+        "La peonza"
+      ],
+      "tema": "juegos",
+      "explicacion": "En un dado normal hay de uno a seis puntos en cada cara."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene fichas divididas en dos mitades con puntos?",
+      "correcta": "El dominó",
+      "incorrectas": [
+        "El dado",
+        "El puzle",
+        "La peonza"
+      ],
+      "tema": "juegos",
+      "explicacion": "El dominó tiene fichas divididas en dos mitades con puntos."
+    },
+    {
+      "pregunta": "¿Qué objeto se completa encajando piezas de un dibujo?",
+      "correcta": "El puzle",
+      "incorrectas": [
+        "La peonza",
+        "El dominó",
+        "El dado"
+      ],
+      "tema": "juegos",
+      "explicacion": "El puzle se completa encajando piezas de un dibujo."
+    },
+    {
+      "pregunta": "¿Qué objeto gira sobre su punta?",
+      "correcta": "La peonza",
+      "incorrectas": [
+        "El puzle",
+        "El dominó",
+        "El dado"
+      ],
+      "tema": "juegos",
+      "explicacion": "La peonza gira sobre su punta."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene manillar y una tabla para ir de pie?",
+      "correcta": "El patinete",
+      "incorrectas": [
+        "El trineo",
+        "El triciclo",
+        "El globo aerostático"
+      ],
+      "tema": "viajes",
+      "explicacion": "El patinete tiene manillar y una tabla para ir de pie."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene pedales y tres ruedas?",
+      "correcta": "El triciclo",
+      "incorrectas": [
+        "El patinete",
+        "El globo aerostático",
+        "El trineo"
+      ],
+      "tema": "viajes",
+      "explicacion": "El triciclo tiene pedales y tres ruedas."
+    },
+    {
+      "pregunta": "¿Qué objeto se desliza por la nieve sin ruedas?",
+      "correcta": "El trineo",
+      "incorrectas": [
+        "El patinete",
+        "El globo aerostático",
+        "El triciclo"
+      ],
+      "tema": "viajes",
+      "explicacion": "El trineo se desliza por la nieve sin ruedas."
+    },
+    {
+      "pregunta": "¿Qué objeto vuela con una cesta debajo?",
+      "correcta": "El globo aerostático",
+      "incorrectas": [
+        "El trineo",
+        "El patinete",
+        "El triciclo"
+      ],
+      "tema": "viajes",
+      "explicacion": "El globo aerostático vuela con una cesta debajo."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene peldaños para subir?",
+      "correcta": "La escalera",
+      "incorrectas": [
+        "El ascensor",
+        "La chimenea",
+        "La puerta"
+      ],
+      "tema": "casa",
+      "explicacion": "La escalera tiene peldaños para subir."
+    },
+    {
+      "pregunta": "¿Qué objeto sube a las personas dentro de una cabina?",
+      "correcta": "El ascensor",
+      "incorrectas": [
+        "La puerta",
+        "La escalera",
+        "La chimenea"
+      ],
+      "tema": "casa",
+      "explicacion": "El ascensor sube a las personas dentro de una cabina."
+    },
+    {
+      "pregunta": "¿Qué objeto gira sobre bisagras para entrar en una habitación?",
+      "correcta": "La puerta",
+      "incorrectas": [
+        "La escalera",
+        "El ascensor",
+        "La chimenea"
+      ],
+      "tema": "casa",
+      "explicacion": "La puerta gira sobre bisagras para entrar en una habitación."
+    },
+    {
+      "pregunta": "¿Qué objeto deja salir el humo por el tejado?",
+      "correcta": "La chimenea",
+      "incorrectas": [
+        "La escalera",
+        "El ascensor",
+        "La puerta"
+      ],
+      "tema": "casa",
+      "explicacion": "La chimenea deja salir el humo por el tejado."
+    },
+    {
+      "pregunta": "¿Qué objeto se abre sobre tu cabeza y tiene un mango?",
+      "correcta": "El paraguas",
+      "incorrectas": [
+        "La cremallera",
+        "El botón",
+        "El cordón"
+      ],
+      "tema": "ropa",
+      "explicacion": "El paraguas se abre sobre tu cabeza y tiene un mango."
+    },
+    {
+      "pregunta": "¿Qué objeto une dos filas de dientecitos en una chaqueta?",
+      "correcta": "La cremallera",
+      "incorrectas": [
+        "El cordón",
+        "El botón",
+        "El paraguas"
+      ],
+      "tema": "ropa",
+      "explicacion": "La cremallera une dos filas de dientecitos en una chaqueta."
+    },
+    {
+      "pregunta": "¿Qué objeto se mete por un ojal?",
+      "correcta": "El botón",
+      "incorrectas": [
+        "El paraguas",
+        "La cremallera",
+        "El cordón"
+      ],
+      "tema": "ropa",
+      "explicacion": "El botón se mete por un ojal."
+    },
+    {
+      "pregunta": "¿Qué objeto sirve para hacer un lazo en la zapatilla?",
+      "correcta": "El cordón",
+      "incorrectas": [
+        "La cremallera",
+        "El botón",
+        "El paraguas"
+      ],
+      "tema": "ropa",
+      "explicacion": "El cordón sirve para hacer un lazo en la zapatilla."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene agujas que marcan la hora?",
+      "correcta": "El reloj",
+      "incorrectas": [
+        "La cámara",
+        "El teléfono",
+        "El calendario"
+      ],
+      "tema": "aparatos",
+      "explicacion": "El reloj tiene agujas que marcan la hora."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene casillas con los días del mes?",
+      "correcta": "El calendario",
+      "incorrectas": [
+        "La cámara",
+        "El teléfono",
+        "El reloj"
+      ],
+      "tema": "aparatos",
+      "explicacion": "El calendario tiene casillas con los días del mes."
+    },
+    {
+      "pregunta": "¿Qué objeto te permite llamar a los abuelos?",
+      "correcta": "El teléfono",
+      "incorrectas": [
+        "El reloj",
+        "El calendario",
+        "La cámara"
+      ],
+      "tema": "aparatos",
+      "explicacion": "El teléfono te permite llamar a los abuelos."
+    },
+    {
+      "pregunta": "¿Qué objeto sirve para hacer fotos con un objetivo?",
+      "correcta": "La cámara",
+      "incorrectas": [
+        "El reloj",
+        "El calendario",
+        "El teléfono"
+      ],
+      "tema": "aparatos",
+      "explicacion": "La cámara sirve para hacer fotos con un objetivo."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene pelitos para extender pintura?",
+      "correcta": "El pincel",
+      "incorrectas": [
+        "El sello",
+        "La tiza",
+        "La plastilina"
+      ],
+      "tema": "arte",
+      "explicacion": "El pincel tiene pelitos para extender pintura."
+    },
+    {
+      "pregunta": "¿Qué objeto puedes amasar para hacer figuras de colores?",
+      "correcta": "La plastilina",
+      "incorrectas": [
+        "El pincel",
+        "El sello",
+        "La tiza"
+      ],
+      "tema": "arte",
+      "explicacion": "La plastilina se ablanda al amasarla con las manos."
+    },
+    {
+      "pregunta": "¿Qué objeto deja polvo blanco al escribir en la pizarra?",
+      "correcta": "La tiza",
+      "incorrectas": [
+        "El sello",
+        "La plastilina",
+        "El pincel"
+      ],
+      "tema": "arte",
+      "explicacion": "La tiza deja polvo blanco al escribir en la pizarra."
+    },
+    {
+      "pregunta": "¿Qué objeto deja una marca al apretarlo sobre el papel con tinta?",
+      "correcta": "El sello",
+      "incorrectas": [
+        "La plastilina",
+        "El pincel",
+        "La tiza"
+      ],
+      "tema": "arte",
+      "explicacion": "El sello deja una marca al apretarlo sobre el papel con tinta."
+    },
+    {
+      "pregunta": "¿Qué objeto suena «pom, pom» al golpear su piel?",
+      "correcta": "El tambor",
+      "incorrectas": [
+        "La campana",
+        "La maraca",
+        "La flauta"
+      ],
+      "tema": "música",
+      "explicacion": "El tambor suena «pom, pom» al golpear su piel."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene una pieza dentro que suena «din, don»?",
+      "correcta": "La campana",
+      "incorrectas": [
+        "La maraca",
+        "La flauta",
+        "El tambor"
+      ],
+      "tema": "música",
+      "explicacion": "La campana tiene una pieza dentro que suena «din, don»."
+    },
+    {
+      "pregunta": "¿Qué objeto suena al mover semillas dentro de una bola?",
+      "correcta": "La maraca",
+      "incorrectas": [
+        "La flauta",
+        "La campana",
+        "El tambor"
+      ],
+      "tema": "música",
+      "explicacion": "La maraca suena al mover semillas dentro de una bola."
+    },
+    {
+      "pregunta": "¿Qué objeto tiene agujeros que tapas al soplar?",
+      "correcta": "La flauta",
+      "incorrectas": [
+        "El tambor",
+        "La maraca",
+        "La campana"
+      ],
+      "tema": "música",
+      "explicacion": "La flauta tiene agujeros que tapas al soplar."
+    },
+    {
+      "pregunta": "¿Qué objeto recoge pasajeros en varias paradas de la calle?",
+      "correcta": "El autobús",
+      "incorrectas": [
+        "La grúa de obra",
+        "La excavadora",
+        "La bicicleta"
+      ],
+      "tema": "viajes",
+      "explicacion": "El autobús recoge pasajeros en varias paradas de la calle."
+    },
+    {
+      "pregunta": "¿Qué objeto levanta cargas con un gancho muy alto?",
+      "correcta": "La grúa de obra",
+      "incorrectas": [
+        "La excavadora",
+        "La bicicleta",
+        "El autobús"
+      ],
+      "tema": "viajes",
+      "explicacion": "La grúa de obra levanta cargas con un gancho muy alto."
+    },
+    {
+      "pregunta": "¿Qué objeto saca tierra con una gran cuchara?",
+      "correcta": "La excavadora",
+      "incorrectas": [
+        "La bicicleta",
+        "La grúa de obra",
+        "El autobús"
+      ],
+      "tema": "viajes",
+      "explicacion": "La excavadora saca tierra con una gran cuchara."
+    },
+    {
+      "pregunta": "¿Qué objeto avanza con pedales sobre dos ruedas?",
+      "correcta": "La bicicleta",
+      "incorrectas": [
+        "El autobús",
+        "La excavadora",
+        "La grúa de obra"
+      ],
+      "tema": "viajes",
+      "explicacion": "La bicicleta avanza con pedales sobre dos ruedas."
+    },
+    {
+      "pregunta": "¿Qué objeto suele ser de goma amarilla y flotar en la bañera?",
+      "correcta": "El patito",
+      "incorrectas": [
+        "La marioneta",
+        "La muñeca",
+        "El peluche"
+      ],
+      "tema": "juegos",
+      "explicacion": "El patito suele ser de goma amarilla y flotar en la bañera."
+    },
+    {
+      "pregunta": "¿Qué juguete parece un bebé que puedes vestir?",
+      "correcta": "La muñeca",
+      "incorrectas": [
+        "El peluche",
+        "El patito",
+        "La marioneta"
+      ],
+      "tema": "juegos",
+      "explicacion": "Una muñeca puede llevar ropa de su tamaño."
+    },
+    {
+      "pregunta": "¿Qué objeto parece un osito blandito de tela?",
+      "correcta": "El peluche",
+      "incorrectas": [
+        "La muñeca",
+        "La marioneta",
+        "El patito"
+      ],
+      "tema": "juegos",
+      "explicacion": "El peluche parece un osito blandito de tela."
+    },
+    {
+      "pregunta": "¿Qué objeto se mueve sobre el escenario con hilos?",
+      "correcta": "La marioneta",
+      "incorrectas": [
+        "La muñeca",
+        "El peluche",
+        "El patito"
+      ],
+      "tema": "juegos",
+      "explicacion": "La marioneta se mueve sobre el escenario con hilos."
     }
   ]
 }

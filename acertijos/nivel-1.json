@@ -972,6 +972,1086 @@
         "El joyero"
       ],
       "explicacion": "Una fiambrera permite transportar comida."
+    },
+    {
+      "pregunta": "Parezco un perro de cuento, con cola rojiza y punta blanca. ¿Qué soy?",
+      "correcta": "🦊",
+      "incorrectas": [
+        "🐼",
+        "🐨"
+      ],
+      "explicacion": "El zorro rojo tiene la cola muy peluda."
+    },
+    {
+      "pregunta": "Mis gafas negras son de pelo y me encanta el bambú. ¿Qué soy?",
+      "correcta": "🐼",
+      "incorrectas": [
+        "🦊",
+        "🐨"
+      ],
+      "explicacion": "El panda tiene manchas oscuras junto a los ojos."
+    },
+    {
+      "pregunta": "Me abrazo al eucalipto y como sus hojas. ¿Qué soy?",
+      "correcta": "🐨",
+      "incorrectas": [
+        "🦊",
+        "🐼"
+      ],
+      "explicacion": "El koala trepa con sus garras."
+    },
+    {
+      "pregunta": "Tengo pinzas y paseo de lado por la playa. ¿Qué soy?",
+      "correcta": "🦀",
+      "incorrectas": [
+        "🐙",
+        "🐚"
+      ],
+      "explicacion": "Muchos cangrejos andan de lado."
+    },
+    {
+      "pregunta": "Tengo ocho brazos y ninguno lleva reloj. ¿Qué soy?",
+      "correcta": "🐙",
+      "incorrectas": [
+        "🦀",
+        "🐚"
+      ],
+      "explicacion": "Los brazos del pulpo tienen ventosas."
+    },
+    {
+      "pregunta": "Fui casa de un animal y ahora puedes encontrarme vacía en la arena. ¿Qué soy?",
+      "correcta": "🐚",
+      "incorrectas": [
+        "🦀",
+        "🐙"
+      ],
+      "explicacion": "Una concha protege a su dueño."
+    },
+    {
+      "pregunta": "Camino sobre mi barriga y dejo un camino brillante. ¿Qué soy?",
+      "correcta": "🐌",
+      "incorrectas": [
+        "🐞",
+        "🦋"
+      ],
+      "explicacion": "El caracol deja un rastro de baba."
+    },
+    {
+      "pregunta": "Soy roja con lunares negros y puedo volar. ¿Qué soy?",
+      "correcta": "🐞",
+      "incorrectas": [
+        "🐌",
+        "🦋"
+      ],
+      "explicacion": "La mariquita es un pequeño escarabajo."
+    },
+    {
+      "pregunta": "Antes era oruga y ahora vuelo de flor en flor. ¿Qué soy?",
+      "correcta": "🦋",
+      "incorrectas": [
+        "🐌",
+        "🐞"
+      ],
+      "explicacion": "Las alas de las mariposas tienen escamas diminutas."
+    },
+    {
+      "pregunta": "Llevo traje blanco y negro y uso mis alas para nadar. ¿Qué soy?",
+      "correcta": "🐧",
+      "incorrectas": [
+        "🦩",
+        "🦚"
+      ],
+      "explicacion": "El pingüino bucea muy bien."
+    },
+    {
+      "pregunta": "Parezco un número cuatro de color rosa de pie sobre una pata larga. ¿Qué soy?",
+      "correcta": "🦩",
+      "incorrectas": [
+        "🐧",
+        "🦚"
+      ],
+      "explicacion": "El flamenco puede descansar sobre una pata."
+    },
+    {
+      "pregunta": "Abro un abanico de plumas con dibujos de ojos. ¿Qué soy?",
+      "correcta": "🦚",
+      "incorrectas": [
+        "🐧",
+        "🦩"
+      ],
+      "explicacion": "El pavo real despliega sus plumas."
+    },
+    {
+      "pregunta": "Mi nariz parece una manguera y me sirve de mano. ¿Qué soy?",
+      "correcta": "🐘",
+      "incorrectas": [
+        "🦒",
+        "🦓"
+      ],
+      "explicacion": "El elefante recoge comida con la trompa."
+    },
+    {
+      "pregunta": "Llego a las hojas altas sin subir a una escalera. ¿Qué soy?",
+      "correcta": "🦒",
+      "incorrectas": [
+        "🐘",
+        "🦓"
+      ],
+      "explicacion": "El cuello de la jirafa es larguísimo."
+    },
+    {
+      "pregunta": "Llevo un pijama de rayas y parezco un caballo. ¿Qué soy?",
+      "correcta": "🦓",
+      "incorrectas": [
+        "🐘",
+        "🦒"
+      ],
+      "explicacion": "Cada cebra tiene su propio dibujo de rayas."
+    },
+    {
+      "pregunta": "Zumbo y preparo algo dulce que se guarda en panales. ¿Qué soy?",
+      "correcta": "🐝",
+      "incorrectas": [
+        "🐜",
+        "🕷️"
+      ],
+      "explicacion": "Las abejas hacen miel con néctar."
+    },
+    {
+      "pregunta": "Voy en fila con mis compañeras rumbo al hormiguero. ¿Qué soy?",
+      "correcta": "🐜",
+      "incorrectas": [
+        "🐝",
+        "🕷️"
+      ],
+      "explicacion": "Las hormigas siguen señales de olor."
+    },
+    {
+      "pregunta": "Tejo una red sin agujas con mis ocho patas. ¿Qué soy?",
+      "correcta": "🕷️",
+      "incorrectas": [
+        "🐝",
+        "🐜"
+      ],
+      "explicacion": "La araña fabrica su propia seda."
+    },
+    {
+      "pregunta": "Mis orejas son largas y mi cola parece un pompón. ¿Qué soy?",
+      "correcta": "🐰",
+      "incorrectas": [
+        "🐿️",
+        "🦇"
+      ],
+      "explicacion": "El conejo se impulsa con las patas de atrás."
+    },
+    {
+      "pregunta": "Tengo una cola de plumero y escondo nueces. ¿Qué soy?",
+      "correcta": "🐿️",
+      "incorrectas": [
+        "🐰",
+        "🦇"
+      ],
+      "explicacion": "Las ardillas guardan comida para más tarde."
+    },
+    {
+      "pregunta": "Vuelo al anochecer y descanso cabeza abajo. ¿Qué soy?",
+      "correcta": "🦇",
+      "incorrectas": [
+        "🐰",
+        "🐿️"
+      ],
+      "explicacion": "Muchos murciélagos se cuelgan de los pies."
+    },
+    {
+      "pregunta": "Mi boca parece un estuche enorme lleno de dientes y vivo en el agua y en tierra. ¿Qué soy?",
+      "correcta": "🐊",
+      "incorrectas": [
+        "🐍",
+        "🐢"
+      ],
+      "explicacion": "El cocodrilo nada con ayuda de su cola."
+    },
+    {
+      "pregunta": "Voy sin pies y cambio de piel como de abrigo. ¿Qué soy?",
+      "correcta": "🐍",
+      "incorrectas": [
+        "🐊",
+        "🐢"
+      ],
+      "explicacion": "La serpiente se desprende de su piel vieja."
+    },
+    {
+      "pregunta": "Llevo un escudo en la espalda y tengo cuatro patas. ¿Qué soy?",
+      "correcta": "🐢",
+      "incorrectas": [
+        "🐊",
+        "🐍"
+      ],
+      "explicacion": "El caparazón protege a la tortuga."
+    },
+    {
+      "pregunta": "Cuando amanece canto sin saber música y llevo cresta. ¿Qué soy?",
+      "correcta": "🐓",
+      "incorrectas": [
+        "🦆",
+        "🐑"
+      ],
+      "explicacion": "El gallo canta quiquiriquí."
+    },
+    {
+      "pregunta": "Tengo pico ancho y los pies como aletas. ¿Qué soy?",
+      "correcta": "🦆",
+      "incorrectas": [
+        "🐓",
+        "🐑"
+      ],
+      "explicacion": "El pato rema con sus patas."
+    },
+    {
+      "pregunta": "Mi abrigo rizado sirve para hacer jerséis. ¿Qué soy?",
+      "correcta": "🐑",
+      "incorrectas": [
+        "🐓",
+        "🦆"
+      ],
+      "explicacion": "Con la lana de la oveja se hace hilo."
+    },
+    {
+      "pregunta": "Salto sobre las olas y respiro por arriba de la cabeza. ¿Qué soy?",
+      "correcta": "🐬",
+      "incorrectas": [
+        "🦈",
+        "🦑"
+      ],
+      "explicacion": "El delfín sube a respirar aire."
+    },
+    {
+      "pregunta": "Soy un pez con varias filas de dientes. ¿Qué soy?",
+      "correcta": "🦈",
+      "incorrectas": [
+        "🐬",
+        "🦑"
+      ],
+      "explicacion": "Los tiburones van cambiando de dientes."
+    },
+    {
+      "pregunta": "Tengo ocho brazos y dos tentáculos largos. ¿Qué soy?",
+      "correcta": "🦑",
+      "incorrectas": [
+        "🐬",
+        "🦈"
+      ],
+      "explicacion": "El calamar tiene ocho brazos cortos y dos tentáculos."
+    },
+    {
+      "pregunta": "Tengo granitos amarillos en filas y una chaqueta de hojas. ¿Qué soy?",
+      "correcta": "🌽",
+      "incorrectas": [
+        "🥕",
+        "🥦"
+      ],
+      "explicacion": "La mazorca de maíz está envuelta en hojas."
+    },
+    {
+      "pregunta": "Soy naranja y me escondo bajo tierra con un penacho verde fuera. ¿Qué soy?",
+      "correcta": "🥕",
+      "incorrectas": [
+        "🌽",
+        "🥦"
+      ],
+      "explicacion": "La zanahoria es una raíz."
+    },
+    {
+      "pregunta": "Parezco un árbol en miniatura encima de tu plato. ¿Qué soy?",
+      "correcta": "🥦",
+      "incorrectas": [
+        "🌽",
+        "🥕"
+      ],
+      "explicacion": "Del brócoli comemos flores aún cerradas."
+    },
+    {
+      "pregunta": "Somos bolitas que colgamos juntas de la vid. ¿Qué somos?",
+      "correcta": "🍇",
+      "incorrectas": [
+        "🍌",
+        "🍒"
+      ],
+      "explicacion": "Las uvas crecen en racimos."
+    },
+    {
+      "pregunta": "Parezco una sonrisa amarilla que hay que pelar. ¿Qué soy?",
+      "correcta": "🍌",
+      "incorrectas": [
+        "🍇",
+        "🍒"
+      ],
+      "explicacion": "La cáscara protege al plátano."
+    },
+    {
+      "pregunta": "A veces vamos de dos en dos unidas por el rabito. ¿Qué soy?",
+      "correcta": "🍒",
+      "incorrectas": [
+        "🍇",
+        "🍌"
+      ],
+      "explicacion": "Las cerezas tienen hueso."
+    },
+    {
+      "pregunta": "Verde por fuera, roja por dentro, me cortan en grandes sonrisas. ¿Qué soy?",
+      "correcta": "🍉",
+      "incorrectas": [
+        "🍍",
+        "🍓"
+      ],
+      "explicacion": "Las tajadas de sandía tienen mucha agua."
+    },
+    {
+      "pregunta": "Llevo corona de hojas y piel de escamas. ¿Qué soy?",
+      "correcta": "🍍",
+      "incorrectas": [
+        "🍉",
+        "🍓"
+      ],
+      "explicacion": "La piña tiene una corona verde."
+    },
+    {
+      "pregunta": "Llevo puntitos por fuera y un sombrerito verde. ¿Qué soy?",
+      "correcta": "🍓",
+      "incorrectas": [
+        "🍉",
+        "🍍"
+      ],
+      "explicacion": "La fresa tiene pequeños frutos en su superficie."
+    },
+    {
+      "pregunta": "Soy redonda pero a menudo llego a tu plato en triángulos con queso. ¿Qué soy?",
+      "correcta": "🍕",
+      "incorrectas": [
+        "🥨",
+        "🥐"
+      ],
+      "explicacion": "La pizza se corta desde el centro."
+    },
+    {
+      "pregunta": "Parezco un lazo hecho de pan. ¿Qué soy?",
+      "correcta": "🥨",
+      "incorrectas": [
+        "🍕",
+        "🥐"
+      ],
+      "explicacion": "Para hacer un pretzel se cruza la masa."
+    },
+    {
+      "pregunta": "Soy una luna de hojaldre del desayuno. ¿Qué soy?",
+      "correcta": "🥐",
+      "incorrectas": [
+        "🍕",
+        "🥨"
+      ],
+      "explicacion": "El cruasán tiene capas finísimas."
+    },
+    {
+      "pregunta": "Salto al calentarme y termino blanca en el cine. ¿Qué soy?",
+      "correcta": "🍿",
+      "incorrectas": [
+        "🍫",
+        "🍩"
+      ],
+      "explicacion": "El maíz revienta y forma palomitas."
+    },
+    {
+      "pregunta": "Vengo del cacao y me parto en onzas. ¿Qué soy?",
+      "correcta": "🍫",
+      "incorrectas": [
+        "🍿",
+        "🍩"
+      ],
+      "explicacion": "El chocolate se vende en tabletas."
+    },
+    {
+      "pregunta": "Soy un bollo con una ventana redonda en el centro. ¿Qué soy?",
+      "correcta": "🍩",
+      "incorrectas": [
+        "🍿",
+        "🍫"
+      ],
+      "explicacion": "La rosquilla tiene un agujero."
+    },
+    {
+      "pregunta": "Tengo un sol amarillo rodeado de blanco en la sartén. ¿Qué soy?",
+      "correcta": "🍳",
+      "incorrectas": [
+        "🥖",
+        "🧀"
+      ],
+      "explicacion": "La yema es la parte amarilla del huevo."
+    },
+    {
+      "pregunta": "Soy una barra larga de pan con cortes en diagonal. ¿Qué soy?",
+      "correcta": "🥖",
+      "incorrectas": [
+        "🍳",
+        "🧀"
+      ],
+      "explicacion": "La barra tiene corteza por fuera."
+    },
+    {
+      "pregunta": "Me hacen con leche y a veces tengo agujeros. ¿Qué soy?",
+      "correcta": "🧀",
+      "incorrectas": [
+        "🍳",
+        "🥖"
+      ],
+      "explicacion": "Algunos quesos tienen burbujas de gas en su interior."
+    },
+    {
+      "pregunta": "Cumplo años contigo y llevo velas en la cabeza. ¿Qué soy?",
+      "correcta": "🎂",
+      "incorrectas": [
+        "🍭",
+        "🍪"
+      ],
+      "explicacion": "La tarta se reparte en porciones."
+    },
+    {
+      "pregunta": "Soy un caramelo que pasea en un palo. ¿Qué soy?",
+      "correcta": "🍭",
+      "incorrectas": [
+        "🎂",
+        "🍪"
+      ],
+      "explicacion": "La piruleta tiene un palito para sujetarla."
+    },
+    {
+      "pregunta": "Crujo al morderme y me puedes mojar en leche. ¿Qué soy?",
+      "correcta": "🍪",
+      "incorrectas": [
+        "🎂",
+        "🍭"
+      ],
+      "explicacion": "La galleta absorbe la leche."
+    },
+    {
+      "pregunta": "Soy un puente de colores que nadie puede cruzar. ¿Qué soy?",
+      "correcta": "🌈",
+      "incorrectas": [
+        "🌙",
+        "☁️"
+      ],
+      "explicacion": "La luz y las gotas forman el arcoíris."
+    },
+    {
+      "pregunta": "A veces parezco una uña y otras un plato en el cielo. ¿Qué soy?",
+      "correcta": "🌙",
+      "incorrectas": [
+        "🌈",
+        "☁️"
+      ],
+      "explicacion": "La Luna cambia de aspecto."
+    },
+    {
+      "pregunta": "Parezco algodón en el cielo y puedo traer lluvia. ¿Qué soy?",
+      "correcta": "☁️",
+      "incorrectas": [
+        "🌈",
+        "🌙"
+      ],
+      "explicacion": "Las nubes están hechas de gotitas o cristalitos."
+    },
+    {
+      "pregunta": "Soy una estrellita helada que se deshace en tu mano. ¿Qué soy?",
+      "correcta": "❄️",
+      "incorrectas": [
+        "💧",
+        "⚡"
+      ],
+      "explicacion": "El calor derrite el copo de nieve."
+    },
+    {
+      "pregunta": "Soy una bolita de lluvia y también salgo del grifo. ¿Qué soy?",
+      "correcta": "💧",
+      "incorrectas": [
+        "❄️",
+        "⚡"
+      ],
+      "explicacion": "Una gota es una pequeña cantidad de agua."
+    },
+    {
+      "pregunta": "Dibujo una raya de luz en la tormenta. ¿Qué soy?",
+      "correcta": "⚡",
+      "incorrectas": [
+        "❄️",
+        "💧"
+      ],
+      "explicacion": "El relámpago ilumina el cielo."
+    },
+    {
+      "pregunta": "Soy una montaña que puede echar lava. ¿Qué soy?",
+      "correcta": "🌋",
+      "incorrectas": [
+        "🏝️",
+        "🌊"
+      ],
+      "explicacion": "Un volcán tiene aberturas por donde sale roca fundida."
+    },
+    {
+      "pregunta": "Tengo agua por todos lados y puedes pisar mi arena seca. ¿Qué soy?",
+      "correcta": "🏝️",
+      "incorrectas": [
+        "🌋",
+        "🌊"
+      ],
+      "explicacion": "Una isla es tierra rodeada de agua."
+    },
+    {
+      "pregunta": "Corro hacia la playa haciendo espuma. ¿Qué soy?",
+      "correcta": "🌊",
+      "incorrectas": [
+        "🌋",
+        "🏝️"
+      ],
+      "explicacion": "Las olas rompen al llegar a la orilla."
+    },
+    {
+      "pregunta": "En vez de abrazos ofrezco pinchitos y guardo agua en mi tallo. ¿Qué soy?",
+      "correcta": "🌵",
+      "incorrectas": [
+        "🌻",
+        "🌲"
+      ],
+      "explicacion": "Muchos cactus tienen espinas."
+    },
+    {
+      "pregunta": "Parezco un sol con pipas en el centro. ¿Qué soy?",
+      "correcta": "🌻",
+      "incorrectas": [
+        "🌵",
+        "🌲"
+      ],
+      "explicacion": "Las pipas crecen en el girasol."
+    },
+    {
+      "pregunta": "Mis hojas parecen agujas y tengo piñas. ¿Qué soy?",
+      "correcta": "🌲",
+      "incorrectas": [
+        "🌵",
+        "🌻"
+      ],
+      "explicacion": "El pino conserva hojas en invierno."
+    },
+    {
+      "pregunta": "Vuelo con un ventilador gigante encima. ¿Qué soy?",
+      "correcta": "🚁",
+      "incorrectas": [
+        "🚀",
+        "🛸"
+      ],
+      "explicacion": "Las palas del helicóptero giran para elevarlo."
+    },
+    {
+      "pregunta": "Subo al espacio con una larga llama detrás. ¿Qué soy?",
+      "correcta": "🚀",
+      "incorrectas": [
+        "🚁",
+        "🛸"
+      ],
+      "explicacion": "El cohete se impulsa expulsando gases."
+    },
+    {
+      "pregunta": "Soy un platillo volador de los cuentos del espacio. ¿Qué soy?",
+      "correcta": "🛸",
+      "incorrectas": [
+        "🚁",
+        "🚀"
+      ],
+      "explicacion": "En los cuentos algunas naves parecen platos."
+    },
+    {
+      "pregunta": "Mis ruedas traseras son enormes y trabajo en el campo. ¿Qué soy?",
+      "correcta": "🚜",
+      "incorrectas": [
+        "🚕",
+        "🚒"
+      ],
+      "explicacion": "El tractor puede arrastrar un arado."
+    },
+    {
+      "pregunta": "Me paras en la calle y pagas por el viaje en coche. ¿Qué soy?",
+      "correcta": "🚕",
+      "incorrectas": [
+        "🚜",
+        "🚒"
+      ],
+      "explicacion": "El taxi te lleva al destino que pides."
+    },
+    {
+      "pregunta": "Llevo una gran escalera para los bomberos. ¿Qué soy?",
+      "correcta": "🚒",
+      "incorrectas": [
+        "🚜",
+        "🚕"
+      ],
+      "explicacion": "El camión de bomberos transporta herramientas."
+    },
+    {
+      "pregunta": "Llevo viajeros en camarotes y paro en puertos. ¿Qué soy?",
+      "correcta": "🚢",
+      "incorrectas": [
+        "🚂",
+        "🚌"
+      ],
+      "explicacion": "Los camarotes son habitaciones del barco."
+    },
+    {
+      "pregunta": "Tiro de vagones sobre raíles y hago chucu chucu. ¿Qué soy?",
+      "correcta": "🚂",
+      "incorrectas": [
+        "🚢",
+        "🚌"
+      ],
+      "explicacion": "La locomotora mueve el tren."
+    },
+    {
+      "pregunta": "Tengo asientos en filas y recojo gente en muchas paradas de la calle. ¿Qué soy?",
+      "correcta": "🚌",
+      "incorrectas": [
+        "🚢",
+        "🚂"
+      ],
+      "explicacion": "El autobús sigue una ruta."
+    },
+    {
+      "pregunta": "Tengo tres ojos de colores para ordenar el tráfico. ¿Qué soy?",
+      "correcta": "🚦",
+      "incorrectas": [
+        "⛽",
+        "⚓"
+      ],
+      "explicacion": "Cada luz del semáforo da una indicación."
+    },
+    {
+      "pregunta": "Los coches vienen a beber gasolina de mi manguera. ¿Qué soy?",
+      "correcta": "⛽",
+      "incorrectas": [
+        "🚦",
+        "⚓"
+      ],
+      "explicacion": "El surtidor llena el depósito."
+    },
+    {
+      "pregunta": "Me lanzan al fondo para que el barco se quede quieto. ¿Qué soy?",
+      "correcta": "⚓",
+      "incorrectas": [
+        "🚦",
+        "⛽"
+      ],
+      "explicacion": "El ancla se sujeta al fondo."
+    },
+    {
+      "pregunta": "Tengo cintura y cuerdas que rasgueas con los dedos. ¿Qué soy?",
+      "correcta": "🎸",
+      "incorrectas": [
+        "🥁",
+        "🎺"
+      ],
+      "explicacion": "Las cuerdas de la guitarra vibran."
+    },
+    {
+      "pregunta": "Respondo con un sonido cuando me tocan con dos palillos. ¿Qué soy?",
+      "correcta": "🥁",
+      "incorrectas": [
+        "🎸",
+        "🎺"
+      ],
+      "explicacion": "El tambor tiene un parche tenso."
+    },
+    {
+      "pregunta": "Para hacerme cantar soplas por un tubo dorado con botones. ¿Qué soy?",
+      "correcta": "🎺",
+      "incorrectas": [
+        "🎸",
+        "🥁"
+      ],
+      "explicacion": "La trompeta suena al vibrar los labios."
+    },
+    {
+      "pregunta": "Mis dientes blancos y negros cantan al tocarlos. ¿Qué soy?",
+      "correcta": "🎹",
+      "incorrectas": [
+        "🎻",
+        "🎤"
+      ],
+      "explicacion": "El piano tiene teclas de dos colores."
+    },
+    {
+      "pregunta": "Me apoyas bajo la barbilla y me haces cantar con un arco. ¿Qué soy?",
+      "correcta": "🎻",
+      "incorrectas": [
+        "🎹",
+        "🎤"
+      ],
+      "explicacion": "El arco roza las cuerdas del violín."
+    },
+    {
+      "pregunta": "Me acercas a la boca para que tu canción llegue a los altavoces. ¿Qué soy?",
+      "correcta": "🎤",
+      "incorrectas": [
+        "🎹",
+        "🎻"
+      ],
+      "explicacion": "El micrófono recoge la voz."
+    },
+    {
+      "pregunta": "Boto y boto hasta entrar en una cesta. ¿Qué soy?",
+      "correcta": "🏀",
+      "incorrectas": [
+        "🎾",
+        "🎳"
+      ],
+      "explicacion": "El balón de baloncesto pasa por el aro."
+    },
+    {
+      "pregunta": "Soy una pelota pequeña con pelusa que salta entre raquetas. ¿Qué soy?",
+      "correcta": "🎾",
+      "incorrectas": [
+        "🏀",
+        "🎳"
+      ],
+      "explicacion": "La pelota de tenis lleva fieltro."
+    },
+    {
+      "pregunta": "Estamos de pie en una pista y una bola viene rodando hacia nosotros. ¿Qué somos?",
+      "correcta": "🎳",
+      "incorrectas": [
+        "🏀",
+        "🎾"
+      ],
+      "explicacion": "En la bolera se cuentan los bolos que caen."
+    },
+    {
+      "pregunta": "Tengo círculos de colores y todos apuntan a mi centro. ¿Qué soy?",
+      "correcta": "🎯",
+      "incorrectas": [
+        "🏆",
+        "🥇"
+      ],
+      "explicacion": "La diana tiene anillos uno dentro de otro."
+    },
+    {
+      "pregunta": "Soy una copa para celebrar que has ganado. ¿Qué soy?",
+      "correcta": "🏆",
+      "incorrectas": [
+        "🎯",
+        "🥇"
+      ],
+      "explicacion": "Un trofeo recuerda una victoria."
+    },
+    {
+      "pregunta": "Soy redonda, dorada y cuelgo del cuello del campeón. ¿Qué soy?",
+      "correcta": "🥇",
+      "incorrectas": [
+        "🎯",
+        "🏆"
+      ],
+      "explicacion": "La medalla de oro premia el primer puesto."
+    },
+    {
+      "pregunta": "Doy vueltas en la feria y en lo alto ves los tejados desde mi cabina. ¿Qué soy?",
+      "correcta": "🎡",
+      "incorrectas": [
+        "🎪",
+        "🎠"
+      ],
+      "explicacion": "La noria lleva cabinas en una rueda."
+    },
+    {
+      "pregunta": "Soy una gran tienda de campaña con payasos dentro. ¿Qué soy?",
+      "correcta": "🎪",
+      "incorrectas": [
+        "🎡",
+        "🎠"
+      ],
+      "explicacion": "La carpa cubre la pista del circo."
+    },
+    {
+      "pregunta": "Mis caballitos dan vueltas sin salir de la feria. ¿Qué soy?",
+      "correcta": "🎠",
+      "incorrectas": [
+        "🎡",
+        "🎪"
+      ],
+      "explicacion": "El tiovivo gira sobre una plataforma."
+    },
+    {
+      "pregunta": "Me siento sobre la cabeza del rey en los cuentos. ¿Qué soy?",
+      "correcta": "👑",
+      "incorrectas": [
+        "👢",
+        "👒"
+      ],
+      "explicacion": "La corona suele dibujarse con puntas."
+    },
+    {
+      "pregunta": "Tengo suela y caña, y cubro hasta la pantorrilla. ¿Qué soy?",
+      "correcta": "👢",
+      "incorrectas": [
+        "👑",
+        "👒"
+      ],
+      "explicacion": "La caña de la bota cubre el tobillo."
+    },
+    {
+      "pregunta": "Tengo ala pero no vuelo y doy sombra a la cara. ¿Qué soy?",
+      "correcta": "👒",
+      "incorrectas": [
+        "👑",
+        "👢"
+      ],
+      "explicacion": "El ala del sombrero sobresale por los lados."
+    },
+    {
+      "pregunta": "Soy una curva a un lado de la cabeza y recojo sonidos. ¿Qué soy?",
+      "correcta": "👂",
+      "incorrectas": [
+        "👃",
+        "👅"
+      ],
+      "explicacion": "La oreja dirige el sonido hacia dentro."
+    },
+    {
+      "pregunta": "Estoy entre las mejillas y descubro perfumes. ¿Qué soy?",
+      "correcta": "👃",
+      "incorrectas": [
+        "👂",
+        "👅"
+      ],
+      "explicacion": "La nariz reconoce olores."
+    },
+    {
+      "pregunta": "Vivo entre dientes y distingo lo dulce de lo salado. ¿Qué soy?",
+      "correcta": "👅",
+      "incorrectas": [
+        "👂",
+        "👃"
+      ],
+      "explicacion": "La lengua ayuda a reconocer sabores."
+    },
+    {
+      "pregunta": "Soy duro y blanco y ayudo a morder. ¿Qué soy?",
+      "correcta": "🦷",
+      "incorrectas": [
+        "👁️",
+        "🦶"
+      ],
+      "explicacion": "Los dientes cortan y trituran comida."
+    },
+    {
+      "pregunta": "Tengo una pupila pero nunca doy clase. ¿Qué soy?",
+      "correcta": "👁️",
+      "incorrectas": [
+        "🦷",
+        "🦶"
+      ],
+      "explicacion": "La pupila del ojo deja entrar luz."
+    },
+    {
+      "pregunta": "Tengo cinco dedos y vivo dentro del zapato. ¿Qué soy?",
+      "correcta": "🦶",
+      "incorrectas": [
+        "🦷",
+        "👁️"
+      ],
+      "explicacion": "El pie se apoya en el suelo."
+    },
+    {
+      "pregunta": "En los cuentos tengo torres y un puente que se levanta. ¿Qué soy?",
+      "correcta": "🏰",
+      "incorrectas": [
+        "⛺",
+        "🏠"
+      ],
+      "explicacion": "El castillo puede tener un puente levadizo."
+    },
+    {
+      "pregunta": "Me montan con varillas para dormir de excursión. ¿Qué soy?",
+      "correcta": "⛺",
+      "incorrectas": [
+        "🏰",
+        "🏠"
+      ],
+      "explicacion": "Las varillas sujetan la tienda de campaña."
+    },
+    {
+      "pregunta": "Tengo tejado, ventanas y habitaciones donde vive una familia. ¿Qué soy?",
+      "correcta": "🏠",
+      "incorrectas": [
+        "🏰",
+        "⛺"
+      ],
+      "explicacion": "Una casa sirve de hogar."
+    },
+    {
+      "pregunta": "Sin usar manos atraigo cosas de hierro. ¿Qué soy?",
+      "correcta": "🧲",
+      "incorrectas": [
+        "🧹",
+        "🧻"
+      ],
+      "explicacion": "El imán atrae el hierro a distancia."
+    },
+    {
+      "pregunta": "Tengo pelo en un extremo y persigo el polvo por el suelo. ¿Qué soy?",
+      "correcta": "🧹",
+      "incorrectas": [
+        "🧲",
+        "🧻"
+      ],
+      "explicacion": "Las cerdas de la escoba arrastran la suciedad."
+    },
+    {
+      "pregunta": "Tengo hojas que arrancas de una en una para saber qué día es. ¿Qué soy?",
+      "correcta": "📅",
+      "incorrectas": [
+        "🧲",
+        "🧹"
+      ],
+      "explicacion": "Algunos calendarios tienen una hoja para cada día."
+    },
+    {
+      "pregunta": "Parezco un oso pero estoy lleno de relleno blandito. ¿Qué soy?",
+      "correcta": "🧸",
+      "incorrectas": [
+        "🪁",
+        "🧩"
+      ],
+      "explicacion": "Un oso de juguete se puede abrazar."
+    },
+    {
+      "pregunta": "Tengo cola y vuelo atada a un hilo cuando hace viento. ¿Qué soy?",
+      "correcta": "🪁",
+      "incorrectas": [
+        "🧸",
+        "🧩"
+      ],
+      "explicacion": "El aire sostiene la cometa."
+    },
+    {
+      "pregunta": "Tengo entrantes y salientes para encajar en un dibujo. ¿Qué soy?",
+      "correcta": "🧩",
+      "incorrectas": [
+        "🧸",
+        "🪁"
+      ],
+      "explicacion": "Cada pieza del puzle ocupa su sitio."
+    },
+    {
+      "pregunta": "Tengo pelos en la cabeza y hago espuma entre los dientes. ¿Qué soy?",
+      "correcta": "🪥",
+      "incorrectas": [
+        "🛁",
+        "🚽"
+      ],
+      "explicacion": "El cepillo reparte la pasta dental."
+    },
+    {
+      "pregunta": "Soy como una piscina pequeña en el cuarto de baño. ¿Qué soy?",
+      "correcta": "🛁",
+      "incorrectas": [
+        "🪥",
+        "🚽"
+      ],
+      "explicacion": "La bañera tiene un desagüe."
+    },
+    {
+      "pregunta": "Tengo asiento y al pulsar un botón corre agua por dentro. ¿Qué soy?",
+      "correcta": "🚽",
+      "incorrectas": [
+        "🪥",
+        "🛁"
+      ],
+      "explicacion": "La cisterna manda agua al váter."
+    },
+    {
+      "pregunta": "Somos historias con tapas apiladas unas sobre otras. ¿Qué somos?",
+      "correcta": "📚",
+      "incorrectas": [
+        "✂️",
+        "✏️"
+      ],
+      "explicacion": "Los libros guardan historias entre páginas."
+    },
+    {
+      "pregunta": "Tengo dos ojos para tus dedos y corto papel. ¿Qué soy?",
+      "correcta": "✂️",
+      "incorrectas": [
+        "📚",
+        "✏️"
+      ],
+      "explicacion": "Las tijeras se abren y se cierran."
+    },
+    {
+      "pregunta": "Dejo un camino gris y me hacen punta cuando se gasta. ¿Qué soy?",
+      "correcta": "✏️",
+      "incorrectas": [
+        "📚",
+        "✂️"
+      ],
+      "explicacion": "El lápiz escribe con su mina."
+    },
+    {
+      "pregunta": "Soy el planeta donde viven todos tus amigos. ¿Qué soy?",
+      "correcta": "🌍",
+      "incorrectas": [
+        "☀️",
+        "🪐"
+      ],
+      "explicacion": "La Tierra es nuestro hogar."
+    },
+    {
+      "pregunta": "Soy una estrella que te da luz durante el día. ¿Qué soy?",
+      "correcta": "☀️",
+      "incorrectas": [
+        "🌍",
+        "🪐"
+      ],
+      "explicacion": "El Sol es la estrella más cercana."
+    },
+    {
+      "pregunta": "En los dibujos llevo un gran aro alrededor de mi barriga de planeta. ¿Qué soy?",
+      "correcta": "🪐",
+      "incorrectas": [
+        "🌍",
+        "☀️"
+      ],
+      "explicacion": "Saturno tiene anillos de hielo y roca."
+    },
+    {
+      "pregunta": "Me desatan el lazo para descubrir una sorpresa. ¿Qué soy?",
+      "correcta": "🎁",
+      "incorrectas": [
+        "🎉",
+        "🎭"
+      ],
+      "explicacion": "El papel esconde el regalo."
+    },
+    {
+      "pregunta": "Al abrirme lanzo papelitos de fiesta por el aire. ¿Qué soy?",
+      "correcta": "🎉",
+      "incorrectas": [
+        "🎁",
+        "🎭"
+      ],
+      "explicacion": "El confeti son trocitos de papel."
+    },
+    {
+      "pregunta": "Somos dos caras de teatro, una alegre y otra triste. ¿Qué somos?",
+      "correcta": "🎭",
+      "incorrectas": [
+        "🎁",
+        "🎉"
+      ],
+      "explicacion": "Las máscaras representan emociones."
     }
   ]
 }

@@ -811,6 +811,1458 @@
         "Traductor"
       ],
       "explicacion": "La arquitectura se ocupa del diseño de edificios y espacios."
+    },
+    {
+      "pregunta": "¿En qué país visitarías las ruinas mayas de Chichén Itzá?",
+      "correcta": "México",
+      "incorrectas": [
+        "Perú",
+        "Argentina",
+        "Brasil"
+      ],
+      "tema": "países",
+      "explicacion": "En México puedes visitar las ruinas mayas de Chichén Itzá."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la antigua ciudad de Machu Picchu?",
+      "correcta": "Perú",
+      "incorrectas": [
+        "Brasil",
+        "México",
+        "Argentina"
+      ],
+      "tema": "países",
+      "explicacion": "En Perú puedes visitar la antigua ciudad de Machu Picchu."
+    },
+    {
+      "pregunta": "¿En qué país visitarías las playas de Río de Janeiro?",
+      "correcta": "Brasil",
+      "incorrectas": [
+        "Perú",
+        "México",
+        "Argentina"
+      ],
+      "tema": "países",
+      "explicacion": "En Brasil puedes visitar las playas de Río de Janeiro."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la ciudad de Buenos Aires?",
+      "correcta": "Argentina",
+      "incorrectas": [
+        "México",
+        "Perú",
+        "Brasil"
+      ],
+      "tema": "países",
+      "explicacion": "En Argentina puedes visitar la ciudad de Buenos Aires."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la ciudad de Toronto?",
+      "correcta": "Canadá",
+      "incorrectas": [
+        "Chile",
+        "Estados Unidos",
+        "Cuba"
+      ],
+      "tema": "países",
+      "explicacion": "En Canadá puedes visitar la ciudad de Toronto."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la Estatua de la Libertad de Nueva York?",
+      "correcta": "Estados Unidos",
+      "incorrectas": [
+        "Canadá",
+        "Cuba",
+        "Chile"
+      ],
+      "tema": "países",
+      "explicacion": "En Estados Unidos puedes visitar la Estatua de la Libertad de Nueva York."
+    },
+    {
+      "pregunta": "¿En qué país visitarías el puerto de La Habana?",
+      "correcta": "Cuba",
+      "incorrectas": [
+        "Chile",
+        "Canadá",
+        "Estados Unidos"
+      ],
+      "tema": "países",
+      "explicacion": "En Cuba puedes visitar el puerto de La Habana."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la isla de Pascua con sus enormes estatuas?",
+      "correcta": "Chile",
+      "incorrectas": [
+        "Canadá",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "tema": "países",
+      "explicacion": "En Chile puedes visitar la isla de Pascua con sus enormes estatuas."
+    },
+    {
+      "pregunta": "¿En qué país visitarías el Taj Mahal?",
+      "correcta": "India",
+      "incorrectas": [
+        "Nepal",
+        "China",
+        "Japón"
+      ],
+      "tema": "países",
+      "explicacion": "En India puedes visitar el Taj Mahal."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la Gran Muralla que atraviesa montañas al norte de Pekín?",
+      "correcta": "China",
+      "incorrectas": [
+        "Nepal",
+        "Japón",
+        "India"
+      ],
+      "tema": "países",
+      "explicacion": "En China puedes visitar la Gran Muralla que atraviesa montañas al norte de Pekín."
+    },
+    {
+      "pregunta": "¿En qué país visitarías el monte Fuji?",
+      "correcta": "Japón",
+      "incorrectas": [
+        "India",
+        "China",
+        "Nepal"
+      ],
+      "tema": "países",
+      "explicacion": "En Japón puedes visitar el monte Fuji."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la ciudad de Katmandú al pie del Himalaya?",
+      "correcta": "Nepal",
+      "incorrectas": [
+        "China",
+        "India",
+        "Japón"
+      ],
+      "tema": "países",
+      "explicacion": "En Nepal puedes visitar la ciudad de Katmandú al pie del Himalaya."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la Acrópolis de Atenas?",
+      "correcta": "Grecia",
+      "incorrectas": [
+        "Francia",
+        "España",
+        "Italia"
+      ],
+      "tema": "países",
+      "explicacion": "En Grecia puedes visitar la Acrópolis de Atenas."
+    },
+    {
+      "pregunta": "¿En qué país visitarías los canales de Venecia?",
+      "correcta": "Italia",
+      "incorrectas": [
+        "Francia",
+        "Grecia",
+        "España"
+      ],
+      "tema": "países",
+      "explicacion": "En Italia puedes visitar los canales de Venecia."
+    },
+    {
+      "pregunta": "¿En qué país visitarías el acueducto de Segovia?",
+      "correcta": "España",
+      "incorrectas": [
+        "Italia",
+        "Francia",
+        "Grecia"
+      ],
+      "tema": "países",
+      "explicacion": "En España puedes visitar el acueducto de Segovia."
+    },
+    {
+      "pregunta": "¿En qué país visitarías los castillos del valle del Loira?",
+      "correcta": "Francia",
+      "incorrectas": [
+        "España",
+        "Italia",
+        "Grecia"
+      ],
+      "tema": "países",
+      "explicacion": "En Francia puedes visitar los castillos del valle del Loira."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la puerta de Brandeburgo de Berlín?",
+      "correcta": "Alemania",
+      "incorrectas": [
+        "Bélgica",
+        "Austria",
+        "Países Bajos"
+      ],
+      "tema": "países",
+      "explicacion": "En Alemania puedes visitar la puerta de Brandeburgo de Berlín."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la plaza Mayor de Bruselas?",
+      "correcta": "Bélgica",
+      "incorrectas": [
+        "Austria",
+        "Países Bajos",
+        "Alemania"
+      ],
+      "tema": "países",
+      "explicacion": "En Bélgica puedes visitar la plaza Mayor de Bruselas."
+    },
+    {
+      "pregunta": "¿En qué país visitarías los canales de Ámsterdam?",
+      "correcta": "Países Bajos",
+      "incorrectas": [
+        "Austria",
+        "Alemania",
+        "Bélgica"
+      ],
+      "tema": "países",
+      "explicacion": "En Países Bajos puedes visitar los canales de Ámsterdam."
+    },
+    {
+      "pregunta": "¿En qué país visitarías los palacios de Viena?",
+      "correcta": "Austria",
+      "incorrectas": [
+        "Bélgica",
+        "Países Bajos",
+        "Alemania"
+      ],
+      "tema": "países",
+      "explicacion": "En Austria puedes visitar los palacios de Viena."
+    },
+    {
+      "pregunta": "¿En qué país visitarías los mercados de Marrakech?",
+      "correcta": "Marruecos",
+      "incorrectas": [
+        "Sudáfrica",
+        "Egipto",
+        "Kenia"
+      ],
+      "tema": "países",
+      "explicacion": "En Marruecos puedes visitar los mercados de Marrakech."
+    },
+    {
+      "pregunta": "¿En qué país visitarías los templos de Luxor?",
+      "correcta": "Egipto",
+      "incorrectas": [
+        "Kenia",
+        "Sudáfrica",
+        "Marruecos"
+      ],
+      "tema": "países",
+      "explicacion": "En Egipto puedes visitar los templos de Luxor."
+    },
+    {
+      "pregunta": "¿En qué país visitarías el parque nacional de Nairobi?",
+      "correcta": "Kenia",
+      "incorrectas": [
+        "Marruecos",
+        "Egipto",
+        "Sudáfrica"
+      ],
+      "tema": "países",
+      "explicacion": "En Kenia puedes visitar el parque nacional de Nairobi."
+    },
+    {
+      "pregunta": "¿En qué país visitarías la montaña de la Mesa en Ciudad del Cabo?",
+      "correcta": "Sudáfrica",
+      "incorrectas": [
+        "Marruecos",
+        "Egipto",
+        "Kenia"
+      ],
+      "tema": "países",
+      "explicacion": "En Sudáfrica puedes visitar la montaña de la Mesa en Ciudad del Cabo."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene el parque Güell?",
+      "correcta": "Barcelona",
+      "incorrectas": [
+        "Bilbao",
+        "Valencia",
+        "Madrid"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Barcelona tiene el parque Güell."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene el Museo del Prado?",
+      "correcta": "Madrid",
+      "incorrectas": [
+        "Barcelona",
+        "Valencia",
+        "Bilbao"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Madrid tiene el Museo del Prado."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene la Ciudad de las Artes y las Ciencias?",
+      "correcta": "Valencia",
+      "incorrectas": [
+        "Bilbao",
+        "Madrid",
+        "Barcelona"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Valencia tiene la Ciudad de las Artes y las Ciencias."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene el museo Guggenheim junto a la ría?",
+      "correcta": "Bilbao",
+      "incorrectas": [
+        "Valencia",
+        "Barcelona",
+        "Madrid"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Bilbao tiene el museo Guggenheim junto a la ría."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene un antiguo puente romano sobre el Guadalquivir junto a la Mezquita-Catedral?",
+      "correcta": "Córdoba",
+      "incorrectas": [
+        "Sevilla",
+        "Zaragoza",
+        "A Coruña"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Córdoba tiene un antiguo puente romano sobre el Guadalquivir junto a la Mezquita-Catedral."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene la Torre del Oro?",
+      "correcta": "Sevilla",
+      "incorrectas": [
+        "A Coruña",
+        "Córdoba",
+        "Zaragoza"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Sevilla tiene la Torre del Oro."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene el palacio de la Aljafería?",
+      "correcta": "Zaragoza",
+      "incorrectas": [
+        "A Coruña",
+        "Sevilla",
+        "Córdoba"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Zaragoza tiene el palacio de la Aljafería."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene el faro llamado Torre de Hércules?",
+      "correcta": "A Coruña",
+      "incorrectas": [
+        "Córdoba",
+        "Sevilla",
+        "Zaragoza"
+      ],
+      "tema": "ciudades",
+      "explicacion": "A Coruña tiene el faro llamado Torre de Hércules."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene la playa de la Concha?",
+      "correcta": "San Sebastián",
+      "incorrectas": [
+        "Pamplona",
+        "Santander",
+        "Vitoria-Gasteiz"
+      ],
+      "tema": "ciudades",
+      "explicacion": "San Sebastián tiene la playa de la Concha."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene la plaza del Castillo en la capital de Navarra?",
+      "correcta": "Pamplona",
+      "incorrectas": [
+        "San Sebastián",
+        "Santander",
+        "Vitoria-Gasteiz"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Pamplona tiene la plaza del Castillo en la capital de Navarra."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene el anillo verde de la capital alavesa?",
+      "correcta": "Vitoria-Gasteiz",
+      "incorrectas": [
+        "San Sebastián",
+        "Santander",
+        "Pamplona"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Vitoria-Gasteiz tiene el anillo verde de la capital alavesa."
+    },
+    {
+      "pregunta": "¿Qué ciudad española tiene las playas del Sardinero?",
+      "correcta": "Santander",
+      "incorrectas": [
+        "San Sebastián",
+        "Pamplona",
+        "Vitoria-Gasteiz"
+      ],
+      "tema": "ciudades",
+      "explicacion": "Santander tiene las playas del Sardinero."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Allí se encuentra el río Nilo.",
+      "correcta": "África",
+      "incorrectas": [
+        "Europa",
+        "Asia",
+        "América"
+      ],
+      "tema": "continentes",
+      "explicacion": "África. Allí se encuentra el río Nilo."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Allí se eleva la cordillera del Himalaya.",
+      "correcta": "Asia",
+      "incorrectas": [
+        "África",
+        "América",
+        "Europa"
+      ],
+      "tema": "continentes",
+      "explicacion": "Asia. Allí se eleva la cordillera del Himalaya."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Allí se encuentran los Alpes.",
+      "correcta": "Europa",
+      "incorrectas": [
+        "África",
+        "América",
+        "Asia"
+      ],
+      "tema": "continentes",
+      "explicacion": "Europa. Allí se encuentran los Alpes."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Allí se extiende la cordillera de los Andes.",
+      "correcta": "América",
+      "incorrectas": [
+        "África",
+        "Asia",
+        "Europa"
+      ],
+      "tema": "continentes",
+      "explicacion": "América. Allí se extiende la cordillera de los Andes."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Contiene el polo sur.",
+      "correcta": "Antártida",
+      "incorrectas": [
+        "Islandia",
+        "Australia",
+        "Groenlandia"
+      ],
+      "tema": "islas",
+      "explicacion": "Antártida. Contiene el polo sur."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Es una gran isla cubierta de hielo al noreste de Canadá.",
+      "correcta": "Groenlandia",
+      "incorrectas": [
+        "Islandia",
+        "Antártida",
+        "Australia"
+      ],
+      "tema": "islas",
+      "explicacion": "Groenlandia. Es una gran isla cubierta de hielo al noreste de Canadá."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Su capital es Canberra.",
+      "correcta": "Australia",
+      "incorrectas": [
+        "Antártida",
+        "Islandia",
+        "Groenlandia"
+      ],
+      "tema": "islas",
+      "explicacion": "Australia. Su capital es Canberra."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Es una isla volcánica cuya capital es Reikiavik.",
+      "correcta": "Islandia",
+      "incorrectas": [
+        "Antártida",
+        "Groenlandia",
+        "Australia"
+      ],
+      "tema": "islas",
+      "explicacion": "Islandia. Es una isla volcánica cuya capital es Reikiavik."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Baña las costas de la India y Madagascar.",
+      "correcta": "Océano Índico",
+      "incorrectas": [
+        "Océano Atlántico",
+        "Océano Ártico",
+        "Océano Pacífico"
+      ],
+      "tema": "océanos",
+      "explicacion": "Océano Índico. Baña las costas de la India y Madagascar."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? El polo norte está en sus aguas heladas.",
+      "correcta": "Océano Ártico",
+      "incorrectas": [
+        "Océano Pacífico",
+        "Océano Índico",
+        "Océano Atlántico"
+      ],
+      "tema": "océanos",
+      "explicacion": "Océano Ártico. El polo norte está en sus aguas heladas."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Separa Japón de California.",
+      "correcta": "Océano Pacífico",
+      "incorrectas": [
+        "Océano Índico",
+        "Océano Ártico",
+        "Océano Atlántico"
+      ],
+      "tema": "océanos",
+      "explicacion": "Océano Pacífico. Separa Japón de California."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Para navegar de Lisboa a Nueva York cruzas este océano.",
+      "correcta": "Océano Atlántico",
+      "incorrectas": [
+        "Océano Pacífico",
+        "Océano Ártico",
+        "Océano Índico"
+      ],
+      "tema": "océanos",
+      "explicacion": "Océano Atlántico. Para navegar de Lisboa a Nueva York cruzas este océano."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Baña la costa de Asturias.",
+      "correcta": "Mar Cantábrico",
+      "incorrectas": [
+        "Mar Negro",
+        "Mar Caribe",
+        "Mar Rojo"
+      ],
+      "tema": "mares",
+      "explicacion": "Mar Cantábrico. Baña la costa de Asturias."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Separa el noreste de África de la península arábiga.",
+      "correcta": "Mar Rojo",
+      "incorrectas": [
+        "Mar Caribe",
+        "Mar Negro",
+        "Mar Cantábrico"
+      ],
+      "tema": "mares",
+      "explicacion": "Mar Rojo. Separa el noreste de África de la península arábiga."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Baña las playas del sur de Cuba.",
+      "correcta": "Mar Caribe",
+      "incorrectas": [
+        "Mar Negro",
+        "Mar Rojo",
+        "Mar Cantábrico"
+      ],
+      "tema": "mares",
+      "explicacion": "Mar Caribe. Baña las playas del sur de Cuba."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Baña el norte de Turquía.",
+      "correcta": "Mar Negro",
+      "incorrectas": [
+        "Mar Cantábrico",
+        "Mar Caribe",
+        "Mar Rojo"
+      ],
+      "tema": "mares",
+      "explicacion": "Mar Negro. Baña el norte de Turquía."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Pasa por Toledo y llega al mar junto a Lisboa.",
+      "correcta": "Tajo",
+      "incorrectas": [
+        "Miño",
+        "Duero",
+        "Bidasoa"
+      ],
+      "tema": "ríos",
+      "explicacion": "Tajo. Pasa por Toledo y llega al mar junto a Lisboa."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Atraviesa la ciudad de Oporto.",
+      "correcta": "Duero",
+      "incorrectas": [
+        "Miño",
+        "Bidasoa",
+        "Tajo"
+      ],
+      "tema": "ríos",
+      "explicacion": "Duero. Atraviesa la ciudad de Oporto."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Forma parte de la frontera entre Irun y Francia.",
+      "correcta": "Bidasoa",
+      "incorrectas": [
+        "Tajo",
+        "Miño",
+        "Duero"
+      ],
+      "tema": "ríos",
+      "explicacion": "Bidasoa. Forma parte de la frontera entre Irun y Francia."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Su último tramo separa Galicia y Portugal.",
+      "correcta": "Miño",
+      "incorrectas": [
+        "Bidasoa",
+        "Duero",
+        "Tajo"
+      ],
+      "tema": "ríos",
+      "explicacion": "Miño. Su último tramo separa Galicia y Portugal."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? Es la isla donde está Palma, capital balear.",
+      "correcta": "Mallorca",
+      "incorrectas": [
+        "Menorca",
+        "Gran Canaria",
+        "Tenerife"
+      ],
+      "tema": "islas",
+      "explicacion": "Mallorca. Es la isla donde está Palma, capital balear."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? En esta isla se alza el Teide.",
+      "correcta": "Tenerife",
+      "incorrectas": [
+        "Gran Canaria",
+        "Mallorca",
+        "Menorca"
+      ],
+      "tema": "islas",
+      "explicacion": "Tenerife. En esta isla se alza el Teide."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? En esta isla balear está Mahón.",
+      "correcta": "Menorca",
+      "incorrectas": [
+        "Gran Canaria",
+        "Tenerife",
+        "Mallorca"
+      ],
+      "tema": "islas",
+      "explicacion": "Menorca. En esta isla balear está Mahón."
+    },
+    {
+      "pregunta": "¿Qué lugar identificarías por esta pista? En esta isla canaria están las dunas de Maspalomas.",
+      "correcta": "Gran Canaria",
+      "incorrectas": [
+        "Tenerife",
+        "Menorca",
+        "Mallorca"
+      ],
+      "tema": "islas",
+      "explicacion": "Gran Canaria. En esta isla canaria están las dunas de Maspalomas."
+    },
+    {
+      "pregunta": "¿Cuál es el punto cardinal por donde sale el Sol en los equinoccios?",
+      "correcta": "El este",
+      "incorrectas": [
+        "El oeste",
+        "El norte",
+        "El sur"
+      ],
+      "tema": "orientación",
+      "explicacion": "El punto cardinal por donde sale el Sol en los equinoccios se llama este."
+    },
+    {
+      "pregunta": "¿Cuál es el lado izquierdo en un mapa con el norte arriba?",
+      "correcta": "El oeste",
+      "incorrectas": [
+        "El norte",
+        "El este",
+        "El sur"
+      ],
+      "tema": "orientación",
+      "explicacion": "El lado izquierdo en un mapa con el norte arriba se llama oeste."
+    },
+    {
+      "pregunta": "¿Cuál es el punto cardinal opuesto al norte?",
+      "correcta": "El sur",
+      "incorrectas": [
+        "El oeste",
+        "El norte",
+        "El este"
+      ],
+      "tema": "orientación",
+      "explicacion": "El punto cardinal opuesto al norte se llama sur."
+    },
+    {
+      "pregunta": "¿Cuál es el polo geográfico que queda en el Ártico?",
+      "correcta": "El norte",
+      "incorrectas": [
+        "El oeste",
+        "El este",
+        "El sur"
+      ],
+      "tema": "orientación",
+      "explicacion": "El polo geográfico que queda en el Ártico se llama norte."
+    },
+    {
+      "pregunta": "¿Cuál es la línea imaginaria que separa los hemisferios norte y sur?",
+      "correcta": "El ecuador",
+      "incorrectas": [
+        "El horizonte",
+        "El eje terrestre",
+        "El meridiano cero"
+      ],
+      "tema": "orientación",
+      "explicacion": "La línea imaginaria que separa los hemisferios norte y sur se llama ecuador."
+    },
+    {
+      "pregunta": "¿Cuál es la línea donde parece que se juntan el cielo y el mar?",
+      "correcta": "El horizonte",
+      "incorrectas": [
+        "El eje terrestre",
+        "El ecuador",
+        "El meridiano cero"
+      ],
+      "tema": "orientación",
+      "explicacion": "La línea donde parece que se juntan el cielo y el mar se llama horizonte."
+    },
+    {
+      "pregunta": "¿Cuál es la línea imaginaria que pasa por Greenwich de polo a polo?",
+      "correcta": "El meridiano cero",
+      "incorrectas": [
+        "El eje terrestre",
+        "El ecuador",
+        "El horizonte"
+      ],
+      "tema": "orientación",
+      "explicacion": "La línea imaginaria que pasa por Greenwich de polo a polo se llama meridiano cero."
+    },
+    {
+      "pregunta": "¿Cuál es la línea imaginaria sobre la que gira nuestro planeta?",
+      "correcta": "El eje terrestre",
+      "incorrectas": [
+        "El horizonte",
+        "El ecuador",
+        "El meridiano cero"
+      ],
+      "tema": "orientación",
+      "explicacion": "La línea imaginaria sobre la que gira nuestro planeta se llama eje terrestre."
+    },
+    {
+      "pregunta": "¿Cuál es la representación de la Tierra en forma de bola?",
+      "correcta": "El globo terráqueo",
+      "incorrectas": [
+        "El mapa físico",
+        "El mapa político",
+        "El callejero"
+      ],
+      "tema": "mapas",
+      "explicacion": "La representación de la Tierra en forma de bola se llama globo terráqueo."
+    },
+    {
+      "pregunta": "¿Cuál es el plano con los nombres de las calles de una ciudad?",
+      "correcta": "El callejero",
+      "incorrectas": [
+        "El mapa político",
+        "El globo terráqueo",
+        "El mapa físico"
+      ],
+      "tema": "mapas",
+      "explicacion": "El plano con los nombres de las calles de una ciudad se llama callejero."
+    },
+    {
+      "pregunta": "¿Cuál es el mapa que destaca fronteras de países?",
+      "correcta": "El mapa político",
+      "incorrectas": [
+        "El mapa físico",
+        "El globo terráqueo",
+        "El callejero"
+      ],
+      "tema": "mapas",
+      "explicacion": "El mapa que destaca fronteras de países se llama mapa político."
+    },
+    {
+      "pregunta": "¿Cuál es el mapa que destaca montañas y llanuras?",
+      "correcta": "El mapa físico",
+      "incorrectas": [
+        "El mapa político",
+        "El callejero",
+        "El globo terráqueo"
+      ],
+      "tema": "mapas",
+      "explicacion": "El mapa que destaca montañas y llanuras se llama mapa físico."
+    },
+    {
+      "pregunta": "¿Cómo se llama una figura plana cerrada con cinco lados rectos?",
+      "correcta": "Un pentágono",
+      "incorrectas": [
+        "Un círculo",
+        "Un decágono",
+        "Un octógono"
+      ],
+      "tema": "geometría",
+      "explicacion": "Una figura plana cerrada con cinco lados rectos se llama pentágono."
+    },
+    {
+      "pregunta": "¿Cómo se llama un polígono de ocho lados?",
+      "correcta": "Un octógono",
+      "incorrectas": [
+        "Un círculo",
+        "Un decágono",
+        "Un pentágono"
+      ],
+      "tema": "geometría",
+      "explicacion": "Un polígono de ocho lados se llama octógono."
+    },
+    {
+      "pregunta": "¿Cómo se llama un polígono de diez lados?",
+      "correcta": "Un decágono",
+      "incorrectas": [
+        "Un círculo",
+        "Un pentágono",
+        "Un octógono"
+      ],
+      "tema": "geometría",
+      "explicacion": "Un polígono de diez lados se llama decágono."
+    },
+    {
+      "pregunta": "¿Cómo se llama una figura plana que incluye el interior de una circunferencia?",
+      "correcta": "Un círculo",
+      "incorrectas": [
+        "Un octógono",
+        "Un decágono",
+        "Un pentágono"
+      ],
+      "tema": "geometría",
+      "explicacion": "Una figura plana que incluye el interior de una circunferencia se llama círculo."
+    },
+    {
+      "pregunta": "¿Cómo se llama el cuerpo geométrico con forma de pelota?",
+      "correcta": "Una esfera",
+      "incorrectas": [
+        "Un cilindro",
+        "Un cubo",
+        "Un cono"
+      ],
+      "tema": "geometría",
+      "explicacion": "El cuerpo geométrico con forma de pelota se llama esfera."
+    },
+    {
+      "pregunta": "¿Cómo se llama la forma geométrica de una lata con dos bases circulares?",
+      "correcta": "Un cilindro",
+      "incorrectas": [
+        "Una esfera",
+        "Un cubo",
+        "Un cono"
+      ],
+      "tema": "geometría",
+      "explicacion": "La forma geométrica de una lata con dos bases circulares se llama cilindro."
+    },
+    {
+      "pregunta": "¿Cómo se llama la forma geométrica de un cucurucho acabado en punta?",
+      "correcta": "Un cono",
+      "incorrectas": [
+        "Un cilindro",
+        "Un cubo",
+        "Una esfera"
+      ],
+      "tema": "geometría",
+      "explicacion": "La forma geométrica de un cucurucho acabado en punta se llama cono."
+    },
+    {
+      "pregunta": "¿Cómo se llama un cuerpo con seis caras cuadradas iguales?",
+      "correcta": "Un cubo",
+      "incorrectas": [
+        "Un cilindro",
+        "Una esfera",
+        "Un cono"
+      ],
+      "tema": "geometría",
+      "explicacion": "Un cuerpo con seis caras cuadradas iguales se llama cubo."
+    },
+    {
+      "pregunta": "¿Cómo se llama el punto donde se juntan dos lados de un triángulo?",
+      "correcta": "El vértice",
+      "incorrectas": [
+        "El radio",
+        "El perímetro",
+        "La diagonal"
+      ],
+      "tema": "geometría",
+      "explicacion": "El punto donde se juntan dos lados de un triángulo se llama vértice."
+    },
+    {
+      "pregunta": "¿Cómo se llama la suma de las longitudes de todos los lados de un polígono?",
+      "correcta": "El perímetro",
+      "incorrectas": [
+        "El vértice",
+        "El radio",
+        "La diagonal"
+      ],
+      "tema": "geometría",
+      "explicacion": "La suma de las longitudes de todos los lados de un polígono se llama perímetro."
+    },
+    {
+      "pregunta": "¿Cómo se llama la línea recta que une dos esquinas opuestas de un cuadrado?",
+      "correcta": "La diagonal",
+      "incorrectas": [
+        "El radio",
+        "El vértice",
+        "El perímetro"
+      ],
+      "tema": "geometría",
+      "explicacion": "La línea recta que une dos esquinas opuestas de un cuadrado se llama diagonal."
+    },
+    {
+      "pregunta": "¿Cómo se llama el segmento que une el centro del círculo con su borde?",
+      "correcta": "El radio",
+      "incorrectas": [
+        "El vértice",
+        "El perímetro",
+        "La diagonal"
+      ],
+      "tema": "geometría",
+      "explicacion": "El segmento que une el centro del círculo con su borde se llama radio."
+    },
+    {
+      "pregunta": "¿Cómo se llama un grupo de doce huevos?",
+      "correcta": "Una docena",
+      "incorrectas": [
+        "Una decena",
+        "Un centenar",
+        "Un millar"
+      ],
+      "tema": "cantidades",
+      "explicacion": "Un grupo de doce huevos se llama docena."
+    },
+    {
+      "pregunta": "¿Cómo se llama un grupo de diez unidades?",
+      "correcta": "Una decena",
+      "incorrectas": [
+        "Un centenar",
+        "Una docena",
+        "Un millar"
+      ],
+      "tema": "cantidades",
+      "explicacion": "Un grupo de diez unidades se llama decena."
+    },
+    {
+      "pregunta": "¿Cómo se llama un grupo de cien cosas?",
+      "correcta": "Un centenar",
+      "incorrectas": [
+        "Un millar",
+        "Una decena",
+        "Una docena"
+      ],
+      "tema": "cantidades",
+      "explicacion": "Un grupo de cien cosas se llama centenar."
+    },
+    {
+      "pregunta": "¿Cómo se llama un conjunto de mil unidades?",
+      "correcta": "Un millar",
+      "incorrectas": [
+        "Una decena",
+        "Un centenar",
+        "Una docena"
+      ],
+      "tema": "cantidades",
+      "explicacion": "Un conjunto de mil unidades se llama millar."
+    },
+    {
+      "pregunta": "¿Cómo se llama un periodo de cien años?",
+      "correcta": "Un siglo",
+      "incorrectas": [
+        "Una quincena",
+        "Una década",
+        "Un trimestre"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Un periodo de cien años se llama siglo."
+    },
+    {
+      "pregunta": "¿Cómo se llama un periodo de diez años?",
+      "correcta": "Una década",
+      "incorrectas": [
+        "Un siglo",
+        "Una quincena",
+        "Un trimestre"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Un periodo de diez años se llama década."
+    },
+    {
+      "pregunta": "¿Cómo se llama un periodo de tres meses?",
+      "correcta": "Un trimestre",
+      "incorrectas": [
+        "Una quincena",
+        "Una década",
+        "Un siglo"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Un periodo de tres meses se llama trimestre."
+    },
+    {
+      "pregunta": "¿Cómo se llama un periodo de quince días?",
+      "correcta": "Una quincena",
+      "incorrectas": [
+        "Una década",
+        "Un trimestre",
+        "Un siglo"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Un periodo de quince días se llama quincena."
+    },
+    {
+      "pregunta": "¿Cómo se llama un año que tiene 366 días?",
+      "correcta": "Un año bisiesto",
+      "incorrectas": [
+        "Un lustro",
+        "Un semestre",
+        "Un milenio"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Un año que tiene 366 días se llama año bisiesto."
+    },
+    {
+      "pregunta": "¿Cómo se llama un periodo de seis meses?",
+      "correcta": "Un semestre",
+      "incorrectas": [
+        "Un lustro",
+        "Un año bisiesto",
+        "Un milenio"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Un periodo de seis meses se llama semestre."
+    },
+    {
+      "pregunta": "¿Cómo se llama un periodo de mil años?",
+      "correcta": "Un milenio",
+      "incorrectas": [
+        "Un año bisiesto",
+        "Un lustro",
+        "Un semestre"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Un periodo de mil años se llama milenio."
+    },
+    {
+      "pregunta": "¿Cómo se llama un periodo de cinco años?",
+      "correcta": "Un lustro",
+      "incorrectas": [
+        "Un semestre",
+        "Un milenio",
+        "Un año bisiesto"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Un periodo de cinco años se llama lustro."
+    },
+    {
+      "pregunta": "¿Qué pieza de ajedrez salta en forma de ele?",
+      "correcta": "El caballo",
+      "incorrectas": [
+        "El alfil",
+        "El peón",
+        "La torre"
+      ],
+      "tema": "juegos",
+      "explicacion": "El caballo salta en forma de ele."
+    },
+    {
+      "pregunta": "¿Qué pieza de ajedrez se mueve en línea recta por filas y columnas sin ir en diagonal?",
+      "correcta": "La torre",
+      "incorrectas": [
+        "El peón",
+        "El alfil",
+        "El caballo"
+      ],
+      "tema": "juegos",
+      "explicacion": "La torre se mueve en línea recta por filas y columnas sin ir en diagonal."
+    },
+    {
+      "pregunta": "¿Qué pieza de ajedrez solo avanza en diagonal?",
+      "correcta": "El alfil",
+      "incorrectas": [
+        "El caballo",
+        "El peón",
+        "La torre"
+      ],
+      "tema": "juegos",
+      "explicacion": "El alfil solo avanza en diagonal."
+    },
+    {
+      "pregunta": "¿Qué pieza de ajedrez en su primer movimiento puede avanzar una o dos casillas y luego solo una?",
+      "correcta": "El peón",
+      "incorrectas": [
+        "El alfil",
+        "La torre",
+        "El caballo"
+      ],
+      "tema": "juegos",
+      "explicacion": "El peón en su primer movimiento puede avanzar una o dos casillas y luego solo una."
+    },
+    {
+      "pregunta": "¿Qué juego consiste en llevar cuatro fichas de tu color hasta el centro de un tablero en forma de cruz?",
+      "correcta": "El parchís",
+      "incorrectas": [
+        "El tres en raya",
+        "La oca",
+        "Las damas"
+      ],
+      "tema": "juegos",
+      "explicacion": "El parchís consiste en llevar cuatro fichas de tu color hasta el centro de un tablero en forma de cruz."
+    },
+    {
+      "pregunta": "¿Qué juego te deja saltar de un ave a otra al caer en ciertas casillas?",
+      "correcta": "La oca",
+      "incorrectas": [
+        "El parchís",
+        "Las damas",
+        "El tres en raya"
+      ],
+      "tema": "juegos",
+      "explicacion": "La oca te deja saltar de un ave a otra al caer en ciertas casillas."
+    },
+    {
+      "pregunta": "¿Qué juego permite comer fichas saltando en diagonal sobre ellas?",
+      "correcta": "Las damas",
+      "incorrectas": [
+        "La oca",
+        "El parchís",
+        "El tres en raya"
+      ],
+      "tema": "juegos",
+      "explicacion": "Las damas permite comer fichas saltando en diagonal sobre ellas."
+    },
+    {
+      "pregunta": "¿Qué juego consiste en alinear tres símbolos en nueve casillas?",
+      "correcta": "El tres en raya",
+      "incorrectas": [
+        "Las damas",
+        "El parchís",
+        "La oca"
+      ],
+      "tema": "juegos",
+      "explicacion": "El tres en raya consiste en alinear tres símbolos en nueve casillas."
+    },
+    {
+      "pregunta": "¿Qué juego empieza con alguien contando mientras los demás buscan dónde ocultarse?",
+      "correcta": "El escondite",
+      "incorrectas": [
+        "El pañuelo",
+        "La rayuela",
+        "La gallinita ciega"
+      ],
+      "tema": "juegos",
+      "explicacion": "El escondite empieza con alguien contando mientras los demás buscan dónde ocultarse."
+    },
+    {
+      "pregunta": "¿Qué juego se juega saltando a la pata coja en casillas numeradas en el suelo?",
+      "correcta": "La rayuela",
+      "incorrectas": [
+        "La gallinita ciega",
+        "El pañuelo",
+        "El escondite"
+      ],
+      "tema": "juegos",
+      "explicacion": "La rayuela se juega saltando a la pata coja en casillas numeradas en el suelo."
+    },
+    {
+      "pregunta": "¿Qué juego enfrenta a dos equipos que corren a coger una tela al oír su número?",
+      "correcta": "El pañuelo",
+      "incorrectas": [
+        "El escondite",
+        "La rayuela",
+        "La gallinita ciega"
+      ],
+      "tema": "juegos",
+      "explicacion": "El pañuelo enfrenta a dos equipos que corren a coger una tela al oír su número."
+    },
+    {
+      "pregunta": "¿Qué juego consiste en reconocer a alguien con los ojos vendados?",
+      "correcta": "La gallinita ciega",
+      "incorrectas": [
+        "La rayuela",
+        "El pañuelo",
+        "El escondite"
+      ],
+      "tema": "juegos",
+      "explicacion": "La gallinita ciega consiste en reconocer a alguien con los ojos vendados."
+    },
+    {
+      "pregunta": "¿Qué invento permitió hacer muchas copias de libros con tipos y tinta?",
+      "correcta": "La imprenta",
+      "incorrectas": [
+        "La máquina de vapor",
+        "El telégrafo",
+        "El fonógrafo"
+      ],
+      "tema": "inventos",
+      "explicacion": "La imprenta permitió hacer muchas copias de libros con tipos y tinta."
+    },
+    {
+      "pregunta": "¿Qué invento permitía enviar mensajes mediante señales como puntos y rayas por un cable?",
+      "correcta": "El telégrafo",
+      "incorrectas": [
+        "El fonógrafo",
+        "La imprenta",
+        "La máquina de vapor"
+      ],
+      "tema": "inventos",
+      "explicacion": "El telégrafo permitía enviar mensajes mediante señales como puntos y rayas por un cable."
+    },
+    {
+      "pregunta": "¿Qué invento permitía grabar sonidos en cilindros?",
+      "correcta": "El fonógrafo",
+      "incorrectas": [
+        "La imprenta",
+        "La máquina de vapor",
+        "El telégrafo"
+      ],
+      "tema": "inventos",
+      "explicacion": "El fonógrafo permitía grabar sonidos en cilindros."
+    },
+    {
+      "pregunta": "¿Qué invento movía antiguas locomotoras gracias al agua caliente convertida en gas?",
+      "correcta": "La máquina de vapor",
+      "incorrectas": [
+        "La imprenta",
+        "El telégrafo",
+        "El fonógrafo"
+      ],
+      "tema": "inventos",
+      "explicacion": "La máquina de vapor movía antiguas locomotoras gracias al agua caliente convertida en gas."
+    },
+    {
+      "pregunta": "¿Qué invento gira alrededor de un eje para que avance un carro?",
+      "correcta": "La rueda",
+      "incorrectas": [
+        "La rampa",
+        "La palanca",
+        "La polea"
+      ],
+      "tema": "máquinas",
+      "explicacion": "La rueda gira alrededor de un eje para que avance un carro."
+    },
+    {
+      "pregunta": "¿Qué invento ayuda a levantar un cubo de un pozo con una cuerda sobre una rueda?",
+      "correcta": "La polea",
+      "incorrectas": [
+        "La palanca",
+        "La rampa",
+        "La rueda"
+      ],
+      "tema": "máquinas",
+      "explicacion": "La polea ayuda a levantar un cubo de un pozo con una cuerda sobre una rueda."
+    },
+    {
+      "pregunta": "¿Qué invento permite subir una carga por una pendiente en vez de levantarla en vertical?",
+      "correcta": "La rampa",
+      "incorrectas": [
+        "La rueda",
+        "La polea",
+        "La palanca"
+      ],
+      "tema": "máquinas",
+      "explicacion": "La rampa permite subir una carga por una pendiente en vez de levantarla en vertical."
+    },
+    {
+      "pregunta": "¿Qué invento es una barra que gira sobre un apoyo como un balancín?",
+      "correcta": "La palanca",
+      "incorrectas": [
+        "La rampa",
+        "La rueda",
+        "La polea"
+      ],
+      "tema": "máquinas",
+      "explicacion": "La palanca es una barra que gira sobre un apoyo como un balancín."
+    },
+    {
+      "pregunta": "¿Qué invento permite escuchar emisoras sin ver imágenes?",
+      "correcta": "La radio",
+      "incorrectas": [
+        "La televisión",
+        "El proyector",
+        "La calculadora"
+      ],
+      "tema": "tecnología",
+      "explicacion": "La radio permite escuchar emisoras sin ver imágenes."
+    },
+    {
+      "pregunta": "¿Qué invento permite ver y oír canales desde el sofá?",
+      "correcta": "La televisión",
+      "incorrectas": [
+        "La calculadora",
+        "La radio",
+        "El proyector"
+      ],
+      "tema": "tecnología",
+      "explicacion": "La televisión permite ver y oír canales desde el sofá."
+    },
+    {
+      "pregunta": "¿Qué invento resuelve operaciones al pulsar teclas de números y signos?",
+      "correcta": "La calculadora",
+      "incorrectas": [
+        "La radio",
+        "El proyector",
+        "La televisión"
+      ],
+      "tema": "tecnología",
+      "explicacion": "La calculadora resuelve operaciones al pulsar teclas de números y signos."
+    },
+    {
+      "pregunta": "¿Qué invento lanza una imagen ampliada sobre una pared?",
+      "correcta": "El proyector",
+      "incorrectas": [
+        "La calculadora",
+        "La radio",
+        "La televisión"
+      ],
+      "tema": "tecnología",
+      "explicacion": "El proyector lanza una imagen ampliada sobre una pared."
+    },
+    {
+      "pregunta": "¿Quién estudia pueblos antiguos a partir de objetos y ruinas?",
+      "correcta": "Una arqueóloga",
+      "incorrectas": [
+        "Una geóloga",
+        "Una oceanógrafa",
+        "Una meteoróloga"
+      ],
+      "tema": "profesiones",
+      "explicacion": "Una arqueóloga estudia pueblos antiguos a partir de objetos y ruinas."
+    },
+    {
+      "pregunta": "¿Quién investiga las rocas y su origen?",
+      "correcta": "Una geóloga",
+      "incorrectas": [
+        "Una arqueóloga",
+        "Una oceanógrafa",
+        "Una meteoróloga"
+      ],
+      "tema": "profesiones",
+      "explicacion": "Una geóloga investiga las rocas y su origen."
+    },
+    {
+      "pregunta": "¿Quién estudia la atmósfera para pronosticar el tiempo?",
+      "correcta": "Una meteoróloga",
+      "incorrectas": [
+        "Una geóloga",
+        "Una arqueóloga",
+        "Una oceanógrafa"
+      ],
+      "tema": "profesiones",
+      "explicacion": "Una meteoróloga estudia la atmósfera para pronosticar el tiempo."
+    },
+    {
+      "pregunta": "¿Quién investiga los mares y sus corrientes?",
+      "correcta": "Una oceanógrafa",
+      "incorrectas": [
+        "Una geóloga",
+        "Una arqueóloga",
+        "Una meteoróloga"
+      ],
+      "tema": "profesiones",
+      "explicacion": "Una oceanógrafa investiga los mares y sus corrientes."
+    },
+    {
+      "pregunta": "¿Quién escribe las escenas y diálogos de una película?",
+      "correcta": "Un guionista",
+      "incorrectas": [
+        "Un actor",
+        "Un montador",
+        "Un especialista de sonido"
+      ],
+      "tema": "cine",
+      "explicacion": "Un guionista escribe las escenas y diálogos de una película."
+    },
+    {
+      "pregunta": "¿Quién interpreta a un personaje ante las cámaras?",
+      "correcta": "Un actor",
+      "incorrectas": [
+        "Un guionista",
+        "Un montador",
+        "Un especialista de sonido"
+      ],
+      "tema": "cine",
+      "explicacion": "Un actor interpreta a un personaje ante las cámaras."
+    },
+    {
+      "pregunta": "¿Quién une las escenas grabadas para formar la película?",
+      "correcta": "Un montador",
+      "incorrectas": [
+        "Un guionista",
+        "Un especialista de sonido",
+        "Un actor"
+      ],
+      "tema": "cine",
+      "explicacion": "Un montador une las escenas grabadas para formar la película."
+    },
+    {
+      "pregunta": "¿Quién se encarga de grabar los ruidos y las voces del rodaje?",
+      "correcta": "Un especialista de sonido",
+      "incorrectas": [
+        "Un guionista",
+        "Un montador",
+        "Un actor"
+      ],
+      "tema": "cine",
+      "explicacion": "Un especialista de sonido se encarga de grabar los ruidos y las voces del rodaje."
+    },
+    {
+      "pregunta": "¿Quién escribe un cuento original?",
+      "correcta": "Una autora",
+      "incorrectas": [
+        "Una correctora",
+        "Una librera",
+        "Una bibliotecaria"
+      ],
+      "tema": "libros",
+      "explicacion": "Una autora escribe un cuento original."
+    },
+    {
+      "pregunta": "¿Quién revisa las faltas de ortografía antes de imprimir?",
+      "correcta": "Una correctora",
+      "incorrectas": [
+        "Una librera",
+        "Una autora",
+        "Una bibliotecaria"
+      ],
+      "tema": "libros",
+      "explicacion": "Una correctora revisa las faltas de ortografía antes de imprimir."
+    },
+    {
+      "pregunta": "¿Quién vende novelas en su tienda?",
+      "correcta": "Una librera",
+      "incorrectas": [
+        "Una correctora",
+        "Una autora",
+        "Una bibliotecaria"
+      ],
+      "tema": "libros",
+      "explicacion": "Una librera vende novelas en su tienda."
+    },
+    {
+      "pregunta": "¿Quién organiza el préstamo de libros a los lectores?",
+      "correcta": "Una bibliotecaria",
+      "incorrectas": [
+        "Una correctora",
+        "Una librera",
+        "Una autora"
+      ],
+      "tema": "libros",
+      "explicacion": "Una bibliotecaria organiza el préstamo de libros a los lectores."
     }
   ]
 }

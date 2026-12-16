@@ -1,0 +1,223 @@
+{
+  "nivel": 1,
+  "nombre": "Sonidos y rimas",
+  "edad": "5-6",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué palabra rima con «gato»?",
+      "correcta": "Pato",
+      "incorrectas": [
+        "Lobo",
+        "Perro"
+      ],
+      "explicacion": "Al decirlas en voz alta, las dos terminan en «ato»."
+    },
+    {
+      "pregunta": "¿Qué palabra rima con «ratón»?",
+      "correcta": "Botón",
+      "incorrectas": [
+        "Casa",
+        "Papel"
+      ],
+      "explicacion": "Al decirlas en voz alta, las dos terminan en «ón»."
+    },
+    {
+      "pregunta": "¿Qué palabra rima con «campana»?",
+      "correcta": "Manzana",
+      "incorrectas": [
+        "Camino",
+        "Cometa"
+      ],
+      "explicacion": "Al decirlas en voz alta, las dos terminan en «ana»."
+    },
+    {
+      "pregunta": "¿Qué palabra rima con «conejo»?",
+      "correcta": "Espejo",
+      "incorrectas": [
+        "Cuchara",
+        "Caballo"
+      ],
+      "explicacion": "Al decirlas en voz alta, las dos terminan en «ejo»."
+    },
+    {
+      "pregunta": "¿Qué palabra rima con «ardilla»?",
+      "correcta": "Silla",
+      "incorrectas": [
+        "Árbol",
+        "Caracol"
+      ],
+      "explicacion": "Al decirlas en voz alta, las dos terminan en «illa»."
+    },
+    {
+      "pregunta": "¿Qué palabra rima con «sombrero»?",
+      "correcta": "Velero",
+      "incorrectas": [
+        "Gorra",
+        "Mochila"
+      ],
+      "explicacion": "Al decirlas en voz alta, las dos terminan en «ero»."
+    },
+    {
+      "pregunta": "¿Qué palabra rima con «luna»?",
+      "correcta": "Cuna",
+      "incorrectas": [
+        "Lupa",
+        "Lana"
+      ],
+      "explicacion": "Al decirlas en voz alta, las dos terminan en «una»."
+    },
+    {
+      "pregunta": "¿Qué palabra rima con «fresa»?",
+      "correcta": "Mesa",
+      "incorrectas": [
+        "Uva",
+        "Sopa"
+      ],
+      "explicacion": "Al decirlas en voz alta, las dos terminan en «esa»."
+    },
+    {
+      "pregunta": "¿Qué empieza por la misma sílaba que «mango»?",
+      "correcta": "Manta",
+      "incorrectas": [
+        "Molino",
+        "Mono"
+      ],
+      "explicacion": "La primera palmada de las dos palabras suena «man»."
+    },
+    {
+      "pregunta": "¿Qué empieza por la misma sílaba que «pelota»?",
+      "correcta": "Pera",
+      "incorrectas": [
+        "Pato",
+        "Piso"
+      ],
+      "explicacion": "La primera palmada de las dos palabras suena «pe»."
+    },
+    {
+      "pregunta": "¿Qué empieza por la misma sílaba que «camisa»?",
+      "correcta": "Casa",
+      "incorrectas": [
+        "Coche",
+        "Cubo"
+      ],
+      "explicacion": "La primera palmada de las dos palabras suena «ca»."
+    },
+    {
+      "pregunta": "¿Qué empieza por la misma sílaba que «tomate»?",
+      "correcta": "Toro",
+      "incorrectas": [
+        "Tina",
+        "Tela"
+      ],
+      "explicacion": "La primera palmada de las dos palabras suena «to»."
+    },
+    {
+      "pregunta": "¿Qué empieza por la misma sílaba que «pirata»?",
+      "correcta": "Pino",
+      "incorrectas": [
+        "Pato",
+        "Pala"
+      ],
+      "explicacion": "La primera palmada de las dos palabras suena «pi»."
+    },
+    {
+      "pregunta": "¿Qué empieza por la misma sílaba que «sopa»?",
+      "correcta": "Solapa",
+      "incorrectas": [
+        "Silla",
+        "Sapo"
+      ],
+      "explicacion": "La primera palmada de las dos palabras suena «so»."
+    },
+    {
+      "pregunta": "¿Qué empieza por la misma sílaba que «loro»?",
+      "correcta": "Lobo",
+      "incorrectas": [
+        "Luna",
+        "Lima"
+      ],
+      "explicacion": "La primera palmada de las dos palabras suena «lo»."
+    },
+    {
+      "pregunta": "¿Qué empieza por la misma sílaba que «barco»?",
+      "correcta": "Barba",
+      "incorrectas": [
+        "Beso",
+        "Bota"
+      ],
+      "explicacion": "La primera palmada de las dos palabras suena «bar»."
+    },
+    {
+      "pregunta": "Junta estos trozos: «me · sa». ¿Qué palabra sale?",
+      "correcta": "Mesa",
+      "incorrectas": [
+        "Masa",
+        "Misa"
+      ],
+      "explicacion": "Al unirlos sin pausa se oye «mesa»."
+    },
+    {
+      "pregunta": "Junta estos trozos: «ta · za». ¿Qué palabra sale?",
+      "correcta": "Taza",
+      "incorrectas": [
+        "Tiza",
+        "Tapa"
+      ],
+      "explicacion": "Al unirlos sin pausa se oye «taza»."
+    },
+    {
+      "pregunta": "Junta estos trozos: «ca · mi · ón». ¿Qué palabra sale?",
+      "correcta": "Camión",
+      "incorrectas": [
+        "Camino",
+        "Camisa"
+      ],
+      "explicacion": "Al unirlos sin pausa se oye «camión»."
+    },
+    {
+      "pregunta": "Junta estos trozos: «ma · le · ta». ¿Qué palabra sale?",
+      "correcta": "Maleta",
+      "incorrectas": [
+        "Manta",
+        "Moneda"
+      ],
+      "explicacion": "Al unirlos sin pausa se oye «maleta»."
+    },
+    {
+      "pregunta": "Junta estos trozos: «pa · lo · ma». ¿Qué palabra sale?",
+      "correcta": "Paloma",
+      "incorrectas": [
+        "Palmera",
+        "Pelota"
+      ],
+      "explicacion": "Al unirlos sin pausa se oye «paloma»."
+    },
+    {
+      "pregunta": "Junta estos trozos: «bo · ta». ¿Qué palabra sale?",
+      "correcta": "Bota",
+      "incorrectas": [
+        "Bata",
+        "Boca"
+      ],
+      "explicacion": "Al unirlos sin pausa se oye «bota»."
+    },
+    {
+      "pregunta": "Junta estos trozos: «mo · chi · la». ¿Qué palabra sale?",
+      "correcta": "Mochila",
+      "incorrectas": [
+        "Molino",
+        "Moneda"
+      ],
+      "explicacion": "Al unirlos sin pausa se oye «mochila»."
+    },
+    {
+      "pregunta": "Junta estos trozos: «co · ci · na». ¿Qué palabra sale?",
+      "correcta": "Cocina",
+      "incorrectas": [
+        "Colina",
+        "Corona"
+      ],
+      "explicacion": "Al unirlos sin pausa se oye «cocina»."
+    }
+  ]
+}

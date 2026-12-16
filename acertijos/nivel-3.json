@@ -11,8 +11,7 @@
         "Las plumas",
         "Depende del día"
       ],
-      "explicacion": "Un kilo es un kilo, sea de lo que sea.",
-      "dibujo": "⚖️"
+      "explicacion": "Un kilo es un kilo, sea de lo que sea."
     },
     {
       "pregunta": "Tienes 3 manzanas en una cesta y sacas 1 para merendar. ¿Cuántas quedan en la cesta?",
@@ -22,8 +21,7 @@
         "1",
         "4"
       ],
-      "explicacion": "Al sacar una de las tres manzanas, quedan dos en la cesta.",
-      "dibujo": "🍎"
+      "explicacion": "Al sacar una de las tres manzanas, quedan dos en la cesta."
     },
     {
       "pregunta": "La mamá de Lucía tiene tres hijas: Ana, Eva y… ¿?",
@@ -33,8 +31,7 @@
         "María",
         "Sara"
       ],
-      "explicacion": "¡Es la mamá de Lucía! La tercera hija es Lucía.",
-      "dibujo": "👧"
+      "explicacion": "¡Es la mamá de Lucía! La tercera hija es Lucía."
     },
     {
       "pregunta": "¿Qué tiene más patas: tres perros o dos arañas?",
@@ -44,8 +41,7 @@
         "Igual",
         "Ninguno"
       ],
-      "explicacion": "3 perros = 12 patas; 2 arañas = 16 patas.",
-      "dibujo": "🕷️"
+      "explicacion": "3 perros = 12 patas; 2 arañas = 16 patas."
     },
     {
       "pregunta": "Un gallo pone un huevo en lo alto de un tejado. ¿Hacia qué lado cae?",
@@ -55,8 +51,7 @@
         "Hacia la izquierda",
         "Se queda arriba"
       ],
-      "explicacion": "¡Los huevos los ponen las gallinas!",
-      "dibujo": "🐓"
+      "explicacion": "¡Los huevos los ponen las gallinas!"
     },
     {
       "pregunta": "Hay 5 pájaros en una rama. Un niño da una palmada y se van volando 2. ¿Cuántos quedan?",
@@ -66,8 +61,7 @@
         "2",
         "0"
       ],
-      "explicacion": "5 − 2 = 3.",
-      "dibujo": "🐦"
+      "explicacion": "5 − 2 = 3."
     },
     {
       "pregunta": "¿Cuántos meses del año tienen al menos 28 días?",
@@ -77,8 +71,7 @@
         "Ninguno",
         "Dos"
       ],
-      "explicacion": "Hasta el mes más corto, febrero, tiene al menos 28 días.",
-      "dibujo": "📅"
+      "explicacion": "Hasta el mes más corto, febrero, tiene al menos 28 días."
     },
     {
       "pregunta": "Pablo es más alto que Ana. Ana es más alta que Leo. ¿Quién es el más bajito?",
@@ -88,8 +81,7 @@
         "Pablo",
         "Son iguales"
       ],
-      "explicacion": "Pablo > Ana > Leo.",
-      "dibujo": "📏"
+      "explicacion": "Pablo > Ana > Leo."
     },
     {
       "pregunta": "Si hoy es lunes, ¿qué día será pasado mañana?",
@@ -99,8 +91,7 @@
         "Jueves",
         "Domingo"
       ],
-      "explicacion": "Lunes → martes (mañana) → miércoles (pasado mañana).",
-      "dibujo": "📆"
+      "explicacion": "Lunes → martes (mañana) → miércoles (pasado mañana)."
     },
     {
       "pregunta": "En una carrera adelantas al segundo. ¿En qué puesto vas?",
@@ -110,8 +101,7 @@
         "Tercero",
         "Último"
       ],
-      "explicacion": "Si adelantas al segundo, te pones en su sitio: segundo.",
-      "dibujo": "🏃"
+      "explicacion": "Si adelantas al segundo, te pones en su sitio: segundo."
     },
     {
       "pregunta": "¿Qué se moja mientras te seca?",
@@ -121,8 +111,7 @@
         "El sol",
         "La ropa"
       ],
-      "explicacion": "La toalla se moja al secarte.",
-      "dibujo": "🧺"
+      "explicacion": "La toalla se moja al secarte."
     },
     {
       "pregunta": "Tengo peldaños por los que subes y bajas, pero yo no me muevo. ¿Qué soy?",
@@ -132,8 +121,7 @@
         "El yoyó",
         "La pelota"
       ],
-      "explicacion": "Los peldaños de una escalera se quedan quietos al pisarlos.",
-      "dibujo": "🪜"
+      "explicacion": "Los peldaños de una escalera se quedan quietos al pisarlos."
     },
     {
       "pregunta": "Un pato delante de dos patos, un pato detrás de dos patos y un pato en medio. ¿Cuántos patos hay?",
@@ -143,8 +131,7 @@
         "4",
         "6"
       ],
-      "explicacion": "Tres patos en fila cumplen todo.",
-      "dibujo": "🦆"
+      "explicacion": "Tres patos en fila cumplen todo."
     },
     {
       "pregunta": "Si una gallina pone 1 huevo cada día, ¿cuántos huevos pone en una semana?",
@@ -154,8 +141,7 @@
         "1",
         "10"
       ],
-      "explicacion": "Una semana tiene 7 días.",
-      "dibujo": "🥚"
+      "explicacion": "Una semana tiene 7 días."
     },
     {
       "pregunta": "Para hacer una tortilla, me cascas antes de batirme. ¿Qué soy?",
@@ -165,8 +151,7 @@
         "Un vaso",
         "Una silla"
       ],
-      "explicacion": "Cascar un huevo permite sacar su contenido para batirlo.",
-      "dibujo": "🍳"
+      "explicacion": "Cascar un huevo permite sacar su contenido para batirlo."
     },
     {
       "pregunta": "Tengo 6 caramelos y los reparto a partes iguales entre 3 amigos. ¿Cuántos le doy a cada uno?",
@@ -176,8 +161,7 @@
         "1",
         "6"
       ],
-      "explicacion": "6 entre 3 son 2.",
-      "dibujo": "🍬"
+      "explicacion": "6 entre 3 son 2."
     },
     {
       "pregunta": "Ana tiene 2 hermanos y 1 hermana. ¿Cuántos hijos tienen sus padres?",
@@ -187,8 +171,7 @@
         "2",
         "5"
       ],
-      "explicacion": "Ana + 2 hermanos + 1 hermana = 4.",
-      "dibujo": "👨‍👩‍👧‍👦"
+      "explicacion": "Ana + 2 hermanos + 1 hermana = 4."
     },
     {
       "pregunta": "¿Qué es lo que cuanto más grande es, menos se ve?",
@@ -198,8 +181,7 @@
         "Un elefante",
         "La luz"
       ],
-      "explicacion": "Cuanta más oscuridad, menos ves.",
-      "dibujo": "🌑"
+      "explicacion": "Cuanta más oscuridad, menos ves."
     },
     {
       "pregunta": "Un tren eléctrico va hacia el norte. ¿Hacia dónde va el humo?",
@@ -209,8 +191,7 @@
         "Al sur",
         "Hacia arriba"
       ],
-      "explicacion": "Los trenes eléctricos no echan humo.",
-      "dibujo": "🚆"
+      "explicacion": "Los trenes eléctricos no echan humo."
     },
     {
       "pregunta": "¿Qué palabra se escribe siempre mal?",
@@ -220,8 +201,7 @@
         "«Error»",
         "«Falta»"
       ],
-      "explicacion": "La palabra «mal» siempre se escribe m-a-l.",
-      "dibujo": "✏️"
+      "explicacion": "La palabra «mal» siempre se escribe m-a-l."
     },
     {
       "pregunta": "Puedes elegir una camiseta roja o azul y un pantalón largo o corto. ¿Cuántos conjuntos distintos puedes formar con una camiseta y un pantalón?",
@@ -1122,6 +1102,1479 @@
         "10"
       ],
       "explicacion": "El menor total ocurre cuando cada bolsa contiene su mínimo de tres cuentas."
+    },
+    {
+      "pregunta": "Hay 3 piratas en círculo. Cada uno saluda solo a su vecino de la derecha. ¿Cuántos saludos se envían?",
+      "correcta": "3",
+      "incorrectas": [
+        "5",
+        "1",
+        "6"
+      ],
+      "explicacion": "Cada participante envía un único saludo.",
+      "tema": "ingenio-0"
+    },
+    {
+      "pregunta": "En un desfile de piratas, Leo tiene 2 delante y 12 detrás. ¿Qué puesto ocupa desde el principio?",
+      "correcta": "3",
+      "incorrectas": [
+        "5",
+        "2",
+        "1"
+      ],
+      "explicacion": "Cuenta los 2 de delante y añade un puesto para Leo.",
+      "tema": "ingenio-1"
+    },
+    {
+      "pregunta": "3 piratas llevan un par de calcetines cada uno. Si todos se quitan un solo calcetín, ¿cuántos quedan puestos en total?",
+      "correcta": "3",
+      "incorrectas": [
+        "1",
+        "5",
+        "2"
+      ],
+      "explicacion": "Queda un calcetín puesto por participante.",
+      "tema": "ingenio-2"
+    },
+    {
+      "pregunta": "Pongo 4 postes en línea y cuelgo una guirnalda entre cada dos postes vecinos. ¿Cuántas guirnaldas uso?",
+      "correcta": "3",
+      "incorrectas": [
+        "2",
+        "1",
+        "4"
+      ],
+      "explicacion": "El primer poste no crea ningún hueco y cada poste nuevo añade uno.",
+      "tema": "ingenio-3"
+    },
+    {
+      "pregunta": "Doblo una hoja por la mitad y hago 3 agujeros separados atravesando las dos capas, lejos del doblez. ¿Cuántos veo al abrir?",
+      "correcta": "6",
+      "incorrectas": [
+        "7",
+        "4",
+        "9"
+      ],
+      "explicacion": "Cada agujero aparece dos veces al abrir la hoja: 3 + 3 = 6.",
+      "tema": "ingenio-4"
+    },
+    {
+      "pregunta": "Una fila de 3 piratas se mira en un espejo. ¿Cuántos piratas de verdad hay entre la fila y su reflejo?",
+      "correcta": "3",
+      "incorrectas": [
+        "2",
+        "4",
+        "6"
+      ],
+      "explicacion": "Los reflejos son imágenes y no añaden participantes reales.",
+      "tema": "ingenio-5"
+    },
+    {
+      "pregunta": "En una caja hay 3 bolas azules y una roja. Sin mirar, ¿cuántas debo sacar como mínimo para estar seguro de tener la roja?",
+      "correcta": "4",
+      "incorrectas": [
+        "6",
+        "5",
+        "2"
+      ],
+      "explicacion": "La roja podría ser la última en salir.",
+      "tema": "ingenio-6"
+    },
+    {
+      "pregunta": "Mi libro empieza en la página 1. Leo desde la página 3 hasta la 5, ambas incluidas. ¿Cuántas páginas leo?",
+      "correcta": "3",
+      "incorrectas": [
+        "5",
+        "1",
+        "2"
+      ],
+      "explicacion": "Cuenta también la primera página, así que suma uno a la diferencia.",
+      "tema": "ingenio-7"
+    },
+    {
+      "pregunta": "3 piratas tardan juntos 2 minutos en cantar una canción. Si otros dos se unen y cantan todos a la vez al mismo ritmo, ¿cuántos minutos dura?",
+      "correcta": "2",
+      "incorrectas": [
+        "1",
+        "0",
+        "4"
+      ],
+      "explicacion": "Añadir voces no cambia el ritmo ni la duración.",
+      "tema": "ingenio-8"
+    },
+    {
+      "pregunta": "La fiesta de los piratas es el lunes. Dos días antes preparan la música y un día después de prepararla decoran. ¿Cuándo decoran?",
+      "correcta": "domingo",
+      "incorrectas": [
+        "sábado",
+        "lunes",
+        "martes"
+      ],
+      "explicacion": "Decoran justo el día anterior al lunes.",
+      "tema": "ingenio-9"
+    },
+    {
+      "pregunta": "Leo esconde una ficha en una de cuatro cajas. Mar comprueba que no está en la amarilla ni en la blanca. Eva abre la morada y está vacía. ¿Qué color queda entre las opciones?",
+      "correcta": "Roja",
+      "incorrectas": [
+        "Morada",
+        "Amarilla",
+        "Blanca"
+      ],
+      "explicacion": "Al descartar tres cajas solo queda la roja.",
+      "tema": "ingenio-10"
+    },
+    {
+      "pregunta": "Leo, Mar y Eva intercambian cromos. Leo da su estrella a Mar, que la cambia con Eva por un sol. ¿Quién acaba con la estrella?",
+      "correcta": "Eva",
+      "incorrectas": [
+        "Leo",
+        "Mar"
+      ],
+      "explicacion": "La estrella pasa de Leo a Mar y termina en manos de Eva.",
+      "tema": "ingenio-11"
+    },
+    {
+      "pregunta": "Hay 4 duendes en círculo. Cada uno saluda solo a su vecino de la derecha. ¿Cuántos saludos se envían?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "7",
+        "2"
+      ],
+      "explicacion": "Cada participante envía un único saludo.",
+      "tema": "ingenio-0"
+    },
+    {
+      "pregunta": "En un desfile de duendes, Eva tiene 3 delante y 11 detrás. ¿Qué puesto ocupa desde el principio?",
+      "correcta": "4",
+      "incorrectas": [
+        "5",
+        "7",
+        "6"
+      ],
+      "explicacion": "Cuenta los 3 de delante y añade un puesto para Eva.",
+      "tema": "ingenio-1"
+    },
+    {
+      "pregunta": "4 duendes llevan un par de calcetines cada uno. Si todos se quitan un solo calcetín, ¿cuántos quedan puestos en total?",
+      "correcta": "4",
+      "incorrectas": [
+        "2",
+        "5",
+        "3"
+      ],
+      "explicacion": "Queda un calcetín puesto por participante.",
+      "tema": "ingenio-2"
+    },
+    {
+      "pregunta": "Pongo 5 postes en línea y cuelgo una guirnalda entre cada dos postes vecinos. ¿Cuántas guirnaldas uso?",
+      "correcta": "4",
+      "incorrectas": [
+        "5",
+        "6",
+        "2"
+      ],
+      "explicacion": "El primer poste no crea ningún hueco y cada poste nuevo añade uno.",
+      "tema": "ingenio-3"
+    },
+    {
+      "pregunta": "Doblo una hoja por la mitad y hago 4 agujeros separados atravesando las dos capas, lejos del doblez. ¿Cuántos veo al abrir?",
+      "correcta": "8",
+      "incorrectas": [
+        "10",
+        "6",
+        "11"
+      ],
+      "explicacion": "Cada agujero aparece dos veces al abrir la hoja: 4 + 4 = 8.",
+      "tema": "ingenio-4"
+    },
+    {
+      "pregunta": "Una fila de 4 duendes se mira en un espejo. ¿Cuántos duendes de verdad hay entre la fila y su reflejo?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "5",
+        "2"
+      ],
+      "explicacion": "Los reflejos son imágenes y no añaden participantes reales.",
+      "tema": "ingenio-5"
+    },
+    {
+      "pregunta": "En una caja hay 4 bolas azules y una roja. Sin mirar, ¿cuántas debo sacar como mínimo para estar seguro de tener la roja?",
+      "correcta": "5",
+      "incorrectas": [
+        "6",
+        "7",
+        "3"
+      ],
+      "explicacion": "La roja podría ser la última en salir.",
+      "tema": "ingenio-6"
+    },
+    {
+      "pregunta": "Mi libro empieza en la página 1. Leo desde la página 4 hasta la 7, ambas incluidas. ¿Cuántas páginas leo?",
+      "correcta": "4",
+      "incorrectas": [
+        "7",
+        "3",
+        "5"
+      ],
+      "explicacion": "Cuenta también la primera página, así que suma uno a la diferencia.",
+      "tema": "ingenio-7"
+    },
+    {
+      "pregunta": "4 duendes tardan juntos 3 minutos en cantar una canción. Si otros dos se unen y cantan todos a la vez al mismo ritmo, ¿cuántos minutos dura?",
+      "correcta": "3",
+      "incorrectas": [
+        "1",
+        "5",
+        "6"
+      ],
+      "explicacion": "Añadir voces no cambia el ritmo ni la duración.",
+      "tema": "ingenio-8"
+    },
+    {
+      "pregunta": "La fiesta de los duendes es el martes. Dos días antes preparan la música y un día después de prepararla decoran. ¿Cuándo decoran?",
+      "correcta": "lunes",
+      "incorrectas": [
+        "domingo",
+        "martes",
+        "miércoles"
+      ],
+      "explicacion": "Decoran justo el día anterior al martes.",
+      "tema": "ingenio-9"
+    },
+    {
+      "pregunta": "Eva esconde una ficha en una de cuatro cajas. Ana comprueba que no está en la verde ni en la azul. Sol abre la amarilla y está vacía. ¿Qué color queda entre las opciones?",
+      "correcta": "Negra",
+      "incorrectas": [
+        "Amarilla",
+        "Verde",
+        "Azul"
+      ],
+      "explicacion": "Al descartar tres cajas solo queda la negra.",
+      "tema": "ingenio-10"
+    },
+    {
+      "pregunta": "Eva, Ana y Sol intercambian cromos. Eva da su estrella a Ana, que la cambia con Sol por un sol. ¿Quién acaba con la estrella?",
+      "correcta": "Sol",
+      "incorrectas": [
+        "Eva",
+        "Ana"
+      ],
+      "explicacion": "La estrella pasa de Eva a Ana y termina en manos de Sol.",
+      "tema": "ingenio-11"
+    },
+    {
+      "pregunta": "Hay 5 osos en círculo. Cada uno saluda solo a su vecino de la derecha. ¿Cuántos saludos se envían?",
+      "correcta": "5",
+      "incorrectas": [
+        "7",
+        "4",
+        "6"
+      ],
+      "explicacion": "Cada participante envía un único saludo.",
+      "tema": "ingenio-0"
+    },
+    {
+      "pregunta": "En un desfile de osos, Ada tiene 4 delante y 10 detrás. ¿Qué puesto ocupa desde el principio?",
+      "correcta": "5",
+      "incorrectas": [
+        "7",
+        "3",
+        "6"
+      ],
+      "explicacion": "Cuenta los 4 de delante y añade un puesto para Ada.",
+      "tema": "ingenio-1"
+    },
+    {
+      "pregunta": "5 osos llevan un par de calcetines cada uno. Si todos se quitan un solo calcetín, ¿cuántos quedan puestos en total?",
+      "correcta": "5",
+      "incorrectas": [
+        "6",
+        "8",
+        "3"
+      ],
+      "explicacion": "Queda un calcetín puesto por participante.",
+      "tema": "ingenio-2"
+    },
+    {
+      "pregunta": "Pongo 6 postes en línea y cuelgo una guirnalda entre cada dos postes vecinos. ¿Cuántas guirnaldas uso?",
+      "correcta": "5",
+      "incorrectas": [
+        "3",
+        "6",
+        "4"
+      ],
+      "explicacion": "El primer poste no crea ningún hueco y cada poste nuevo añade uno.",
+      "tema": "ingenio-3"
+    },
+    {
+      "pregunta": "Doblo una hoja por la mitad y hago 5 agujeros separados atravesando las dos capas, lejos del doblez. ¿Cuántos veo al abrir?",
+      "correcta": "10",
+      "incorrectas": [
+        "12",
+        "11",
+        "8"
+      ],
+      "explicacion": "Cada agujero aparece dos veces al abrir la hoja: 5 + 5 = 10.",
+      "tema": "ingenio-4"
+    },
+    {
+      "pregunta": "Una fila de 5 osos se mira en un espejo. ¿Cuántos osos de verdad hay entre la fila y su reflejo?",
+      "correcta": "5",
+      "incorrectas": [
+        "8",
+        "6",
+        "4"
+      ],
+      "explicacion": "Los reflejos son imágenes y no añaden participantes reales.",
+      "tema": "ingenio-5"
+    },
+    {
+      "pregunta": "En una caja hay 5 bolas azules y una roja. Sin mirar, ¿cuántas debo sacar como mínimo para estar seguro de tener la roja?",
+      "correcta": "6",
+      "incorrectas": [
+        "7",
+        "8",
+        "4"
+      ],
+      "explicacion": "La roja podría ser la última en salir.",
+      "tema": "ingenio-6"
+    },
+    {
+      "pregunta": "Mi libro empieza en la página 1. Leo desde la página 5 hasta la 9, ambas incluidas. ¿Cuántas páginas leo?",
+      "correcta": "5",
+      "incorrectas": [
+        "7",
+        "3",
+        "8"
+      ],
+      "explicacion": "Cuenta también la primera página, así que suma uno a la diferencia.",
+      "tema": "ingenio-7"
+    },
+    {
+      "pregunta": "5 osos tardan juntos 4 minutos en cantar una canción. Si otros dos se unen y cantan todos a la vez al mismo ritmo, ¿cuántos minutos dura?",
+      "correcta": "4",
+      "incorrectas": [
+        "6",
+        "5",
+        "3"
+      ],
+      "explicacion": "Añadir voces no cambia el ritmo ni la duración.",
+      "tema": "ingenio-8"
+    },
+    {
+      "pregunta": "La fiesta de los osos es el miércoles. Dos días antes preparan la música y un día después de prepararla decoran. ¿Cuándo decoran?",
+      "correcta": "martes",
+      "incorrectas": [
+        "lunes",
+        "miércoles",
+        "jueves"
+      ],
+      "explicacion": "Decoran justo el día anterior al miércoles.",
+      "tema": "ingenio-9"
+    },
+    {
+      "pregunta": "Ada esconde una ficha en una de cuatro cajas. Mar comprueba que no está en la amarilla ni en la negra. Ian abre la gris y está vacía. ¿Qué color queda entre las opciones?",
+      "correcta": "Azul",
+      "incorrectas": [
+        "Gris",
+        "Amarilla",
+        "Negra"
+      ],
+      "explicacion": "Al descartar tres cajas solo queda la azul.",
+      "tema": "ingenio-10"
+    },
+    {
+      "pregunta": "Ada, Mar y Ian intercambian cromos. Ada da su estrella a Mar, que la cambia con Ian por un sol. ¿Quién acaba con la estrella?",
+      "correcta": "Ian",
+      "incorrectas": [
+        "Ada",
+        "Mar"
+      ],
+      "explicacion": "La estrella pasa de Ada a Mar y termina en manos de Ian.",
+      "tema": "ingenio-11"
+    },
+    {
+      "pregunta": "Me gusta el queso en los cuentos y junto al teclado muevo una flecha. ¿Quién soy?",
+      "correcta": "El ratón",
+      "incorrectas": [
+        "El teclado",
+        "La pantalla"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "El animal y el aparato comparten nombre."
+    },
+    {
+      "pregunta": "Tengo letras en el escritorio y notas en un piano. ¿Quién soy?",
+      "correcta": "El teclado",
+      "incorrectas": [
+        "El ratón",
+        "La pantalla"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Hay teclados para escribir y para tocar música."
+    },
+    {
+      "pregunta": "En una lámpara suavizo la luz y en una tablet te enseño dibujos. ¿Qué soy?",
+      "correcta": "La pantalla",
+      "incorrectas": [
+        "El ratón",
+        "El teclado"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Una pantalla puede filtrar la luz o mostrar imágenes."
+    },
+    {
+      "pregunta": "En la montaña soy la cima y en el pájaro sirvo para comer. ¿Qué soy?",
+      "correcta": "El pico",
+      "incorrectas": [
+        "La falda",
+        "La sierra"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "El pico es una punta en ambos casos."
+    },
+    {
+      "pregunta": "Me lleva una bailarina y también estoy al pie de una montaña. ¿Qué soy?",
+      "correcta": "La falda",
+      "incorrectas": [
+        "El pico",
+        "La sierra"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "La parte baja de una montaña se llama falda."
+    },
+    {
+      "pregunta": "Tengo dientes en el taller y cumbres en el paisaje. ¿Qué soy?",
+      "correcta": "La sierra",
+      "incorrectas": [
+        "El pico",
+        "La falda"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Las cumbres recuerdan a una fila de dientes."
+    },
+    {
+      "pregunta": "En el bosque me llenan de hojas y en la mesa pueden llenarme de agua. ¿Qué soy?",
+      "correcta": "La copa",
+      "incorrectas": [
+        "La hoja",
+        "El tronco"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "La copa del árbol reúne sus ramas y hojas."
+    },
+    {
+      "pregunta": "Puedo caer de un árbol o salir de un cuaderno. ¿Quién soy?",
+      "correcta": "La hoja",
+      "incorrectas": [
+        "La copa",
+        "El tronco"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Hay hojas vegetales y hojas de papel."
+    },
+    {
+      "pregunta": "Soy el centro de un árbol y la parte del cuerpo entre el cuello y las piernas. ¿Qué soy?",
+      "correcta": "El tronco",
+      "incorrectas": [
+        "La copa",
+        "La hoja"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "En los dos casos es la parte central."
+    },
+    {
+      "pregunta": "Vivo en una maceta y también soy un piso de un edificio. ¿Quién soy?",
+      "correcta": "La planta",
+      "incorrectas": [
+        "El pie",
+        "La cabeza"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Una planta puede ser un vegetal o un piso."
+    },
+    {
+      "pregunta": "Estoy al final de tu pierna y debajo de una foto explico la imagen. ¿Qué soy?",
+      "correcta": "El pie",
+      "incorrectas": [
+        "La planta",
+        "La cabeza"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Un pie de foto es un texto breve."
+    },
+    {
+      "pregunta": "En tu cuerpo estoy arriba y en una carrera voy delante. ¿Qué soy?",
+      "correcta": "La cabeza",
+      "incorrectas": [
+        "La planta",
+        "El pie"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Ir en cabeza significa ir primero."
+    },
+    {
+      "pregunta": "En el cine espero mi turno y en un perro me muevo de alegría. ¿Quién soy?",
+      "correcta": "La cola",
+      "incorrectas": [
+        "La pata",
+        "La cresta"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Una fila y el rabo reciben el nombre de cola."
+    },
+    {
+      "pregunta": "Sostengo a un perro y también a una mesa. ¿Qué soy?",
+      "correcta": "La pata",
+      "incorrectas": [
+        "La cola",
+        "La cresta"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Se llaman patas los apoyos de algunos muebles."
+    },
+    {
+      "pregunta": "Me lleva un gallo y también estoy arriba de una ola. ¿Qué soy?",
+      "correcta": "La cresta",
+      "incorrectas": [
+        "La cola",
+        "La pata"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "La parte más alta de una ola es su cresta."
+    },
+    {
+      "pregunta": "Viajo con sello y en el restaurante te cuento qué puedes pedir. ¿Qué soy?",
+      "correcta": "La carta",
+      "incorrectas": [
+        "El sobre",
+        "La dirección"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "La carta del restaurante enumera los platos."
+    },
+    {
+      "pregunta": "Guardo una nota y también quiero decir «encima de». ¿Qué soy?",
+      "correcta": "El sobre",
+      "incorrectas": [
+        "La carta",
+        "La dirección"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Sobre la mesa significa encima de la mesa."
+    },
+    {
+      "pregunta": "En una carta digo adónde va y en una flecha hacia dónde seguir. ¿Qué soy?",
+      "correcta": "La dirección",
+      "incorrectas": [
+        "La carta",
+        "El sobre"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "La dirección puede indicar un destino o un rumbo."
+    },
+    {
+      "pregunta": "Puedo guardar tus ahorros o darte asiento en un parque. ¿Qué soy?",
+      "correcta": "El banco",
+      "incorrectas": [
+        "La caja",
+        "El cambio"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Un banco puede ser una entidad o un asiento."
+    },
+    {
+      "pregunta": "Guardo zapatos y en el supermercado soy donde pagas. ¿Qué soy?",
+      "correcta": "La caja",
+      "incorrectas": [
+        "El banco",
+        "El cambio"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "También llamamos caja al puesto de cobro."
+    },
+    {
+      "pregunta": "Si pagas de más te lo dan y cuando algo se transforma también lo hay. ¿Qué es?",
+      "correcta": "El cambio",
+      "incorrectas": [
+        "El banco",
+        "La caja"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "El dinero que sobra al pagar es el cambio."
+    },
+    {
+      "pregunta": "Abro una cerradura y también puedo cerrar el paso del agua. ¿Qué soy?",
+      "correcta": "La llave",
+      "incorrectas": [
+        "El puente",
+        "El paso"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "La llave de paso controla la entrada de agua."
+    },
+    {
+      "pregunta": "Uno las orillas y puedo alargar un fin de semana. ¿Qué soy?",
+      "correcta": "El puente",
+      "incorrectas": [
+        "La llave",
+        "El paso"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "Un día libre entre festivos forma un puente."
+    },
+    {
+      "pregunta": "Soy lo que das al andar y también el lugar marcado para cruzar una calle. ¿Qué soy?",
+      "correcta": "El paso",
+      "incorrectas": [
+        "La llave",
+        "El puente"
+      ],
+      "tema": "dos sentidos",
+      "explicacion": "El paso de peatones indica dónde cruzar."
+    },
+    {
+      "pregunta": "Si nos alejamos crezco, si nos abrazamos casi desaparezco. ¿Qué soy?",
+      "correcta": "La distancia",
+      "incorrectas": [
+        "La velocidad",
+        "La altura"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Es el espacio que hay entre dos puntos."
+    },
+    {
+      "pregunta": "Si haces el mismo camino en menos tiempo, aumento. ¿Qué soy?",
+      "correcta": "La velocidad",
+      "incorrectas": [
+        "La distancia",
+        "La altura"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "La velocidad indica cuánto avanzas en cierto tiempo."
+    },
+    {
+      "pregunta": "Me mides del suelo a la cabeza sin contar lo que pesas. ¿Qué soy?",
+      "correcta": "La altura",
+      "incorrectas": [
+        "La distancia",
+        "La velocidad"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Es la distancia vertical entre el suelo y la cabeza."
+    },
+    {
+      "pregunta": "Una carrera puede despertarme y un vaso de agua calmarme. ¿Qué soy?",
+      "correcta": "La sed",
+      "incorrectas": [
+        "El sueño",
+        "El hambre"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "La sed te anima a beber."
+    },
+    {
+      "pregunta": "Me notas al bostezar y me quitas durmiendo. ¿Quién soy?",
+      "correcta": "El sueño",
+      "incorrectas": [
+        "La sed",
+        "El hambre"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "El sueño te avisa de que necesitas descanso."
+    },
+    {
+      "pregunta": "Puedo hacer rugir tu barriga y suelo irme después de comer. ¿Quién soy?",
+      "correcta": "El hambre",
+      "incorrectas": [
+        "La sed",
+        "El sueño"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "El hambre indica ganas de comer."
+    },
+    {
+      "pregunta": "Salgo de una panadería sin abrir la puerta y llego a tu nariz. ¿Qué soy?",
+      "correcta": "El olor",
+      "incorrectas": [
+        "El sabor",
+        "El sonido"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Las partículas que viajan por el aire nos permiten oler."
+    },
+    {
+      "pregunta": "Sin verme distingues si soy dulce o salado con la lengua. ¿Qué soy?",
+      "correcta": "El sabor",
+      "incorrectas": [
+        "El olor",
+        "El sonido"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "La lengua detecta distintos sabores."
+    },
+    {
+      "pregunta": "Viajo desde una campana hasta tu oído sin tener pies. ¿Qué soy?",
+      "correcta": "El sonido",
+      "incorrectas": [
+        "El olor",
+        "El sabor"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Las vibraciones se transmiten por el aire."
+    },
+    {
+      "pregunta": "Guardo el camino a casa aunque no tenga mapas ni cajones. ¿Qué soy?",
+      "correcta": "La memoria",
+      "incorrectas": [
+        "La imaginación",
+        "La curiosidad"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "La memoria conserva lo aprendido."
+    },
+    {
+      "pregunta": "Puedo inventar un pez con ruedas sin usar lápices. ¿Qué soy?",
+      "correcta": "La imaginación",
+      "incorrectas": [
+        "La memoria",
+        "La curiosidad"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "La imaginación crea imágenes e ideas nuevas."
+    },
+    {
+      "pregunta": "Te lleno de preguntas cuando encuentras algo nuevo. ¿Qué soy?",
+      "correcta": "La curiosidad",
+      "incorrectas": [
+        "La memoria",
+        "La imaginación"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "La curiosidad son ganas de saber más."
+    },
+    {
+      "pregunta": "En un juego me esperas y después de jugar me pasas al siguiente. ¿Qué soy?",
+      "correcta": "El turno",
+      "incorrectas": [
+        "La suerte",
+        "La regla del juego"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "El turno indica a quién le toca jugar."
+    },
+    {
+      "pregunta": "En un dado bien lanzado nadie me controla. ¿Qué puede hacer que saques justo un seis?",
+      "correcta": "La suerte",
+      "incorrectas": [
+        "El turno",
+        "La regla del juego"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "El resultado depende del azar."
+    },
+    {
+      "pregunta": "Sin mí no sabríais qué está permitido al jugar. ¿Quién soy?",
+      "correcta": "La regla del juego",
+      "incorrectas": [
+        "El turno",
+        "La suerte"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Las reglas dicen cómo se juega."
+    },
+    {
+      "pregunta": "En una canción no sueno, pero también duro un tiempo. ¿Quién soy?",
+      "correcta": "La pausa",
+      "incorrectas": [
+        "El ritmo",
+        "La melodía"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Las pausas son silencios medidos."
+    },
+    {
+      "pregunta": "Puedes seguirme con las palmas aunque no cantes la letra. ¿Qué soy?",
+      "correcta": "El ritmo",
+      "incorrectas": [
+        "La pausa",
+        "La melodía"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "El ritmo organiza los sonidos en el tiempo."
+    },
+    {
+      "pregunta": "Puedes silbarme cambiando de nota y reconocer una canción. ¿Qué soy?",
+      "correcta": "La melodía",
+      "incorrectas": [
+        "La pausa",
+        "El ritmo"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Una melodía enlaza notas distintas."
+    },
+    {
+      "pregunta": "Cada medianoche me quedo con el día que acaba de terminar. ¿Qué soy?",
+      "correcta": "El ayer",
+      "incorrectas": [
+        "El mañana",
+        "El presente"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Ayer es el día anterior a hoy."
+    },
+    {
+      "pregunta": "Siempre estoy un día por delante de hoy. ¿Quién soy?",
+      "correcta": "El mañana",
+      "incorrectas": [
+        "El ayer",
+        "El presente"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Cuando llega mañana ya lo llamas hoy."
+    },
+    {
+      "pregunta": "Estoy pasando mientras lees estas palabras. ¿Qué soy?",
+      "correcta": "El presente",
+      "incorrectas": [
+        "El ayer",
+        "El mañana"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "El presente es el tiempo de ahora."
+    },
+    {
+      "pregunta": "En un mapa normal, si el sur está abajo, yo estoy arriba. ¿Quién soy?",
+      "correcta": "El norte",
+      "incorrectas": [
+        "El este",
+        "El oeste"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Norte y sur son opuestos."
+    },
+    {
+      "pregunta": "Si miras al norte, me encuentras a tu derecha. ¿Qué punto soy?",
+      "correcta": "El este",
+      "incorrectas": [
+        "El norte",
+        "El oeste"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Un cuarto de vuelta hacia la derecha desde el norte lleva al este."
+    },
+    {
+      "pregunta": "Si miras al sur, estoy a tu derecha. ¿Quién soy?",
+      "correcta": "El oeste",
+      "incorrectas": [
+        "El norte",
+        "El este"
+      ],
+      "tema": "cosas invisibles",
+      "explicacion": "Al girar desde el sur hacia la derecha miras al oeste."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: E · G · R · I · T. Soy un felino de rayas. ¿Qué soy?",
+      "correcta": "Tigre",
+      "incorrectas": [
+        "Lince",
+        "Cebra"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «tigre»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: L · C · E · I · N. Soy un felino con pinceles en las orejas. ¿Qué soy?",
+      "correcta": "Lince",
+      "incorrectas": [
+        "Tigre",
+        "Cebra"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «lince»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: A · B · C · R · E. Soy una pariente rayada del caballo. ¿Qué soy?",
+      "correcta": "Cebra",
+      "incorrectas": [
+        "Tigre",
+        "Lince"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «cebra»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: S · O · D · C · I. Soy algo redondo que puedes lanzar. ¿Qué soy?",
+      "correcta": "Disco",
+      "incorrectas": [
+        "Balón",
+        "Redes"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «disco»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: Ó · A · N · L · B. Soy algo que puedes chutar. ¿Qué soy?",
+      "correcta": "Balón",
+      "incorrectas": [
+        "Disco",
+        "Redes"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «balón»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: S · D · E · E · R. Soy lo que hay detrás de las porterías. ¿Qué soy?",
+      "correcta": "Redes",
+      "incorrectas": [
+        "Disco",
+        "Balón"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «redes»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: D · U · R · A · E. Soy una pieza que gira sobre un eje. ¿Qué soy?",
+      "correcta": "Rueda",
+      "incorrectas": [
+        "Motor",
+        "Freno"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «rueda»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: M · T · R · O · O. Soy lo que mueve un coche usando energía. ¿Qué soy?",
+      "correcta": "Motor",
+      "incorrectas": [
+        "Rueda",
+        "Freno"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «motor»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: F · N · O · E · R. Soy lo que te permite parar la bici. ¿Qué soy?",
+      "correcta": "Freno",
+      "incorrectas": [
+        "Rueda",
+        "Motor"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «freno»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: E · E · N · V · I. Soy agua congelada en copos. ¿Qué soy?",
+      "correcta": "Nieve",
+      "incorrectas": [
+        "Nubes",
+        "Hielo"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «nieve»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: E · S · U · B · N. Soy grupos de gotitas en el cielo. ¿Qué soy?",
+      "correcta": "Nubes",
+      "incorrectas": [
+        "Nieve",
+        "Hielo"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «nubes»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: E · I · O · H · L. Soy agua sólida en un cubito. ¿Qué soy?",
+      "correcta": "Hielo",
+      "incorrectas": [
+        "Nieve",
+        "Nubes"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «hielo»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: A · O · I · N · P. Soy un instrumento con teclas y cuerdas. ¿Qué soy?",
+      "correcta": "Piano",
+      "incorrectas": [
+        "Bombo",
+        "Viola"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «piano»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: M · B · O · B · O. Soy un tambor de sonido grave. ¿Qué soy?",
+      "correcta": "Bombo",
+      "incorrectas": [
+        "Piano",
+        "Viola"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «bombo»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: V · A · I · L · O. Soy un instrumento parecido a un violín. ¿Qué soy?",
+      "correcta": "Viola",
+      "incorrectas": [
+        "Piano",
+        "Bombo"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «viola»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: S · L · A · A · S. Soy algo que puedes echar en la pasta. ¿Qué soy?",
+      "correcta": "Salsa",
+      "incorrectas": [
+        "Sopas",
+        "Arroz"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «salsa»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: S · A · S · O · P. Soy platos que comes con cuchara. ¿Qué soy?",
+      "correcta": "Sopas",
+      "incorrectas": [
+        "Salsa",
+        "Arroz"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «sopas»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: R · O · Z · A · R. Soy un cereal que se cocina en paella. ¿Qué soy?",
+      "correcta": "Arroz",
+      "incorrectas": [
+        "Salsa",
+        "Sopas"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «arroz»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: L · A · A · Y · P. Soy la orilla donde haces castillos. ¿Qué soy?",
+      "correcta": "Playa",
+      "incorrectas": [
+        "Barco",
+        "Arena"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «playa»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: C · B · O · A · R. Soy un transporte que navega. ¿Qué soy?",
+      "correcta": "Barco",
+      "incorrectas": [
+        "Playa",
+        "Arena"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «barco»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: N · A · R · E · A. Soy lo que se cuela entre los dedos en la playa. ¿Qué soy?",
+      "correcta": "Arena",
+      "incorrectas": [
+        "Playa",
+        "Barco"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «arena»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: R · O · V · A · P. Soy agua en forma de gas. ¿Qué soy?",
+      "correcta": "Vapor",
+      "incorrectas": [
+        "Horno",
+        "Fuego"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «vapor»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: R · O · H · N · O. Soy el lugar donde se hornea pan. ¿Qué soy?",
+      "correcta": "Horno",
+      "incorrectas": [
+        "Vapor",
+        "Fuego"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «horno»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: U · F · O · G · E. Soy lo que forman las llamas. ¿Qué soy?",
+      "correcta": "Fuego",
+      "incorrectas": [
+        "Vapor",
+        "Horno"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «fuego»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: I · Á · Z · L · P. Soy una herramienta con mina. ¿Qué soy?",
+      "correcta": "Lápiz",
+      "incorrectas": [
+        "Tinta",
+        "Papel"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «lápiz»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: N · T · A · T · I. Soy lo que lleva el bolígrafo dentro. ¿Qué soy?",
+      "correcta": "Tinta",
+      "incorrectas": [
+        "Lápiz",
+        "Papel"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «tinta»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: L · A · E · P · P. Soy lo que se dobla para hacer una pajarita. ¿Qué soy?",
+      "correcta": "Papel",
+      "incorrectas": [
+        "Lápiz",
+        "Tinta"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «papel»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: L · E · L · V · A. Soy algo que gira en la cerradura. ¿Qué soy?",
+      "correcta": "Llave",
+      "incorrectas": [
+        "Sofás",
+        "Reloj"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «llave»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: O · S · Á · F · S. Soy asientos para varias personas. ¿Qué soy?",
+      "correcta": "Sofás",
+      "incorrectas": [
+        "Llave",
+        "Reloj"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «sofás»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: E · J · O · R · L. Soy algo que marca segundos. ¿Qué soy?",
+      "correcta": "Reloj",
+      "incorrectas": [
+        "Llave",
+        "Sofás"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «reloj»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: R · I · O · T · G. Soy un cereal con el que se hace harina. ¿Qué soy?",
+      "correcta": "Trigo",
+      "incorrectas": [
+        "Olivo",
+        "Pinos"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «trigo»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: V · O · L · O · I. Soy el árbol de las aceitunas. ¿Qué soy?",
+      "correcta": "Olivo",
+      "incorrectas": [
+        "Trigo",
+        "Pinos"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «olivo»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: I · O · N · P · S. Soy árboles que dan piñas. ¿Qué soy?",
+      "correcta": "Pinos",
+      "incorrectas": [
+        "Trigo",
+        "Olivo"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «pinos»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: A · E · V · U · C. Soy una cavidad en la roca. ¿Qué soy?",
+      "correcta": "Cueva",
+      "incorrectas": [
+        "Monte",
+        "Valle"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «cueva»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: N · T · O · E · M. Soy una elevación del terreno. ¿Qué soy?",
+      "correcta": "Monte",
+      "incorrectas": [
+        "Cueva",
+        "Valle"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «monte»."
+    },
+    {
+      "pregunta": "El viento desordenó mi nombre: E · L · L · V · A. Soy el espacio bajo entre montañas. ¿Qué soy?",
+      "correcta": "Valle",
+      "incorrectas": [
+        "Cueva",
+        "Monte"
+      ],
+      "tema": "orden",
+      "explicacion": "Si ordenas las letras obtienes «valle»."
+    },
+    {
+      "pregunta": "Si asociamos el Sol con el día, ¿con qué parte del día solemos asociar la Luna?",
+      "correcta": "noche",
+      "incorrectas": [
+        "mediodía",
+        "mañana"
+      ],
+      "tema": "analogía",
+      "explicacion": "El Sol ilumina el día y la Luna suele asociarse a la noche, aunque también se ve de día."
+    },
+    {
+      "pregunta": "Si el tejado protege una casa por arriba, ¿qué protege a una persona del sol por arriba?",
+      "correcta": "sombrero",
+      "incorrectas": [
+        "bufanda",
+        "cinturón"
+      ],
+      "tema": "analogía",
+      "explicacion": "El tejado cubre la casa por arriba y el sombrero cubre la cabeza."
+    },
+    {
+      "pregunta": "Si «mano» va con «guante», ¿con qué unirías «pie»?",
+      "correcta": "calcetín",
+      "incorrectas": [
+        "guante",
+        "manga"
+      ],
+      "tema": "analogía",
+      "explicacion": "El guante cubre la mano y el calcetín cubre el pie."
+    },
+    {
+      "pregunta": "Si «pintor» va con «pincel», ¿con qué unirías «escritor»?",
+      "correcta": "lápiz",
+      "incorrectas": [
+        "peine",
+        "tijeras"
+      ],
+      "tema": "analogía",
+      "explicacion": "Buscamos la herramienta que usa cada persona para crear su obra."
+    },
+    {
+      "pregunta": "Si «pájaro» va con «nido», ¿con qué unirías «abeja»?",
+      "correcta": "colmena",
+      "incorrectas": [
+        "Establo",
+        "madriguera"
+      ],
+      "tema": "analogía",
+      "explicacion": "La colmena es el hogar de una colonia de abejas, igual que el nido puede ser el de un pájaro."
+    },
+    {
+      "pregunta": "Si «barco» va con «puerto», ¿con qué unirías «avión»?",
+      "correcta": "aeropuerto",
+      "incorrectas": [
+        "estación",
+        "muelle"
+      ],
+      "tema": "analogía",
+      "explicacion": "Un aeropuerto recibe aviones igual que un puerto recibe barcos."
+    },
+    {
+      "pregunta": "Si «página» va con «libro», ¿con qué unirías «vagón»?",
+      "correcta": "tren",
+      "incorrectas": [
+        "andén",
+        "motor"
+      ],
+      "tema": "analogía",
+      "explicacion": "El vagón forma parte del tren, como cada página forma parte del libro."
+    },
+    {
+      "pregunta": "Si «frío» va con «caliente», ¿con qué unirías «cerca»?",
+      "correcta": "lejos",
+      "incorrectas": [
+        "al lado",
+        "junto"
+      ],
+      "tema": "analogía",
+      "explicacion": "Buscamos contrarios, y lejos es lo contrario de cerca."
+    },
+    {
+      "pregunta": "Si «agua» va con «sed», ¿con qué unirías «comida»?",
+      "correcta": "hambre",
+      "incorrectas": [
+        "sueño",
+        "sed"
+      ],
+      "tema": "analogía",
+      "explicacion": "Comer calma el hambre como beber calma la sed."
+    },
+    {
+      "pregunta": "Si «caballo» va con «potro», ¿con qué unirías «oveja»?",
+      "correcta": "cordero",
+      "incorrectas": [
+        "ternero",
+        "pollito"
+      ],
+      "tema": "analogía",
+      "explicacion": "El cordero es la cría de la oveja y el potro la del caballo."
+    },
+    {
+      "pregunta": "Si «minuto» va con «reloj», ¿con qué unirías «mes»?",
+      "correcta": "calendario",
+      "incorrectas": [
+        "brújula",
+        "balanza"
+      ],
+      "tema": "analogía",
+      "explicacion": "En un calendario buscas un mes como en el reloj buscas los minutos."
+    },
+    {
+      "pregunta": "Si «escama» va con «pez», ¿con qué unirías «pluma»?",
+      "correcta": "ave",
+      "incorrectas": [
+        "lagarto",
+        "tiburón"
+      ],
+      "tema": "analogía",
+      "explicacion": "Una pluma cubre parte de un ave y una escama parte de un pez."
+    },
+    {
+      "pregunta": "Si «nariz» va con «oler», ¿con qué unirías «oído»?",
+      "correcta": "escuchar",
+      "incorrectas": [
+        "mirar",
+        "saborear"
+      ],
+      "tema": "analogía",
+      "explicacion": "La nariz permite oler y el oído escuchar."
+    },
+    {
+      "pregunta": "Si «coche» va con «carretera», ¿con qué unirías «tren»?",
+      "correcta": "vía",
+      "incorrectas": [
+        "canal",
+        "carril bici"
+      ],
+      "tema": "analogía",
+      "explicacion": "El tren se desplaza sobre la vía como el coche por la carretera."
+    },
+    {
+      "pregunta": "Si «capitán» va con «barco», ¿con qué unirías «piloto»?",
+      "correcta": "avión",
+      "incorrectas": [
+        "estación",
+        "pista"
+      ],
+      "tema": "analogía",
+      "explicacion": "El piloto dirige el avión y el capitán manda en el barco."
+    },
+    {
+      "pregunta": "Si «hoja» va con «árbol», ¿con qué unirías «pétalo»?",
+      "correcta": "flor",
+      "incorrectas": [
+        "raíz",
+        "fruto"
+      ],
+      "tema": "analogía",
+      "explicacion": "El pétalo forma parte de la flor, como la hoja forma parte del árbol."
+    },
+    {
+      "pregunta": "Si «zapatero» va con «zapato», ¿con qué unirías «panadero»?",
+      "correcta": "pan",
+      "incorrectas": [
+        "harina",
+        "horno"
+      ],
+      "tema": "analogía",
+      "explicacion": "La segunda palabra es el producto que fabrica cada profesional."
+    },
+    {
+      "pregunta": "Si «lana» va con «oveja», ¿con qué unirías «miel»?",
+      "correcta": "abeja",
+      "incorrectas": [
+        "flor",
+        "mariposa"
+      ],
+      "tema": "analogía",
+      "explicacion": "La abeja produce miel y de la oveja obtenemos lana."
+    },
+    {
+      "pregunta": "Si «rueda» va con «coche», ¿con qué unirías «ala»?",
+      "correcta": "avión",
+      "incorrectas": [
+        "terminal",
+        "billete"
+      ],
+      "tema": "analogía",
+      "explicacion": "El ala es parte del avión, igual que la rueda es parte del coche."
+    },
+    {
+      "pregunta": "Si «tenedor» va con «comer», ¿con qué unirías «tijeras»?",
+      "correcta": "cortar",
+      "incorrectas": [
+        "coser",
+        "doblar"
+      ],
+      "tema": "analogía",
+      "explicacion": "Buscamos la acción para la que está pensado cada utensilio."
+    },
+    {
+      "pregunta": "Si «blanco» va con «negro», ¿con qué unirías «entrada»?",
+      "correcta": "salida",
+      "incorrectas": [
+        "puerta",
+        "llegada"
+      ],
+      "tema": "analogía",
+      "explicacion": "Entrada y salida son contrarios como blanco y negro."
+    },
+    {
+      "pregunta": "Si «músico» va con «orquesta», ¿con qué unirías «jugador»?",
+      "correcta": "equipo",
+      "incorrectas": [
+        "estadio",
+        "partido"
+      ],
+      "tema": "analogía",
+      "explicacion": "El grupo de jugadores es un equipo, igual que una orquesta reúne músicos."
+    },
+    {
+      "pregunta": "Si «círculo» va con «moneda», ¿con qué unirías «esfera»?",
+      "correcta": "pelota",
+      "incorrectas": [
+        "disco",
+        "caja"
+      ],
+      "tema": "analogía",
+      "explicacion": "La moneda tiene forma circular y la pelota es esférica."
+    },
+    {
+      "pregunta": "Si «gallina» va con «cacarea», ¿con qué unirías «gato»?",
+      "correcta": "maúlla",
+      "incorrectas": [
+        "relincha",
+        "bala"
+      ],
+      "tema": "analogía",
+      "explicacion": "El sonido de la gallina es el cacareo y el del gato es el maullido."
     }
   ]
 }

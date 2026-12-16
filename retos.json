@@ -1,10 +1,107 @@
 {
   "bancos": [
-    {"id": "saber", "nombre": "Saber", "icono": "🌍", "niveles": 4, "voz_hasta": 2, "inicio": {"alex": 1, "abril": 2}},
-    {"id": "acertijos", "nombre": "Acertijos", "icono": "🤔", "niveles": 4, "voz_hasta": 2, "inicio": {"alex": 1, "abril": 2}},
-    {"id": "verdad-o-mentira", "nombre": "¿Verdad o mentira?", "icono": "🤥", "niveles": 3, "voz_hasta": 2, "inicio": {"alex": 1, "abril": 2}},
-    {"id": "animales", "nombre": "Animales", "icono": "🐾", "niveles": 3, "voz_hasta": 1, "inicio": {"alex": 1, "abril": 2}},
-    {"id": "ingles", "nombre": "Inglés", "icono": "🇬🇧", "tipo": "vocabulario", "idioma": "inglés", "niveles": 3, "voz_hasta": 0, "inicio": {"alex": 1, "abril": 1}},
-    {"id": "euskera", "nombre": "Euskera", "icono": "🟢", "tipo": "vocabulario", "idioma": "euskera", "niveles": 3, "voz_hasta": 0, "inicio": {"alex": 1, "abril": 1}}
+    {
+      "id": "saber",
+      "nombre": "Saber",
+      "icono": "🌍",
+      "niveles": 4,
+      "voz_hasta": 2,
+      "inicio": {
+        "alex": 1,
+        "abril": 2
+      }
+    },
+    {
+      "id": "acertijos",
+      "nombre": "Acertijos",
+      "icono": "🤔",
+      "niveles": 4,
+      "voz_hasta": 2,
+      "inicio": {
+        "alex": 1,
+        "abril": 2
+      }
+    },
+    {
+      "id": "verdad-o-mentira",
+      "nombre": "¿Verdad o mentira?",
+      "icono": "🤥",
+      "niveles": 3,
+      "voz_hasta": 2,
+      "inicio": {
+        "alex": 1,
+        "abril": 2
+      }
+    },
+    {
+      "id": "animales",
+      "nombre": "Animales",
+      "icono": "🐾",
+      "niveles": 3,
+      "voz_hasta": 1,
+      "inicio": {
+        "alex": 1,
+        "abril": 2
+      }
+    },
+    {
+      "id": "ingles",
+      "nombre": "Inglés",
+      "icono": "🇬🇧",
+      "tipo": "vocabulario",
+      "idioma": "inglés",
+      "niveles": 3,
+      "voz_hasta": 0,
+      "inicio": {
+        "alex": 1,
+        "abril": 1
+      }
+    },
+    {
+      "id": "euskera",
+      "nombre": "Euskera",
+      "icono": "🟢",
+      "tipo": "vocabulario",
+      "idioma": "euskera",
+      "niveles": 3,
+      "voz_hasta": 0,
+      "inicio": {
+        "alex": 1,
+        "abril": 1
+      }
+    },
+    {
+      "id": "detectives",
+      "nombre": "Mini detectives",
+      "icono": "🔎",
+      "niveles": 3,
+      "voz_hasta": 2,
+      "inicio": {
+        "alex": 1,
+        "abril": 2
+      }
+    },
+    {
+      "id": "experimentos",
+      "nombre": "¿Qué pasaría si…?",
+      "icono": "🧪",
+      "niveles": 3,
+      "voz_hasta": 2,
+      "inicio": {
+        "alex": 1,
+        "abril": 2
+      }
+    },
+    {
+      "id": "palabras",
+      "nombre": "Juegos de palabras",
+      "icono": "🔤",
+      "niveles": 3,
+      "voz_hasta": 2,
+      "inicio": {
+        "alex": 1,
+        "abril": 2
+      }
+    }
   ]
 }

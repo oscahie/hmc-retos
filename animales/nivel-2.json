@@ -232,7 +232,7 @@
       "dibujo": "🐾"
     },
     {
-      "pregunta": "¿Qué animal tiene una lengua bífida, partida en dos puntas?",
+      "pregunta": "¿Qué reptil sin patas saca una lengua partida en dos puntas?",
       "correcta": "Serpiente",
       "incorrectas": [
         "Paloma",
@@ -351,7 +351,7 @@
       "dibujo": "🐾"
     },
     {
-      "pregunta": "¿Qué animal tiene un cuerno largo en espiral que en realidad es un diente?",
+      "pregunta": "¿Qué animal marino puede tener un colmillo largo en espiral?",
       "correcta": "Narval",
       "incorrectas": [
         "Morsa",
@@ -399,6 +399,886 @@
       ],
       "explicacion": "Las patas delanteras de la mantis se doblan bajo la cabeza.",
       "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal da golpes en el agua con la cola para avisar a su familia?",
+      "correcta": "El castor",
+      "incorrectas": [
+        "El puercoespín",
+        "El conejo silvestre",
+        "El erizo"
+      ],
+      "tema": "conducta",
+      "explicacion": "El castor da golpes en el agua con la cola para avisar a su familia."
+    },
+    {
+      "pregunta": "¿Qué animal levanta largas púas en la espalda para protegerse?",
+      "correcta": "El puercoespín",
+      "incorrectas": [
+        "El erizo",
+        "El conejo silvestre",
+        "El castor"
+      ],
+      "tema": "conducta",
+      "explicacion": "El puercoespín levanta largas púas en la espalda para protegerse."
+    },
+    {
+      "pregunta": "¿Qué animal puede golpear el suelo con sus fuertes patas traseras para avisar del peligro?",
+      "correcta": "El conejo silvestre",
+      "incorrectas": [
+        "El puercoespín",
+        "El erizo",
+        "El castor"
+      ],
+      "tema": "conducta",
+      "explicacion": "El conejo silvestre puede golpear el suelo con sus fuertes patas traseras para avisar del peligro."
+    },
+    {
+      "pregunta": "¿Qué animal se enrolla formando una bola de púas cortas?",
+      "correcta": "El erizo",
+      "incorrectas": [
+        "El castor",
+        "El puercoespín",
+        "El conejo silvestre"
+      ],
+      "tema": "conducta",
+      "explicacion": "El erizo se enrolla formando una bola de púas cortas."
+    },
+    {
+      "pregunta": "¿Qué animal tiene fama por su pelaje negro con franjas blancas y su olor?",
+      "correcta": "La mofeta",
+      "incorrectas": [
+        "La nutria",
+        "La ardilla voladora",
+        "El tejón europeo"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "La mofeta tiene fama por su pelaje negro con franjas blancas y su olor."
+    },
+    {
+      "pregunta": "¿Qué animal tiene dos bandas negras que le cruzan los ojos en la cara blanca y excava tejoneras?",
+      "correcta": "El tejón europeo",
+      "incorrectas": [
+        "La mofeta",
+        "La ardilla voladora",
+        "La nutria"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "El tejón europeo tiene dos bandas negras que le cruzan los ojos en la cara blanca y excava tejoneras."
+    },
+    {
+      "pregunta": "¿Qué animal nada en los ríos con un cuerpo alargado y patas palmeadas?",
+      "correcta": "La nutria",
+      "incorrectas": [
+        "La ardilla voladora",
+        "El tejón europeo",
+        "La mofeta"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "La nutria nada en los ríos con un cuerpo alargado y patas palmeadas."
+    },
+    {
+      "pregunta": "¿Qué animal planea de árbol en árbol extendiendo la piel entre sus patas?",
+      "correcta": "La ardilla voladora",
+      "incorrectas": [
+        "La nutria",
+        "La mofeta",
+        "El tejón europeo"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "La ardilla voladora planea de árbol en árbol extendiendo la piel entre sus patas."
+    },
+    {
+      "pregunta": "¿Qué animal tiene pinceles de pelo en las orejas y vive en España y Portugal?",
+      "correcta": "El lince ibérico",
+      "incorrectas": [
+        "El guepardo",
+        "El jaguar",
+        "El leopardo de las nieves"
+      ],
+      "tema": "felinos",
+      "explicacion": "El lince ibérico tiene pinceles de pelo en las orejas y vive en España y Portugal."
+    },
+    {
+      "pregunta": "¿Qué animal usa su larga cola como bufanda en las montañas de Asia?",
+      "correcta": "El leopardo de las nieves",
+      "incorrectas": [
+        "El jaguar",
+        "El guepardo",
+        "El lince ibérico"
+      ],
+      "tema": "felinos",
+      "explicacion": "El leopardo de las nieves usa su larga cola como bufanda en las montañas de Asia."
+    },
+    {
+      "pregunta": "¿Qué animal tiene dos rayas negras que bajan desde los ojos hasta la boca?",
+      "correcta": "El guepardo",
+      "incorrectas": [
+        "El jaguar",
+        "El leopardo de las nieves",
+        "El lince ibérico"
+      ],
+      "tema": "felinos",
+      "explicacion": "El guepardo tiene dos rayas negras que bajan desde los ojos hasta la boca."
+    },
+    {
+      "pregunta": "¿Qué animal es un gran felino con manchas en forma de rosetas que vive en América?",
+      "correcta": "El jaguar",
+      "incorrectas": [
+        "El leopardo de las nieves",
+        "El guepardo",
+        "El lince ibérico"
+      ],
+      "tema": "felinos",
+      "explicacion": "El jaguar es un gran felino con manchas en forma de rosetas que vive en América."
+    },
+    {
+      "pregunta": "¿Qué animal parece llevar plumas a los lados de la cabeza y vive en aguas de México?",
+      "correcta": "El ajolote",
+      "incorrectas": [
+        "La rana arborícola",
+        "El sapo común",
+        "El sapo partero macho"
+      ],
+      "tema": "anfibios",
+      "explicacion": "El ajolote parece llevar plumas a los lados de la cabeza y vive en aguas de México."
+    },
+    {
+      "pregunta": "¿Qué animal trepa por hojas con discos adhesivos en los dedos y salta?",
+      "correcta": "La rana arborícola",
+      "incorrectas": [
+        "El sapo común",
+        "El sapo partero macho",
+        "El ajolote"
+      ],
+      "tema": "anfibios",
+      "explicacion": "La rana arborícola trepa por hojas con discos adhesivos en los dedos y salta."
+    },
+    {
+      "pregunta": "¿Qué animal tiene una piel llena de bultitos y suele avanzar andando a pequeños pasos?",
+      "correcta": "El sapo común",
+      "incorrectas": [
+        "El sapo partero macho",
+        "La rana arborícola",
+        "El ajolote"
+      ],
+      "tema": "anfibios",
+      "explicacion": "El sapo común tiene una piel llena de bultitos y suele avanzar andando a pequeños pasos."
+    },
+    {
+      "pregunta": "¿Qué animal transporta los huevos enrollados en sus patas traseras?",
+      "correcta": "El sapo partero macho",
+      "incorrectas": [
+        "El ajolote",
+        "La rana arborícola",
+        "El sapo común"
+      ],
+      "tema": "anfibios",
+      "explicacion": "El sapo partero macho transporta los huevos enrollados en sus patas traseras."
+    },
+    {
+      "pregunta": "¿Qué animal lleva una cresta de espinas a lo largo del lomo y vive en árboles de América?",
+      "correcta": "La iguana verde",
+      "incorrectas": [
+        "La tortuga marina",
+        "La salamanquesa",
+        "El dragón de Komodo"
+      ],
+      "tema": "reptiles",
+      "explicacion": "La iguana verde lleva una cresta de espinas a lo largo del lomo y vive en árboles de América."
+    },
+    {
+      "pregunta": "¿Qué animal puede caminar por el techo gracias a sus dedos adhesivos?",
+      "correcta": "La salamanquesa",
+      "incorrectas": [
+        "El dragón de Komodo",
+        "La tortuga marina",
+        "La iguana verde"
+      ],
+      "tema": "reptiles",
+      "explicacion": "La salamanquesa puede caminar por el techo gracias a sus dedos adhesivos."
+    },
+    {
+      "pregunta": "¿Qué animal regresa a la arena para enterrar sus huevos y nada con aletas?",
+      "correcta": "La tortuga marina",
+      "incorrectas": [
+        "La iguana verde",
+        "La salamanquesa",
+        "El dragón de Komodo"
+      ],
+      "tema": "reptiles",
+      "explicacion": "La tortuga marina regresa a la arena para enterrar sus huevos y nada con aletas."
+    },
+    {
+      "pregunta": "¿Qué animal es un lagarto gigante que vive en islas de Indonesia?",
+      "correcta": "El dragón de Komodo",
+      "incorrectas": [
+        "La tortuga marina",
+        "La iguana verde",
+        "La salamanquesa"
+      ],
+      "tema": "reptiles",
+      "explicacion": "El dragón de Komodo es un lagarto gigante que vive en islas de Indonesia."
+    },
+    {
+      "pregunta": "¿Qué animal puede cantar bajo el agua y tiene aletas laterales larguísimas?",
+      "correcta": "La ballena jorobada",
+      "incorrectas": [
+        "El delfín mular",
+        "El manatí",
+        "La beluga"
+      ],
+      "tema": "océano",
+      "explicacion": "La ballena jorobada puede cantar bajo el agua y tiene aletas laterales larguísimas."
+    },
+    {
+      "pregunta": "¿Qué animal tiene un hocico que recuerda a una botella y salta en grupo junto a barcos?",
+      "correcta": "El delfín mular",
+      "incorrectas": [
+        "La beluga",
+        "El manatí",
+        "La ballena jorobada"
+      ],
+      "tema": "océano",
+      "explicacion": "El delfín mular tiene un hocico que recuerda a una botella y salta en grupo junto a barcos."
+    },
+    {
+      "pregunta": "¿Qué animal recibe el apodo de vaca marina porque come plantas acuáticas?",
+      "correcta": "El manatí",
+      "incorrectas": [
+        "El delfín mular",
+        "La beluga",
+        "La ballena jorobada"
+      ],
+      "tema": "océano",
+      "explicacion": "El manatí recibe el apodo de vaca marina porque come plantas acuáticas."
+    },
+    {
+      "pregunta": "¿Qué animal es una ballena blanca de frente redondeada que vive en aguas del norte?",
+      "correcta": "La beluga",
+      "incorrectas": [
+        "El delfín mular",
+        "El manatí",
+        "La ballena jorobada"
+      ],
+      "tema": "océano",
+      "explicacion": "La beluga es una ballena blanca de frente redondeada que vive en aguas del norte."
+    },
+    {
+      "pregunta": "¿Qué animal tiene una concha interna blanca que aparece a veces en la playa?",
+      "correcta": "La sepia",
+      "incorrectas": [
+        "El nautilo",
+        "La lapa",
+        "La vieira"
+      ],
+      "tema": "moluscos",
+      "explicacion": "La sepia tiene una concha interna blanca que aparece a veces en la playa."
+    },
+    {
+      "pregunta": "¿Qué animal tiene una concha con forma de abanico y puede nadar abriendo y cerrando las dos valvas?",
+      "correcta": "La vieira",
+      "incorrectas": [
+        "La lapa",
+        "El nautilo",
+        "La sepia"
+      ],
+      "tema": "moluscos",
+      "explicacion": "La vieira tiene una concha con forma de abanico y puede nadar abriendo y cerrando las dos valvas."
+    },
+    {
+      "pregunta": "¿Qué animal tiene una concha como un pequeño sombrero y se pega a las rocas?",
+      "correcta": "La lapa",
+      "incorrectas": [
+        "La sepia",
+        "El nautilo",
+        "La vieira"
+      ],
+      "tema": "moluscos",
+      "explicacion": "La lapa tiene una concha como un pequeño sombrero y se pega a las rocas."
+    },
+    {
+      "pregunta": "¿Qué animal nada con una concha externa enrollada que tiene cámaras de gas?",
+      "correcta": "El nautilo",
+      "incorrectas": [
+        "La lapa",
+        "La vieira",
+        "La sepia"
+      ],
+      "tema": "moluscos",
+      "explicacion": "El nautilo nada con una concha externa enrollada que tiene cámaras de gas."
+    },
+    {
+      "pregunta": "¿Qué animal parece una bola de pinchos que camina por el fondo marino?",
+      "correcta": "El erizo de mar",
+      "incorrectas": [
+        "El pez volador",
+        "El cangrejo violinista macho",
+        "El pepino de mar"
+      ],
+      "tema": "océano",
+      "explicacion": "El erizo de mar parece una bola de pinchos que camina por el fondo marino."
+    },
+    {
+      "pregunta": "¿Qué animal tiene nombre de hortaliza y vive sobre el fondo del mar?",
+      "correcta": "El pepino de mar",
+      "incorrectas": [
+        "El pez volador",
+        "El cangrejo violinista macho",
+        "El erizo de mar"
+      ],
+      "tema": "océano",
+      "explicacion": "El pepino de mar tiene nombre de hortaliza y vive sobre el fondo del mar."
+    },
+    {
+      "pregunta": "¿Qué animal tiene una pinza mucho mayor que la otra y la agita para comunicarse?",
+      "correcta": "El cangrejo violinista macho",
+      "incorrectas": [
+        "El pepino de mar",
+        "El erizo de mar",
+        "El pez volador"
+      ],
+      "tema": "océano",
+      "explicacion": "El cangrejo violinista macho tiene una pinza mucho mayor que la otra y la agita para comunicarse."
+    },
+    {
+      "pregunta": "¿Qué animal planea fuera del agua extendiendo grandes aletas laterales?",
+      "correcta": "El pez volador",
+      "incorrectas": [
+        "El cangrejo violinista macho",
+        "El pepino de mar",
+        "El erizo de mar"
+      ],
+      "tema": "océano",
+      "explicacion": "El pez volador planea fuera del agua extendiendo grandes aletas laterales."
+    },
+    {
+      "pregunta": "¿Qué animal parece una ramita seca con seis patas?",
+      "correcta": "El insecto palo",
+      "incorrectas": [
+        "El escarabajo pelotero",
+        "La cigarra macho",
+        "La tijereta"
+      ],
+      "tema": "insectos",
+      "explicacion": "El insecto palo parece una ramita seca con seis patas."
+    },
+    {
+      "pregunta": "¿Qué animal hace rodar bolas de estiércol?",
+      "correcta": "El escarabajo pelotero",
+      "incorrectas": [
+        "La cigarra macho",
+        "El insecto palo",
+        "La tijereta"
+      ],
+      "tema": "insectos",
+      "explicacion": "El escarabajo pelotero hace rodar bolas de estiércol."
+    },
+    {
+      "pregunta": "¿Qué animal produce un canto fuerte en verano haciendo vibrar unas membranas del abdomen?",
+      "correcta": "La cigarra macho",
+      "incorrectas": [
+        "El escarabajo pelotero",
+        "El insecto palo",
+        "La tijereta"
+      ],
+      "tema": "insectos",
+      "explicacion": "La cigarra macho produce un canto fuerte en verano haciendo vibrar unas membranas del abdomen."
+    },
+    {
+      "pregunta": "¿Qué animal lleva al final del abdomen unas pinzas que parecen tijeras?",
+      "correcta": "La tijereta",
+      "incorrectas": [
+        "El insecto palo",
+        "El escarabajo pelotero",
+        "La cigarra macho"
+      ],
+      "tema": "insectos",
+      "explicacion": "La tijereta lleva al final del abdomen unas pinzas que parecen tijeras."
+    },
+    {
+      "pregunta": "¿Qué animal come hojas antes de convertirse en crisálida?",
+      "correcta": "La oruga",
+      "incorrectas": [
+        "La lombriz",
+        "La cochinilla de humedad",
+        "La babosa"
+      ],
+      "tema": "jardín",
+      "explicacion": "La oruga come hojas antes de convertirse en crisálida."
+    },
+    {
+      "pregunta": "¿Qué animal puede hacerse una bolita gris bajo una piedra y tiene más de seis patas?",
+      "correcta": "La cochinilla de humedad",
+      "incorrectas": [
+        "La babosa",
+        "La lombriz",
+        "La oruga"
+      ],
+      "tema": "jardín",
+      "explicacion": "La cochinilla de humedad puede hacerse una bolita gris bajo una piedra y tiene más de seis patas."
+    },
+    {
+      "pregunta": "¿Qué animal se mueve como un caracol sin concha visible?",
+      "correcta": "La babosa",
+      "incorrectas": [
+        "La cochinilla de humedad",
+        "La lombriz",
+        "La oruga"
+      ],
+      "tema": "jardín",
+      "explicacion": "La babosa se mueve como un caracol sin concha visible."
+    },
+    {
+      "pregunta": "¿Qué animal deja pequeños montones de tierra al excavar galerías sin patas?",
+      "correcta": "La lombriz",
+      "incorrectas": [
+        "La babosa",
+        "La cochinilla de humedad",
+        "La oruga"
+      ],
+      "tema": "jardín",
+      "explicacion": "La lombriz deja pequeños montones de tierra al excavar galerías sin patas."
+    },
+    {
+      "pregunta": "¿Qué animal entrelaza hierbas para hacer nidos colgantes?",
+      "correcta": "El pájaro tejedor",
+      "incorrectas": [
+        "El frailecillo",
+        "El secretario",
+        "El albatros"
+      ],
+      "tema": "aves",
+      "explicacion": "El pájaro tejedor entrelaza hierbas para hacer nidos colgantes."
+    },
+    {
+      "pregunta": "¿Qué animal tiene un pico triangular muy colorido en primavera y bucea en el mar?",
+      "correcta": "El frailecillo",
+      "incorrectas": [
+        "El albatros",
+        "El pájaro tejedor",
+        "El secretario"
+      ],
+      "tema": "aves",
+      "explicacion": "El frailecillo tiene un pico triangular muy colorido en primavera y bucea en el mar."
+    },
+    {
+      "pregunta": "¿Qué animal planea sobre el océano con alas que pueden superar tres metros de punta a punta?",
+      "correcta": "El albatros",
+      "incorrectas": [
+        "El pájaro tejedor",
+        "El secretario",
+        "El frailecillo"
+      ],
+      "tema": "aves",
+      "explicacion": "El albatros planea sobre el océano con alas que pueden superar tres metros de punta a punta."
+    },
+    {
+      "pregunta": "¿Qué animal es un ave africana de patas largas con plumas como lápices detrás de la cabeza?",
+      "correcta": "El secretario",
+      "incorrectas": [
+        "El pájaro tejedor",
+        "El albatros",
+        "El frailecillo"
+      ],
+      "tema": "aves",
+      "explicacion": "El secretario es un ave africana de patas largas con plumas como lápices detrás de la cabeza."
+    },
+    {
+      "pregunta": "¿Qué animal es un ave corredora de las llanuras de Sudamérica?",
+      "correcta": "El ñandú",
+      "incorrectas": [
+        "El kakapo",
+        "El emú",
+        "El casuario"
+      ],
+      "tema": "aves",
+      "explicacion": "El ñandú es un ave corredora de las llanuras de Sudamérica."
+    },
+    {
+      "pregunta": "¿Qué animal es un ave corredora australiana con tres letras en su nombre?",
+      "correcta": "El emú",
+      "incorrectas": [
+        "El casuario",
+        "El ñandú",
+        "El kakapo"
+      ],
+      "tema": "aves",
+      "explicacion": "El emú es un ave corredora australiana con tres letras en su nombre."
+    },
+    {
+      "pregunta": "¿Qué animal es un ave no voladora con una especie de casco y cuello azul?",
+      "correcta": "El casuario",
+      "incorrectas": [
+        "El ñandú",
+        "El kakapo",
+        "El emú"
+      ],
+      "tema": "aves",
+      "explicacion": "El casuario es un ave no voladora con una especie de casco y cuello azul."
+    },
+    {
+      "pregunta": "¿Qué animal es un loro verde de Nueva Zelanda que no vuela?",
+      "correcta": "El kakapo",
+      "incorrectas": [
+        "El emú",
+        "El casuario",
+        "El ñandú"
+      ],
+      "tema": "aves",
+      "explicacion": "El kakapo es un loro verde de Nueva Zelanda que no vuela."
+    },
+    {
+      "pregunta": "¿Qué comen a menudo los pandas gigantes de las montañas de China?",
+      "correcta": "Bambú",
+      "incorrectas": [
+        "Zanahorias y heno",
+        "Hojas de acacia",
+        "Bellotas"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Entre los alimentos que comen los pandas gigantes de las montañas de China encontramos bambú."
+    },
+    {
+      "pregunta": "¿Qué comen a menudo los cerdos ibéricos que pastan bajo encinas en otoño?",
+      "correcta": "Bellotas",
+      "incorrectas": [
+        "Bambú",
+        "Zanahorias y heno",
+        "Hojas de acacia"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Entre los alimentos que comen los cerdos ibéricos que pastan bajo encinas en otoño encontramos bellotas."
+    },
+    {
+      "pregunta": "¿Qué comen a menudo los conejos domésticos que mordisquean raíces y hierba seca?",
+      "correcta": "Zanahorias y heno",
+      "incorrectas": [
+        "Hojas de acacia",
+        "Bellotas",
+        "Bambú"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Entre los alimentos que comen los conejos domésticos que mordisquean raíces y hierba seca encontramos zanahorias y heno."
+    },
+    {
+      "pregunta": "¿Qué comen a menudo las jirafas que alcanzan ramas espinosas muy altas?",
+      "correcta": "Hojas de acacia",
+      "incorrectas": [
+        "Zanahorias y heno",
+        "Bellotas",
+        "Bambú"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Entre los alimentos que comen las jirafas que alcanzan ramas espinosas muy altas encontramos hojas de acacia."
+    },
+    {
+      "pregunta": "¿Qué comen a menudo los tiburones ballena al filtrar diminutos seres del agua?",
+      "correcta": "Plancton",
+      "incorrectas": [
+        "Piñones",
+        "Hierbas marinas",
+        "Termitas"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Entre los alimentos que comen los tiburones ballena al filtrar diminutos seres del agua encontramos plancton."
+    },
+    {
+      "pregunta": "¿Qué comen a menudo los dugongos al pastar en praderas bajo el mar?",
+      "correcta": "Hierbas marinas",
+      "incorrectas": [
+        "Piñones",
+        "Termitas",
+        "Plancton"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Entre los alimentos que comen los dugongos al pastar en praderas bajo el mar encontramos hierbas marinas."
+    },
+    {
+      "pregunta": "¿Qué comen a menudo los piquituertos al abrir piñas con el pico?",
+      "correcta": "Piñones",
+      "incorrectas": [
+        "Hierbas marinas",
+        "Termitas",
+        "Plancton"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Entre los alimentos que comen los piquituertos al abrir piñas con el pico encontramos piñones."
+    },
+    {
+      "pregunta": "¿Qué comen a menudo los osos hormigueros al abrir termiteros?",
+      "correcta": "Termitas",
+      "incorrectas": [
+        "Plancton",
+        "Hierbas marinas",
+        "Piñones"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Entre los alimentos que comen los osos hormigueros al abrir termiteros encontramos termitas."
+    },
+    {
+      "pregunta": "¿Cómo se llama un grupo de lobos que vive y se desplaza junto?",
+      "correcta": "Una manada",
+      "incorrectas": [
+        "Un rebaño",
+        "Un enjambre",
+        "Una camada"
+      ],
+      "tema": "grupos",
+      "explicacion": "Un grupo de lobos que vive y se desplaza junto se llama manada."
+    },
+    {
+      "pregunta": "¿Cómo se llama un conjunto de ovejas que guía un pastor?",
+      "correcta": "Un rebaño",
+      "incorrectas": [
+        "Una camada",
+        "Un enjambre",
+        "Una manada"
+      ],
+      "tema": "grupos",
+      "explicacion": "Un conjunto de ovejas que guía un pastor se llama rebaño."
+    },
+    {
+      "pregunta": "¿Cómo se llama un grupo de abejas que vuela junto con una reina?",
+      "correcta": "Un enjambre",
+      "incorrectas": [
+        "Un rebaño",
+        "Una camada",
+        "Una manada"
+      ],
+      "tema": "grupos",
+      "explicacion": "Un grupo de abejas que vuela junto con una reina se llama enjambre."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conjunto de cachorros nacidos de un mismo parto?",
+      "correcta": "Una camada",
+      "incorrectas": [
+        "Un enjambre",
+        "Un rebaño",
+        "Una manada"
+      ],
+      "tema": "grupos",
+      "explicacion": "El conjunto de cachorros nacidos de un mismo parto se llama camada."
+    },
+    {
+      "pregunta": "¿Cómo se llama una caseta para perros?",
+      "correcta": "Una perrera",
+      "incorrectas": [
+        "Un palomar",
+        "Un establo",
+        "Una conejera"
+      ],
+      "tema": "hogares",
+      "explicacion": "Una caseta para perros se llama perrera."
+    },
+    {
+      "pregunta": "¿Cómo se llama un edificio donde se guarda ganado como las vacas?",
+      "correcta": "Un establo",
+      "incorrectas": [
+        "Una perrera",
+        "Un palomar",
+        "Una conejera"
+      ],
+      "tema": "hogares",
+      "explicacion": "Un edificio donde se guarda ganado como las vacas se llama establo."
+    },
+    {
+      "pregunta": "¿Cómo se llama un lugar preparado para criar palomas?",
+      "correcta": "Un palomar",
+      "incorrectas": [
+        "Una perrera",
+        "Un establo",
+        "Una conejera"
+      ],
+      "tema": "hogares",
+      "explicacion": "Un lugar preparado para criar palomas se llama palomar."
+    },
+    {
+      "pregunta": "¿Cómo se llama una casa para criar conejos?",
+      "correcta": "Una conejera",
+      "incorrectas": [
+        "Una perrera",
+        "Un palomar",
+        "Un establo"
+      ],
+      "tema": "hogares",
+      "explicacion": "Una casa para criar conejos se llama conejera."
+    },
+    {
+      "pregunta": "¿Cómo se llama el pelo largo que rodea la cabeza de muchos leones machos?",
+      "correcta": "La melena",
+      "incorrectas": [
+        "La aleta dorsal",
+        "El aguijón",
+        "La papada"
+      ],
+      "tema": "anatomía",
+      "explicacion": "El pelo largo que rodea la cabeza de muchos leones machos se llama melena."
+    },
+    {
+      "pregunta": "¿Cómo se llama el pliegue de piel que cuelga bajo el cuello de una iguana?",
+      "correcta": "La papada",
+      "incorrectas": [
+        "La melena",
+        "La aleta dorsal",
+        "El aguijón"
+      ],
+      "tema": "anatomía",
+      "explicacion": "El pliegue de piel que cuelga bajo el cuello de una iguana se llama papada."
+    },
+    {
+      "pregunta": "¿Cómo se llama la punta que tiene una abeja obrera al final del abdomen?",
+      "correcta": "El aguijón",
+      "incorrectas": [
+        "La papada",
+        "La melena",
+        "La aleta dorsal"
+      ],
+      "tema": "anatomía",
+      "explicacion": "La punta que tiene una abeja obrera al final del abdomen se llama aguijón."
+    },
+    {
+      "pregunta": "¿Cómo se llama la aleta que sobresale del lomo de un tiburón?",
+      "correcta": "La aleta dorsal",
+      "incorrectas": [
+        "La melena",
+        "La papada",
+        "El aguijón"
+      ],
+      "tema": "anatomía",
+      "explicacion": "La aleta que sobresale del lomo de un tiburón se llama aleta dorsal."
+    },
+    {
+      "pregunta": "¿Cómo se llama la bolsa donde una gallina guarda temporalmente la comida en el cuello?",
+      "correcta": "El buche",
+      "incorrectas": [
+        "La joroba",
+        "La molleja",
+        "El espiráculo"
+      ],
+      "tema": "anatomía",
+      "explicacion": "La bolsa donde una gallina guarda temporalmente la comida en el cuello se llama buche."
+    },
+    {
+      "pregunta": "¿Cómo se llama la parte musculosa del estómago de un ave que tritura comida?",
+      "correcta": "La molleja",
+      "incorrectas": [
+        "El buche",
+        "El espiráculo",
+        "La joroba"
+      ],
+      "tema": "anatomía",
+      "explicacion": "La parte musculosa del estómago de un ave que tritura comida se llama molleja."
+    },
+    {
+      "pregunta": "¿Cómo se llama el orificio por el que respira un delfín en la superficie?",
+      "correcta": "El espiráculo",
+      "incorrectas": [
+        "La joroba",
+        "La molleja",
+        "El buche"
+      ],
+      "tema": "anatomía",
+      "explicacion": "El orificio por el que respira un delfín en la superficie se llama espiráculo."
+    },
+    {
+      "pregunta": "¿Cómo se llama el bulto de grasa del lomo del dromedario?",
+      "correcta": "La joroba",
+      "incorrectas": [
+        "La molleja",
+        "El buche",
+        "El espiráculo"
+      ],
+      "tema": "anatomía",
+      "explicacion": "El bulto de grasa del lomo del dromedario se llama joroba."
+    },
+    {
+      "pregunta": "¿Qué hace una abeja para ventilar su colmena?",
+      "correcta": "Bate las alas",
+      "incorrectas": [
+        "Teje seda",
+        "Cava galerías",
+        "Hincha la garganta"
+      ],
+      "tema": "conducta",
+      "explicacion": "Una abeja bate las alas para ventilar su colmena."
+    },
+    {
+      "pregunta": "¿Qué hace una araña para construir una red?",
+      "correcta": "Teje seda",
+      "incorrectas": [
+        "Hincha la garganta",
+        "Bate las alas",
+        "Cava galerías"
+      ],
+      "tema": "conducta",
+      "explicacion": "Una araña teje seda para construir una red."
+    },
+    {
+      "pregunta": "¿Qué hace un topo para desplazarse bajo tierra?",
+      "correcta": "Cava galerías",
+      "incorrectas": [
+        "Bate las alas",
+        "Teje seda",
+        "Hincha la garganta"
+      ],
+      "tema": "conducta",
+      "explicacion": "Un topo cava galerías para desplazarse bajo tierra."
+    },
+    {
+      "pregunta": "¿Qué hace una rana macho con su saco vocal al cantar?",
+      "correcta": "Hincha la garganta",
+      "incorrectas": [
+        "Cava galerías",
+        "Teje seda",
+        "Bate las alas"
+      ],
+      "tema": "conducta",
+      "explicacion": "Una rana macho hincha la garganta con su saco vocal al cantar."
+    },
+    {
+      "pregunta": "¿Qué hace un elefante con sus orejas para refrescarse?",
+      "correcta": "Se abanica",
+      "incorrectas": [
+        "Se acicala",
+        "Jadea",
+        "Se revuelca"
+      ],
+      "tema": "conducta",
+      "explicacion": "Un elefante se abanica con sus orejas para refrescarse."
+    },
+    {
+      "pregunta": "¿Qué hace un perro con la boca abierta después de correr?",
+      "correcta": "Jadea",
+      "incorrectas": [
+        "Se abanica",
+        "Se acicala",
+        "Se revuelca"
+      ],
+      "tema": "conducta",
+      "explicacion": "Un perro jadea con la boca abierta después de correr."
+    },
+    {
+      "pregunta": "¿Qué hace un caballo cuando gira sobre el lomo en la arena?",
+      "correcta": "Se revuelca",
+      "incorrectas": [
+        "Se abanica",
+        "Se acicala",
+        "Jadea"
+      ],
+      "tema": "conducta",
+      "explicacion": "Un caballo se revuelca cuando gira sobre el lomo en la arena."
+    },
+    {
+      "pregunta": "¿Qué hace un pájaro cuando ordena sus plumas con el pico?",
+      "correcta": "Se acicala",
+      "incorrectas": [
+        "Se revuelca",
+        "Jadea",
+        "Se abanica"
+      ],
+      "tema": "conducta",
+      "explicacion": "Un pájaro se acicala cuando ordena sus plumas con el pico."
     }
   ]
 }

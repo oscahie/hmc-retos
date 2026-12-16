@@ -486,7 +486,7 @@
       "nota": "primera parte del día"
     },
     {
-      "es": "tarde",
+      "es": "tarde (parte del día)",
       "palabra": "arratsalde",
       "tema": "tiempo"
     },
@@ -577,7 +577,7 @@
       "tema": "objetos"
     },
     {
-      "es": "muñeca",
+      "es": "muñeca de juguete",
       "palabra": "panpina",
       "tema": "objetos"
     },
@@ -595,6 +595,651 @@
       "es": "tren",
       "palabra": "tren",
       "tema": "objetos"
+    },
+    {
+      "es": "helado",
+      "palabra": "izozki",
+      "tema": "comida"
+    },
+    {
+      "es": "sopa",
+      "palabra": "zopa",
+      "tema": "comida"
+    },
+    {
+      "es": "zumo",
+      "palabra": "zuku",
+      "tema": "comida"
+    },
+    {
+      "es": "guisante",
+      "palabra": "ilar",
+      "tema": "comida"
+    },
+    {
+      "es": "nuez",
+      "palabra": "intxaur",
+      "tema": "comida"
+    },
+    {
+      "es": "avellana",
+      "palabra": "hur",
+      "tema": "comida"
+    },
+    {
+      "es": "castaña",
+      "palabra": "gaztaina",
+      "tema": "comida"
+    },
+    {
+      "es": "almendra",
+      "palabra": "almendra",
+      "tema": "comida"
+    },
+    {
+      "es": "aceite",
+      "palabra": "olio",
+      "tema": "comida"
+    },
+    {
+      "es": "harina",
+      "palabra": "irin",
+      "tema": "comida"
+    },
+    {
+      "es": "mermelada",
+      "palabra": "marmelada",
+      "tema": "comida"
+    },
+    {
+      "es": "galleta",
+      "palabra": "gaileta",
+      "tema": "comida"
+    },
+    {
+      "es": "calabaza",
+      "palabra": "kalabaza",
+      "tema": "comida"
+    },
+    {
+      "es": "maíz",
+      "palabra": "arto",
+      "tema": "comida"
+    },
+    {
+      "es": "ajo",
+      "palabra": "baratxuri",
+      "tema": "comida"
+    },
+    {
+      "es": "pimiento",
+      "palabra": "piper",
+      "tema": "comida"
+    },
+    {
+      "es": "lentejas",
+      "palabra": "dilistak",
+      "tema": "comida"
+    },
+    {
+      "es": "garbanzos",
+      "palabra": "txitxirioak",
+      "tema": "comida"
+    },
+    {
+      "es": "champiñón",
+      "palabra": "txanpinoi",
+      "tema": "comida"
+    },
+    {
+      "es": "melón",
+      "palabra": "meloi",
+      "tema": "comida"
+    },
+    {
+      "es": "ciruela",
+      "palabra": "aran",
+      "tema": "comida"
+    },
+    {
+      "es": "kiwi",
+      "palabra": "kiwi",
+      "tema": "comida"
+    },
+    {
+      "es": "fruta",
+      "palabra": "fruta",
+      "tema": "comida"
+    },
+    {
+      "es": "carne",
+      "palabra": "haragi",
+      "tema": "comida"
+    },
+    {
+      "es": "jamón",
+      "palabra": "urdaiazpiko",
+      "tema": "comida"
+    },
+    {
+      "es": "panadería",
+      "palabra": "okindegi",
+      "tema": "lugares"
+    },
+    {
+      "es": "museo",
+      "palabra": "museo",
+      "tema": "lugares"
+    },
+    {
+      "es": "aeropuerto",
+      "palabra": "aireportu",
+      "tema": "lugares"
+    },
+    {
+      "es": "puerto",
+      "palabra": "portu",
+      "tema": "lugares"
+    },
+    {
+      "es": "mercado",
+      "palabra": "azoka",
+      "tema": "lugares"
+    },
+    {
+      "es": "teatro",
+      "palabra": "antzoki",
+      "tema": "lugares"
+    },
+    {
+      "es": "pueblo",
+      "palabra": "herri",
+      "tema": "lugares"
+    },
+    {
+      "es": "ciudad",
+      "palabra": "hiri",
+      "tema": "lugares"
+    },
+    {
+      "es": "granja",
+      "palabra": "baserri",
+      "tema": "lugares"
+    },
+    {
+      "es": "hospital",
+      "palabra": "ospitale",
+      "tema": "lugares"
+    },
+    {
+      "es": "cine",
+      "palabra": "zinema",
+      "tema": "lugares"
+    },
+    {
+      "es": "zoológico",
+      "palabra": "zoo",
+      "tema": "lugares"
+    },
+    {
+      "es": "isla",
+      "palabra": "uharte",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "lago",
+      "palabra": "laku",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "ola",
+      "palabra": "olatu",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "arena",
+      "palabra": "harea",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "cueva",
+      "palabra": "koba",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "valle",
+      "palabra": "haran",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "volcán",
+      "palabra": "sumendi",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "cascada",
+      "palabra": "ur-jauzi",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "cielo",
+      "palabra": "zeru",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "hierba",
+      "palabra": "belar",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "tormenta",
+      "palabra": "ekaitz",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "niebla",
+      "palabra": "laino",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "hielo",
+      "palabra": "izotz",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "arcoíris",
+      "palabra": "ostadar",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "trueno",
+      "palabra": "trumoi",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "rayo",
+      "palabra": "tximista",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "semilla",
+      "palabra": "hazi",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "raíz",
+      "palabra": "sustrai",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "tronco de árbol",
+      "palabra": "enbor",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "pino",
+      "palabra": "pinu",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "roble",
+      "palabra": "haritz",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "girasol",
+      "palabra": "ekilore",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "bosque de pinos",
+      "palabra": "pinudi",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "jardinería",
+      "palabra": "lorezaintza",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "nadar",
+      "palabra": "igeri egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "bailar",
+      "palabra": "dantza egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "saltar",
+      "palabra": "salto egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "jugar",
+      "palabra": "jolastu",
+      "tema": "acciones"
+    },
+    {
+      "es": "reír",
+      "palabra": "barre egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "sonreír",
+      "palabra": "irribarre egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "contar números",
+      "palabra": "zenbatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "ayudar",
+      "palabra": "lagundu",
+      "tema": "acciones"
+    },
+    {
+      "es": "hablar",
+      "palabra": "hitz egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "pintar",
+      "palabra": "margotu",
+      "tema": "acciones"
+    },
+    {
+      "es": "pensar",
+      "palabra": "pentsatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "buscar",
+      "palabra": "bilatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "encontrar",
+      "palabra": "aurkitu",
+      "tema": "acciones"
+    },
+    {
+      "es": "cortar",
+      "palabra": "moztu",
+      "tema": "acciones"
+    },
+    {
+      "es": "cocinar",
+      "palabra": "kozinatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "compartir",
+      "palabra": "partekatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "comprar",
+      "palabra": "erosi",
+      "tema": "acciones"
+    },
+    {
+      "es": "vender",
+      "palabra": "saldu",
+      "tema": "acciones"
+    },
+    {
+      "es": "pagar",
+      "palabra": "ordaindu",
+      "tema": "acciones"
+    },
+    {
+      "es": "traer",
+      "palabra": "ekarri",
+      "tema": "acciones"
+    },
+    {
+      "es": "llevar",
+      "palabra": "eraman",
+      "tema": "acciones"
+    },
+    {
+      "es": "poner",
+      "palabra": "jarri",
+      "tema": "acciones"
+    },
+    {
+      "es": "quitar",
+      "palabra": "kendu",
+      "tema": "acciones"
+    },
+    {
+      "es": "guardar",
+      "palabra": "gorde",
+      "tema": "acciones"
+    },
+    {
+      "es": "volar",
+      "palabra": "hegan egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "caer",
+      "palabra": "erori",
+      "tema": "acciones"
+    },
+    {
+      "es": "empujar",
+      "palabra": "bultzatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "subir",
+      "palabra": "igo",
+      "tema": "acciones"
+    },
+    {
+      "es": "bajar",
+      "palabra": "jaitsi",
+      "tema": "acciones"
+    },
+    {
+      "es": "girar",
+      "palabra": "biratu",
+      "tema": "acciones"
+    },
+    {
+      "es": "parar",
+      "palabra": "gelditu",
+      "tema": "acciones"
+    },
+    {
+      "es": "esconder",
+      "palabra": "ezkutatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "preguntar",
+      "palabra": "galdetu",
+      "tema": "acciones"
+    },
+    {
+      "es": "responder",
+      "palabra": "erantzun",
+      "tema": "acciones"
+    },
+    {
+      "es": "mirar",
+      "palabra": "begiratu",
+      "tema": "acciones"
+    },
+    {
+      "es": "tocar con la mano",
+      "palabra": "ukitu",
+      "tema": "acciones"
+    },
+    {
+      "es": "oler",
+      "palabra": "usaindu",
+      "tema": "acciones"
+    },
+    {
+      "es": "probar comida",
+      "palabra": "dastatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "llorar",
+      "palabra": "negar egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "aplaudir",
+      "palabra": "txalo egin",
+      "tema": "acciones"
+    },
+    {
+      "es": "saludar",
+      "palabra": "agurtu",
+      "tema": "acciones"
+    },
+    {
+      "es": "abrazar",
+      "palabra": "besarkatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "besar",
+      "palabra": "muxu eman",
+      "tema": "acciones"
+    },
+    {
+      "es": "invitar",
+      "palabra": "gonbidatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "visitar",
+      "palabra": "bisitatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "empezar",
+      "palabra": "hasi",
+      "tema": "acciones"
+    },
+    {
+      "es": "terminar",
+      "palabra": "amaitu",
+      "tema": "acciones"
+    },
+    {
+      "es": "bonito",
+      "palabra": "polit",
+      "tema": "cualidades"
+    },
+    {
+      "es": "feo",
+      "palabra": "itsusi",
+      "tema": "cualidades"
+    },
+    {
+      "es": "ancho",
+      "palabra": "zabal",
+      "tema": "cualidades"
+    },
+    {
+      "es": "estrecho",
+      "palabra": "estu",
+      "tema": "cualidades"
+    },
+    {
+      "es": "rápido",
+      "palabra": "azkar",
+      "tema": "cualidades"
+    },
+    {
+      "es": "lento",
+      "palabra": "motel",
+      "tema": "cualidades"
+    },
+    {
+      "es": "difícil",
+      "palabra": "zail",
+      "tema": "cualidades"
+    },
+    {
+      "es": "fácil",
+      "palabra": "erraz",
+      "tema": "cualidades"
+    },
+    {
+      "es": "duro",
+      "palabra": "gogor",
+      "tema": "cualidades"
+    },
+    {
+      "es": "blando",
+      "palabra": "bigun",
+      "tema": "cualidades"
+    },
+    {
+      "es": "pesado",
+      "palabra": "astun",
+      "tema": "cualidades"
+    },
+    {
+      "es": "ligero",
+      "palabra": "arin",
+      "tema": "cualidades"
+    },
+    {
+      "es": "dulce",
+      "palabra": "gozo",
+      "tema": "cualidades"
+    },
+    {
+      "es": "salado",
+      "palabra": "gazi",
+      "tema": "cualidades"
+    },
+    {
+      "es": "amargo",
+      "palabra": "mikatz",
+      "tema": "cualidades"
+    },
+    {
+      "es": "ácido de sabor",
+      "palabra": "garratz",
+      "tema": "cualidades"
+    },
+    {
+      "es": "oscuro",
+      "palabra": "ilun",
+      "tema": "cualidades"
+    },
+    {
+      "es": "valiente",
+      "palabra": "ausart",
+      "tema": "cualidades"
+    },
+    {
+      "es": "amable",
+      "palabra": "atsegin",
+      "tema": "cualidades"
+    },
+    {
+      "es": "divertido",
+      "palabra": "dibertigarri",
+      "tema": "cualidades"
+    },
+    {
+      "es": "tranquilo",
+      "palabra": "lasai",
+      "tema": "cualidades"
     }
   ]
 }

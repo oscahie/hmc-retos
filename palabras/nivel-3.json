@@ -1,0 +1,223 @@
+{
+  "nivel": 3,
+  "nombre": "Ingenio verbal",
+  "edad": "8-10",
+  "preguntas": [
+    {
+      "pregunta": "Ordena todas las letras de «amor» para formar otra palabra. ¿Cuál puedes hacer?",
+      "correcta": "Ramo",
+      "incorrectas": [
+        "Moras",
+        "Rana"
+      ],
+      "explicacion": "Ramo usa una erre, una a, una eme y una o."
+    },
+    {
+      "pregunta": "Ordena todas las letras de «saco» para formar otra palabra. ¿Cuál puedes hacer?",
+      "correcta": "Caso",
+      "incorrectas": [
+        "Casa",
+        "Cosas"
+      ],
+      "explicacion": "Cambia de sitio la ese y la ce."
+    },
+    {
+      "pregunta": "Ordena todas las letras de «lago» para formar otra palabra. ¿Cuál puedes hacer?",
+      "correcta": "Algo",
+      "incorrectas": [
+        "Galope",
+        "Globo"
+      ],
+      "explicacion": "Cambia el orden y aparece algo."
+    },
+    {
+      "pregunta": "Ordena todas las letras de «poder» para formar otra palabra. ¿Cuál puedes hacer?",
+      "correcta": "Pedro",
+      "incorrectas": [
+        "Piedra",
+        "Padre"
+      ],
+      "explicacion": "El nombre Pedro usa las cinco letras de poder."
+    },
+    {
+      "pregunta": "Ordena todas las letras de «frase» para formar otra palabra. ¿Cuál puedes hacer?",
+      "correcta": "Fresa",
+      "incorrectas": [
+        "Freno",
+        "Feria"
+      ],
+      "explicacion": "Frase y fresa intercambian las dos vocales."
+    },
+    {
+      "pregunta": "Ordena todas las letras de «tramo» para formar otra palabra. ¿Cuál puedes hacer?",
+      "correcta": "Tomar",
+      "incorrectas": [
+        "Temor",
+        "Motor"
+      ],
+      "explicacion": "Tomar conserva la a y la o de tramo."
+    },
+    {
+      "pregunta": "Ordena todas las letras de «calor» para formar otra palabra. ¿Cuál puedes hacer?",
+      "correcta": "Claro",
+      "incorrectas": [
+        "Color",
+        "Cara"
+      ],
+      "explicacion": "Claro y calor tienen las mismas cinco letras en distinto orden."
+    },
+    {
+      "pregunta": "Ordena todas las letras de «ropa» para formar otra palabra. ¿Cuál puedes hacer?",
+      "correcta": "Paro",
+      "incorrectas": [
+        "Pero",
+        "Pera"
+      ],
+      "explicacion": "Paro tiene las mismas letras en otro orden."
+    },
+    {
+      "pregunta": "En «El gato espera en el BANCO del parque», ¿qué significa la palabra con mayúsculas?",
+      "correcta": "Asiento",
+      "incorrectas": [
+        "Lugar para ahorrar",
+        "Grupo de peces"
+      ],
+      "explicacion": "El parque y el gato dan la pista de un asiento."
+    },
+    {
+      "pregunta": "En «La muñeca tiene una COLA de caballo», ¿qué significa la palabra con mayúsculas?",
+      "correcta": "Peinado",
+      "incorrectas": [
+        "Fila",
+        "Pegamento"
+      ],
+      "explicacion": "Es el nombre que damos al pelo recogido detrás."
+    },
+    {
+      "pregunta": "En «El jardinero riega la PLANTA», ¿qué significa la palabra con mayúsculas?",
+      "correcta": "Vegetal",
+      "incorrectas": [
+        "Piso de casa",
+        "Parte del pie"
+      ],
+      "explicacion": "Regar nos da la pista de que es un ser vivo."
+    },
+    {
+      "pregunta": "En «El médico miró mi MUÑECA al mover la mano», ¿qué significa la palabra con mayúsculas?",
+      "correcta": "Articulación",
+      "incorrectas": [
+        "Juguete",
+        "Prenda"
+      ],
+      "explicacion": "La muñeca une la mano y el antebrazo."
+    },
+    {
+      "pregunta": "En «Desde la cima se veía toda la SIERRA nevada», ¿qué significa la palabra con mayúsculas?",
+      "correcta": "Grupo de montañas",
+      "incorrectas": [
+        "Herramienta de metal",
+        "Animal marino"
+      ],
+      "explicacion": "La cima y la nieve dan pistas del paisaje."
+    },
+    {
+      "pregunta": "En «La VELA se hinchó con el viento del mar», ¿qué significa la palabra con mayúsculas?",
+      "correcta": "Tela del barco",
+      "incorrectas": [
+        "Cilindro de cera",
+        "Noche sin dormir"
+      ],
+      "explicacion": "El viento empuja la tela y mueve el barco."
+    },
+    {
+      "pregunta": "En «Al final de la carta puso un PUNTO», ¿qué significa la palabra con mayúsculas?",
+      "correcta": "Signo de escritura",
+      "incorrectas": [
+        "Lugar de encuentro",
+        "Tanto de un juego"
+      ],
+      "explicacion": "El punto cierra la última frase."
+    },
+    {
+      "pregunta": "En «En el pentagrama falta una NOTA», ¿qué significa la palabra con mayúsculas?",
+      "correcta": "Signo musical",
+      "incorrectas": [
+        "Calificación",
+        "Mensaje escrito"
+      ],
+      "explicacion": "El pentagrama sirve para escribir música."
+    },
+    {
+      "pregunta": "¿Cuál pertenece a la familia de palabras de «pan»?",
+      "correcta": "Panadero",
+      "incorrectas": [
+        "Pantalón",
+        "Pantalla"
+      ],
+      "explicacion": "Un panadero hace pan."
+    },
+    {
+      "pregunta": "¿Cuál pertenece a la familia de palabras de «flor»?",
+      "correcta": "Florista",
+      "incorrectas": [
+        "Flotador",
+        "Flauta"
+      ],
+      "explicacion": "Una florista trabaja con flores."
+    },
+    {
+      "pregunta": "¿Cuál pertenece a la familia de palabras de «mar»?",
+      "correcta": "Marinero",
+      "incorrectas": [
+        "Martillo",
+        "Martes"
+      ],
+      "explicacion": "El marinero trabaja en el mar."
+    },
+    {
+      "pregunta": "¿Cuál pertenece a la familia de palabras de «libro»?",
+      "correcta": "Librería",
+      "incorrectas": [
+        "Libertad",
+        "Libélula"
+      ],
+      "explicacion": "En la librería se venden libros."
+    },
+    {
+      "pregunta": "¿Cuál pertenece a la familia de palabras de «sal»?",
+      "correcta": "Salero",
+      "incorrectas": [
+        "Salto",
+        "Salón"
+      ],
+      "explicacion": "El salero contiene sal."
+    },
+    {
+      "pregunta": "¿Cuál pertenece a la familia de palabras de «papel»?",
+      "correcta": "Papelería",
+      "incorrectas": [
+        "Papilla",
+        "Papaya"
+      ],
+      "explicacion": "En la papelería se venden artículos de papel."
+    },
+    {
+      "pregunta": "¿Cuál pertenece a la familia de palabras de «campo»?",
+      "correcta": "Campesino",
+      "incorrectas": [
+        "Campana",
+        "Campeón"
+      ],
+      "explicacion": "Un campesino trabaja en el campo."
+    },
+    {
+      "pregunta": "¿Cuál pertenece a la familia de palabras de «fruta»?",
+      "correcta": "Frutería",
+      "incorrectas": [
+        "Frasco",
+        "Frontera"
+      ],
+      "explicacion": "La frutería es la tienda de fruta."
+    }
+  ]
+}

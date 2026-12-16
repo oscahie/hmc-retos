@@ -20,12 +20,12 @@
     },
     {
       "es": "Encantado de conocerte.",
-      "palabra": "Nice to meet you",
+      "palabra": "Nice to meet you.",
       "nota": "al conocer a alguien",
       "tema": "saludos y cortesía"
     },
     {
-      "es": "Buenas noches",
+      "es": "Buenas noches.",
       "palabra": "Good night.",
       "nota": "al ir a dormir",
       "tema": "saludos y cortesía"
@@ -66,7 +66,7 @@
       "tema": "saludos y cortesía"
     },
     {
-      "es": "Perdona",
+      "es": "Perdona.",
       "palabra": "Excuse me.",
       "nota": "para llamar la atención",
       "tema": "saludos y cortesía"
@@ -225,7 +225,7 @@
     },
     {
       "es": "No hace falta que te des prisa.",
-      "palabra": "You don’t have to hurry",
+      "palabra": "You don’t have to hurry.",
       "tema": "en el cole"
     },
     {
@@ -429,14 +429,14 @@
       "tema": "jugar y conversar"
     },
     {
-      "es": "No pasa nada",
+      "es": "No pasa nada.",
       "palabra": "That's all right.",
       "nota": "al aceptar unas disculpas",
       "tema": "jugar y conversar"
     },
     {
       "es": "Aquí tienes.",
-      "palabra": "Here you are",
+      "palabra": "Here you are.",
       "nota": "al dar algo a otra persona",
       "tema": "jugar y conversar"
     },
@@ -589,6 +589,601 @@
       "es": "Tenemos que irnos antes de comer.",
       "palabra": "We need to leave before lunch.",
       "tema": "planes"
+    },
+    {
+      "es": "¿Puedo salir?",
+      "palabra": "Can I go out?",
+      "tema": "en clase"
+    },
+    {
+      "es": "¡Escucha la canción!",
+      "palabra": "Listen to the song!",
+      "tema": "en clase"
+    },
+    {
+      "es": "¿Dónde está mi mochila?",
+      "palabra": "Where's my schoolbag?",
+      "tema": "en clase"
+    },
+    {
+      "es": "No tengo lápiz.",
+      "palabra": "I haven't got a pencil.",
+      "tema": "en clase"
+    },
+    {
+      "es": "Este es mi cuaderno.",
+      "palabra": "This is my notebook.",
+      "tema": "en clase"
+    },
+    {
+      "es": "Tengo dos libros.",
+      "palabra": "I've got two books.",
+      "tema": "en clase"
+    },
+    {
+      "es": "¿Qué pone aquí?",
+      "palabra": "What does it say here?",
+      "tema": "en clase"
+    },
+    {
+      "es": "¡Muy bien!",
+      "palabra": "Very good!",
+      "tema": "en clase"
+    },
+    {
+      "es": "¿Quieres jugar conmigo?",
+      "palabra": "Do you want to play with me?",
+      "tema": "amigos"
+    },
+    {
+      "es": "¿Dónde están los demás?",
+      "palabra": "Where are the others?",
+      "tema": "amigos"
+    },
+    {
+      "es": "¡Te toca!",
+      "palabra": "Your turn!",
+      "tema": "amigos"
+    },
+    {
+      "es": "¡He ganado!",
+      "palabra": "I've won!",
+      "tema": "amigos"
+    },
+    {
+      "es": "¿Quién empieza?",
+      "palabra": "Who goes first?",
+      "tema": "amigos"
+    },
+    {
+      "es": "¡Qué divertido!",
+      "palabra": "What fun!",
+      "tema": "amigos"
+    },
+    {
+      "es": "¡Más rápido!",
+      "palabra": "Faster!",
+      "tema": "amigos"
+    },
+    {
+      "es": "¿Jugamos otra vez?",
+      "palabra": "Shall we play again?",
+      "tema": "amigos"
+    },
+    {
+      "es": "Somos amigos.",
+      "palabra": "We're friends.",
+      "tema": "amigos"
+    },
+    {
+      "es": "Te quiero.",
+      "palabra": "I love you.",
+      "tema": "amigos"
+    },
+    {
+      "es": "¿Estás bien?",
+      "palabra": "Are you OK?",
+      "tema": "amigos"
+    },
+    {
+      "es": "Tengo sueño.",
+      "palabra": "I'm sleepy.",
+      "tema": "amigos"
+    },
+    {
+      "es": "Necesito ayuda.",
+      "palabra": "I need help.",
+      "tema": "amigos"
+    },
+    {
+      "es": "¡Qué sorpresa!",
+      "palabra": "What a surprise!",
+      "tema": "amigos"
+    },
+    {
+      "es": "¡Que aproveche!",
+      "palabra": "Enjoy your meal!",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "¿Quieres más?",
+      "palabra": "Would you like some more?",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "No, gracias.",
+      "palabra": "No, thank you.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "Un poco más, por favor.",
+      "palabra": "A little more, please.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "¡Qué rico!",
+      "palabra": "How tasty!",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "La sopa está caliente.",
+      "palabra": "The soup is hot.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "¿Hay pan?",
+      "palabra": "Is there any bread?",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "No hay leche.",
+      "palabra": "There's no milk.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "Me gusta la fruta.",
+      "palabra": "I like fruit.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "No me gusta el queso.",
+      "palabra": "I don't like cheese.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "Quiero una manzana.",
+      "palabra": "I want an apple.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "¿Qué vamos a comer?",
+      "palabra": "What are we going to eat?",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "Estoy comiendo.",
+      "palabra": "I'm eating.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "Es hora de cenar.",
+      "palabra": "It's time for dinner.",
+      "tema": "en la mesa"
+    },
+    {
+      "es": "Estoy en la cocina.",
+      "palabra": "I'm in the kitchen.",
+      "tema": "en casa"
+    },
+    {
+      "es": "¿Quién está en casa?",
+      "palabra": "Who's at home?",
+      "tema": "en casa"
+    },
+    {
+      "es": "Mamá está aquí.",
+      "palabra": "Mum is here.",
+      "tema": "en casa"
+    },
+    {
+      "es": "Papá está trabajando.",
+      "palabra": "Dad is working.",
+      "tema": "en casa"
+    },
+    {
+      "es": "El bebé duerme.",
+      "palabra": "The baby is asleep.",
+      "tema": "en casa"
+    },
+    {
+      "es": "Vivimos juntos.",
+      "palabra": "We live together.",
+      "tema": "en casa"
+    },
+    {
+      "es": "Mi casa es pequeña.",
+      "palabra": "My house is small.",
+      "tema": "en casa"
+    },
+    {
+      "es": "¿Dónde están las llaves?",
+      "palabra": "Where are the keys?",
+      "tema": "en casa"
+    },
+    {
+      "es": "Abre la ventana.",
+      "palabra": "Open the window.",
+      "tema": "en casa"
+    },
+    {
+      "es": "Enciende la luz.",
+      "palabra": "Turn on the light.",
+      "tema": "en casa"
+    },
+    {
+      "es": "Apaga la tele.",
+      "palabra": "Turn off the TV.",
+      "tema": "en casa"
+    },
+    {
+      "es": "Lávate las manos.",
+      "palabra": "Wash your hands.",
+      "tema": "en casa"
+    },
+    {
+      "es": "Ponte los zapatos.",
+      "palabra": "Put on your shoes.",
+      "tema": "en casa"
+    },
+    {
+      "es": "Quítate el abrigo.",
+      "palabra": "Take off your coat.",
+      "tema": "en casa"
+    },
+    {
+      "es": "¡A dormir!",
+      "palabra": "Time for bed!",
+      "tema": "en casa"
+    },
+    {
+      "es": "Voy al parque.",
+      "palabra": "I'm going to the park.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "¿Vienes conmigo?",
+      "palabra": "Are you coming with me?",
+      "tema": "de paseo"
+    },
+    {
+      "es": "Vamos a casa.",
+      "palabra": "Let's go home.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "¡Espera un momento!",
+      "palabra": "Wait a moment!",
+      "tema": "de paseo"
+    },
+    {
+      "es": "Está cerca.",
+      "palabra": "It's nearby.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "Está muy lejos.",
+      "palabra": "It's very far away.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "Vamos a pie.",
+      "palabra": "We're going on foot.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "El autobús ya está aquí.",
+      "palabra": "The bus is here now.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "¿Dónde está la estación?",
+      "palabra": "Where's the station?",
+      "tema": "de paseo"
+    },
+    {
+      "es": "Veo un barco.",
+      "palabra": "I can see a boat.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "¡Mira el mar!",
+      "palabra": "Look at the sea!",
+      "tema": "de paseo"
+    },
+    {
+      "es": "Me gusta andar en bici.",
+      "palabra": "I like cycling.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "Sé nadar.",
+      "palabra": "I can swim.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "Estamos en la playa.",
+      "palabra": "We're at the beach.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "La arena está mojada.",
+      "palabra": "The sand is wet.",
+      "tema": "de paseo"
+    },
+    {
+      "es": "¿Qué tiempo hace?",
+      "palabra": "What's the weather like?",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Está lloviendo.",
+      "palabra": "It's raining.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Está nevando.",
+      "palabra": "It's snowing.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Hace frío.",
+      "palabra": "It's cold outside.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Hoy hace calor.",
+      "palabra": "It's hot today.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Hace buen tiempo.",
+      "palabra": "The weather is nice.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "El cielo está azul.",
+      "palabra": "The sky is blue.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Necesito un paraguas.",
+      "palabra": "I need an umbrella.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Son las cinco.",
+      "palabra": "It's five o'clock.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Es tarde.",
+      "palabra": "It's late.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Es muy temprano.",
+      "palabra": "It's very early.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Hoy es viernes.",
+      "palabra": "It's Friday today.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Mañana es sábado.",
+      "palabra": "Tomorrow is Saturday.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Ayer era jueves.",
+      "palabra": "Yesterday was Thursday.",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "¡Hasta el lunes!",
+      "palabra": "See you on Monday!",
+      "tema": "el tiempo"
+    },
+    {
+      "es": "Tengo un perro.",
+      "palabra": "I've got a dog.",
+      "tema": "animales"
+    },
+    {
+      "es": "¿De qué color es el gato?",
+      "palabra": "What colour is the cat?",
+      "tema": "animales"
+    },
+    {
+      "es": "El conejo es blanco.",
+      "palabra": "The rabbit is white.",
+      "tema": "animales"
+    },
+    {
+      "es": "Hay tres peces.",
+      "palabra": "There are three fish.",
+      "tema": "animales"
+    },
+    {
+      "es": "¿Cuántas patas tiene?",
+      "palabra": "How many legs does it have?",
+      "tema": "animales"
+    },
+    {
+      "es": "El pájaro canta.",
+      "palabra": "The bird is singing.",
+      "tema": "animales"
+    },
+    {
+      "es": "Me gustan los caballos.",
+      "palabra": "I like horses.",
+      "tema": "animales"
+    },
+    {
+      "es": "La rana está en el agua.",
+      "palabra": "The frog is in the water.",
+      "tema": "animales"
+    },
+    {
+      "es": "Hoy es mi cumpleaños.",
+      "palabra": "It's my birthday today.",
+      "tema": "de fiesta"
+    },
+    {
+      "es": "¡Feliz año nuevo!",
+      "palabra": "Happy New Year!",
+      "tema": "de fiesta"
+    },
+    {
+      "es": "¿Qué hay en la caja?",
+      "palabra": "What's in the box?",
+      "tema": "de fiesta"
+    },
+    {
+      "es": "Es un regalo.",
+      "palabra": "It's a present.",
+      "tema": "de fiesta"
+    },
+    {
+      "es": "Esto es para ti.",
+      "palabra": "This is for you.",
+      "tema": "de fiesta"
+    },
+    {
+      "es": "¿Te gusta la música?",
+      "palabra": "Do you like music?",
+      "tema": "de fiesta"
+    },
+    {
+      "es": "Vamos a bailar.",
+      "palabra": "Let's dance.",
+      "tema": "de fiesta"
+    },
+    {
+      "es": "¡Qué bonito!",
+      "palabra": "How lovely!",
+      "tema": "de fiesta"
+    },
+    {
+      "es": "¿Dónde estás?",
+      "palabra": "Where are you?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Quién ha venido?",
+      "palabra": "Who has come?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Por qué?",
+      "palabra": "Why?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Cuándo vamos a ir?",
+      "palabra": "When are we going?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Es tuyo?",
+      "palabra": "Is it yours?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿De quién es esto?",
+      "palabra": "Whose is this?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "Estoy leyendo un cuento.",
+      "palabra": "I'm reading a story.",
+      "tema": "lo que hago"
+    },
+    {
+      "es": "Me gusta dibujar.",
+      "palabra": "I like drawing.",
+      "tema": "lo que hago"
+    },
+    {
+      "es": "Estoy aprendiendo euskera.",
+      "palabra": "I'm learning Basque.",
+      "tema": "lo que hago"
+    },
+    {
+      "es": "Sé contar hasta veinte.",
+      "palabra": "I can count to twenty.",
+      "tema": "lo que hago"
+    },
+    {
+      "es": "Quiero cantar.",
+      "palabra": "I want to sing.",
+      "tema": "lo que hago"
+    },
+    {
+      "es": "No puedo ir.",
+      "palabra": "I can't go.",
+      "tema": "lo que hago"
+    },
+    {
+      "es": "Mañana voy al monte.",
+      "palabra": "I'm going to the mountains tomorrow.",
+      "tema": "lo que hago"
+    },
+    {
+      "es": "He perdido la pelota.",
+      "palabra": "I've lost the ball.",
+      "tema": "lo que hago"
+    },
+    {
+      "es": "¿Puedo probarme esto?",
+      "palabra": "Can I try this on?",
+      "tema": "de compras"
+    },
+    {
+      "es": "Es demasiado grande.",
+      "palabra": "It's too big.",
+      "tema": "de compras"
+    },
+    {
+      "es": "Quiero el azul.",
+      "palabra": "I want the blue one.",
+      "tema": "de compras"
+    },
+    {
+      "es": "¿Cuánto dinero tienes?",
+      "palabra": "How much money have you got?",
+      "tema": "de compras"
+    },
+    {
+      "es": "Tengo tres euros.",
+      "palabra": "I've got three euros.",
+      "tema": "de compras"
+    },
+    {
+      "es": "La tienda está cerrada.",
+      "palabra": "The shop is closed.",
+      "tema": "de compras"
+    },
+    {
+      "es": "No necesito bolsa.",
+      "palabra": "I don't need a bag.",
+      "tema": "de compras"
+    },
+    {
+      "es": "Hemos comprado pan.",
+      "palabra": "We've bought bread.",
+      "tema": "de compras"
     }
   ]
 }

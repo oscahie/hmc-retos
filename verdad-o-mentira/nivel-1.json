@@ -310,7 +310,7 @@
       "dibujo": "🖐️"
     },
     {
-      "pregunta": "Un objeto puntiagudo termina en una punta.",
+      "pregunta": "La parte puntiaguda de un lápiz es la que deja el trazo al escribir.",
       "correcta": "✅ Verdad",
       "incorrectas": [
         "❌ Mentira"
@@ -670,7 +670,7 @@
       "dibujo": "🍞"
     },
     {
-      "pregunta": "Una etiqueta puede indicar qué contiene un envase.",
+      "pregunta": "Dos envases iguales por fuera pueden llevar alimentos distintos.",
       "correcta": "✅ Verdad",
       "incorrectas": [
         "❌ Mentira"
@@ -983,6 +983,1206 @@
       ],
       "explicacion": "La repetición nos ayuda a recordarla mejor.",
       "dibujo": "🎵"
+    },
+    {
+      "pregunta": "Los pollitos nacen con una cáscara de nuez alrededor.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Salen de huevos que pone la gallina."
+    },
+    {
+      "pregunta": "Un caballo puede dormir de pie.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus patas pueden sostenerlo mientras descansa."
+    },
+    {
+      "pregunta": "Los peces de un acuario tienen que sacar la cabeza del agua para tomar cada bocanada de aire.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Muchos peces obtienen el oxígeno del agua con las branquias."
+    },
+    {
+      "pregunta": "Hay perros que ayudan a encontrar cosas por el olor.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su nariz reconoce muchísimos olores."
+    },
+    {
+      "pregunta": "Todas las ovejas tienen lana blanca.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También hay ovejas negras y marrones."
+    },
+    {
+      "pregunta": "Los patitos pueden seguir a su madre nadando.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus patas les sirven de remos."
+    },
+    {
+      "pregunta": "Un burro relincha igual que un caballo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El sonido del burro se llama rebuzno."
+    },
+    {
+      "pregunta": "Los cerdos pueden revolcarse en barro para refrescarse.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El barro fresco les ayuda cuando hace calor."
+    },
+    {
+      "pregunta": "La leche de las vacas marrones sale con chocolate.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El color del pelo no da sabor a la leche."
+    },
+    {
+      "pregunta": "Las cabras pueden subir por rocas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus pezuñas se agarran al terreno."
+    },
+    {
+      "pregunta": "Los conejos tienen plumas en las orejas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Son mamíferos y tienen pelo."
+    },
+    {
+      "pregunta": "Los gatos pueden ronronear estando despiertos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El ronroneo puede acompañar a las caricias."
+    },
+    {
+      "pregunta": "Las hormigas llevan los granos al nido en bolsillos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Usan sus mandíbulas para transportarlos."
+    },
+    {
+      "pregunta": "Una mariposa puede tener dibujos que parecen ojos en las alas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Algunas tienen manchas redondas muy grandes."
+    },
+    {
+      "pregunta": "Las arañas usan sus redes para pescar estrellas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Muchas atrapan insectos con sus telas."
+    },
+    {
+      "pregunta": "Las abejas pueden visitar varias flores en un solo viaje.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Recogen alimento de flor en flor."
+    },
+    {
+      "pregunta": "Las moscas tienen solo dos patas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Como otros insectos tienen seis."
+    },
+    {
+      "pregunta": "Las mariquitas esconden sus alas de vuelo bajo una cubierta dura.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al despegar levantan esa cubierta."
+    },
+    {
+      "pregunta": "Los caracoles dejan un camino de pegamento de colegio.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Dejan un rastro de baba."
+    },
+    {
+      "pregunta": "Las orugas pueden comer hojas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Muchas crecen comiendo plantas."
+    },
+    {
+      "pregunta": "Un elefante adulto cabe dentro de un zapato de bebé.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Solo una de sus patas ya es mucho mayor."
+    },
+    {
+      "pregunta": "Las cebras tienen rayas también en las patas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El dibujo continúa por sus piernas."
+    },
+    {
+      "pregunta": "Todos los animales del mar tienen escamas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El pulpo tiene piel sin escamas."
+    },
+    {
+      "pregunta": "Los cangrejos pueden esconderse entre rocas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los huecos les sirven de refugio."
+    },
+    {
+      "pregunta": "Las ranas nacen con cuatro patas largas como las de sus padres.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Muchas empiezan como renacuajos con cola."
+    },
+    {
+      "pregunta": "Un pez puede cambiar de dirección con sus aletas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las aletas le ayudan a girar."
+    },
+    {
+      "pregunta": "Los pájaros se peinan las plumas con un tenedor.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Usan el pico para cuidarlas."
+    },
+    {
+      "pregunta": "Algunas aves viven en ciudades.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los gorriones visitan calles y parques."
+    },
+    {
+      "pregunta": "Las ardillas necesitan escaleras para subir a los árboles.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se agarran con las uñas."
+    },
+    {
+      "pregunta": "Los erizos tienen púas en la espalda.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al hacerse una bola dejan las púas hacia fuera."
+    },
+    {
+      "pregunta": "Las peras crecen dentro de una panadería.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Crecen en árboles llamados perales."
+    },
+    {
+      "pregunta": "Una manzana puede ser amarilla.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hay manzanas de varios colores."
+    },
+    {
+      "pregunta": "Todas las uvas son moradas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También hay uvas verdes."
+    },
+    {
+      "pregunta": "Una naranja se puede separar en gajos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cada gajo guarda zumo."
+    },
+    {
+      "pregunta": "Los plátanos crecen dentro de una vaina de guisantes.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Crecen juntos en grandes racimos."
+    },
+    {
+      "pregunta": "Los limones suelen tener sabor ácido.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Ese sabor puede hacernos arrugar la cara."
+    },
+    {
+      "pregunta": "Las fresas son tan grandes como sandías enteras.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una fresa suele caber en una mano."
+    },
+    {
+      "pregunta": "La piel del melocotón puede tener pelusa.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los pelitos le dan un tacto suave."
+    },
+    {
+      "pregunta": "Las cerezas tienen una cremallera para quitar el hueso.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La pulpa rodea el hueso."
+    },
+    {
+      "pregunta": "Hay sandías con pepitas negras.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las pepitas son semillas."
+    },
+    {
+      "pregunta": "El pan se prepara solo con piedras pequeñas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Para hacer pan se suele usar harina y agua."
+    },
+    {
+      "pregunta": "Con leche se puede hacer yogur.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Unos seres diminutos transforman la leche."
+    },
+    {
+      "pregunta": "Las palomitas salen de guisantes.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se hacen con granos de maíz."
+    },
+    {
+      "pregunta": "La pasta puede tener forma de lazo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hay pasta de muchas formas."
+    },
+    {
+      "pregunta": "El arroz se recoge ya cocido en el campo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los granos se cocinan después."
+    },
+    {
+      "pregunta": "La harina puede manchar de blanco un delantal.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Es un polvo muy fino."
+    },
+    {
+      "pregunta": "El helado se mantiene congelado toda la tarde al sol.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Con el calor se derrite."
+    },
+    {
+      "pregunta": "Una sopa puede llevar letras de pasta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hay pasta con forma de letras."
+    },
+    {
+      "pregunta": "El chocolate blanco es de color azul oscuro.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Su color suele ser crema."
+    },
+    {
+      "pregunta": "Un huevo de gallina puede tener cáscara marrón.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El color depende de la gallina."
+    },
+    {
+      "pregunta": "Las patatas cuelgan de las ramas de los árboles.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Crecen bajo tierra."
+    },
+    {
+      "pregunta": "Las zanahorias pueden comerse ralladas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al rallarlas se hacen tiras finas."
+    },
+    {
+      "pregunta": "El brócoli es un tipo de pescado.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es una verdura."
+    },
+    {
+      "pregunta": "Las pizzas pueden tener forma cuadrada.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La masa se puede extender de distintas formas."
+    },
+    {
+      "pregunta": "El hielo sabe siempre a fresa.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El hielo hecho solo con agua no lleva fresa."
+    },
+    {
+      "pregunta": "La mantequilla puede untarse en el pan.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cuando está blanda se extiende fácilmente."
+    },
+    {
+      "pregunta": "Las aceitunas crecen en pinos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El árbol de las aceitunas es el olivo."
+    },
+    {
+      "pregunta": "Un pepino puede cortarse en rodajas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al cortarlo de lado a lado salen círculos."
+    },
+    {
+      "pregunta": "Las nueces vienen dentro de una bolsa de plástico en el árbol.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Tienen una cubierta natural."
+    },
+    {
+      "pregunta": "Las lentejas son más pequeñas que una pelota de tenis.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Muchas lentejas caben en una cuchara."
+    },
+    {
+      "pregunta": "Las botas de agua se ponen en las manos para aplaudir.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se llevan en los pies para pisar charcos."
+    },
+    {
+      "pregunta": "Un jersey puede tener capucha.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La capucha cubre la cabeza."
+    },
+    {
+      "pregunta": "Los pantalones tienen mangas para los brazos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Tienen perneras para las piernas."
+    },
+    {
+      "pregunta": "Los zapatos pueden cerrarse sin cordones.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Algunos usan tiras que se pegan."
+    },
+    {
+      "pregunta": "Para usar una bufanda hace falta llevar también aletas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La bufanda abriga el cuello por sí sola."
+    },
+    {
+      "pregunta": "Un bolsillo puede estar cosido por dentro del abrigo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hay bolsillos interiores."
+    },
+    {
+      "pregunta": "Los calcetines se ponen por encima de las botas para caminar normalmente.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se suelen llevar dentro del calzado."
+    },
+    {
+      "pregunta": "Un cinturón puede tener agujeros.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Permiten ajustar la hebilla."
+    },
+    {
+      "pregunta": "Un chubasquero está hecho para empaparnos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Su tela ayuda a parar la lluvia."
+    },
+    {
+      "pregunta": "Un gorro puede tapar las orejas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Así ayuda a mantenerlas calientes."
+    },
+    {
+      "pregunta": "Las ventanas solo sirven para entrar por ellas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Dejan pasar luz y algunas se abren para ventilar."
+    },
+    {
+      "pregunta": "Hay puertas que se abren deslizándose hacia un lado.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Son puertas correderas."
+    },
+    {
+      "pregunta": "Una cama tiene que llevar ruedas para poder dormir en ella.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Muchas camas tienen patas fijas."
+    },
+    {
+      "pregunta": "Una mesa puede tener una sola pata central.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una base ancha la mantiene en pie."
+    },
+    {
+      "pregunta": "Todas las sillas se hacen de madera.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También hay sillas de metal o plástico."
+    },
+    {
+      "pregunta": "Una cortina puede correr hacia un lado sin tener piernas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se desliza por una barra o un riel."
+    },
+    {
+      "pregunta": "El felpudo se usa para secar el pelo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Sirve para limpiar las suelas al entrar."
+    },
+    {
+      "pregunta": "Las persianas se pueden bajar para que entre menos luz.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cubren la ventana."
+    },
+    {
+      "pregunta": "Un espejo necesita dibujar tu cara con lápiz cada mañana.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La luz que refleja forma la imagen."
+    },
+    {
+      "pregunta": "Hay lámparas que cuelgan del techo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Desde arriba iluminan la habitación."
+    },
+    {
+      "pregunta": "Un avión de pasajeros viaja por raíles entre nubes.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Vuela por el aire sin vías."
+    },
+    {
+      "pregunta": "Una bicicleta puede tener una cesta delante.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sirve para llevar objetos."
+    },
+    {
+      "pregunta": "El tren tiene que doblar sus vías para dar cada curva.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los raíles ya tienen curvas."
+    },
+    {
+      "pregunta": "Un barco puede transportar coches.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hay barcos con espacio para vehículos."
+    },
+    {
+      "pregunta": "Un autobús cabe entero dentro de una maleta de viaje.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Ni una rueda grande cabría en ella."
+    },
+    {
+      "pregunta": "Un triciclo tiene tres ruedas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su nombre empieza por tri, que significa tres."
+    },
+    {
+      "pregunta": "Todos los ascensores suben hasta la Luna.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Paran en los pisos del edificio."
+    },
+    {
+      "pregunta": "Una calle puede tener un camino especial para bicicletas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se llama carril bici."
+    },
+    {
+      "pregunta": "Un túnel siempre está por encima de las nubes.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Muchos túneles pasan bajo tierra."
+    },
+    {
+      "pregunta": "Hay puentes por los que pasan trenes.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las vías pueden cruzar un río sobre un puente."
+    },
+    {
+      "pregunta": "Un muñeco de nieve crece al ponerlo junto a un radiador encendido.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El calor derrite la nieve."
+    },
+    {
+      "pregunta": "A veces llueve mientras brilla el sol.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Puede llover de una nube y entrar luz por un lado."
+    },
+    {
+      "pregunta": "Los charcos se llenan solos de zumo de naranja cuando llueve.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La lluvia trae agua."
+    },
+    {
+      "pregunta": "El viento puede llevarse una gorra.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El aire en movimiento puede empujar cosas."
+    },
+    {
+      "pregunta": "La arena de la playa está hecha de azúcar.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Tiene granitos de roca y otros materiales."
+    },
+    {
+      "pregunta": "La arena húmeda puede servir para hacer castillos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Un poco de agua ayuda a unir los granos."
+    },
+    {
+      "pregunta": "El mar está quieto como una estatua todos los días.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El agua se mueve con olas y corrientes."
+    },
+    {
+      "pregunta": "Las nubes pueden cambiar de forma.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El viento mueve sus gotitas."
+    },
+    {
+      "pregunta": "Cada noche hay que encender las estrellas con un botón.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las estrellas brillan por sí mismas."
+    },
+    {
+      "pregunta": "A veces vemos la Luna de día.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Puede estar en el cielo mientras luce el Sol."
+    },
+    {
+      "pregunta": "Las flores necesitan zapatos para crecer.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Sus raíces las sujetan al suelo."
+    },
+    {
+      "pregunta": "Hay árboles que dan fruta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El manzano da manzanas."
+    },
+    {
+      "pregunta": "Todas las hojas de los árboles son redondas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Algunas son largas y estrechas."
+    },
+    {
+      "pregunta": "En otoño podemos encontrar hojas amarillas en el suelo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Muchos árboles pierden hojas al cambiar la estación."
+    },
+    {
+      "pregunta": "Las semillas de girasol son botones de abrigo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Son las pipas del girasol."
+    },
+    {
+      "pregunta": "Una planta puede crecer en una maceta de balcón.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "En la maceta hay sitio para las raíces."
+    },
+    {
+      "pregunta": "Las ramas de un árbol se unen al tronco con pegamento.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Crecen del propio árbol."
+    },
+    {
+      "pregunta": "En un jardín pueden crecer flores de varios colores.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hay flores rojas, blancas y de muchos tonos."
+    },
+    {
+      "pregunta": "El césped es una alfombra de lana que crece sola.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Está formado por plantas pequeñas."
+    },
+    {
+      "pregunta": "Algunas flores se cierran por la noche.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus pétalos vuelven a abrirse con la luz."
+    },
+    {
+      "pregunta": "Un piano se toca soplando dentro de las teclas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las teclas se pulsan."
+    },
+    {
+      "pregunta": "Puedes marcar el ritmo de una canción con los pies.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cada pisada puede seguir el pulso."
+    },
+    {
+      "pregunta": "Para bailar hace falta llevar siempre un disfraz.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se puede bailar con ropa de diario."
+    },
+    {
+      "pregunta": "Una canción puede empezar muy suave y terminar muy fuerte.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La música puede cambiar de volumen."
+    },
+    {
+      "pregunta": "Una guitarra normal tiene ruedas en vez de cuerdas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las cuerdas vibran para sonar."
+    },
+    {
+      "pregunta": "Dos tapas metálicas pueden sonar al chocar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al golpearse vibran."
+    },
+    {
+      "pregunta": "Los cuentos tienen que pasar todos en castillos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También pueden ocurrir en el fondo del mar."
+    },
+    {
+      "pregunta": "Se puede contar una historia sin hablar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los gestos también cuentan lo que pasa."
+    },
+    {
+      "pregunta": "Una marioneta de hilos se mueve sola por arte de magia.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Alguien tira de los hilos."
+    },
+    {
+      "pregunta": "En una obra de teatro una persona puede hacer de árbol.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los actores interpretan muchos papeles."
+    },
+    {
+      "pregunta": "Todas las pelotas tienen forma de cubo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Muchas son redondas y ruedan."
+    },
+    {
+      "pregunta": "Una peonza puede girar sobre su punta.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al lanzarla con giro se mantiene en pie un rato."
+    },
+    {
+      "pregunta": "Un dado con forma de cubo tiene ocho caras.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El dado clásico tiene seis cuadrados."
+    },
+    {
+      "pregunta": "Se pueden hacer figuras con la sombra de las manos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La posición de los dedos cambia la silueta."
+    },
+    {
+      "pregunta": "Las pompas de jabón son duras como piedras.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una película muy fina rodea el aire."
+    },
+    {
+      "pregunta": "Una pelota hinchable ocupa menos sitio al vaciarla.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El aire le daba su forma."
+    },
+    {
+      "pregunta": "Todos los juguetes necesitan pilas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una muñeca de trapo funciona con imaginación."
+    },
+    {
+      "pregunta": "Un puzle puede tener piezas de madera.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "También los hay de cartón."
+    },
+    {
+      "pregunta": "El escondite consiste en mostrar a todos tu escondrijo desde el principio.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La gracia está en que te busquen."
+    },
+    {
+      "pregunta": "En una carrera se puede llegar a la meta a la vez que otra persona.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cuando llegan juntos puede haber empate."
+    },
+    {
+      "pregunta": "Una rueda cuadrada rueda igual de suave que una redonda sobre suelo plano.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las esquinas hacen que suba y baje."
+    },
+    {
+      "pregunta": "Un círculo dibujado puede caber dentro de un cuadrado.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Basta con dibujarlo pequeño."
+    },
+    {
+      "pregunta": "Un triángulo tiene cuatro esquinas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Tiene tres esquinas y tres lados."
+    },
+    {
+      "pregunta": "Dos cuadrados iguales juntos pueden formar un rectángulo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Hay que unirlos por un lado completo."
+    },
+    {
+      "pregunta": "Si giras una estrella de cinco puntas hasta ponerla boca abajo, pierde una punta.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Al recorrer su borde encuentras cinco puntas."
+    },
+    {
+      "pregunta": "Una línea puede hacer curvas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "No todas las líneas son rectas."
+    },
+    {
+      "pregunta": "Una caja cerrada tiene que estar llena.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También se puede cerrar una caja vacía."
+    },
+    {
+      "pregunta": "Una pelota pequeña puede caber dentro de una grande hueca si tiene una abertura suficiente.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Lo importante es el espacio interior y la entrada."
+    },
+    {
+      "pregunta": "Si enrollas un hilo sin estirarlo, al desenrollarlo será más corto.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Enrollar el hilo cambia su forma y conserva su longitud."
+    },
+    {
+      "pregunta": "Dos piezas iguales pueden ser de colores distintos si solo comparamos la forma.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El color no cambia el contorno."
+    },
+    {
+      "pregunta": "Para pintar un sol hace falta usar siempre amarillo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Puedes elegir otros colores para tu dibujo."
+    },
+    {
+      "pregunta": "Una tiza puede dejar polvo en los dedos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al rozarla se sueltan partículas."
+    },
+    {
+      "pregunta": "Un lápiz se hace más largo cada vez que le sacas punta.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Al afilarlo quitas parte de la madera."
+    },
+    {
+      "pregunta": "Puedes dibujar una línea siguiendo el borde de una regla.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su borde recto sirve de guía."
+    },
+    {
+      "pregunta": "Las pegatinas se sujetan al papel con cordones.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Llevan una cara adhesiva."
+    },
+    {
+      "pregunta": "La plastilina se puede convertir de bola en churro.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al rodarla bajo la mano se alarga."
+    },
+    {
+      "pregunta": "La goma de borrar sirve para escuchar música.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Sirve para quitar marcas de lápiz."
+    },
+    {
+      "pregunta": "En un mismo papel se puede dibujar por delante y por detrás.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Una hoja tiene dos caras."
+    },
+    {
+      "pregunta": "Las pinturas solo pueden guardarse en orden de tamaño.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También puedes agruparlas por colores."
+    },
+    {
+      "pregunta": "Una huella de pintura puede tener forma de mano.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La palma y los dedos dejan su marca."
     }
   ]
 }

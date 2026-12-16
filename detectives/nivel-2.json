@@ -1,0 +1,152 @@
+{
+  "nivel": 2,
+  "nombre": "Cruza dos pistas",
+  "edad": "6-8",
+  "preguntas": [
+    {
+      "pregunta": "Hay cofres rojo, azul y verde. El rojo está vacío y el azul solo guarda botones. ¿Dónde está la única llave?",
+      "correcta": "Verde",
+      "incorrectas": [
+        "Azul",
+        "Rojo"
+      ],
+      "explicacion": "Los botones descartan el azul y el rojo está vacío."
+    },
+    {
+      "pregunta": "Elena, Omar y Luz tienen un pez cada uno. El de Luz es azul y el de Omar es rojo. ¿De quién es el único pez dorado?",
+      "correcta": "Elena",
+      "incorrectas": [
+        "Luz",
+        "Omar"
+      ],
+      "explicacion": "Los otros dos colores ya tienen dueño."
+    },
+    {
+      "pregunta": "Tres duendes corren. Pim quedó detrás de Pam pero delante de Pum. ¿Quién llegó segundo?",
+      "correcta": "Pim",
+      "incorrectas": [
+        "Pam",
+        "Pum"
+      ],
+      "explicacion": "El orden fue Pam, Pim y Pum."
+    },
+    {
+      "pregunta": "El código es mayor que 12, menor que 16 y termina en 4. ¿Cuál es?",
+      "correcta": "14",
+      "incorrectas": [
+        "24",
+        "12",
+        "16"
+      ],
+      "explicacion": "Entre 13, 14 y 15 solo sirve el 14."
+    },
+    {
+      "pregunta": "El mapa dice que camines dos casillas a la derecha y una a la izquierda. ¿Dónde acabas respecto al inicio?",
+      "correcta": "Una a la derecha",
+      "incorrectas": [
+        "Una a la izquierda",
+        "En el inicio"
+      ],
+      "explicacion": "Un paso de vuelta deshace uno de los dos primeros."
+    },
+    {
+      "pregunta": "La contraseña tiene cuatro letras y empieza y termina por la misma vocal. ¿Cuál es?",
+      "correcta": "Ocho",
+      "incorrectas": [
+        "Oso",
+        "Once",
+        "Luna"
+      ],
+      "explicacion": "Ocho tiene cuatro letras y dos oes en los extremos."
+    },
+    {
+      "pregunta": "El tren azul llega antes que el rojo. El verde fue el último de los tres. ¿Cuál llegó primero?",
+      "correcta": "Azul",
+      "incorrectas": [
+        "Rojo",
+        "Verde"
+      ],
+      "explicacion": "El verde queda descartado y el azul se adelanta al rojo."
+    },
+    {
+      "pregunta": "La mochila pesa más que el libro y menos que la maleta. ¿Qué pesa más?",
+      "correcta": "Maleta",
+      "incorrectas": [
+        "Mochila",
+        "Libro"
+      ],
+      "explicacion": "De más peso a menos van maleta, mochila y libro."
+    },
+    {
+      "pregunta": "Un robot siempre dice la verdad por la mañana y miente por la tarde. Dice que dos más dos son cinco. ¿Cuándo puede ser?",
+      "correcta": "Por la tarde",
+      "incorrectas": [
+        "Por la mañana"
+      ],
+      "explicacion": "Como dos más dos son cuatro, sabemos que no es por la mañana."
+    },
+    {
+      "pregunta": "Hay que abrir la puerta de la planta que está justo encima de la segunda y debajo de la cuarta. ¿Cuál es?",
+      "correcta": "Tercera",
+      "incorrectas": [
+        "Primera",
+        "Cuarta"
+      ],
+      "explicacion": "La tercera queda entre la segunda y la cuarta."
+    },
+    {
+      "pregunta": "El paquete se envió el lunes y tardó dos días en llegar. ¿Qué día llegó?",
+      "correcta": "Miércoles",
+      "incorrectas": [
+        "Martes",
+        "Jueves"
+      ],
+      "explicacion": "El martes pasó un día y el miércoles dos."
+    },
+    {
+      "pregunta": "La gata entró después de la lluvia. Sus patas estaban secas. ¿Qué camino pudo usar sin mojarse?",
+      "correcta": "Pasillo cubierto",
+      "incorrectas": [
+        "Charco profundo",
+        "Césped empapado"
+      ],
+      "explicacion": "El techo puede mantener seco el suelo del pasillo."
+    },
+    {
+      "pregunta": "Tres vasos iguales tienen agua, leche o zumo de naranja. El mío no es blanco ni transparente. ¿Cuál es?",
+      "correcta": "Zumo",
+      "incorrectas": [
+        "Leche",
+        "Agua"
+      ],
+      "explicacion": "La leche es blanca y el agua es transparente."
+    },
+    {
+      "pregunta": "Las gemelas llevan gorros distintos, uno rojo y otro azul. El de Ada hace juego con su bufanda azul. ¿Qué gorro lleva Eva?",
+      "correcta": "Rojo",
+      "incorrectas": [
+        "Azul"
+      ],
+      "explicacion": "Ada lleva el azul, así que a Eva le toca el rojo."
+    },
+    {
+      "pregunta": "A las ocho la caja estaba vacía. A las diez ya tenía una carta. ¿A qué hora pudieron echarla?",
+      "correcta": "A las nueve",
+      "incorrectas": [
+        "A las siete",
+        "A las once"
+      ],
+      "explicacion": "Las nueve quedan entre las dos visitas."
+    },
+    {
+      "pregunta": "Un dinosaurio dibujó un cuadrado y borró un lado entero. ¿Cuántos lados del dibujo siguen ahí?",
+      "correcta": "3",
+      "incorrectas": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explicacion": "Si quitas uno de los cuatro lados quedan tres."
+    }
+  ]
+}

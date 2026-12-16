@@ -402,6 +402,869 @@
       ],
       "explicacion": "Las anémonas son animales marinos con tentáculos alrededor de la boca.",
       "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Su cría se desarrolla dentro del cuerpo de la madre y nace viva.",
+      "correcta": "Vivíparo",
+      "incorrectas": [
+        "Bípedo",
+        "Cuadrúpedo",
+        "Invertebrado"
+      ],
+      "tema": "rasgos",
+      "explicacion": "Vivíparo. Su cría se desarrolla dentro del cuerpo de la madre y nace viva."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? No tiene columna vertebral.",
+      "correcta": "Invertebrado",
+      "incorrectas": [
+        "Cuadrúpedo",
+        "Bípedo",
+        "Vivíparo"
+      ],
+      "tema": "rasgos",
+      "explicacion": "Invertebrado. No tiene columna vertebral."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Se desplaza caminando sobre dos patas.",
+      "correcta": "Bípedo",
+      "incorrectas": [
+        "Invertebrado",
+        "Cuadrúpedo",
+        "Vivíparo"
+      ],
+      "tema": "rasgos",
+      "explicacion": "Bípedo. Se desplaza caminando sobre dos patas."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Camina sobre cuatro patas.",
+      "correcta": "Cuadrúpedo",
+      "incorrectas": [
+        "Invertebrado",
+        "Bípedo",
+        "Vivíparo"
+      ],
+      "tema": "rasgos",
+      "explicacion": "Cuadrúpedo. Camina sobre cuatro patas."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Pasa gran parte de su vida en los árboles.",
+      "correcta": "Arborícola",
+      "incorrectas": [
+        "Diurno",
+        "Subterráneo",
+        "Acuático"
+      ],
+      "tema": "hábitat",
+      "explicacion": "Arborícola. Pasa gran parte de su vida en los árboles."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Vive en el agua.",
+      "correcta": "Acuático",
+      "incorrectas": [
+        "Diurno",
+        "Subterráneo",
+        "Arborícola"
+      ],
+      "tema": "hábitat",
+      "explicacion": "Acuático. Vive en el agua."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Vive bajo la superficie del suelo.",
+      "correcta": "Subterráneo",
+      "incorrectas": [
+        "Diurno",
+        "Arborícola",
+        "Acuático"
+      ],
+      "tema": "hábitat",
+      "explicacion": "Subterráneo. Vive bajo la superficie del suelo."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Realiza la mayor parte de su actividad de día.",
+      "correcta": "Diurno",
+      "incorrectas": [
+        "Arborícola",
+        "Acuático",
+        "Subterráneo"
+      ],
+      "tema": "hábitat",
+      "explicacion": "Diurno. Realiza la mayor parte de su actividad de día."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Come principalmente insectos.",
+      "correcta": "Insectívoro",
+      "incorrectas": [
+        "Frugívoro",
+        "Granívoro",
+        "Nectarívoro"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Insectívoro. Come principalmente insectos."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Se alimenta sobre todo de fruta.",
+      "correcta": "Frugívoro",
+      "incorrectas": [
+        "Nectarívoro",
+        "Granívoro",
+        "Insectívoro"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Frugívoro. Se alimenta sobre todo de fruta."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Su dieta se basa en granos y semillas.",
+      "correcta": "Granívoro",
+      "incorrectas": [
+        "Insectívoro",
+        "Frugívoro",
+        "Nectarívoro"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Granívoro. Su dieta se basa en granos y semillas."
+    },
+    {
+      "pregunta": "¿Qué término encaja con esta pista? Su alimento principal es el néctar.",
+      "correcta": "Nectarívoro",
+      "incorrectas": [
+        "Granívoro",
+        "Frugívoro",
+        "Insectívoro"
+      ],
+      "tema": "alimentación",
+      "explicacion": "Nectarívoro. Su alimento principal es el néctar."
+    },
+    {
+      "pregunta": "¿Cómo se llama la transformación de larva a adulto con grandes cambios de forma?",
+      "correcta": "La metamorfosis",
+      "incorrectas": [
+        "La incubación",
+        "La eclosión",
+        "La lactancia"
+      ],
+      "tema": "crecimiento",
+      "explicacion": "La transformación de larva a adulto con grandes cambios de forma se llama metamorfosis."
+    },
+    {
+      "pregunta": "¿Cómo se llama el periodo en que un ave mantiene sus huevos calientes para que se desarrollen?",
+      "correcta": "La incubación",
+      "incorrectas": [
+        "La eclosión",
+        "La metamorfosis",
+        "La lactancia"
+      ],
+      "tema": "crecimiento",
+      "explicacion": "El periodo en que un ave mantiene sus huevos calientes para que se desarrollen se llama incubación."
+    },
+    {
+      "pregunta": "¿Cómo se llama el momento en que una cría rompe la cáscara y sale del huevo?",
+      "correcta": "La eclosión",
+      "incorrectas": [
+        "La incubación",
+        "La lactancia",
+        "La metamorfosis"
+      ],
+      "tema": "crecimiento",
+      "explicacion": "El momento en que una cría rompe la cáscara y sale del huevo se llama eclosión."
+    },
+    {
+      "pregunta": "¿Cómo se llama la etapa en la que una cría se alimenta de leche materna?",
+      "correcta": "La lactancia",
+      "incorrectas": [
+        "La incubación",
+        "La metamorfosis",
+        "La eclosión"
+      ],
+      "tema": "crecimiento",
+      "explicacion": "La etapa en la que una cría se alimenta de leche materna se llama lactancia."
+    },
+    {
+      "pregunta": "¿Cómo se llama el largo periodo de actividad muy reducida que pasan algunos animales durante el invierno?",
+      "correcta": "La hibernación",
+      "incorrectas": [
+        "El marcaje",
+        "El cortejo",
+        "El acicalamiento"
+      ],
+      "tema": "conducta",
+      "explicacion": "El largo periodo de actividad muy reducida que pasan algunos animales durante el invierno se llama hibernación."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conjunto de señales con las que un animal intenta atraer pareja?",
+      "correcta": "El cortejo",
+      "incorrectas": [
+        "El marcaje",
+        "La hibernación",
+        "El acicalamiento"
+      ],
+      "tema": "conducta",
+      "explicacion": "El conjunto de señales con las que un animal intenta atraer pareja se llama cortejo."
+    },
+    {
+      "pregunta": "¿Cómo se llama la acción de dejar señales de olor para indicar un territorio?",
+      "correcta": "El marcaje",
+      "incorrectas": [
+        "La hibernación",
+        "El cortejo",
+        "El acicalamiento"
+      ],
+      "tema": "conducta",
+      "explicacion": "La acción de dejar señales de olor para indicar un territorio se llama marcaje."
+    },
+    {
+      "pregunta": "¿Cómo se llama la limpieza y arreglo del pelo o de las plumas de un animal?",
+      "correcta": "El acicalamiento",
+      "incorrectas": [
+        "El marcaje",
+        "El cortejo",
+        "La hibernación"
+      ],
+      "tema": "conducta",
+      "explicacion": "La limpieza y arreglo del pelo o de las plumas de un animal se llama acicalamiento."
+    },
+    {
+      "pregunta": "¿Cómo se llama el lugar con las condiciones que una especie necesita para vivir?",
+      "correcta": "El hábitat",
+      "incorrectas": [
+        "El ecosistema",
+        "La población",
+        "La biodiversidad"
+      ],
+      "tema": "ecología",
+      "explicacion": "El lugar con las condiciones que una especie necesita para vivir se llama hábitat."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conjunto de individuos de una misma especie en una zona?",
+      "correcta": "La población",
+      "incorrectas": [
+        "La biodiversidad",
+        "El hábitat",
+        "El ecosistema"
+      ],
+      "tema": "ecología",
+      "explicacion": "El conjunto de individuos de una misma especie en una zona se llama población."
+    },
+    {
+      "pregunta": "¿Cómo se llama la variedad de seres vivos de un lugar?",
+      "correcta": "La biodiversidad",
+      "incorrectas": [
+        "El ecosistema",
+        "La población",
+        "El hábitat"
+      ],
+      "tema": "ecología",
+      "explicacion": "La variedad de seres vivos de un lugar se llama biodiversidad."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conjunto de seres vivos, su medio y las relaciones entre ellos?",
+      "correcta": "El ecosistema",
+      "incorrectas": [
+        "La población",
+        "La biodiversidad",
+        "El hábitat"
+      ],
+      "tema": "ecología",
+      "explicacion": "El conjunto de seres vivos, su medio y las relaciones entre ellos se llama ecosistema."
+    },
+    {
+      "pregunta": "¿Cómo se llama la relación entre animales que se disputan un mismo recurso limitado?",
+      "correcta": "La competencia",
+      "incorrectas": [
+        "El comensalismo",
+        "El mutualismo",
+        "El mimetismo"
+      ],
+      "tema": "ecología",
+      "explicacion": "La relación entre animales que se disputan un mismo recurso limitado se llama competencia."
+    },
+    {
+      "pregunta": "¿Cómo se llama el parecido de una especie con otra que le ayuda a pasar por ella?",
+      "correcta": "El mimetismo",
+      "incorrectas": [
+        "La competencia",
+        "El mutualismo",
+        "El comensalismo"
+      ],
+      "tema": "ecología",
+      "explicacion": "El parecido de una especie con otra que le ayuda a pasar por ella se llama mimetismo."
+    },
+    {
+      "pregunta": "¿Cómo se llama la etapa de una mariposa en la que es una oruga?",
+      "correcta": "La larva",
+      "incorrectas": [
+        "La crisálida",
+        "El renacuajo",
+        "El polluelo"
+      ],
+      "tema": "crecimiento",
+      "explicacion": "La etapa de una mariposa en la que es una oruga se llama larva."
+    },
+    {
+      "pregunta": "¿Cómo se llama la etapa de una mariposa entre oruga y adulto?",
+      "correcta": "La crisálida",
+      "incorrectas": [
+        "La larva",
+        "El renacuajo",
+        "El polluelo"
+      ],
+      "tema": "crecimiento",
+      "explicacion": "La etapa de una mariposa entre oruga y adulto se llama crisálida."
+    },
+    {
+      "pregunta": "¿Cómo se llama la fase de una rana en la que suele nadar con cola y aún no tiene patas?",
+      "correcta": "El renacuajo",
+      "incorrectas": [
+        "La larva",
+        "El polluelo",
+        "La crisálida"
+      ],
+      "tema": "crecimiento",
+      "explicacion": "La fase de una rana en la que suele nadar con cola y aún no tiene patas se llama renacuajo."
+    },
+    {
+      "pregunta": "¿Cómo se llama un ave joven recién salida del huevo?",
+      "correcta": "El polluelo",
+      "incorrectas": [
+        "La crisálida",
+        "El renacuajo",
+        "La larva"
+      ],
+      "tema": "crecimiento",
+      "explicacion": "Un ave joven recién salida del huevo se llama polluelo."
+    },
+    {
+      "pregunta": "¿Cómo se llama la bolsa donde una cría de canguro continúa creciendo?",
+      "correcta": "El marsupio",
+      "incorrectas": [
+        "El caparazón",
+        "La cornamenta",
+        "La cresta"
+      ],
+      "tema": "anatomía",
+      "explicacion": "La bolsa donde una cría de canguro continúa creciendo se llama marsupio."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cubierta rígida que protege el dorso de una tortuga?",
+      "correcta": "El caparazón",
+      "incorrectas": [
+        "El marsupio",
+        "La cornamenta",
+        "La cresta"
+      ],
+      "tema": "anatomía",
+      "explicacion": "La cubierta rígida que protege el dorso de una tortuga se llama caparazón."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conjunto de astas de un ciervo?",
+      "correcta": "La cornamenta",
+      "incorrectas": [
+        "El marsupio",
+        "El caparazón",
+        "La cresta"
+      ],
+      "tema": "anatomía",
+      "explicacion": "El conjunto de astas de un ciervo se llama cornamenta."
+    },
+    {
+      "pregunta": "¿Cómo se llama el adorno carnoso sobre la cabeza del gallo?",
+      "correcta": "La cresta",
+      "incorrectas": [
+        "La cornamenta",
+        "El caparazón",
+        "El marsupio"
+      ],
+      "tema": "anatomía",
+      "explicacion": "El adorno carnoso sobre la cabeza del gallo se llama cresta."
+    },
+    {
+      "pregunta": "Un gato se acerca a un hueco oscuro. ¿Qué le ayuda a notar si roza los bordes con el hocico?",
+      "correcta": "Los bigotes",
+      "incorrectas": [
+        "Las uñas",
+        "La cola"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Los bigotes son pelos sensibles que detectan el contacto."
+    },
+    {
+      "pregunta": "¿Cómo se llaman las pequeñas placas que recubren el cuerpo de una lagartija?",
+      "correcta": "Las escamas",
+      "incorrectas": [
+        "Las plumas remeras",
+        "Las membranas interdigitales",
+        "Las vibrisas"
+      ],
+      "tema": "anatomía",
+      "explicacion": "Las pequeñas placas que recubren el cuerpo de una lagartija se llaman escamas."
+    },
+    {
+      "pregunta": "¿Cómo se llaman las plumas largas de las alas que ayudan a impulsar el vuelo?",
+      "correcta": "Las plumas remeras",
+      "incorrectas": [
+        "Las membranas interdigitales",
+        "Las vibrisas",
+        "Las escamas"
+      ],
+      "tema": "anatomía",
+      "explicacion": "Las plumas largas de las alas que ayudan a impulsar el vuelo se llaman plumas remeras."
+    },
+    {
+      "pregunta": "¿Qué parte puede llenar de gas un pez para mantenerse a cierta profundidad sin nadar tanto?",
+      "correcta": "Una bolsa interna",
+      "incorrectas": [
+        "Los ojos",
+        "Las escamas"
+      ],
+      "tema": "océano",
+      "explicacion": "Esta bolsa se llama vejiga natatoria y ayuda a controlar la flotación."
+    },
+    {
+      "pregunta": "En agua turbia, ¿qué puede notar un pez con la línea de sensores que recorre sus costados?",
+      "correcta": "Vibraciones del agua",
+      "incorrectas": [
+        "Colores lejanos",
+        "La luz del Sol"
+      ],
+      "tema": "sentidos",
+      "explicacion": "La línea lateral detecta el movimiento del agua alrededor del pez."
+    },
+    {
+      "pregunta": "Si miras a un pez de colores, ¿por qué abre y cierra las tapas que hay detrás de los ojos?",
+      "correcta": "Para respirar",
+      "incorrectas": [
+        "Para oler la comida",
+        "Para limpiar sus ojos"
+      ],
+      "tema": "océano",
+      "explicacion": "Al mover esas tapas hace pasar agua por las branquias."
+    },
+    {
+      "pregunta": "¿Cómo se llama la aleta que forma la cola de un pez?",
+      "correcta": "La aleta caudal",
+      "incorrectas": [
+        "El opérculo",
+        "La vejiga natatoria",
+        "La línea lateral"
+      ],
+      "tema": "peces",
+      "explicacion": "La aleta que forma la cola de un pez se llama aleta caudal."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al tigre, al león y al lince?",
+      "correcta": "Los felinos",
+      "incorrectas": [
+        "Los roedores",
+        "Los primates",
+        "Los cánidos"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "Los felinos incluyen al tigre, al león y al lince."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al zorro, al lobo y al perro?",
+      "correcta": "Los cánidos",
+      "incorrectas": [
+        "Los felinos",
+        "Los roedores",
+        "Los primates"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "Los cánidos incluyen al zorro, al lobo y al perro."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al lémur, al gorila y al chimpancé?",
+      "correcta": "Los primates",
+      "incorrectas": [
+        "Los roedores",
+        "Los cánidos",
+        "Los felinos"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "Los primates incluyen al lémur, al gorila y al chimpancé."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al castor, a la ardilla y al ratón?",
+      "correcta": "Los roedores",
+      "incorrectas": [
+        "Los primates",
+        "Los cánidos",
+        "Los felinos"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "Los roedores incluyen al castor, a la ardilla y al ratón."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al cachalote, a la orca y al delfín?",
+      "correcta": "Los cetáceos",
+      "incorrectas": [
+        "Los marsupiales",
+        "Los monotremas",
+        "Los pinnípedos"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "Los cetáceos incluyen al cachalote, a la orca y al delfín."
+    },
+    {
+      "pregunta": "Una foca se sumerge tras un pez. ¿Por qué tendrá que volver a la superficie?",
+      "correcta": "Para tomar aire",
+      "incorrectas": [
+        "Para comer algas",
+        "Para beber agua dulce"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "Las focas respiran con pulmones, incluso si pasan mucho tiempo en el agua."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al ualabí, al koala y al canguro?",
+      "correcta": "Los marsupiales",
+      "incorrectas": [
+        "Los monotremas",
+        "Los cetáceos",
+        "Los pinnípedos"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "Los marsupiales incluyen al ualabí, al koala y al canguro."
+    },
+    {
+      "pregunta": "Un ornitorrinco pone huevos. ¿Qué hace que se le considere un mamífero?",
+      "correcta": "Alimenta con leche a sus crías",
+      "incorrectas": [
+        "Tiene pico",
+        "Nada muy bien"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "Las crías de todos los mamíferos toman leche de su madre."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al tritón, al sapo y a la salamandra?",
+      "correcta": "Los anfibios",
+      "incorrectas": [
+        "Los reptiles",
+        "Las aves",
+        "Los peces"
+      ],
+      "tema": "vertebrados",
+      "explicacion": "Los anfibios incluyen al tritón, al sapo y a la salamandra."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al caimán, a la iguana y a la tortuga?",
+      "correcta": "Los reptiles",
+      "incorrectas": [
+        "Las aves",
+        "Los anfibios",
+        "Los peces"
+      ],
+      "tema": "vertebrados",
+      "explicacion": "Los reptiles incluyen al caimán, a la iguana y a la tortuga."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al casuario, al pingüino y al colibrí?",
+      "correcta": "Las aves",
+      "incorrectas": [
+        "Los reptiles",
+        "Los anfibios",
+        "Los peces"
+      ],
+      "tema": "vertebrados",
+      "explicacion": "Las aves incluyen al casuario, al pingüino y al colibrí."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye a la raya, al atún y a la anguila?",
+      "correcta": "Los peces",
+      "incorrectas": [
+        "Las aves",
+        "Los anfibios",
+        "Los reptiles"
+      ],
+      "tema": "vertebrados",
+      "explicacion": "Los peces incluyen a la raya, al atún y a la anguila."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye a la araña, al escorpión y al ácaro?",
+      "correcta": "Los arácnidos",
+      "incorrectas": [
+        "Los miriápodos",
+        "Los insectos",
+        "Los crustáceos"
+      ],
+      "tema": "invertebrados",
+      "explicacion": "Los arácnidos incluyen a la araña, al escorpión y al ácaro."
+    },
+    {
+      "pregunta": "Buscas un insecto de seis patas entre las hojas. ¿A cuál puedes descartar en cuanto cuentes ocho?",
+      "correcta": "A la araña",
+      "incorrectas": [
+        "A la hormiga",
+        "A la mariquita"
+      ],
+      "tema": "invertebrados",
+      "explicacion": "Las arañas tienen ocho patas y pertenecen a los arácnidos."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye a la avispa, a la libélula y a la mosca?",
+      "correcta": "Los insectos",
+      "incorrectas": [
+        "Los crustáceos",
+        "Los miriápodos",
+        "Los arácnidos"
+      ],
+      "tema": "invertebrados",
+      "explicacion": "Los insectos incluyen a la avispa, a la libélula y a la mosca."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye al bogavante y a la cochinilla de humedad?",
+      "correcta": "Los crustáceos",
+      "incorrectas": [
+        "Los miriápodos",
+        "Los insectos",
+        "Los arácnidos"
+      ],
+      "tema": "invertebrados",
+      "explicacion": "Los crustáceos incluyen al bogavante y a la cochinilla de humedad."
+    },
+    {
+      "pregunta": "¿Qué ventaja tienen para las plantas los túneles que excavan las lombrices?",
+      "correcta": "Dejan pasar aire y agua",
+      "incorrectas": [
+        "Frenan el crecimiento de raíces",
+        "Impiden que entre agua"
+      ],
+      "tema": "invertebrados",
+      "explicacion": "Los pequeños huecos ayudan a que el suelo se airee."
+    },
+    {
+      "pregunta": "¿Qué parte de la medusa se parece a un paraguas que se abre y se cierra para avanzar?",
+      "correcta": "La campana",
+      "incorrectas": [
+        "Los tentáculos",
+        "La boca"
+      ],
+      "tema": "océano",
+      "explicacion": "Al contraer la campana expulsa agua y se impulsa."
+    },
+    {
+      "pregunta": "Una estrella de mar parece quieta sobre la roca. ¿Qué descubrirías si pudieras verla avanzar por debajo?",
+      "correcta": "Muchos pies diminutos",
+      "incorrectas": [
+        "Dos aletas",
+        "Un par de alas"
+      ],
+      "tema": "océano",
+      "explicacion": "Los pequeños pies de sus brazos le permiten sujetarse y moverse."
+    },
+    {
+      "pregunta": "¿Qué grupo incluye a la babosa y a la ostra?",
+      "correcta": "Los moluscos",
+      "incorrectas": [
+        "Los cnidarios",
+        "Los equinodermos",
+        "Los anélidos"
+      ],
+      "tema": "invertebrados",
+      "explicacion": "Los moluscos incluyen a la babosa y a la ostra."
+    },
+    {
+      "pregunta": "¿Qué adaptación ayuda a un loro a partir la cáscara de una nuez?",
+      "correcta": "Un pico curvo",
+      "incorrectas": [
+        "Un pico aplanado",
+        "Un pico fino",
+        "Un pico de cincel"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Un pico curvo ayuda a un loro a partir la cáscara de una nuez."
+    },
+    {
+      "pregunta": "¿Qué adaptación ayuda a un colibrí a alcanzar néctar al fondo de una flor estrecha?",
+      "correcta": "Un pico fino",
+      "incorrectas": [
+        "Un pico de cincel",
+        "Un pico aplanado",
+        "Un pico curvo"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Un pico fino ayuda a un colibrí a alcanzar néctar al fondo de una flor estrecha."
+    },
+    {
+      "pregunta": "¿Qué adaptación ayuda a un pato a filtrar alimento en aguas poco profundas?",
+      "correcta": "Un pico aplanado",
+      "incorrectas": [
+        "Un pico fino",
+        "Un pico curvo",
+        "Un pico de cincel"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Un pico aplanado ayuda a un pato a filtrar alimento en aguas poco profundas."
+    },
+    {
+      "pregunta": "¿Qué adaptación ayuda a un pájaro carpintero a abrir huecos en la madera?",
+      "correcta": "Un pico de cincel",
+      "incorrectas": [
+        "Un pico aplanado",
+        "Un pico fino",
+        "Un pico curvo"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Un pico de cincel ayuda a un pájaro carpintero a abrir huecos en la madera."
+    },
+    {
+      "pregunta": "¿Qué adaptación ayuda a un topo a apartar tierra con las extremidades delanteras?",
+      "correcta": "Patas con palas",
+      "incorrectas": [
+        "Patas adhesivas",
+        "Patas largas y finas",
+        "Patas traseras potentes"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Las patas con palas ayudan a un topo a apartar tierra con las extremidades delanteras."
+    },
+    {
+      "pregunta": "¿Qué adaptación ayuda a una mosca a caminar por un cristal vertical?",
+      "correcta": "Patas adhesivas",
+      "incorrectas": [
+        "Patas con palas",
+        "Patas traseras potentes",
+        "Patas largas y finas"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Las patas adhesivas ayudan a una mosca a caminar por un cristal vertical."
+    },
+    {
+      "pregunta": "¿Qué adaptación ayuda a una garza a caminar por el agua sin mojarse el vientre?",
+      "correcta": "Patas largas y finas",
+      "incorrectas": [
+        "Patas adhesivas",
+        "Patas traseras potentes",
+        "Patas con palas"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Las patas largas y finas ayudan a una garza a caminar por el agua sin mojarse el vientre."
+    },
+    {
+      "pregunta": "¿Qué adaptación ayuda a una rana a dar saltos largos?",
+      "correcta": "Patas traseras potentes",
+      "incorrectas": [
+        "Patas largas y finas",
+        "Patas con palas",
+        "Patas adhesivas"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Las patas traseras potentes ayudan a una rana a dar saltos largos."
+    },
+    {
+      "pregunta": "¿Qué animal tiene alas formadas por piel extendida entre dedos alargados?",
+      "correcta": "El murciélago",
+      "incorrectas": [
+        "La libélula",
+        "La mariposa",
+        "El escarabajo"
+      ],
+      "tema": "vuelo",
+      "explicacion": "El murciélago tiene alas formadas por piel extendida entre dedos alargados."
+    },
+    {
+      "pregunta": "¿Qué animal tiene dos pares de alas transparentes con una red de venas y grandes ojos compuestos?",
+      "correcta": "La libélula",
+      "incorrectas": [
+        "El escarabajo",
+        "El murciélago",
+        "La mariposa"
+      ],
+      "tema": "vuelo",
+      "explicacion": "La libélula tiene dos pares de alas transparentes con una red de venas y grandes ojos compuestos."
+    },
+    {
+      "pregunta": "¿Qué animal tiene dos alas anteriores endurecidas que forman un estuche?",
+      "correcta": "El escarabajo",
+      "incorrectas": [
+        "La libélula",
+        "La mariposa",
+        "El murciélago"
+      ],
+      "tema": "vuelo",
+      "explicacion": "El escarabajo tiene dos alas anteriores endurecidas que forman un estuche."
+    },
+    {
+      "pregunta": "¿Qué animal tiene alas cubiertas de diminutas escamas de colores y una trompa enrollable?",
+      "correcta": "La mariposa",
+      "incorrectas": [
+        "La libélula",
+        "El escarabajo",
+        "El murciélago"
+      ],
+      "tema": "vuelo",
+      "explicacion": "La mariposa tiene alas cubiertas de diminutas escamas de colores y una trompa enrollable."
+    },
+    {
+      "pregunta": "¿Qué animal tiene la función principal de poner huevos en una colmena de abejas de la miel?",
+      "correcta": "La abeja reina",
+      "incorrectas": [
+        "El zángano",
+        "La obrera"
+      ],
+      "tema": "insectos",
+      "explicacion": "La abeja reina tiene la función principal de poner huevos en una colmena de abejas de la miel."
+    },
+    {
+      "pregunta": "¿Qué animal tiene la tarea de recoger polen y néctar cuando sale a buscar alimento para la colmena?",
+      "correcta": "La obrera",
+      "incorrectas": [
+        "El zángano",
+        "La abeja reina"
+      ],
+      "tema": "insectos",
+      "explicacion": "La obrera tiene la tarea de recoger polen y néctar cuando sale a buscar alimento para la colmena."
+    },
+    {
+      "pregunta": "¿Qué animal tiene el papel de macho en una colonia de abejas de la miel?",
+      "correcta": "El zángano",
+      "incorrectas": [
+        "La abeja reina",
+        "La obrera"
+      ],
+      "tema": "insectos",
+      "explicacion": "El zángano tiene el papel de macho en una colonia de abejas de la miel."
+    },
+    {
+      "pregunta": "Si un pájaro se esponja cuando hace frío, ¿qué queda atrapado entre sus plumas y lo ayuda a conservar el calor?",
+      "correcta": "Aire",
+      "incorrectas": [
+        "Agua",
+        "Arena"
+      ],
+      "tema": "aves",
+      "explicacion": "El aire quieto entre las plumas actúa como una manta."
+    },
+    {
+      "pregunta": "Una abeja encuentra muchas flores. ¿Cómo puede indicar la dirección a sus compañeras dentro de la colmena?",
+      "correcta": "Con una danza",
+      "incorrectas": [
+        "Con un cambio de color",
+        "Con un dibujo de cera"
+      ],
+      "tema": "conducta",
+      "explicacion": "Los movimientos de la danza sirven de pistas para encontrar el alimento."
+    },
+    {
+      "pregunta": "Un perro acerca la nariz al suelo y avanza en zigzag. ¿Qué pista intenta seguir con el olfato?",
+      "correcta": "Un rastro de olor",
+      "incorrectas": [
+        "Una sombra",
+        "Un eco"
+      ],
+      "tema": "conducta",
+      "explicacion": "El viento puede dispersar los olores a un lado y a otro del camino."
+    },
+    {
+      "pregunta": "Un lagarto se tumba por la mañana en una piedra soleada. ¿Para qué le sirve el calor?",
+      "correcta": "Para poder moverse mejor",
+      "incorrectas": [
+        "Para fabricar plumas",
+        "Para respirar bajo el agua"
+      ],
+      "tema": "adaptación",
+      "explicacion": "Los lagartos aprovechan el calor del entorno para regular su temperatura."
     }
   ]
 }

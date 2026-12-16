@@ -1,0 +1,152 @@
+{
+  "nivel": 1,
+  "nombre": "Sigue la pista",
+  "edad": "5-6",
+  "preguntas": [
+    {
+      "pregunta": "El ladrón de migas dejó una pluma. ¿Quién pudo ser?",
+      "correcta": "Paloma",
+      "incorrectas": [
+        "Ratón",
+        "Hormiga"
+      ],
+      "explicacion": "De los tres, solo la paloma tiene plumas."
+    },
+    {
+      "pregunta": "En el barro hay una huella con suela de rayas. ¿Qué la dejó?",
+      "correcta": "Una bota",
+      "incorrectas": [
+        "Una rueda",
+        "Un pato"
+      ],
+      "explicacion": "La suela es la parte de la bota que pisa el suelo."
+    },
+    {
+      "pregunta": "Busco una pelota roja. ¿Cuál es la mía?",
+      "correcta": "🔴",
+      "incorrectas": [
+        "🔵",
+        "🟥",
+        "🟡"
+      ],
+      "explicacion": "Tiene que ser redonda y de color rojo."
+    },
+    {
+      "pregunta": "El duende se ha escondido en algo que se abre con cremallera. ¿Dónde miras?",
+      "correcta": "Mochila",
+      "incorrectas": [
+        "Vaso",
+        "Plato"
+      ],
+      "explicacion": "La cremallera une los dos lados de la abertura."
+    },
+    {
+      "pregunta": "Alguien ha dejado cáscaras de huevo y un poco de harina. ¿Qué estaba preparando?",
+      "correcta": "Bizcocho",
+      "incorrectas": [
+        "Ensalada",
+        "Zumo"
+      ],
+      "explicacion": "Para la masa del bizcocho se mezclan harina y huevos."
+    },
+    {
+      "pregunta": "El tesoro está debajo de algo con cuatro patas que sirve para sentarse. ¿Dónde miras?",
+      "correcta": "Silla",
+      "incorrectas": [
+        "Mesa",
+        "Alfombra"
+      ],
+      "explicacion": "La silla cumple las dos pistas."
+    },
+    {
+      "pregunta": "Una nota dice que siga al animal de orejas largas que salta. ¿A quién sigo?",
+      "correcta": "🐰",
+      "incorrectas": [
+        "🐢",
+        "🐟",
+        "🐌"
+      ],
+      "explicacion": "El conejo se impulsa con las patas de atrás."
+    },
+    {
+      "pregunta": "La carta era para alguien cuyo nombre empieza por la misma letra que sol. ¿Para quién?",
+      "correcta": "Sara",
+      "incorrectas": [
+        "Lola",
+        "Pablo"
+      ],
+      "explicacion": "Sara y sol empiezan por ese."
+    },
+    {
+      "pregunta": "En la arena hay dos surcos largos, uno al lado del otro. ¿Qué pudo pasar por allí?",
+      "correcta": "Un carrito",
+      "incorrectas": [
+        "Una pelota",
+        "Una rana"
+      ],
+      "explicacion": "Las ruedas de cada lado del carrito dejan su propio camino."
+    },
+    {
+      "pregunta": "El reloj del juguete suena dentro de una caja. La azul está vacía. Solo hay una azul y una verde. ¿Cuál abres?",
+      "correcta": "La verde",
+      "incorrectas": [
+        "La azul"
+      ],
+      "explicacion": "Si descartamos la azul, queda la verde."
+    },
+    {
+      "pregunta": "En la mesa queda una piel amarilla alargada. ¿Qué fruta se comió el mono?",
+      "correcta": "Plátano",
+      "incorrectas": [
+        "Fresa",
+        "Uva"
+      ],
+      "explicacion": "La piel del plátano se abre en tiras largas."
+    },
+    {
+      "pregunta": "Un músico olvidó dos baquetas. ¿Qué estaba tocando con ellas?",
+      "correcta": "Tambor",
+      "incorrectas": [
+        "Flauta",
+        "Arpa"
+      ],
+      "explicacion": "Las baquetas son los palitos que golpean el tambor."
+    },
+    {
+      "pregunta": "Mila lleva un gorro de baño y gafas de nadar. ¿A qué sitio ha venido a entrenar?",
+      "correcta": "Piscina",
+      "incorrectas": [
+        "Pista de hielo",
+        "Biblioteca"
+      ],
+      "explicacion": "Las gafas le permiten abrir los ojos bajo el agua."
+    },
+    {
+      "pregunta": "Una concha avanza despacio y deja un rastro brillante en la hoja. ¿Quién va dentro?",
+      "correcta": "Caracol",
+      "incorrectas": [
+        "Abeja",
+        "Hormiga"
+      ],
+      "explicacion": "El caracol deja un rastro húmedo al deslizarse."
+    },
+    {
+      "pregunta": "Nico llevó un objeto a la playa. Ahora tiene arena dentro y un asa para llevarlo. ¿Qué es?",
+      "correcta": "Cubo",
+      "incorrectas": [
+        "Toalla",
+        "Pala"
+      ],
+      "explicacion": "Con el asa puedes levantar el cubo lleno."
+    },
+    {
+      "pregunta": "Ha quedado un círculo mojado sobre la mesa. ¿Qué objeto con base redonda lo dejó?",
+      "correcta": "Vaso",
+      "incorrectas": [
+        "Cuaderno",
+        "Regla"
+      ],
+      "explicacion": "La marca copia la forma de la base."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "nivel": 2,
+  "nombre": "Taller de sílabas",
+  "edad": "6-8",
+  "preguntas": [
+    {
+      "pregunta": "Da una palmada por sílaba. ¿Cuántas tiene «mariposa»?",
+      "correcta": "4",
+      "incorrectas": [
+        "2",
+        "3",
+        "5"
+      ],
+      "explicacion": "Se separa así: ma-ri-po-sa."
+    },
+    {
+      "pregunta": "Da una palmada por sílaba. ¿Cuántas tiene «pan»?",
+      "correcta": "1",
+      "incorrectas": [
+        "2",
+        "3",
+        "4"
+      ],
+      "explicacion": "Se separa así: pan."
+    },
+    {
+      "pregunta": "Da una palmada por sílaba. ¿Cuántas tiene «caracol»?",
+      "correcta": "3",
+      "incorrectas": [
+        "1",
+        "2",
+        "4"
+      ],
+      "explicacion": "Se separa así: ca-ra-col."
+    },
+    {
+      "pregunta": "Da una palmada por sílaba. ¿Cuántas tiene «queso»?",
+      "correcta": "2",
+      "incorrectas": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explicacion": "Se separa así: que-so."
+    },
+    {
+      "pregunta": "Da una palmada por sílaba. ¿Cuántas tiene «elefante»?",
+      "correcta": "4",
+      "incorrectas": [
+        "1",
+        "2",
+        "3"
+      ],
+      "explicacion": "Se separa así: e-le-fan-te."
+    },
+    {
+      "pregunta": "Da una palmada por sílaba. ¿Cuántas tiene «tren»?",
+      "correcta": "1",
+      "incorrectas": [
+        "2",
+        "3",
+        "4"
+      ],
+      "explicacion": "Se separa así: tren."
+    },
+    {
+      "pregunta": "Da una palmada por sílaba. ¿Cuántas tiene «zapato»?",
+      "correcta": "3",
+      "incorrectas": [
+        "1",
+        "2",
+        "4"
+      ],
+      "explicacion": "Se separa así: za-pa-to."
+    },
+    {
+      "pregunta": "Da una palmada por sílaba. ¿Cuántas tiene «pluma»?",
+      "correcta": "2",
+      "incorrectas": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explicacion": "Se separa así: plu-ma."
+    },
+    {
+      "pregunta": "Quita «za» a «zapato». ¿Qué palabra queda?",
+      "correcta": "Pato",
+      "incorrectas": [
+        "Gato",
+        "Plato"
+      ],
+      "explicacion": "Za-pa-to sin la primera sílaba es pa-to."
+    },
+    {
+      "pregunta": "Quita «ca» a «camisa». ¿Qué palabra queda?",
+      "correcta": "Misa",
+      "incorrectas": [
+        "Masa",
+        "Cama"
+      ],
+      "explicacion": "Ca-mi-sa se queda en mi-sa."
+    },
+    {
+      "pregunta": "Quita «cara» a «caracol». ¿Qué palabra queda?",
+      "correcta": "Col",
+      "incorrectas": [
+        "Cal",
+        "Sol"
+      ],
+      "explicacion": "El último trozo de caracol es col."
+    },
+    {
+      "pregunta": "Cambia la primera letra de «gato» por una erre. ¿Qué palabra queda?",
+      "correcta": "Rato",
+      "incorrectas": [
+        "Rata",
+        "Rama"
+      ],
+      "explicacion": "Cambia la ge y conserva ato."
+    },
+    {
+      "pregunta": "Cambia la eme de «mesa» por una pe. ¿Qué palabra queda?",
+      "correcta": "Pesa",
+      "incorrectas": [
+        "Piso",
+        "Pasa"
+      ],
+      "explicacion": "La pe delante de esa forma pesa."
+    },
+    {
+      "pregunta": "Cambia la última vocal de «palo» por una a. ¿Qué palabra queda?",
+      "correcta": "Pala",
+      "incorrectas": [
+        "Pila",
+        "Pelo"
+      ],
+      "explicacion": "Solo cambia el sonido final."
+    },
+    {
+      "pregunta": "Lee «sol» del final al principio. ¿Qué palabra queda?",
+      "correcta": "Los",
+      "incorrectas": [
+        "Sal",
+        "Oso"
+      ],
+      "explicacion": "Las letras salen en este orden: ele, o, ese."
+    },
+    {
+      "pregunta": "Pon «ca» delante de «nela». ¿Qué palabra queda?",
+      "correcta": "Canela",
+      "incorrectas": [
+        "Cadena",
+        "Cama"
+      ],
+      "explicacion": "Ca y nela forman el nombre de una especia."
+    },
+    {
+      "pregunta": "¿Cuál significa lo contrario de «vacío»?",
+      "correcta": "Lleno",
+      "incorrectas": [
+        "Hueco",
+        "Ligero"
+      ],
+      "explicacion": "Un vaso vacío no contiene nada y uno lleno no admite más."
+    },
+    {
+      "pregunta": "¿Cuál significa lo contrario de «subir»?",
+      "correcta": "Bajar",
+      "incorrectas": [
+        "Trepar",
+        "Saltar"
+      ],
+      "explicacion": "Al bajar vas en sentido contrario."
+    },
+    {
+      "pregunta": "¿Cuál significa lo contrario de «ancho»?",
+      "correcta": "Estrecho",
+      "incorrectas": [
+        "Largo",
+        "Grueso"
+      ],
+      "explicacion": "Un pasillo estrecho deja poco espacio a los lados."
+    },
+    {
+      "pregunta": "¿Cuál significa lo contrario de «encender»?",
+      "correcta": "Apagar",
+      "incorrectas": [
+        "Iluminar",
+        "Mirar"
+      ],
+      "explicacion": "Al apagar una luz deja de brillar."
+    },
+    {
+      "pregunta": "¿Cuál significa lo contrario de «lejos»?",
+      "correcta": "Cerca",
+      "incorrectas": [
+        "Tarde",
+        "Pronto"
+      ],
+      "explicacion": "Cerca indica poca distancia."
+    },
+    {
+      "pregunta": "¿Cuál significa lo contrario de «áspero»?",
+      "correcta": "Suave",
+      "incorrectas": [
+        "Duro",
+        "Grande"
+      ],
+      "explicacion": "Una superficie suave no raspa."
+    },
+    {
+      "pregunta": "¿Cuál significa lo contrario de «principio»?",
+      "correcta": "Final",
+      "incorrectas": [
+        "Comienzo",
+        "Inicio"
+      ],
+      "explicacion": "El principio abre la historia y el final la cierra."
+    },
+    {
+      "pregunta": "¿Cuál significa lo contrario de «ruidoso»?",
+      "correcta": "Silencioso",
+      "incorrectas": [
+        "Sonoro",
+        "Rápido"
+      ],
+      "explicacion": "En un lugar silencioso apenas hay ruido."
+    }
+  ]
+}

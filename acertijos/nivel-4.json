@@ -11,8 +11,7 @@
         "17",
         "0"
       ],
-      "explicacion": "«Todas menos 9» significa que se quedan 9.",
-      "dibujo": "🐑"
+      "explicacion": "«Todas menos 9» significa que se quedan 9."
     },
     {
       "pregunta": "Represento ciudades, ríos y bosques con dibujos y símbolos para orientarte. ¿Qué soy?",
@@ -22,8 +21,7 @@
         "Un billete",
         "Una bufanda"
       ],
-      "explicacion": "Un mapa representa lugares y ayuda a orientarse.",
-      "dibujo": "🗺️"
+      "explicacion": "Un mapa representa lugares y ayuda a orientarse."
     },
     {
       "pregunta": "¿Qué pasa una vez en un minuto, dos veces en un momento y nunca en cien años?",
@@ -33,8 +31,7 @@
         "Un tic-tac",
         "Un estornudo"
       ],
-      "explicacion": "«Minuto» tiene una m, «momento» tiene dos y «cien años» no tiene ninguna.",
-      "dibujo": "🔤"
+      "explicacion": "«Minuto» tiene una m, «momento» tiene dos y «cien años» no tiene ninguna."
     },
     {
       "pregunta": "¿Qué tiene cuello pero no cabeza?",
@@ -44,8 +41,7 @@
         "Un zapato",
         "Un cisne"
       ],
-      "explicacion": "La parte estrecha de una botella se llama cuello.",
-      "dibujo": "💧"
+      "explicacion": "La parte estrecha de una botella se llama cuello."
     },
     {
       "pregunta": "¿Qué tiene dientes pero no muerde?",
@@ -55,8 +51,7 @@
         "El cocodrilo",
         "El perro"
       ],
-      "explicacion": "El peine tiene «dientes» para el pelo.",
-      "dibujo": "🪮"
+      "explicacion": "El peine tiene «dientes» para el pelo."
     },
     {
       "pregunta": "Un caracol sube por un pozo de 5 metros. De día sube 3 y de noche resbala 2. ¿Cuántos días tarda en salir?",
@@ -66,8 +61,7 @@
         "2 días",
         "4 días"
       ],
-      "explicacion": "Día 1: llega a 3 y baja a 1. Día 2: llega a 4 y baja a 2. Día 3: llega a 5 y sale.",
-      "dibujo": "🐌"
+      "explicacion": "Día 1: llega a 3 y baja a 1. Día 2: llega a 4 y baja a 2. Día 3: llega a 5 y sale."
     },
     {
       "pregunta": "Lo dices al presentarte y los demás lo usan para llamarte. ¿Qué es?",
@@ -77,8 +71,7 @@
         "Tu bici",
         "Tu cama"
       ],
-      "explicacion": "Tu nombre sirve para identificarte y para que los demás te llamen.",
-      "dibujo": "📛"
+      "explicacion": "Tu nombre sirve para identificarte y para que los demás te llamen."
     },
     {
       "pregunta": "Tengo teclas pero no abro cerraduras, tengo espacio pero no habitaciones. ¿Qué soy?",
@@ -88,8 +81,7 @@
         "Un llavero",
         "Una casa"
       ],
-      "explicacion": "El teclado tiene teclas y la tecla «espacio».",
-      "dibujo": "⌨️"
+      "explicacion": "El teclado tiene teclas y la tecla «espacio»."
     },
     {
       "pregunta": "Hay 3 manzanas y te llevas 2. ¿Cuántas tienes tú?",
@@ -99,8 +91,7 @@
         "3",
         "0"
       ],
-      "explicacion": "Las que te llevas son las que tienes: 2.",
-      "dibujo": "🍎"
+      "explicacion": "Las que te llevas son las que tienes: 2."
     },
     {
       "pregunta": "¿Qué número, si le das la vuelta, vale 3 más?",
@@ -110,8 +101,7 @@
         "1",
         "0"
       ],
-      "explicacion": "6 al revés es 9, que es 3 más.",
-      "dibujo": "🔄"
+      "explicacion": "6 al revés es 9, que es 3 más."
     },
     {
       "pregunta": "Si hay 4 esquinas en una habitación y en cada esquina hay un gato, y cada gato ve 3 gatos, ¿cuántos gatos hay?",
@@ -121,8 +111,7 @@
         "12",
         "7"
       ],
-      "explicacion": "Cada uno ve a los otros tres: son 4.",
-      "dibujo": "🐈"
+      "explicacion": "Cada uno ve a los otros tres: son 4."
     },
     {
       "pregunta": "Si hago lo que había dicho, la cumplo; si no, digo que la rompo. ¿Qué es?",
@@ -132,8 +121,7 @@
         "Un hilo",
         "Un globo"
       ],
-      "explicacion": "Cumplir una promesa consiste en hacer lo que habías dicho.",
-      "dibujo": "🤝"
+      "explicacion": "Cumplir una promesa consiste en hacer lo que habías dicho."
     },
     {
       "pregunta": "Ordena alfabéticamente las letras de «taco», de la a a la z. ¿Qué secuencia aparece?",
@@ -1034,6 +1022,1482 @@
         "5"
       ],
       "explicacion": "El único entero situado entre tres y cinco es cuatro."
+    },
+    {
+      "pregunta": "Cada pareja de un grupo de 3 piratas se saluda con una palmada una sola vez. ¿Cuántas palmadas hay en total?",
+      "correcta": "3",
+      "incorrectas": [
+        "6",
+        "5",
+        "4"
+      ],
+      "explicacion": "Cada uno saluda a 2, pero cada choque se cuenta dos veces: 3 × 2 ÷ 2.",
+      "tema": "ingenio-0"
+    },
+    {
+      "pregunta": "Un reloj da 3 campanadas en 4 segundos desde la primera hasta la última. Con el mismo ritmo, ¿cuántos segundos tarda en dar 6?",
+      "correcta": "10",
+      "incorrectas": [
+        "8",
+        "12",
+        "16"
+      ],
+      "explicacion": "Hay 2 pausas de dos segundos. Para 6 campanadas hay 5 pausas.",
+      "tema": "ingenio-1"
+    },
+    {
+      "pregunta": "En una granja cuento 5 cabezas entre gallinas y conejos y 12 patas. ¿Cuántos conejos hay?",
+      "correcta": "1",
+      "incorrectas": [
+        "0",
+        "2",
+        "3"
+      ],
+      "explicacion": "Si fueran gallinas habría 10 patas. Cada conejo añade dos más.",
+      "tema": "ingenio-2"
+    },
+    {
+      "pregunta": "Un caracol sube 4 palmos de día y baja 2 cada noche. ¿En qué día llega por primera vez a lo alto de un poste de 8 palmos?",
+      "correcta": "3",
+      "incorrectas": [
+        "6",
+        "4",
+        "1"
+      ],
+      "explicacion": "Tras 2 noches lleva 4 palmos y en la subida siguiente ya toca la cima.",
+      "tema": "ingenio-3"
+    },
+    {
+      "pregunta": "Una cinta mide 9 cm. Cada corte divide una sola pieza en dos. ¿Cuántos cortes hacen falta para obtener trozos de 3 cm sin que sobre cinta?",
+      "correcta": "2",
+      "incorrectas": [
+        "3",
+        "4",
+        "1"
+      ],
+      "explicacion": "Salen 3 trozos y ya empezamos con una pieza.",
+      "tema": "ingenio-4"
+    },
+    {
+      "pregunta": "Leo y Mar tienen juntos 10 canicas. Leo tiene cuatro más que Mar. ¿Cuántas tiene Leo?",
+      "correcta": "7",
+      "incorrectas": [
+        "9",
+        "6",
+        "8"
+      ],
+      "explicacion": "Separa las cuatro extra, reparte 6 por igual y devuelve las cuatro a Leo.",
+      "tema": "ingenio-5"
+    },
+    {
+      "pregunta": "En una fila de 7 piratas, el del centro avanza 2 puestos. ¿En qué puesto acaba?",
+      "correcta": "2",
+      "incorrectas": [
+        "0",
+        "5",
+        "4"
+      ],
+      "explicacion": "El puesto central es el 4. Al adelantar, su número baja.",
+      "tema": "ingenio-6"
+    },
+    {
+      "pregunta": "Una torre tiene 3 cubos apilados. Pintamos las cuatro caras laterales y la parte superior de la torre. ¿Cuántas caras de cubito se pintan?",
+      "correcta": "13",
+      "incorrectas": [
+        "11",
+        "12",
+        "15"
+      ],
+      "explicacion": "Cada piso aporta cuatro caras y la tapa añade una: 3 × 4 + 1.",
+      "tema": "ingenio-7"
+    },
+    {
+      "pregunta": "Los piratas numeran sus puertas del 1 al 12. ¿Cuántas cifras escriben en total?",
+      "correcta": "15",
+      "incorrectas": [
+        "13",
+        "16",
+        "17"
+      ],
+      "explicacion": "Las primeras nueve usan una cifra y las 3 restantes usan dos cada una.",
+      "tema": "ingenio-8"
+    },
+    {
+      "pregunta": "Un robot empieza mirando al norte. Gira 3 veces un cuarto de vuelta hacia la derecha. ¿Cuántos giros iguales más necesita como mínimo para mirar al norte, contando cero si ya está?",
+      "correcta": "1",
+      "incorrectas": [
+        "2",
+        "0",
+        "4"
+      ],
+      "explicacion": "Cada cuatro giros vuelve al norte. Busca lo que falta hasta completar la vuelta.",
+      "tema": "ingenio-9"
+    },
+    {
+      "pregunta": "Cuatro piratas se sientan en círculo en este orden: Leo, Mar, Eva, Sol. Leo cambia de sitio con Mar. ¿Quién queda enfrente de Leo?",
+      "correcta": "Sol",
+      "incorrectas": [
+        "Leo",
+        "Mar",
+        "Eva"
+      ],
+      "explicacion": "Leo ocupa el sitio de Mar, que estaba frente a Sol.",
+      "tema": "ingenio-10"
+    },
+    {
+      "pregunta": "Un saco contiene 3 piezas de cada uno de tres colores. Sin mirar ni devolverlas, ¿cuántas hay que sacar como mínimo para garantizar 3 del mismo color?",
+      "correcta": "7",
+      "incorrectas": [
+        "6",
+        "5",
+        "9"
+      ],
+      "explicacion": "Podrías sacar 2 de cada color. Una más completa un grupo de 3.",
+      "tema": "ingenio-11"
+    },
+    {
+      "pregunta": "Cada pareja de un grupo de 4 duendes se saluda con una palmada una sola vez. ¿Cuántas palmadas hay en total?",
+      "correcta": "6",
+      "incorrectas": [
+        "8",
+        "9",
+        "4"
+      ],
+      "explicacion": "Cada uno saluda a 3, pero cada choque se cuenta dos veces: 4 × 3 ÷ 2.",
+      "tema": "ingenio-0"
+    },
+    {
+      "pregunta": "Un reloj da 4 campanadas en 6 segundos desde la primera hasta la última. Con el mismo ritmo, ¿cuántos segundos tarda en dar 7?",
+      "correcta": "12",
+      "incorrectas": [
+        "14",
+        "10",
+        "16"
+      ],
+      "explicacion": "Hay 3 pausas de dos segundos. Para 7 campanadas hay 6 pausas.",
+      "tema": "ingenio-1"
+    },
+    {
+      "pregunta": "En una granja cuento 6 cabezas entre gallinas y conejos y 14 patas. ¿Cuántos conejos hay?",
+      "correcta": "1",
+      "incorrectas": [
+        "0",
+        "4",
+        "3"
+      ],
+      "explicacion": "Si fueran gallinas habría 12 patas. Cada conejo añade dos más.",
+      "tema": "ingenio-2"
+    },
+    {
+      "pregunta": "Un caracol sube 4 palmos de día y baja 2 cada noche. ¿En qué día llega por primera vez a lo alto de un poste de 10 palmos?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "6",
+        "7"
+      ],
+      "explicacion": "Tras 3 noches lleva 6 palmos y en la subida siguiente ya toca la cima.",
+      "tema": "ingenio-3"
+    },
+    {
+      "pregunta": "Una cinta mide 12 cm. Cada corte divide una sola pieza en dos. ¿Cuántos cortes hacen falta para obtener trozos de 3 cm sin que sobre cinta?",
+      "correcta": "3",
+      "incorrectas": [
+        "5",
+        "6",
+        "1"
+      ],
+      "explicacion": "Salen 4 trozos y ya empezamos con una pieza.",
+      "tema": "ingenio-4"
+    },
+    {
+      "pregunta": "Eva y Ana tienen juntos 12 canicas. Eva tiene cuatro más que Ana. ¿Cuántas tiene Eva?",
+      "correcta": "8",
+      "incorrectas": [
+        "7",
+        "6",
+        "9"
+      ],
+      "explicacion": "Separa las cuatro extra, reparte 8 por igual y devuelve las cuatro a Eva.",
+      "tema": "ingenio-5"
+    },
+    {
+      "pregunta": "En una fila de 9 duendes, el del centro avanza 2 puestos. ¿En qué puesto acaba?",
+      "correcta": "3",
+      "incorrectas": [
+        "5",
+        "6",
+        "2"
+      ],
+      "explicacion": "El puesto central es el 5. Al adelantar, su número baja.",
+      "tema": "ingenio-6"
+    },
+    {
+      "pregunta": "Una torre tiene 4 cubos apilados. Pintamos las cuatro caras laterales y la parte superior de la torre. ¿Cuántas caras de cubito se pintan?",
+      "correcta": "17",
+      "incorrectas": [
+        "18",
+        "20",
+        "19"
+      ],
+      "explicacion": "Cada piso aporta cuatro caras y la tapa añade una: 4 × 4 + 1.",
+      "tema": "ingenio-7"
+    },
+    {
+      "pregunta": "Los duendes numeran sus puertas del 1 al 15. ¿Cuántas cifras escriben en total?",
+      "correcta": "21",
+      "incorrectas": [
+        "22",
+        "20",
+        "23"
+      ],
+      "explicacion": "Las primeras nueve usan una cifra y las 6 restantes usan dos cada una.",
+      "tema": "ingenio-8"
+    },
+    {
+      "pregunta": "Un robot empieza mirando al norte. Gira 4 veces un cuarto de vuelta hacia la derecha. ¿Cuántos giros iguales más necesita como mínimo para mirar al norte, contando cero si ya está?",
+      "correcta": "0",
+      "incorrectas": [
+        "3",
+        "2",
+        "1"
+      ],
+      "explicacion": "Cada cuatro giros vuelve al norte. Busca lo que falta hasta completar la vuelta.",
+      "tema": "ingenio-9"
+    },
+    {
+      "pregunta": "Cuatro duendes se sientan en círculo en este orden: Eva, Ana, Sol, Ian. Eva cambia de sitio con Ana. ¿Quién queda enfrente de Eva?",
+      "correcta": "Ian",
+      "incorrectas": [
+        "Eva",
+        "Ana",
+        "Sol"
+      ],
+      "explicacion": "Eva ocupa el sitio de Ana, que estaba frente a Ian.",
+      "tema": "ingenio-10"
+    },
+    {
+      "pregunta": "Un saco contiene 4 piezas de cada uno de tres colores. Sin mirar ni devolverlas, ¿cuántas hay que sacar como mínimo para garantizar 4 del mismo color?",
+      "correcta": "10",
+      "incorrectas": [
+        "9",
+        "8",
+        "13"
+      ],
+      "explicacion": "Podrías sacar 3 de cada color. Una más completa un grupo de 4.",
+      "tema": "ingenio-11"
+    },
+    {
+      "pregunta": "Cada pareja de un grupo de 5 osos se saluda con una palmada una sola vez. ¿Cuántas palmadas hay en total?",
+      "correcta": "10",
+      "incorrectas": [
+        "8",
+        "13",
+        "11"
+      ],
+      "explicacion": "Cada uno saluda a 4, pero cada choque se cuenta dos veces: 5 × 4 ÷ 2.",
+      "tema": "ingenio-0"
+    },
+    {
+      "pregunta": "Un reloj da 5 campanadas en 8 segundos desde la primera hasta la última. Con el mismo ritmo, ¿cuántos segundos tarda en dar 8?",
+      "correcta": "14",
+      "incorrectas": [
+        "20",
+        "10",
+        "12"
+      ],
+      "explicacion": "Hay 4 pausas de dos segundos. Para 8 campanadas hay 7 pausas.",
+      "tema": "ingenio-1"
+    },
+    {
+      "pregunta": "En una granja cuento 7 cabezas entre gallinas y conejos y 18 patas. ¿Cuántos conejos hay?",
+      "correcta": "2",
+      "incorrectas": [
+        "0",
+        "5",
+        "3"
+      ],
+      "explicacion": "Si fueran gallinas habría 14 patas. Cada conejo añade dos más.",
+      "tema": "ingenio-2"
+    },
+    {
+      "pregunta": "Un caracol sube 4 palmos de día y baja 2 cada noche. ¿En qué día llega por primera vez a lo alto de un poste de 12 palmos?",
+      "correcta": "5",
+      "incorrectas": [
+        "4",
+        "6",
+        "7"
+      ],
+      "explicacion": "Tras 4 noches lleva 8 palmos y en la subida siguiente ya toca la cima.",
+      "tema": "ingenio-3"
+    },
+    {
+      "pregunta": "Una cinta mide 15 cm. Cada corte divide una sola pieza en dos. ¿Cuántos cortes hacen falta para obtener trozos de 3 cm sin que sobre cinta?",
+      "correcta": "4",
+      "incorrectas": [
+        "3",
+        "5",
+        "6"
+      ],
+      "explicacion": "Salen 5 trozos y ya empezamos con una pieza.",
+      "tema": "ingenio-4"
+    },
+    {
+      "pregunta": "Ada y Mar tienen juntos 14 canicas. Ada tiene cuatro más que Mar. ¿Cuántas tiene Ada?",
+      "correcta": "9",
+      "incorrectas": [
+        "10",
+        "8",
+        "11"
+      ],
+      "explicacion": "Separa las cuatro extra, reparte 10 por igual y devuelve las cuatro a Ada.",
+      "tema": "ingenio-5"
+    },
+    {
+      "pregunta": "En una fila de 11 osos, el del centro avanza 3 puestos. ¿En qué puesto acaba?",
+      "correcta": "3",
+      "incorrectas": [
+        "1",
+        "4",
+        "2"
+      ],
+      "explicacion": "El puesto central es el 6. Al adelantar, su número baja.",
+      "tema": "ingenio-6"
+    },
+    {
+      "pregunta": "Una torre tiene 5 cubos apilados. Pintamos las cuatro caras laterales y la parte superior de la torre. ¿Cuántas caras de cubito se pintan?",
+      "correcta": "21",
+      "incorrectas": [
+        "19",
+        "24",
+        "23"
+      ],
+      "explicacion": "Cada piso aporta cuatro caras y la tapa añade una: 5 × 4 + 1.",
+      "tema": "ingenio-7"
+    },
+    {
+      "pregunta": "Los osos numeran sus puertas del 1 al 18. ¿Cuántas cifras escriben en total?",
+      "correcta": "27",
+      "incorrectas": [
+        "26",
+        "25",
+        "28"
+      ],
+      "explicacion": "Las primeras nueve usan una cifra y las 9 restantes usan dos cada una.",
+      "tema": "ingenio-8"
+    },
+    {
+      "pregunta": "Un robot empieza mirando al norte. Gira 5 veces un cuarto de vuelta hacia la derecha. ¿Cuántos giros iguales más necesita como mínimo para mirar al norte, contando cero si ya está?",
+      "correcta": "3",
+      "incorrectas": [
+        "6",
+        "4",
+        "2"
+      ],
+      "explicacion": "Cada cuatro giros vuelve al norte. Busca lo que falta hasta completar la vuelta.",
+      "tema": "ingenio-9"
+    },
+    {
+      "pregunta": "Cuatro osos se sientan en círculo en este orden: Ada, Mar, Ian, Teo. Ada cambia de sitio con Mar. ¿Quién queda enfrente de Ada?",
+      "correcta": "Teo",
+      "incorrectas": [
+        "Ada",
+        "Mar",
+        "Ian"
+      ],
+      "explicacion": "Ada ocupa el sitio de Mar, que estaba frente a Teo.",
+      "tema": "ingenio-10"
+    },
+    {
+      "pregunta": "Un saco contiene 5 piezas de cada uno de tres colores. Sin mirar ni devolverlas, ¿cuántas hay que sacar como mínimo para garantizar 5 del mismo color?",
+      "correcta": "13",
+      "incorrectas": [
+        "16",
+        "15",
+        "11"
+      ],
+      "explicacion": "Podrías sacar 4 de cada color. Una más completa un grupo de 5.",
+      "tema": "ingenio-11"
+    },
+    {
+      "pregunta": "Soy una punta de tierra que entra en el mar y el extremo de una cuerda. ¿Qué soy?",
+      "correcta": "El cabo",
+      "incorrectas": [
+        "El golfo",
+        "El estrecho"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Un cabo puede ser una punta de costa o de cuerda."
+    },
+    {
+      "pregunta": "Soy una gran entrada del mar en la costa y también llaman así a un pillo. ¿Quién soy?",
+      "correcta": "El golfo",
+      "incorrectas": [
+        "El cabo",
+        "El estrecho"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Golfo tiene un sentido geográfico y otro coloquial."
+    },
+    {
+      "pregunta": "Entre dos tierras comunico dos mares y también describo un pasillo poco ancho. ¿Qué soy?",
+      "correcta": "El estrecho",
+      "incorrectas": [
+        "El cabo",
+        "El golfo"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Un estrecho es un paso de agua de poca anchura."
+    },
+    {
+      "pregunta": "En un río arrastro hojas y en un cable puedo encender una luz. ¿Qué soy?",
+      "correcta": "La corriente",
+      "incorrectas": [
+        "La pila",
+        "El polo"
+      ],
+      "tema": "doble pista",
+      "explicacion": "El agua y las cargas eléctricas pueden fluir."
+    },
+    {
+      "pregunta": "Soy un montón de libros y doy energía a un reloj. ¿Qué soy?",
+      "correcta": "La pila",
+      "incorrectas": [
+        "La corriente",
+        "El polo"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Una pila puede ser un montón o una fuente de energía."
+    },
+    {
+      "pregunta": "Estoy en los extremos de un imán y en los extremos del eje de la Tierra. ¿Qué soy?",
+      "correcta": "El polo",
+      "incorrectas": [
+        "La corriente",
+        "La pila"
+      ],
+      "tema": "doble pista",
+      "explicacion": "El imán y la Tierra tienen polos."
+    },
+    {
+      "pregunta": "En música organizo los tiempos y en geometría dibujo circunferencias. ¿Qué soy?",
+      "correcta": "El compás",
+      "incorrectas": [
+        "La escala",
+        "La clave"
+      ],
+      "tema": "doble pista",
+      "explicacion": "El compás también mide el pulso de la música."
+    },
+    {
+      "pregunta": "En un mapa relaciono tamaños y en música ordeno notas. ¿Qué soy?",
+      "correcta": "La escala",
+      "incorrectas": [
+        "El compás",
+        "La clave"
+      ],
+      "tema": "doble pista",
+      "explicacion": "La escala musical reúne notas ordenadas."
+    },
+    {
+      "pregunta": "En un pentagrama puedo ser de sol y en un enigma te ayudo a resolverlo. ¿Qué soy?",
+      "correcta": "La clave",
+      "incorrectas": [
+        "El compás",
+        "La escala"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Una clave puede ser una pista o un signo musical."
+    },
+    {
+      "pregunta": "En las plantas absorbo agua y en las palabras soy la parte que comparte una familia. ¿Qué soy?",
+      "correcta": "La raíz",
+      "incorrectas": [
+        "El artículo",
+        "El género"
+      ],
+      "tema": "doble pista",
+      "explicacion": "En flor y florista la raíz es flor."
+    },
+    {
+      "pregunta": "Voy delante de un nombre y también puedo aparecer firmado en un periódico. ¿Qué soy?",
+      "correcta": "El artículo",
+      "incorrectas": [
+        "La raíz",
+        "El género"
+      ],
+      "tema": "doble pista",
+      "explicacion": "El y la son artículos y también hay artículos de prensa."
+    },
+    {
+      "pregunta": "Distingo masculino y femenino y también agrupo novelas, poesía y teatro. ¿Qué soy?",
+      "correcta": "El género",
+      "incorrectas": [
+        "La raíz",
+        "El artículo"
+      ],
+      "tema": "doble pista",
+      "explicacion": "El género puede ser gramatical o literario."
+    },
+    {
+      "pregunta": "En una frase doy una pequeña pausa y en 3,5 separo unidades y décimas. ¿Qué soy?",
+      "correcta": "La coma",
+      "incorrectas": [
+        "El punto",
+        "Los paréntesis"
+      ],
+      "tema": "doble pista",
+      "explicacion": "La coma también puede separar la parte decimal."
+    },
+    {
+      "pregunta": "En geometría no tengo tamaño y al escribir cierro una oración. ¿Qué soy?",
+      "correcta": "El punto",
+      "incorrectas": [
+        "La coma",
+        "Los paréntesis"
+      ],
+      "tema": "doble pista",
+      "explicacion": "El punto señala una posición o un final."
+    },
+    {
+      "pregunta": "Somos dos curvas que encierran una aclaración o una cuenta que va primero. ¿Qué somos?",
+      "correcta": "Los paréntesis",
+      "incorrectas": [
+        "La coma",
+        "El punto"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Los paréntesis agrupan palabras u operaciones."
+    },
+    {
+      "pregunta": "Atrapo peces y también conecto ordenadores. ¿Qué soy?",
+      "correcta": "La red",
+      "incorrectas": [
+        "La nube",
+        "El virus informático"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Las redes unen muchos puntos entre sí."
+    },
+    {
+      "pregunta": "En el cielo llevo gotitas y en internet guardo archivos. ¿Qué soy?",
+      "correcta": "La nube",
+      "incorrectas": [
+        "La red",
+        "El virus informático"
+      ],
+      "tema": "doble pista",
+      "explicacion": "La nube digital guarda datos en servidores."
+    },
+    {
+      "pregunta": "Me llaman como a un microbio, pero afecto a programas. ¿Qué soy?",
+      "correcta": "El virus informático",
+      "incorrectas": [
+        "La red",
+        "La nube"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Es un tipo de programa que puede afectar al ordenador."
+    },
+    {
+      "pregunta": "Puedo ser una fruta o un grupo de edificios rodeado de calles. ¿Qué soy?",
+      "correcta": "La manzana",
+      "incorrectas": [
+        "La granada",
+        "La lima"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Una vuelta a la manzana rodea un bloque de edificios."
+    },
+    {
+      "pregunta": "Soy una fruta de muchos granos y doy nombre a una ciudad andaluza. ¿Qué soy?",
+      "correcta": "La granada",
+      "incorrectas": [
+        "La manzana",
+        "La lima"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Granada es una ciudad y la granada es un fruto."
+    },
+    {
+      "pregunta": "Soy una fruta ácida y también aliso las uñas. ¿Qué soy?",
+      "correcta": "La lima",
+      "incorrectas": [
+        "La manzana",
+        "La granada"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Se llama lima a la fruta y a la herramienta."
+    },
+    {
+      "pregunta": "Llevo agua a los cultivos y programas a la televisión. ¿Qué soy?",
+      "correcta": "El canal",
+      "incorrectas": [
+        "La cadena",
+        "La onda"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Un canal permite transportar agua o transmitir información."
+    },
+    {
+      "pregunta": "Uno eslabones y también puedo ser un grupo de emisoras. ¿Qué soy?",
+      "correcta": "La cadena",
+      "incorrectas": [
+        "El canal",
+        "La onda"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Los eslabones y las emisoras pueden formar cadenas."
+    },
+    {
+      "pregunta": "Me ves formarse en el agua y llevo sonidos por el aire. ¿Qué soy?",
+      "correcta": "La onda",
+      "incorrectas": [
+        "El canal",
+        "La cadena"
+      ],
+      "tema": "doble pista",
+      "explicacion": "Las ondas transmiten energía."
+    },
+    {
+      "pregunta": "Soy el que afila el lápiz. Si separas mi nombre aparecen «saca» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "puntas",
+      "incorrectas": [
+        "latas",
+        "uñas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «sacapuntas»."
+    },
+    {
+      "pregunta": "Soy el que abre conservas. Si separas mi nombre aparecen «abre» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "latas",
+      "incorrectas": [
+        "puntas",
+        "uñas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «abrelatas»."
+    },
+    {
+      "pregunta": "Soy una herramienta pequeña de manicura. Si separas mi nombre aparecen «corta» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "uñas",
+      "incorrectas": [
+        "puntas",
+        "latas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «cortauñas»."
+    },
+    {
+      "pregunta": "Soy un protector de edificios en las tormentas. Si separas mi nombre aparecen «para» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "rayos",
+      "incorrectas": [
+        "caídas",
+        "brisas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «pararayos»."
+    },
+    {
+      "pregunta": "Soy una tela que frena el descenso. Si separas mi nombre aparecen «para» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "caídas",
+      "incorrectas": [
+        "rayos",
+        "brisas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «paracaídas»."
+    },
+    {
+      "pregunta": "Soy el cristal delantero del coche. Si separas mi nombre aparecen «para» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "brisas",
+      "incorrectas": [
+        "rayos",
+        "caídas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «parabrisas»."
+    },
+    {
+      "pregunta": "Soy quien vigila un bosque. Si separas mi nombre aparecen «guarda» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "bosques",
+      "incorrectas": [
+        "meta",
+        "ropa"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «guardabosques»."
+    },
+    {
+      "pregunta": "Soy quien defiende la portería. Si separas mi nombre aparecen «guarda» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "meta",
+      "incorrectas": [
+        "bosques",
+        "ropa"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «guardameta»."
+    },
+    {
+      "pregunta": "Soy el lugar donde dejas el abrigo al entrar. Si separas mi nombre aparecen «guarda» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "ropa",
+      "incorrectas": [
+        "bosques",
+        "meta"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «guardaropa»."
+    },
+    {
+      "pregunta": "Soy una máquina para lavar la ropa. Empiezo por «lava». ¿Cómo termina mi nombre?",
+      "correcta": "dora",
+      "incorrectas": [
+        "dero",
+        "ble"
+      ],
+      "tema": "separar",
+      "explicacion": "Lava y dora forman lavadora."
+    },
+    {
+      "pregunta": "Soy una pila para asearte. Si separas mi nombre aparecen «lava» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "manos",
+      "incorrectas": [
+        "platos",
+        "vajillas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «lavamanos»."
+    },
+    {
+      "pregunta": "Soy un aparato que friega vasos y platos. Si separas mi nombre aparecen «lava» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "vajillas",
+      "incorrectas": [
+        "frutas",
+        "mesas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «lavavajillas»."
+    },
+    {
+      "pregunta": "Soy un juego de encajar piezas. Si separas mi nombre aparecen «rompe» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "cabezas",
+      "incorrectas": [
+        "olas",
+        "hielos"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «rompecabezas»."
+    },
+    {
+      "pregunta": "Soy una construcción que protege un puerto. Si separas mi nombre aparecen «rompe» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "olas",
+      "incorrectas": [
+        "cabezas",
+        "hielos"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «rompeolas»."
+    },
+    {
+      "pregunta": "Soy un barco que abre camino en mares helados. Si separas mi nombre aparecen «rompe» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "hielos",
+      "incorrectas": [
+        "cabezas",
+        "olas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «rompehielos»."
+    },
+    {
+      "pregunta": "Soy una actividad para entretenerte. Si separas mi nombre aparecen «pasa» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "tiempo",
+      "incorrectas": [
+        "montañas",
+        "manos"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «pasatiempo»."
+    },
+    {
+      "pregunta": "Soy un gorro que cubre casi toda la cara. Si separas mi nombre aparecen «pasa» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "montañas",
+      "incorrectas": [
+        "tiempo",
+        "manos"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «pasamontañas»."
+    },
+    {
+      "pregunta": "Soy la barra de apoyo de una escalera. Si separas mi nombre aparecen «pasa» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "manos",
+      "incorrectas": [
+        "tiempo",
+        "montañas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «pasamanos»."
+    },
+    {
+      "pregunta": "Soy un insecto de grandes patas traseras. Si separas mi nombre aparecen «salta» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "montes",
+      "incorrectas": [
+        "sol",
+        "gotas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «saltamontes»."
+    },
+    {
+      "pregunta": "Soy una flor grande de semillas comestibles. Si separas mi nombre aparecen «gira» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "sol",
+      "incorrectas": [
+        "montes",
+        "gotas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «girasol»."
+    },
+    {
+      "pregunta": "Soy un tubito que suelta líquido poco a poco. Si separas mi nombre aparecen «cuenta» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "gotas",
+      "incorrectas": [
+        "montes",
+        "sol"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «cuentagotas»."
+    },
+    {
+      "pregunta": "Soy un barco con pista para despegar. Si separas mi nombre aparecen «porta» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "aviones",
+      "incorrectas": [
+        "equipajes",
+        "voz"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «portaaviones»."
+    },
+    {
+      "pregunta": "Soy el soporte donde se llevan maletas. Si separas mi nombre aparecen «porta» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "equipajes",
+      "incorrectas": [
+        "aviones",
+        "voz"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «portaequipajes»."
+    },
+    {
+      "pregunta": "Soy quien habla en nombre del grupo. Si separas mi nombre aparecen «porta» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "voz",
+      "incorrectas": [
+        "aviones",
+        "equipajes"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «portavoz»."
+    },
+    {
+      "pregunta": "Soy un utensilio para abrir botellas. Si separas mi nombre aparecen «saca» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "corchos",
+      "incorrectas": [
+        "muelas",
+        "mariposas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «sacacorchos»."
+    },
+    {
+      "pregunta": "Soy un nombre antiguo del dentista. Si separas mi nombre aparecen «saca» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "muelas",
+      "incorrectas": [
+        "corchos",
+        "mariposas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «sacamuelas»."
+    },
+    {
+      "pregunta": "Soy una red para atrapar insectos. Si separas mi nombre aparecen «caza» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "mariposas",
+      "incorrectas": [
+        "corchos",
+        "muelas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «cazamariposas»."
+    },
+    {
+      "pregunta": "Soy la hora en que cambia la fecha. Si separas mi nombre aparecen «media» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "noche",
+      "incorrectas": [
+        "día",
+        "luna"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «medianoche»."
+    },
+    {
+      "pregunta": "Soy el centro del día. Si separas mi nombre aparecen «medio» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "día",
+      "incorrectas": [
+        "noche",
+        "luna"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «mediodía»."
+    },
+    {
+      "pregunta": "Soy una figura como un arco de luna. Si separas mi nombre aparecen «media» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "luna",
+      "incorrectas": [
+        "noche",
+        "día"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «medialuna»."
+    },
+    {
+      "pregunta": "Soy lo que tienes cuando estás de mal genio. Si separas mi nombre aparecen «mal» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "humor",
+      "incorrectas": [
+        "hojas",
+        "venida"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «malhumor»."
+    },
+    {
+      "pregunta": "Soy un pastel de capas. Si separas mi nombre aparecen «mil» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "hojas",
+      "incorrectas": [
+        "humor",
+        "venida"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «milhojas»."
+    },
+    {
+      "pregunta": "Soy un saludo al llegar. Si separas mi nombre aparecen «bien» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "venida",
+      "incorrectas": [
+        "humor",
+        "hojas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «bienvenida»."
+    },
+    {
+      "pregunta": "Soy un muñeco del huerto. Si separas mi nombre aparecen «espanta» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "pájaros",
+      "incorrectas": [
+        "nieves",
+        "botas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «espantapájaros»."
+    },
+    {
+      "pregunta": "Soy una máquina que despeja carreteras en invierno. Si separas mi nombre aparecen «quita» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "nieves",
+      "incorrectas": [
+        "pájaros",
+        "botas"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «quitanieves»."
+    },
+    {
+      "pregunta": "Soy quien saca brillo al calzado. Si separas mi nombre aparecen «limpia» y otra palabra. ¿Cuál es la segunda?",
+      "correcta": "botas",
+      "incorrectas": [
+        "pájaros",
+        "nieves"
+      ],
+      "tema": "separar",
+      "explicacion": "Las dos piezas forman «limpiabotas»."
+    },
+    {
+      "pregunta": "Si «metro» va con «longitud», ¿con qué unirías «litro»?",
+      "correcta": "capacidad",
+      "incorrectas": [
+        "peso",
+        "longitud"
+      ],
+      "tema": "analogía",
+      "explicacion": "El litro mide capacidad como el metro mide longitud."
+    },
+    {
+      "pregunta": "Si «termómetro» va con «temperatura», ¿con qué unirías «balanza»?",
+      "correcta": "masa",
+      "incorrectas": [
+        "velocidad",
+        "altura"
+      ],
+      "tema": "analogía",
+      "explicacion": "La balanza sirve para comparar masas."
+    },
+    {
+      "pregunta": "Si «pentágono» va con «cinco», ¿con qué unirías «octógono»?",
+      "correcta": "ocho",
+      "incorrectas": [
+        "seis",
+        "siete"
+      ],
+      "tema": "analogía",
+      "explicacion": "El nombre de cada figura da una pista sobre su número de lados."
+    },
+    {
+      "pregunta": "Si «semilla» va con «germinar», ¿con qué unirías «huevo»?",
+      "correcta": "eclosionar",
+      "incorrectas": [
+        "brotar",
+        "madurar"
+      ],
+      "tema": "analogía",
+      "explicacion": "Al eclosionar el huevo sale la cría, igual que una planta brota al germinar."
+    },
+    {
+      "pregunta": "Si «poema» va con «verso», ¿con qué unirías «cuento»?",
+      "correcta": "párrafo",
+      "incorrectas": [
+        "estrofa",
+        "rima"
+      ],
+      "tema": "analogía",
+      "explicacion": "Los poemas se dividen en versos y la prosa de los cuentos en párrafos."
+    },
+    {
+      "pregunta": "Si «río» va con «desembocadura», ¿con qué unirías «carrera»?",
+      "correcta": "meta",
+      "incorrectas": [
+        "salida",
+        "entrenamiento"
+      ],
+      "tema": "analogía",
+      "explicacion": "Un río acaba en su desembocadura y una carrera termina en la meta."
+    },
+    {
+      "pregunta": "Si «triángulo» va con «tres lados», ¿con qué unirías «hexágono»?",
+      "correcta": "seis lados",
+      "incorrectas": [
+        "cuatro lados",
+        "cinco lados"
+      ],
+      "tema": "analogía",
+      "explicacion": "El prefijo hexa indica seis."
+    },
+    {
+      "pregunta": "Si «siglo» va con «cien años», ¿con qué unirías «década»?",
+      "correcta": "diez años",
+      "incorrectas": [
+        "doce años",
+        "mil años"
+      ],
+      "tema": "analogía",
+      "explicacion": "Una década es la décima parte de un siglo."
+    },
+    {
+      "pregunta": "Si «hielo» va con «fundirse», ¿con qué unirías «vapor»?",
+      "correcta": "condensarse",
+      "incorrectas": [
+        "congelarse",
+        "hervir"
+      ],
+      "tema": "analogía",
+      "explicacion": "Al fundirse el hielo y al condensarse el vapor obtenemos agua líquida."
+    },
+    {
+      "pregunta": "Si «isla» va con «archipiélago», ¿con qué unirías «estrella»?",
+      "correcta": "constelación",
+      "incorrectas": [
+        "satélite",
+        "planeta"
+      ],
+      "tema": "analogía",
+      "explicacion": "Una constelación agrupa estrellas vistas desde la Tierra como un archipiélago agrupa islas."
+    },
+    {
+      "pregunta": "Si «uva» va con «racimo», ¿con qué unirías «músico»?",
+      "correcta": "banda",
+      "incorrectas": [
+        "partitura",
+        "escenario"
+      ],
+      "tema": "analogía",
+      "explicacion": "Una banda reúne músicos y un racimo reúne uvas."
+    },
+    {
+      "pregunta": "Si «letra» va con «alfabeto», ¿con qué unirías «palabra»?",
+      "correcta": "diccionario",
+      "incorrectas": [
+        "lápiz",
+        "sílaba"
+      ],
+      "tema": "analogía",
+      "explicacion": "Un diccionario recoge palabras como el alfabeto reúne letras."
+    },
+    {
+      "pregunta": "Si «pintura» va con «museo», ¿con qué unirías «libro»?",
+      "correcta": "biblioteca",
+      "incorrectas": [
+        "portada",
+        "autor"
+      ],
+      "tema": "analogía",
+      "explicacion": "El museo expone obras y la biblioteca pone libros a disposición de los lectores."
+    },
+    {
+      "pregunta": "Si «kilómetro» va con «mil metros», ¿con qué unirías «kilogramo»?",
+      "correcta": "mil gramos",
+      "incorrectas": [
+        "cien gramos",
+        "diez gramos"
+      ],
+      "tema": "analogía",
+      "explicacion": "El prefijo kilo significa mil."
+    },
+    {
+      "pregunta": "Si «trimestre» va con «tres meses», ¿con qué unirías «semestre»?",
+      "correcta": "seis meses",
+      "incorrectas": [
+        "cuatro meses",
+        "doce meses"
+      ],
+      "tema": "analogía",
+      "explicacion": "Un semestre dura el doble que un trimestre."
+    },
+    {
+      "pregunta": "Si «oruga» va con «mariposa», ¿con qué unirías «renacuajo»?",
+      "correcta": "rana",
+      "incorrectas": [
+        "tortuga",
+        "lagartija"
+      ],
+      "tema": "analogía",
+      "explicacion": "El renacuajo se transforma en rana mediante la metamorfosis."
+    },
+    {
+      "pregunta": "Si «corteza» va con «árbol», ¿con qué unirías «cáscara»?",
+      "correcta": "huevo",
+      "incorrectas": [
+        "nido",
+        "clara"
+      ],
+      "tema": "analogía",
+      "explicacion": "La cáscara cubre el huevo y la corteza cubre el tronco."
+    },
+    {
+      "pregunta": "Si «dedo» va con «anillo», ¿con qué unirías «muñeca»?",
+      "correcta": "pulsera",
+      "incorrectas": [
+        "pendiente",
+        "collar"
+      ],
+      "tema": "analogía",
+      "explicacion": "La pulsera se coloca alrededor de la muñeca, igual que el anillo rodea el dedo."
+    },
+    {
+      "pregunta": "Si el tren se detiene en una estación, ¿dónde aterriza un avión?",
+      "correcta": "pista",
+      "incorrectas": [
+        "cielo",
+        "cabina"
+      ],
+      "tema": "analogía",
+      "explicacion": "El tren llega a una estación y el avión aterriza en una pista."
+    },
+    {
+      "pregunta": "Si «rebaño» va con «ovejas», ¿con qué unirías «enjambre»?",
+      "correcta": "abejas",
+      "incorrectas": [
+        "hormigas",
+        "ovejas"
+      ],
+      "tema": "analogía",
+      "explicacion": "Un enjambre es un conjunto de abejas."
+    },
+    {
+      "pregunta": "Si «bibliotecaria» va con «libros», ¿con qué unirías «jardinera»?",
+      "correcta": "plantas",
+      "incorrectas": [
+        "recetas",
+        "facturas"
+      ],
+      "tema": "analogía",
+      "explicacion": "Las plantas son el centro del trabajo de la jardinera."
+    },
+    {
+      "pregunta": "Si «suma» va con «resta», ¿con qué unirías «multiplicación»?",
+      "correcta": "división",
+      "incorrectas": [
+        "resta",
+        "suma"
+      ],
+      "tema": "analogía",
+      "explicacion": "La división deshace una multiplicación por un número distinto de cero."
+    },
+    {
+      "pregunta": "Si «cámara» va con «fotografía», ¿con qué unirías «micrófono»?",
+      "correcta": "sonido",
+      "incorrectas": [
+        "imagen",
+        "color"
+      ],
+      "tema": "analogía",
+      "explicacion": "El micrófono recoge sonido como la cámara capta imágenes."
+    },
+    {
+      "pregunta": "Si «cuerda» va con «guitarra», ¿con qué unirías «tecla»?",
+      "correcta": "piano",
+      "incorrectas": [
+        "arco",
+        "boquilla"
+      ],
+      "tema": "analogía",
+      "explicacion": "El pianista pulsa las teclas como el guitarrista pulsa las cuerdas."
+    },
+    {
+      "pregunta": "Cuando finalmente llego ya soy presente. ¿Quién soy?",
+      "correcta": "El futuro",
+      "incorrectas": [
+        "El pasado",
+        "El instante"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "El futuro aún no ha sucedido."
+    },
+    {
+      "pregunta": "No puedo cambiar, aunque me recuerdes de forma distinta. ¿Qué soy?",
+      "correcta": "El pasado",
+      "incorrectas": [
+        "El futuro",
+        "El instante"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Lo que ya sucedió queda en el pasado."
+    },
+    {
+      "pregunta": "Soy un trocito de tiempo tan corto como un parpadeo. ¿Quién soy?",
+      "correcta": "El instante",
+      "incorrectas": [
+        "El futuro",
+        "El pasado"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Un instante dura muy poco."
+    },
+    {
+      "pregunta": "Suelo viajar detrás de tu nombre y puedes compartir uno conmigo aunque no seamos familia. ¿Qué soy?",
+      "correcta": "El apellido",
+      "incorrectas": [
+        "El apodo",
+        "La firma"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Muchas familias distintas llevan el mismo apellido."
+    },
+    {
+      "pregunta": "Puedo nacer de una anécdota y tus amigos me usan en vez de tu nombre. ¿Qué soy?",
+      "correcta": "El apodo",
+      "incorrectas": [
+        "El apellido",
+        "La firma"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Un apodo es un nombre informal."
+    },
+    {
+      "pregunta": "Dejo tu nombre o una marca personal al pie de una carta. ¿Quién soy?",
+      "correcta": "La firma",
+      "incorrectas": [
+        "El apellido",
+        "El apodo"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Firmar permite identificar al autor."
+    },
+    {
+      "pregunta": "Cambio de idioma intentando conservar el mensaje. ¿Qué soy?",
+      "correcta": "La traducción",
+      "incorrectas": [
+        "El resumen",
+        "El título"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "La traducción expresa una idea en otra lengua."
+    },
+    {
+      "pregunta": "Hago más corto un relato sin perder lo importante. ¿Quién soy?",
+      "correcta": "El resumen",
+      "incorrectas": [
+        "La traducción",
+        "El título"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Un resumen selecciona las ideas principales."
+    },
+    {
+      "pregunta": "Puedo ocupar una sola línea en la portada y dar nombre a cien páginas. ¿Qué soy?",
+      "correcta": "El título",
+      "incorrectas": [
+        "La traducción",
+        "El resumen"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "El título sirve para identificar la obra."
+    },
+    {
+      "pregunta": "En castellano me abrazan dos signos curvados y espero una respuesta. ¿Qué soy?",
+      "correcta": "La pregunta",
+      "incorrectas": [
+        "La exclamación",
+        "La enumeración"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Los signos de interrogación abren y cierran una pregunta directa."
+    },
+    {
+      "pregunta": "En castellano puedo expresar sorpresa entre dos signos con forma de palito y punto. ¿Qué soy?",
+      "correcta": "La exclamación",
+      "incorrectas": [
+        "La pregunta",
+        "La enumeración"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Los signos de exclamación dan énfasis."
+    },
+    {
+      "pregunta": "Voy nombrando elementos uno tras otro y suelo usar comas. ¿Qué soy?",
+      "correcta": "La enumeración",
+      "incorrectas": [
+        "La pregunta",
+        "La exclamación"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Enumerar es decir las partes de una lista."
+    },
+    {
+      "pregunta": "Si me pones en lugar de «feliz» y escribes «contento», conservas una idea parecida. ¿Qué tipo de palabra soy?",
+      "correcta": "Un sinónimo",
+      "incorrectas": [
+        "Un antónimo",
+        "Un diminutivo"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Los sinónimos tienen sentidos iguales o próximos."
+    },
+    {
+      "pregunta": "Si dices «oscuro» yo contesto «claro», y si dices «duro» contesto «blando». ¿Qué soy?",
+      "correcta": "Un antónimo",
+      "incorrectas": [
+        "Un sinónimo",
+        "Un diminutivo"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Los antónimos expresan sentidos opuestos."
+    },
+    {
+      "pregunta": "Transformo una casa en casita sin mover un solo ladrillo. ¿Qué soy?",
+      "correcta": "Un diminutivo",
+      "incorrectas": [
+        "Un sinónimo",
+        "Un antónimo"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Un diminutivo puede indicar tamaño pequeño o cariño."
+    },
+    {
+      "pregunta": "En una lista de nombres puedo representar a Marta, Manuel y María con una sola letra. ¿Qué soy?",
+      "correcta": "La inicial",
+      "incorrectas": [
+        "La vocal",
+        "La consonante"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Los tres nombres tienen la eme como primera letra."
+    },
+    {
+      "pregunta": "Soy una letra que puede formar sola una sílaba en «a-la». ¿Qué clase de letra soy?",
+      "correcta": "La vocal",
+      "incorrectas": [
+        "La inicial",
+        "La consonante"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "La primera a de ala forma una sílaba por sí sola."
+    },
+    {
+      "pregunta": "Soy el tipo de letra que aparece tres veces en «patata» y no soy la a. ¿Qué soy?",
+      "correcta": "La consonante",
+      "incorrectas": [
+        "La inicial",
+        "La vocal"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "La pe y las dos tes son consonantes."
+    },
+    {
+      "pregunta": "Una persona pregunta y otra cuenta su experiencia para que la conozca el público. ¿Qué soy?",
+      "correcta": "La entrevista",
+      "incorrectas": [
+        "La receta",
+        "La biografía"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Una entrevista se organiza mediante preguntas y respuestas."
+    },
+    {
+      "pregunta": "Primero anuncio los ingredientes y después explico los pasos. ¿Qué texto soy?",
+      "correcta": "La receta",
+      "incorrectas": [
+        "La entrevista",
+        "La biografía"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Una receta explica cómo preparar un plato."
+    },
+    {
+      "pregunta": "Cuento la vida de alguien y me escribe otra persona. ¿Qué soy?",
+      "correcta": "La biografía",
+      "incorrectas": [
+        "La entrevista",
+        "La receta"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "Cuando la escribe la propia persona se llama autobiografía."
+    },
+    {
+      "pregunta": "Te cuento la historia desde dentro o desde fuera y a veces ni siquiera soy un personaje. ¿Quién soy?",
+      "correcta": "El narrador",
+      "incorrectas": [
+        "El protagonista",
+        "El ilustrador"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "La voz que cuenta una historia es el narrador."
+    },
+    {
+      "pregunta": "La aventura gira en torno a mí aunque sea otro quien la cuente. ¿Qué papel tengo?",
+      "correcta": "El protagonista",
+      "incorrectas": [
+        "El narrador",
+        "El ilustrador"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "El protagonista es el personaje principal."
+    },
+    {
+      "pregunta": "Con mis dibujos puedes ver un bosque que el autor solo imaginó. ¿Quién soy?",
+      "correcta": "El ilustrador",
+      "incorrectas": [
+        "El narrador",
+        "El protagonista"
+      ],
+      "tema": "trucos de lenguaje",
+      "explicacion": "El ilustrador da forma visual al relato."
     }
   ]
 }

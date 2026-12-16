@@ -1,0 +1,163 @@
+{
+  "nivel": 3,
+  "nombre": "Resuelve el misterio",
+  "edad": "8-10",
+  "preguntas": [
+    {
+      "pregunta": "Hay tres casas en fila. La rosa está en un extremo. La verde está a su derecha y no está en el centro. ¿Dónde está la amarilla?",
+      "correcta": "En el centro",
+      "incorrectas": [
+        "A la izquierda",
+        "A la derecha"
+      ],
+      "explicacion": "La rosa debe ir a la izquierda y la verde al extremo derecho."
+    },
+    {
+      "pregunta": "La clave tiene dos cifras distintas que suman nueve. La primera es el doble de la segunda. ¿Qué clave abre la caja?",
+      "correcta": "63",
+      "incorrectas": [
+        "36",
+        "54",
+        "72"
+      ],
+      "explicacion": "Seis es el doble de tres y juntos suman nueve."
+    },
+    {
+      "pregunta": "Una caja contiene una estrella. Solo una etiqueta es cierta. La roja dice «Aquí está» y la azul «Está en la roja». La verde dice «Está aquí». ¿Dónde está?",
+      "correcta": "En la verde",
+      "incorrectas": [
+        "En la azul",
+        "En la roja"
+      ],
+      "explicacion": "Las dos primeras etiquetas dicen lo mismo, así que ambas deben ser falsas."
+    },
+    {
+      "pregunta": "Mara, Gil y Pau eligen pera, kiwi y melón, uno cada uno. Gil elige kiwi. Pau no come pera. ¿Qué elige Mara?",
+      "correcta": "Pera",
+      "incorrectas": [
+        "Melón",
+        "Kiwi"
+      ],
+      "explicacion": "Sin el kiwi, a Pau solo le queda el melón."
+    },
+    {
+      "pregunta": "Una flecha de cartón apunta hacia arriba. La giras media vuelta y luego un cuarto de vuelta a la derecha. ¿Adónde apunta ahora la flecha?",
+      "correcta": "Izquierda",
+      "incorrectas": [
+        "Derecha",
+        "Arriba",
+        "Abajo"
+      ],
+      "explicacion": "Media vuelta la deja hacia abajo y otro cuarto en sentido horario hacia la izquierda."
+    },
+    {
+      "pregunta": "Un museo abre cada dos días. Abrió el martes. ¿Qué día abre por segunda vez después del martes?",
+      "correcta": "Sábado",
+      "incorrectas": [
+        "Jueves",
+        "Viernes",
+        "Domingo"
+      ],
+      "explicacion": "Abre el jueves y luego el sábado."
+    },
+    {
+      "pregunta": "Hay dos calcetines rojos y dos verdes en una bolsa. Sin mirar, ¿cuántos debes sacar como mínimo para estar seguro de tener dos del mismo color?",
+      "correcta": "3",
+      "incorrectas": [
+        "1",
+        "2",
+        "4"
+      ],
+      "explicacion": "Los dos primeros pueden ser distintos, pero el tercero repite color."
+    },
+    {
+      "pregunta": "Cuatro robots se colocan en fila. A va justo delante de B. C es el primero y D el último. ¿Quién es el tercero?",
+      "correcta": "B",
+      "incorrectas": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explicacion": "Solo queda espacio para A y B en el centro, en ese orden."
+    },
+    {
+      "pregunta": "El libro perdido tiene entre 40 y 50 páginas. Si las cuentas de cinco en cinco no sobra ninguna. ¿Cuántas tiene si no son 40 ni 50?",
+      "correcta": "45",
+      "incorrectas": [
+        "42",
+        "44",
+        "48"
+      ],
+      "explicacion": "Los múltiplos de cinco terminan en cero o cinco."
+    },
+    {
+      "pregunta": "En un corral hay tres animales, todos gallinas o conejos. Cuentas diez patas. ¿Cuántos son conejos?",
+      "correcta": "2",
+      "incorrectas": [
+        "0",
+        "1",
+        "3"
+      ],
+      "explicacion": "Dos conejos aportan ocho patas y una gallina añade dos."
+    },
+    {
+      "pregunta": "Nadie ha movido la maceta. Ayer su sombra caía sobre el banco y hoy a otra hora apunta al lado opuesto. ¿Qué pista lo explica?",
+      "correcta": "La posición del Sol",
+      "incorrectas": [
+        "El color del banco",
+        "La forma del tiesto"
+      ],
+      "explicacion": "Al cambiar de posición aparente el Sol, cambia la dirección de la sombra."
+    },
+    {
+      "pregunta": "El mensaje usa el alfabeto al revés solo entre A y E. A vale E, B vale D y C no cambia. ¿Qué esconde «DECE»?",
+      "correcta": "BACA",
+      "incorrectas": [
+        "BECA",
+        "CADE",
+        "DACA"
+      ],
+      "explicacion": "D se lee B, E se lee A, C sigue igual y E se lee A."
+    },
+    {
+      "pregunta": "Dos paquetes pesan juntos 14 kilos. El grande pesa cuatro kilos más que el pequeño. ¿Cuánto pesa el pequeño?",
+      "correcta": "5",
+      "incorrectas": [
+        "4",
+        "7",
+        "10"
+      ],
+      "explicacion": "Al quitar los cuatro kilos extra, quedan diez para repartir en dos partes iguales."
+    },
+    {
+      "pregunta": "Una ardilla escondió nueces en dos árboles. Si pasa una del pino al roble, quedan cuatro en cada árbol. ¿Cuántas había en el pino?",
+      "correcta": "5",
+      "incorrectas": [
+        "3",
+        "4",
+        "6"
+      ],
+      "explicacion": "Antes de regalar una al roble tenía una más que al final."
+    },
+    {
+      "pregunta": "El equipo de Zoe no quedó primero ni último. Había cuatro equipos y dos quedaron por delante del suyo. ¿En qué puesto quedó?",
+      "correcta": "Tercero",
+      "incorrectas": [
+        "Segundo",
+        "Cuarto",
+        "Primero"
+      ],
+      "explicacion": "Tras dos equipos llega el tercero."
+    },
+    {
+      "pregunta": "En un ascensor subo tres plantas, bajo dos y llego a la quinta. ¿Dónde empecé?",
+      "correcta": "Cuarta",
+      "incorrectas": [
+        "Segunda",
+        "Tercera",
+        "Sexta"
+      ],
+      "explicacion": "En total subí una planta, así que empecé una por debajo de la quinta."
+    }
+  ]
+}

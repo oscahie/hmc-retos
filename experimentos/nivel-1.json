@@ -1,0 +1,151 @@
+{
+  "nivel": 1,
+  "nombre": "Mira y predice",
+  "edad": "5-6",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué pasaría si dejas un helado al sol en un día caluroso?",
+      "correcta": "Se derrite",
+      "incorrectas": [
+        "Se endurece",
+        "Se hace hielo"
+      ],
+      "explicacion": "El calor hace que el helado se vuelva líquido."
+    },
+    {
+      "pregunta": "Si soplas suavemente sobre una pluma suelta, ¿qué hará?",
+      "correcta": "Se moverá",
+      "incorrectas": [
+        "Cambiará de color",
+        "Se pegará"
+      ],
+      "explicacion": "El aire que sale de tu boca empuja la pluma."
+    },
+    {
+      "pregunta": "Si pisas arena húmeda y luego levantas el pie, ¿qué queda?",
+      "correcta": "Una huella",
+      "incorrectas": [
+        "Una burbuja",
+        "Un arcoíris"
+      ],
+      "explicacion": "La arena húmeda guarda la forma de lo que la aprieta."
+    },
+    {
+      "pregunta": "¿Qué ocurre si sueltas una canica en lo alto de una rampa lisa?",
+      "correcta": "Baja rodando",
+      "incorrectas": [
+        "Sube sola",
+        "Flota"
+      ],
+      "explicacion": "La gravedad tira de la canica hacia abajo."
+    },
+    {
+      "pregunta": "¿Qué le pasa a una esponja seca al meterla en agua y sacarla sin apretar?",
+      "correcta": "Pesa más",
+      "incorrectas": [
+        "Pesa menos",
+        "Se hace polvo"
+      ],
+      "explicacion": "Sus huecos se llenan de agua y esa agua también pesa."
+    },
+    {
+      "pregunta": "Cierras los ojos en una habitación iluminada. ¿Qué puedes seguir haciendo?",
+      "correcta": "Oír música",
+      "incorrectas": [
+        "Leer colores",
+        "Ver dibujos"
+      ],
+      "explicacion": "Los oídos siguen recogiendo sonidos aunque cierres los ojos."
+    },
+    {
+      "pregunta": "Si acercas una mano a una linterna encendida sin tocarla, ¿qué aparece en la pared de detrás?",
+      "correcta": "Una sombra",
+      "incorrectas": [
+        "Un charco",
+        "Una nube"
+      ],
+      "explicacion": "La mano impide que parte de la luz llegue a la pared."
+    },
+    {
+      "pregunta": "Si aprietas una bola de plastilina entre las palmas, ¿cómo queda?",
+      "correcta": "Más plana",
+      "incorrectas": [
+        "Más redonda",
+        "Más alta"
+      ],
+      "explicacion": "La plastilina cambia de forma al apretarla."
+    },
+    {
+      "pregunta": "Si estiras un poco una goma elástica con las manos, ¿qué cambia?",
+      "correcta": "Su longitud",
+      "incorrectas": [
+        "Su color",
+        "Su olor"
+      ],
+      "explicacion": "Al separar las manos la goma se alarga."
+    },
+    {
+      "pregunta": "¿Qué le pasa a un papel fino si le echas unas gotas de agua?",
+      "correcta": "Se moja",
+      "incorrectas": [
+        "Se congela",
+        "Se hace piedra"
+      ],
+      "explicacion": "El agua se mete entre las fibras del papel."
+    },
+    {
+      "pregunta": "¿Qué oirías al agitar un bote cerrado con garbanzos secos sueltos?",
+      "correcta": "Golpecitos",
+      "incorrectas": [
+        "Un maullido",
+        "Un silbido"
+      ],
+      "explicacion": "Los garbanzos chocan entre sí y con las paredes."
+    },
+    {
+      "pregunta": "Si añades agua a un vaso que ya está lleno hasta el borde, ¿qué pasará?",
+      "correcta": "Se desbordará",
+      "incorrectas": [
+        "Se vaciará",
+        "Se encogerá"
+      ],
+      "explicacion": "El agua nueva necesita sitio y parte sale por arriba."
+    },
+    {
+      "pregunta": "Si abres el paraguas bajo la lluvia, ¿qué parte recibe primero las gotas que vienen de arriba?",
+      "correcta": "La tela",
+      "incorrectas": [
+        "El mango",
+        "Tus zapatos"
+      ],
+      "explicacion": "La tela extendida se interpone entre las gotas y tú."
+    },
+    {
+      "pregunta": "¿Qué pasa si dibujas con una cera blanca sobre papel negro?",
+      "correcta": "Se ve claro",
+      "incorrectas": [
+        "Se ve negro",
+        "Desaparece"
+      ],
+      "explicacion": "El blanco destaca sobre un fondo oscuro."
+    },
+    {
+      "pregunta": "Si empujas un cochecito hacia una pared y choca con ella, ¿qué no puede hacer sin romper nada?",
+      "correcta": "Atravesarla",
+      "incorrectas": [
+        "Pararse",
+        "Rebotar"
+      ],
+      "explicacion": "Una pared sólida le cierra el paso."
+    },
+    {
+      "pregunta": "Si echas una pelota de playa inflada en una piscina, ¿dónde se queda al soltarla?",
+      "correcta": "En la superficie",
+      "incorrectas": [
+        "En el fondo",
+        "A media altura"
+      ],
+      "explicacion": "El aire que lleva dentro ayuda a que flote."
+    }
+  ]
+}

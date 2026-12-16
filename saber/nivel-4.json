@@ -723,6 +723,1275 @@
         "Dejar las plantas sin agua"
       ],
       "explicacion": "El riego por goteo suministra agua en pequeñas cantidades cerca de las raíces."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? El agua de un charco pasa poco a poco al aire en forma de gas.",
+      "correcta": "Evaporación",
+      "incorrectas": [
+        "Condensación",
+        "Fusión",
+        "Solidificación"
+      ],
+      "tema": "materia",
+      "explicacion": "Evaporación. El agua de un charco pasa poco a poco al aire en forma de gas."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? El vapor forma gotitas sobre un cristal frío.",
+      "correcta": "Condensación",
+      "incorrectas": [
+        "Fusión",
+        "Evaporación",
+        "Solidificación"
+      ],
+      "tema": "materia",
+      "explicacion": "Condensación. El vapor forma gotitas sobre un cristal frío."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? La cera sólida pasa a ser líquida al calentarse.",
+      "correcta": "Fusión",
+      "incorrectas": [
+        "Condensación",
+        "Evaporación",
+        "Solidificación"
+      ],
+      "tema": "materia",
+      "explicacion": "Fusión. La cera sólida pasa a ser líquida al calentarse."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? La cera líquida se vuelve dura al enfriarse.",
+      "correcta": "Solidificación",
+      "incorrectas": [
+        "Fusión",
+        "Condensación",
+        "Evaporación"
+      ],
+      "tema": "materia",
+      "explicacion": "Solidificación. La cera líquida se vuelve dura al enfriarse."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? La luz rebota en un espejo.",
+      "correcta": "Reflexión",
+      "incorrectas": [
+        "Dispersión de colores",
+        "Absorción",
+        "Refracción"
+      ],
+      "tema": "luz",
+      "explicacion": "Reflexión. La luz rebota en un espejo."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? La luz cambia de dirección al pasar del agua al aire en ángulo y un lápiz parece doblado.",
+      "correcta": "Refracción",
+      "incorrectas": [
+        "Absorción",
+        "Reflexión",
+        "Dispersión de colores"
+      ],
+      "tema": "luz",
+      "explicacion": "Refracción. La luz cambia de dirección al pasar del agua al aire en ángulo y un lápiz parece doblado."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Una tela negra se queda con gran parte de la luz que recibe.",
+      "correcta": "Absorción",
+      "incorrectas": [
+        "Refracción",
+        "Reflexión",
+        "Dispersión de colores"
+      ],
+      "tema": "luz",
+      "explicacion": "Absorción. Una tela negra se queda con gran parte de la luz que recibe."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Un prisma separa la luz blanca en los colores del arcoíris.",
+      "correcta": "Dispersión de colores",
+      "incorrectas": [
+        "Reflexión",
+        "Absorción",
+        "Refracción"
+      ],
+      "tema": "luz",
+      "explicacion": "Dispersión de colores. Un prisma separa la luz blanca en los colores del arcoíris."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Hace que una manzana caiga hacia la Tierra.",
+      "correcta": "Gravedad",
+      "incorrectas": [
+        "Elasticidad",
+        "Magnetismo",
+        "Rozamiento"
+      ],
+      "tema": "fuerzas",
+      "explicacion": "Gravedad. Hace que una manzana caiga hacia la Tierra."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Frena un patín al deslizarse sobre una superficie rugosa.",
+      "correcta": "Rozamiento",
+      "incorrectas": [
+        "Gravedad",
+        "Elasticidad",
+        "Magnetismo"
+      ],
+      "tema": "fuerzas",
+      "explicacion": "Rozamiento. Frena un patín al deslizarse sobre una superficie rugosa."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Permite que dos imanes se empujen sin tocarse.",
+      "correcta": "Magnetismo",
+      "incorrectas": [
+        "Elasticidad",
+        "Rozamiento",
+        "Gravedad"
+      ],
+      "tema": "fuerzas",
+      "explicacion": "Magnetismo. Permite que dos imanes se empujen sin tocarse."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Permite que un muelle recupere su forma tras un pequeño estiramiento.",
+      "correcta": "Elasticidad",
+      "incorrectas": [
+        "Magnetismo",
+        "Rozamiento",
+        "Gravedad"
+      ],
+      "tema": "fuerzas",
+      "explicacion": "Elasticidad. Permite que un muelle recupere su forma tras un pequeño estiramiento."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Una peonza gira sobre sí misma.",
+      "correcta": "Rotación",
+      "incorrectas": [
+        "Dilatación",
+        "Traslación",
+        "Vibración"
+      ],
+      "tema": "movimiento",
+      "explicacion": "Rotación. Una peonza gira sobre sí misma."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? La Tierra se desplaza alrededor del Sol.",
+      "correcta": "Traslación",
+      "incorrectas": [
+        "Rotación",
+        "Dilatación",
+        "Vibración"
+      ],
+      "tema": "movimiento",
+      "explicacion": "Traslación. La Tierra se desplaza alrededor del Sol."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Una cuerda de guitarra va y viene muy deprisa al sonar.",
+      "correcta": "Vibración",
+      "incorrectas": [
+        "Rotación",
+        "Dilatación",
+        "Traslación"
+      ],
+      "tema": "movimiento",
+      "explicacion": "Vibración. Una cuerda de guitarra va y viene muy deprisa al sonar."
+    },
+    {
+      "pregunta": "¿Qué término científico corresponde a esta pista? Una barra de metal aumenta de tamaño al calentarse.",
+      "correcta": "Dilatación",
+      "incorrectas": [
+        "Rotación",
+        "Vibración",
+        "Traslación"
+      ],
+      "tema": "movimiento",
+      "explicacion": "Dilatación. Una barra de metal aumenta de tamaño al calentarse."
+    },
+    {
+      "pregunta": "¿Qué instrumento escogerías para medir la presión del aire?",
+      "correcta": "Barómetro",
+      "incorrectas": [
+        "Pluviómetro",
+        "Higrómetro",
+        "Anemómetro"
+      ],
+      "tema": "instrumentos",
+      "explicacion": "Para medir la presión del aire, usa barómetro."
+    },
+    {
+      "pregunta": "¿Qué instrumento escogerías para medir la velocidad del viento?",
+      "correcta": "Anemómetro",
+      "incorrectas": [
+        "Pluviómetro",
+        "Higrómetro",
+        "Barómetro"
+      ],
+      "tema": "instrumentos",
+      "explicacion": "Para medir la velocidad del viento, usa anemómetro."
+    },
+    {
+      "pregunta": "¿Qué instrumento escogerías para medir cuánta lluvia ha caído?",
+      "correcta": "Pluviómetro",
+      "incorrectas": [
+        "Anemómetro",
+        "Barómetro",
+        "Higrómetro"
+      ],
+      "tema": "instrumentos",
+      "explicacion": "Para medir cuánta lluvia ha caído, usa pluviómetro."
+    },
+    {
+      "pregunta": "¿Qué instrumento escogerías para medir la humedad del aire?",
+      "correcta": "Higrómetro",
+      "incorrectas": [
+        "Barómetro",
+        "Pluviómetro",
+        "Anemómetro"
+      ],
+      "tema": "instrumentos",
+      "explicacion": "Para medir la humedad del aire, usa higrómetro."
+    },
+    {
+      "pregunta": "¿Qué instrumento escogerías para medir la velocidad a la que circula un vehículo?",
+      "correcta": "Velocímetro",
+      "incorrectas": [
+        "Cuentakilómetros",
+        "Altímetro",
+        "Sonómetro"
+      ],
+      "tema": "instrumentos",
+      "explicacion": "Para medir la velocidad a la que circula un vehículo, usa velocímetro."
+    },
+    {
+      "pregunta": "¿Qué instrumento escogerías para medir la altura de vuelo sobre el nivel del mar?",
+      "correcta": "Altímetro",
+      "incorrectas": [
+        "Sonómetro",
+        "Velocímetro",
+        "Cuentakilómetros"
+      ],
+      "tema": "instrumentos",
+      "explicacion": "Para medir la altura de vuelo sobre el nivel del mar, usa altímetro."
+    },
+    {
+      "pregunta": "¿Qué instrumento escogerías para medir la distancia recorrida por un coche?",
+      "correcta": "Cuentakilómetros",
+      "incorrectas": [
+        "Sonómetro",
+        "Velocímetro",
+        "Altímetro"
+      ],
+      "tema": "instrumentos",
+      "explicacion": "Para medir la distancia recorrida por un coche, usa cuentakilómetros."
+    },
+    {
+      "pregunta": "¿Qué instrumento escogerías para medir el nivel de ruido en el patio?",
+      "correcta": "Sonómetro",
+      "incorrectas": [
+        "Velocímetro",
+        "Altímetro",
+        "Cuentakilómetros"
+      ],
+      "tema": "instrumentos",
+      "explicacion": "Para medir el nivel de ruido en el patio, usa sonómetro."
+    },
+    {
+      "pregunta": "¿En qué unidad se suele expresar la capacidad de un depósito de agua?",
+      "correcta": "Litros",
+      "incorrectas": [
+        "Toneladas",
+        "Grados Celsius",
+        "Kilómetros"
+      ],
+      "tema": "medidas",
+      "explicacion": "La capacidad de un depósito de agua se mide en litros."
+    },
+    {
+      "pregunta": "¿En qué unidad se suele expresar la distancia por carretera entre dos ciudades?",
+      "correcta": "Kilómetros",
+      "incorrectas": [
+        "Grados Celsius",
+        "Toneladas",
+        "Litros"
+      ],
+      "tema": "medidas",
+      "explicacion": "La distancia por carretera entre dos ciudades se mide en kilómetros."
+    },
+    {
+      "pregunta": "¿En qué unidad se suele expresar la temperatura del aire en España?",
+      "correcta": "Grados Celsius",
+      "incorrectas": [
+        "Kilómetros",
+        "Litros",
+        "Toneladas"
+      ],
+      "tema": "medidas",
+      "explicacion": "La temperatura del aire en España se mide en grados Celsius."
+    },
+    {
+      "pregunta": "¿En qué unidad se suele expresar la masa de un camión?",
+      "correcta": "Toneladas",
+      "incorrectas": [
+        "Grados Celsius",
+        "Litros",
+        "Kilómetros"
+      ],
+      "tema": "medidas",
+      "explicacion": "La masa de un camión se mide en toneladas."
+    },
+    {
+      "pregunta": "¿En qué unidad se suele expresar la superficie de un piso?",
+      "correcta": "Metros cuadrados",
+      "incorrectas": [
+        "Mililitros",
+        "Gramos",
+        "Segundos"
+      ],
+      "tema": "medidas",
+      "explicacion": "La superficie de un piso se mide en metros cuadrados."
+    },
+    {
+      "pregunta": "¿En qué unidad se suele expresar lo que tarda una atleta en correr cien metros?",
+      "correcta": "Segundos",
+      "incorrectas": [
+        "Gramos",
+        "Metros cuadrados",
+        "Mililitros"
+      ],
+      "tema": "medidas",
+      "explicacion": "Lo que tarda una atleta en correr cien metros se mide en segundos."
+    },
+    {
+      "pregunta": "¿En qué unidad se suele expresar el volumen de un frasco pequeño de colonia?",
+      "correcta": "Mililitros",
+      "incorrectas": [
+        "Segundos",
+        "Gramos",
+        "Metros cuadrados"
+      ],
+      "tema": "medidas",
+      "explicacion": "El volumen de un frasco pequeño de colonia se mide en mililitros."
+    },
+    {
+      "pregunta": "¿En qué unidad se suele expresar la masa de una moneda?",
+      "correcta": "Gramos",
+      "incorrectas": [
+        "Segundos",
+        "Metros cuadrados",
+        "Mililitros"
+      ],
+      "tema": "medidas",
+      "explicacion": "La masa de una moneda se mide en gramos."
+    },
+    {
+      "pregunta": "¿Cuál es el camino que sigue un satélite alrededor de un planeta?",
+      "correcta": "Una órbita",
+      "incorrectas": [
+        "Un eclipse solar",
+        "Una constelación",
+        "Una galaxia"
+      ],
+      "tema": "espacio",
+      "explicacion": "El camino que sigue un satélite alrededor de un planeta se llama órbita."
+    },
+    {
+      "pregunta": "¿Cuál es el fenómeno que ocurre cuando la Luna oculta el Sol desde algún lugar de la Tierra?",
+      "correcta": "Un eclipse solar",
+      "incorrectas": [
+        "Una órbita",
+        "Una galaxia",
+        "Una constelación"
+      ],
+      "tema": "espacio",
+      "explicacion": "El fenómeno que ocurre cuando la Luna oculta el Sol desde algún lugar de la Tierra se llama eclipse solar."
+    },
+    {
+      "pregunta": "¿Cuál es una región del cielo asociada a un dibujo de estrellas?",
+      "correcta": "Una constelación",
+      "incorrectas": [
+        "Una galaxia",
+        "Una órbita",
+        "Un eclipse solar"
+      ],
+      "tema": "espacio",
+      "explicacion": "Una región del cielo asociada a un dibujo de estrellas se llama constelación."
+    },
+    {
+      "pregunta": "¿Cuál es un enorme conjunto de estrellas, polvo y gas unidos por la gravedad?",
+      "correcta": "Una galaxia",
+      "incorrectas": [
+        "Una constelación",
+        "Una órbita",
+        "Un eclipse solar"
+      ],
+      "tema": "espacio",
+      "explicacion": "Un enorme conjunto de estrellas, polvo y gas unidos por la gravedad se llama galaxia."
+    },
+    {
+      "pregunta": "¿Cuál es el astro de hielo y polvo que puede formar una cola al acercarse al Sol?",
+      "correcta": "Un cometa",
+      "incorrectas": [
+        "Una estrella fugaz",
+        "Un meteorito",
+        "Un asteroide"
+      ],
+      "tema": "espacio",
+      "explicacion": "El astro de hielo y polvo que puede formar una cola al acercarse al Sol se llama cometa."
+    },
+    {
+      "pregunta": "¿Cuál es un trozo de roca del espacio que llega al suelo terrestre?",
+      "correcta": "Un meteorito",
+      "incorrectas": [
+        "Un cometa",
+        "Una estrella fugaz",
+        "Un asteroide"
+      ],
+      "tema": "espacio",
+      "explicacion": "Un trozo de roca del espacio que llega al suelo terrestre se llama meteorito."
+    },
+    {
+      "pregunta": "¿Cuál es el trazo luminoso que vemos cuando un pequeño fragmento espacial entra en la atmósfera?",
+      "correcta": "Una estrella fugaz",
+      "incorrectas": [
+        "Un meteorito",
+        "Un cometa",
+        "Un asteroide"
+      ],
+      "tema": "espacio",
+      "explicacion": "El trazo luminoso que vemos cuando un pequeño fragmento espacial entra en la atmósfera se llama estrella fugaz."
+    },
+    {
+      "pregunta": "¿Cuál es el tipo de cuerpo rocoso o metálico que abunda en un cinturón entre Marte y Júpiter?",
+      "correcta": "Un asteroide",
+      "incorrectas": [
+        "Un meteorito",
+        "Un cometa",
+        "Una estrella fugaz"
+      ],
+      "tema": "espacio",
+      "explicacion": "El tipo de cuerpo rocoso o metálico que abunda en un cinturón entre Marte y Júpiter se llama asteroide."
+    },
+    {
+      "pregunta": "¿Cuál es la fase en que vemos todo el disco lunar iluminado?",
+      "correcta": "Luna llena",
+      "incorrectas": [
+        "Cuarto creciente",
+        "Luna nueva",
+        "Cuarto menguante"
+      ],
+      "tema": "espacio",
+      "explicacion": "La fase en que vemos todo el disco lunar iluminado se llama Luna llena."
+    },
+    {
+      "pregunta": "¿Cuál es la fase en que la cara iluminada de la Luna apunta en sentido contrario a nosotros?",
+      "correcta": "Luna nueva",
+      "incorrectas": [
+        "Cuarto creciente",
+        "Cuarto menguante",
+        "Luna llena"
+      ],
+      "tema": "espacio",
+      "explicacion": "La fase en que la cara iluminada de la Luna apunta en sentido contrario a nosotros se llama Luna nueva."
+    },
+    {
+      "pregunta": "¿Cuál es la fase en que vemos medio disco iluminado y cada noche se ve más?",
+      "correcta": "Cuarto creciente",
+      "incorrectas": [
+        "Luna nueva",
+        "Cuarto menguante",
+        "Luna llena"
+      ],
+      "tema": "espacio",
+      "explicacion": "La fase en que vemos medio disco iluminado y cada noche se ve más se llama cuarto creciente."
+    },
+    {
+      "pregunta": "¿Cuál es la fase en que vemos medio disco iluminado y cada noche se ve menos?",
+      "correcta": "Cuarto menguante",
+      "incorrectas": [
+        "Luna llena",
+        "Cuarto creciente",
+        "Luna nueva"
+      ],
+      "tema": "espacio",
+      "explicacion": "La fase en que vemos medio disco iluminado y cada noche se ve menos se llama cuarto menguante."
+    },
+    {
+      "pregunta": "¿Cuál es el aparato que puede enviar imágenes del tiempo mientras gira alrededor de la Tierra?",
+      "correcta": "Un satélite artificial",
+      "incorrectas": [
+        "Un vehículo lunar",
+        "Una estación espacial",
+        "Un traje espacial"
+      ],
+      "tema": "espacio",
+      "explicacion": "El aparato que puede enviar imágenes del tiempo mientras gira alrededor de la Tierra se llama satélite artificial."
+    },
+    {
+      "pregunta": "¿Cuál es el aparato con ruedas pensado para recorrer la Luna?",
+      "correcta": "Un vehículo lunar",
+      "incorrectas": [
+        "Un satélite artificial",
+        "Un traje espacial",
+        "Una estación espacial"
+      ],
+      "tema": "espacio",
+      "explicacion": "El aparato con ruedas pensado para recorrer la Luna se llama vehículo lunar."
+    },
+    {
+      "pregunta": "¿Cuál es el equipo que envuelve el cuerpo de quien sale de una nave al espacio?",
+      "correcta": "Un traje espacial",
+      "incorrectas": [
+        "Un satélite artificial",
+        "Una estación espacial",
+        "Un vehículo lunar"
+      ],
+      "tema": "espacio",
+      "explicacion": "El equipo que envuelve el cuerpo de quien sale de una nave al espacio se llama traje espacial."
+    },
+    {
+      "pregunta": "¿Cuál es el laboratorio en órbita donde pueden vivir astronautas?",
+      "correcta": "Una estación espacial",
+      "incorrectas": [
+        "Un satélite artificial",
+        "Un traje espacial",
+        "Un vehículo lunar"
+      ],
+      "tema": "espacio",
+      "explicacion": "El laboratorio en órbita donde pueden vivir astronautas se llama estación espacial."
+    },
+    {
+      "pregunta": "¿Qué tipo de energía aprovecha un panel que transforma la luz del Sol en electricidad?",
+      "correcta": "Solar",
+      "incorrectas": [
+        "Eólica",
+        "Geotérmica",
+        "Hidráulica"
+      ],
+      "tema": "energía",
+      "explicacion": "Un panel que transforma la luz del Sol en electricidad aprovecha energía solar."
+    },
+    {
+      "pregunta": "¿Qué tipo de energía aprovecha un aerogenerador movido por el viento?",
+      "correcta": "Eólica",
+      "incorrectas": [
+        "Hidráulica",
+        "Solar",
+        "Geotérmica"
+      ],
+      "tema": "energía",
+      "explicacion": "Un aerogenerador movido por el viento aprovecha energía eólica."
+    },
+    {
+      "pregunta": "¿Qué tipo de energía aprovecha una turbina de una presa movida por el agua del río?",
+      "correcta": "Hidráulica",
+      "incorrectas": [
+        "Eólica",
+        "Solar",
+        "Geotérmica"
+      ],
+      "tema": "energía",
+      "explicacion": "Una turbina de una presa movida por el agua del río aprovecha energía hidráulica."
+    },
+    {
+      "pregunta": "¿Qué tipo de energía aprovecha una instalación que usa el calor interior de la Tierra?",
+      "correcta": "Geotérmica",
+      "incorrectas": [
+        "Solar",
+        "Hidráulica",
+        "Eólica"
+      ],
+      "tema": "energía",
+      "explicacion": "Una instalación que usa el calor interior de la Tierra aprovecha energía geotérmica."
+    },
+    {
+      "pregunta": "¿Qué pieza proporciona energía eléctrica a una linterna sin enchufe?",
+      "correcta": "Una pila",
+      "incorrectas": [
+        "Una bombilla",
+        "Un cable",
+        "Un interruptor"
+      ],
+      "tema": "electricidad",
+      "explicacion": "Una pila proporciona energía eléctrica a una linterna sin enchufe."
+    },
+    {
+      "pregunta": "¿Qué pieza abre o cierra un circuito al pulsarlo?",
+      "correcta": "Un interruptor",
+      "incorrectas": [
+        "Un cable",
+        "Una bombilla",
+        "Una pila"
+      ],
+      "tema": "electricidad",
+      "explicacion": "Un interruptor abre o cierra un circuito al pulsarlo."
+    },
+    {
+      "pregunta": "¿Qué pieza convierte energía eléctrica en luz en una lámpara?",
+      "correcta": "Una bombilla",
+      "incorrectas": [
+        "Un interruptor",
+        "Un cable",
+        "Una pila"
+      ],
+      "tema": "electricidad",
+      "explicacion": "Una bombilla convierte energía eléctrica en luz en una lámpara."
+    },
+    {
+      "pregunta": "¿Qué pieza lleva la corriente por un hilo metálico aislado?",
+      "correcta": "Un cable",
+      "incorrectas": [
+        "Una bombilla",
+        "Una pila",
+        "Un interruptor"
+      ],
+      "tema": "electricidad",
+      "explicacion": "Un cable lleva la corriente por un hilo metálico aislado."
+    },
+    {
+      "pregunta": "¿Qué pieza permite escribir con teclas físicas?",
+      "correcta": "El teclado",
+      "incorrectas": [
+        "El ratón",
+        "El altavoz",
+        "La pantalla"
+      ],
+      "tema": "tecnología",
+      "explicacion": "El teclado permite escribir con teclas físicas."
+    },
+    {
+      "pregunta": "¿Qué pieza muestra imágenes mediante puntitos de luz?",
+      "correcta": "La pantalla",
+      "incorrectas": [
+        "El altavoz",
+        "El ratón",
+        "El teclado"
+      ],
+      "tema": "tecnología",
+      "explicacion": "La pantalla muestra imágenes mediante puntitos de luz."
+    },
+    {
+      "pregunta": "¿Qué pieza convierte señales eléctricas en sonido?",
+      "correcta": "El altavoz",
+      "incorrectas": [
+        "El teclado",
+        "El ratón",
+        "La pantalla"
+      ],
+      "tema": "tecnología",
+      "explicacion": "El altavoz convierte señales eléctricas en sonido."
+    },
+    {
+      "pregunta": "¿Qué pieza mueve el puntero al deslizarlo por la mesa?",
+      "correcta": "El ratón",
+      "incorrectas": [
+        "La pantalla",
+        "El altavoz",
+        "El teclado"
+      ],
+      "tema": "tecnología",
+      "explicacion": "El ratón mueve el puntero al deslizarlo por la mesa."
+    },
+    {
+      "pregunta": "¿Qué pieza reúne lentes para enfocar una cámara?",
+      "correcta": "El objetivo",
+      "incorrectas": [
+        "La tarjeta de memoria",
+        "El trípode",
+        "El flash"
+      ],
+      "tema": "tecnología",
+      "explicacion": "El objetivo reúne lentes para enfocar una cámara."
+    },
+    {
+      "pregunta": "¿Qué pieza sostiene una cámara sobre tres patas?",
+      "correcta": "El trípode",
+      "incorrectas": [
+        "El objetivo",
+        "La tarjeta de memoria",
+        "El flash"
+      ],
+      "tema": "tecnología",
+      "explicacion": "El trípode sostiene una cámara sobre tres patas."
+    },
+    {
+      "pregunta": "¿Qué pieza lanza un destello para iluminar la foto?",
+      "correcta": "El flash",
+      "incorrectas": [
+        "El trípode",
+        "El objetivo",
+        "La tarjeta de memoria"
+      ],
+      "tema": "tecnología",
+      "explicacion": "El flash lanza un destello para iluminar la foto."
+    },
+    {
+      "pregunta": "¿Qué pieza guarda las fotos digitales y se puede extraer de la cámara?",
+      "correcta": "La tarjeta de memoria",
+      "incorrectas": [
+        "El objetivo",
+        "El flash",
+        "El trípode"
+      ],
+      "tema": "tecnología",
+      "explicacion": "La tarjeta de memoria guarda las fotos digitales y se puede extraer de la cámara."
+    },
+    {
+      "pregunta": "¿Cómo se llama una serie ordenada de pasos para resolver un problema?",
+      "correcta": "Un algoritmo",
+      "incorrectas": [
+        "Un archivo",
+        "Un navegador",
+        "Un píxel"
+      ],
+      "tema": "tecnología",
+      "explicacion": "Una serie ordenada de pasos para resolver un problema se llama algoritmo."
+    },
+    {
+      "pregunta": "¿Cómo se llama cada puntito de color que forma una imagen digital?",
+      "correcta": "Un píxel",
+      "incorrectas": [
+        "Un archivo",
+        "Un algoritmo",
+        "Un navegador"
+      ],
+      "tema": "tecnología",
+      "explicacion": "Cada puntito de color que forma una imagen digital se llama píxel."
+    },
+    {
+      "pregunta": "¿Cómo se llama un conjunto de datos guardado con un nombre, como una foto?",
+      "correcta": "Un archivo",
+      "incorrectas": [
+        "Un navegador",
+        "Un píxel",
+        "Un algoritmo"
+      ],
+      "tema": "tecnología",
+      "explicacion": "Un conjunto de datos guardado con un nombre, como una foto se llama archivo."
+    },
+    {
+      "pregunta": "¿Cómo se llama un programa que permite visitar páginas web?",
+      "correcta": "Un navegador",
+      "incorrectas": [
+        "Un archivo",
+        "Un algoritmo",
+        "Un píxel"
+      ],
+      "tema": "tecnología",
+      "explicacion": "Un programa que permite visitar páginas web se llama navegador."
+    },
+    {
+      "pregunta": "¿Cómo se llama una enorme masa de hielo que se desplaza lentamente por tierra?",
+      "correcta": "Un glaciar",
+      "incorrectas": [
+        "Un delta",
+        "Un acuífero",
+        "Un meandro"
+      ],
+      "tema": "relieve",
+      "explicacion": "Una enorme masa de hielo que se desplaza lentamente por tierra se llama glaciar."
+    },
+    {
+      "pregunta": "¿Cómo se llama una formación de sedimentos en una desembocadura donde el río suele dividirse en brazos?",
+      "correcta": "Un delta",
+      "incorrectas": [
+        "Un glaciar",
+        "Un meandro",
+        "Un acuífero"
+      ],
+      "tema": "relieve",
+      "explicacion": "Una formación de sedimentos en una desembocadura donde el río suele dividirse en brazos se llama delta."
+    },
+    {
+      "pregunta": "¿Cómo se llama una curva muy marcada de un río?",
+      "correcta": "Un meandro",
+      "incorrectas": [
+        "Un delta",
+        "Un acuífero",
+        "Un glaciar"
+      ],
+      "tema": "relieve",
+      "explicacion": "Una curva muy marcada de un río se llama meandro."
+    },
+    {
+      "pregunta": "¿Cómo se llama una formación subterránea que almacena agua y la deja circular?",
+      "correcta": "Un acuífero",
+      "incorrectas": [
+        "Un glaciar",
+        "Un meandro",
+        "Un delta"
+      ],
+      "tema": "relieve",
+      "explicacion": "Una formación subterránea que almacena agua y la deja circular se llama acuífero."
+    },
+    {
+      "pregunta": "¿Cómo se llama el desgaste y arrastre del terreno por el agua o el viento?",
+      "correcta": "La erosión",
+      "incorrectas": [
+        "La sedimentación",
+        "La infiltración",
+        "La precipitación"
+      ],
+      "tema": "relieve",
+      "explicacion": "El desgaste y arrastre del terreno por el agua o el viento se llama erosión."
+    },
+    {
+      "pregunta": "¿Cómo se llama el depósito de partículas que transportaba un río?",
+      "correcta": "La sedimentación",
+      "incorrectas": [
+        "La erosión",
+        "La infiltración",
+        "La precipitación"
+      ],
+      "tema": "relieve",
+      "explicacion": "El depósito de partículas que transportaba un río se llama sedimentación."
+    },
+    {
+      "pregunta": "¿Cómo se llama la entrada de agua en el suelo a través de sus poros?",
+      "correcta": "La infiltración",
+      "incorrectas": [
+        "La erosión",
+        "La sedimentación",
+        "La precipitación"
+      ],
+      "tema": "relieve",
+      "explicacion": "La entrada de agua en el suelo a través de sus poros se llama infiltración."
+    },
+    {
+      "pregunta": "¿Cómo se llama la caída de agua de las nubes como lluvia, nieve o granizo?",
+      "correcta": "La precipitación",
+      "incorrectas": [
+        "La erosión",
+        "La sedimentación",
+        "La infiltración"
+      ],
+      "tema": "relieve",
+      "explicacion": "La caída de agua de las nubes como lluvia, nieve o granizo se llama precipitación."
+    },
+    {
+      "pregunta": "¿Cómo se llama la capa rocosa más externa de nuestro planeta?",
+      "correcta": "La corteza terrestre",
+      "incorrectas": [
+        "El manto",
+        "La hidrosfera",
+        "El núcleo"
+      ],
+      "tema": "planeta",
+      "explicacion": "La capa rocosa más externa de nuestro planeta se llama corteza terrestre."
+    },
+    {
+      "pregunta": "¿Cómo se llama la parte central de la Tierra rica en hierro?",
+      "correcta": "El núcleo",
+      "incorrectas": [
+        "La corteza terrestre",
+        "La hidrosfera",
+        "El manto"
+      ],
+      "tema": "planeta",
+      "explicacion": "La parte central de la Tierra rica en hierro se llama núcleo."
+    },
+    {
+      "pregunta": "¿Cómo se llama la gruesa capa que hay entre la corteza y el núcleo?",
+      "correcta": "El manto",
+      "incorrectas": [
+        "La corteza terrestre",
+        "El núcleo",
+        "La hidrosfera"
+      ],
+      "tema": "planeta",
+      "explicacion": "La gruesa capa que hay entre la corteza y el núcleo se llama manto."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conjunto de las aguas de nuestro planeta?",
+      "correcta": "La hidrosfera",
+      "incorrectas": [
+        "La corteza terrestre",
+        "El núcleo",
+        "El manto"
+      ],
+      "tema": "planeta",
+      "explicacion": "El conjunto de las aguas de nuestro planeta se llama hidrosfera."
+    },
+    {
+      "pregunta": "¿Cómo se llama la roca fundida bajo la superficie terrestre?",
+      "correcta": "El magma",
+      "incorrectas": [
+        "La ceniza volcánica",
+        "El cráter",
+        "La chimenea volcánica"
+      ],
+      "tema": "volcanes",
+      "explicacion": "La roca fundida bajo la superficie terrestre se llama magma."
+    },
+    {
+      "pregunta": "¿Cómo se llama la abertura de un volcán con forma de cuenco?",
+      "correcta": "El cráter",
+      "incorrectas": [
+        "La chimenea volcánica",
+        "La ceniza volcánica",
+        "El magma"
+      ],
+      "tema": "volcanes",
+      "explicacion": "La abertura de un volcán con forma de cuenco se llama cráter."
+    },
+    {
+      "pregunta": "¿Cómo se llama el polvo de roca y vidrio que puede expulsar un volcán?",
+      "correcta": "La ceniza volcánica",
+      "incorrectas": [
+        "El cráter",
+        "El magma",
+        "La chimenea volcánica"
+      ],
+      "tema": "volcanes",
+      "explicacion": "El polvo de roca y vidrio que puede expulsar un volcán se llama ceniza volcánica."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conducto por el que sube el magma?",
+      "correcta": "La chimenea volcánica",
+      "incorrectas": [
+        "El magma",
+        "La ceniza volcánica",
+        "El cráter"
+      ],
+      "tema": "volcanes",
+      "explicacion": "El conducto por el que sube el magma se llama chimenea volcánica."
+    },
+    {
+      "pregunta": "¿Cómo se llama el pigmento verde que capta la luz en las hojas?",
+      "correcta": "La clorofila",
+      "incorrectas": [
+        "La germinación",
+        "La dispersión de semillas",
+        "La savia"
+      ],
+      "tema": "plantas",
+      "explicacion": "El pigmento verde que capta la luz en las hojas se llama clorofila."
+    },
+    {
+      "pregunta": "¿Cómo se llama el líquido que circula por los vasos de una planta?",
+      "correcta": "La savia",
+      "incorrectas": [
+        "La clorofila",
+        "La dispersión de semillas",
+        "La germinación"
+      ],
+      "tema": "plantas",
+      "explicacion": "El líquido que circula por los vasos de una planta se llama savia."
+    },
+    {
+      "pregunta": "¿Cómo se llama el proceso por el que empieza a desarrollarse una semilla?",
+      "correcta": "La germinación",
+      "incorrectas": [
+        "La dispersión de semillas",
+        "La clorofila",
+        "La savia"
+      ],
+      "tema": "plantas",
+      "explicacion": "El proceso por el que empieza a desarrollarse una semilla se llama germinación."
+    },
+    {
+      "pregunta": "¿Cómo se llama el viaje de las semillas lejos de la planta que las produjo?",
+      "correcta": "La dispersión de semillas",
+      "incorrectas": [
+        "La germinación",
+        "La savia",
+        "La clorofila"
+      ],
+      "tema": "plantas",
+      "explicacion": "El viaje de las semillas lejos de la planta que las produjo se llama dispersión de semillas."
+    },
+    {
+      "pregunta": "¿Cómo se llama la capa sensible a la luz del fondo del ojo?",
+      "correcta": "La retina",
+      "incorrectas": [
+        "El cristalino",
+        "El nervio óptico",
+        "El iris"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La capa sensible a la luz del fondo del ojo se llama retina."
+    },
+    {
+      "pregunta": "¿Cómo se llama el anillo de color que regula el tamaño de la pupila?",
+      "correcta": "El iris",
+      "incorrectas": [
+        "La retina",
+        "El nervio óptico",
+        "El cristalino"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El anillo de color que regula el tamaño de la pupila se llama iris."
+    },
+    {
+      "pregunta": "¿Cómo se llama la lente del ojo que cambia de forma para enfocar?",
+      "correcta": "El cristalino",
+      "incorrectas": [
+        "El iris",
+        "La retina",
+        "El nervio óptico"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La lente del ojo que cambia de forma para enfocar se llama cristalino."
+    },
+    {
+      "pregunta": "¿Cómo se llama la vía que lleva señales visuales del ojo al cerebro?",
+      "correcta": "El nervio óptico",
+      "incorrectas": [
+        "La retina",
+        "El cristalino",
+        "El iris"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La vía que lleva señales visuales del ojo al cerebro se llama nervio óptico."
+    },
+    {
+      "pregunta": "¿Cómo se llama la fina membrana que vibra cuando llega sonido al oído?",
+      "correcta": "El tímpano",
+      "incorrectas": [
+        "El estribo",
+        "El conducto auditivo",
+        "La cóclea"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La fina membrana que vibra cuando llega sonido al oído se llama tímpano."
+    },
+    {
+      "pregunta": "Si das una palmada, ¿cómo llega el sonido hasta un oído cercano?",
+      "correcta": "Por vibraciones del aire",
+      "incorrectas": [
+        "Por rayos de luz",
+        "Por el olor de la piel"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La palmada mueve el aire y esa vibración llega al tímpano."
+    },
+    {
+      "pregunta": "Al girar sobre ti mismo con los ojos cerrados, ¿qué parte del cuerpo detecta los giros además de servir para oír?",
+      "correcta": "El oído",
+      "incorrectas": [
+        "La lengua",
+        "El codo"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "En el oído interno hay unos canales que ayudan a mantener el equilibrio."
+    },
+    {
+      "pregunta": "¿Cómo se llama el túnel que lleva el sonido de la oreja al tímpano?",
+      "correcta": "El conducto auditivo",
+      "incorrectas": [
+        "El estribo",
+        "La cóclea",
+        "El tímpano"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El túnel que lleva el sonido de la oreja al tímpano se llama conducto auditivo."
+    },
+    {
+      "pregunta": "¿Cómo se llama el tubo con anillos de cartílago que conduce aire hacia los bronquios?",
+      "correcta": "La tráquea",
+      "incorrectas": [
+        "El diafragma",
+        "El intestino delgado",
+        "El esófago"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El tubo con anillos de cartílago que conduce aire hacia los bronquios se llama tráquea."
+    },
+    {
+      "pregunta": "¿Cómo se llama el tubo que lleva el alimento hasta el estómago?",
+      "correcta": "El esófago",
+      "incorrectas": [
+        "El diafragma",
+        "La tráquea",
+        "El intestino delgado"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El tubo que lleva el alimento hasta el estómago se llama esófago."
+    },
+    {
+      "pregunta": "¿Cómo se llama el músculo bajo los pulmones que baja al inspirar?",
+      "correcta": "El diafragma",
+      "incorrectas": [
+        "El esófago",
+        "La tráquea",
+        "El intestino delgado"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El músculo bajo los pulmones que baja al inspirar se llama diafragma."
+    },
+    {
+      "pregunta": "¿Cómo se llama la parte del tubo digestivo que absorbe la mayoría de los nutrientes?",
+      "correcta": "El intestino delgado",
+      "incorrectas": [
+        "El esófago",
+        "La tráquea",
+        "El diafragma"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La parte del tubo digestivo que absorbe la mayoría de los nutrientes se llama intestino delgado."
+    },
+    {
+      "pregunta": "¿Cómo se llama el tejido que une un músculo con un hueso?",
+      "correcta": "Un tendón",
+      "incorrectas": [
+        "Un ligamento",
+        "Una articulación",
+        "El cartílago"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El tejido que une un músculo con un hueso se llama tendón."
+    },
+    {
+      "pregunta": "En la rodilla, ¿para qué sirven los ligamentos que van de un hueso a otro?",
+      "correcta": "Para dar estabilidad",
+      "incorrectas": [
+        "Para fabricar sangre",
+        "Para digerir alimentos"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Sujetando los huesos entre sí ayudan a evitar movimientos excesivos."
+    },
+    {
+      "pregunta": "¿Cómo se llama la zona donde se unen dos o más huesos?",
+      "correcta": "Una articulación",
+      "incorrectas": [
+        "Un ligamento",
+        "Un tendón",
+        "El cartílago"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La zona donde se unen dos o más huesos se llama articulación."
+    },
+    {
+      "pregunta": "¿Cómo se llama el tejido flexible que da forma a la parte externa de la oreja?",
+      "correcta": "El cartílago",
+      "incorrectas": [
+        "Una articulación",
+        "Un ligamento",
+        "Un tendón"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El tejido flexible que da forma a la parte externa de la oreja se llama cartílago."
+    },
+    {
+      "pregunta": "¿Qué especialista estudia las plantas?",
+      "correcta": "Una botánica",
+      "incorrectas": [
+        "Una lingüista",
+        "Una matemática",
+        "Una zoóloga"
+      ],
+      "tema": "profesiones",
+      "explicacion": "Una botánica estudia las plantas."
+    },
+    {
+      "pregunta": "¿Qué especialista estudia los animales?",
+      "correcta": "Una zoóloga",
+      "incorrectas": [
+        "Una matemática",
+        "Una lingüista",
+        "Una botánica"
+      ],
+      "tema": "profesiones",
+      "explicacion": "Una zoóloga estudia los animales."
+    },
+    {
+      "pregunta": "¿Qué especialista estudia las lenguas humanas?",
+      "correcta": "Una lingüista",
+      "incorrectas": [
+        "Una matemática",
+        "Una zoóloga",
+        "Una botánica"
+      ],
+      "tema": "profesiones",
+      "explicacion": "Una lingüista estudia las lenguas humanas."
+    },
+    {
+      "pregunta": "¿Qué especialista estudia los números y sus relaciones?",
+      "correcta": "Una matemática",
+      "incorrectas": [
+        "Una zoóloga",
+        "Una botánica",
+        "Una lingüista"
+      ],
+      "tema": "profesiones",
+      "explicacion": "Una matemática estudia los números y sus relaciones."
+    },
+    {
+      "pregunta": "Un equipo estudia la lava y los gases que salen de un cráter. ¿Qué están investigando?",
+      "correcta": "Un volcán",
+      "incorrectas": [
+        "Un glaciar",
+        "Una duna"
+      ],
+      "tema": "ciencia",
+      "explicacion": "La vulcanología estudia los volcanes y sus erupciones."
+    },
+    {
+      "pregunta": "Un aparato registra cómo tiembla el suelo bajo una ciudad. ¿Qué fenómeno quieren detectar?",
+      "correcta": "Un terremoto",
+      "incorrectas": [
+        "Un eclipse",
+        "Una marea"
+      ],
+      "tema": "ciencia",
+      "explicacion": "Un sismógrafo registra las vibraciones del terreno."
+    },
+    {
+      "pregunta": "Una cartógrafa ha medido caminos y montañas. ¿Qué va a crear con esos datos?",
+      "correcta": "Un mapa",
+      "incorrectas": [
+        "Una novela",
+        "Un calendario"
+      ],
+      "tema": "ciencia",
+      "explicacion": "La cartografía representa lugares y distancias en mapas."
+    },
+    {
+      "pregunta": "Para saber cómo es el clima de un lugar, ¿qué datos son más útiles?",
+      "correcta": "Las lluvias y temperaturas de muchos años",
+      "incorrectas": [
+        "La temperatura de ayer",
+        "El viento de esta tarde"
+      ],
+      "tema": "ciencia",
+      "explicacion": "El clima se estudia comparando el tiempo a lo largo de muchos años."
+    },
+    {
+      "pregunta": "¿Qué técnica de laboratorio permite retener arena en un papel poroso y dejar pasar el agua?",
+      "correcta": "Filtración",
+      "incorrectas": [
+        "Decantación",
+        "Tamizado",
+        "Imantación"
+      ],
+      "tema": "laboratorio",
+      "explicacion": "La filtración permite retener arena en un papel poroso y dejar pasar el agua."
+    },
+    {
+      "pregunta": "¿Qué técnica de laboratorio permite separar aceite y agua dejando reposar y vertiendo una capa?",
+      "correcta": "Decantación",
+      "incorrectas": [
+        "Imantación",
+        "Tamizado",
+        "Filtración"
+      ],
+      "tema": "laboratorio",
+      "explicacion": "La decantación permite separar aceite y agua dejando reposar y vertiendo una capa."
+    },
+    {
+      "pregunta": "¿Qué técnica de laboratorio permite separar piedras de arena seca con una malla?",
+      "correcta": "Tamizado",
+      "incorrectas": [
+        "Imantación",
+        "Filtración",
+        "Decantación"
+      ],
+      "tema": "laboratorio",
+      "explicacion": "La tamizado permite separar piedras de arena seca con una malla."
+    },
+    {
+      "pregunta": "¿Qué técnica de laboratorio permite separar trocitos de hierro de la arena con un imán?",
+      "correcta": "Imantación",
+      "incorrectas": [
+        "Decantación",
+        "Tamizado",
+        "Filtración"
+      ],
+      "tema": "laboratorio",
+      "explicacion": "La imantación permite separar trocitos de hierro de la arena con un imán."
     }
   ]
 }

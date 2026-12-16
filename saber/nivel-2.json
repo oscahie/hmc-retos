@@ -422,7 +422,7 @@
       "dibujo": "🌱"
     },
     {
-      "pregunta": "¿Qué animal tiene el cuerpo cubierto de púas?",
+      "pregunta": "¿Qué animal pequeño se hace una bola de púas cuando se asusta?",
       "correcta": "El erizo",
       "incorrectas": [
         "El gato",
@@ -579,7 +579,7 @@
       "explicacion": "Un marcapáginas ayuda a volver a la página que estabas leyendo."
     },
     {
-      "pregunta": "¿Cómo llamamos a quien ilustra los dibujos de un libro?",
+      "pregunta": "¿Quién crea los dibujos de un cuento?",
       "correcta": "Ilustrador",
       "incorrectas": [
         "Traductor",
@@ -811,6 +811,1620 @@
         "Huerto"
       ],
       "explicacion": "El andén es la zona junto a las vías donde esperan los viajeros."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo se cierran al parpadear?",
+      "correcta": "Los párpados",
+      "incorrectas": [
+        "Las cejas",
+        "Las pupilas",
+        "Las pestañas"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Los párpados se cierran al parpadear."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo son los pelitos del borde del ojo?",
+      "correcta": "Las pestañas",
+      "incorrectas": [
+        "Las cejas",
+        "Los párpados",
+        "Las pupilas"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Las pestañas son los pelitos del borde del ojo."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo forman dos arcos de pelo sobre los ojos?",
+      "correcta": "Las cejas",
+      "incorrectas": [
+        "Las pupilas",
+        "Los párpados",
+        "Las pestañas"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Las cejas forman dos arcos de pelo sobre los ojos."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo parecen dos círculos negros en los ojos?",
+      "correcta": "Las pupilas",
+      "incorrectas": [
+        "Los párpados",
+        "Las cejas",
+        "Las pestañas"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Las pupilas parecen dos círculos negros en los ojos."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo se llenan de aire al inspirar?",
+      "correcta": "Los pulmones",
+      "incorrectas": [
+        "El estómago",
+        "El cráneo",
+        "Las costillas"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Los pulmones se llenan de aire al inspirar."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo recibe la comida al final del esófago?",
+      "correcta": "El estómago",
+      "incorrectas": [
+        "El cráneo",
+        "Las costillas",
+        "Los pulmones"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El estómago recibe la comida al final del esófago."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo forman una jaula alrededor del corazón?",
+      "correcta": "Las costillas",
+      "incorrectas": [
+        "El estómago",
+        "El cráneo",
+        "Los pulmones"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Las costillas forman una jaula alrededor del corazón."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo protege el cerebro como un casco?",
+      "correcta": "El cráneo",
+      "incorrectas": [
+        "El estómago",
+        "Los pulmones",
+        "Las costillas"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El cráneo protege el cerebro como un casco."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo crecen en las puntas de los dedos?",
+      "correcta": "Las uñas",
+      "incorrectas": [
+        "La columna",
+        "La piel",
+        "Los músculos"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Las uñas crecen en las puntas de los dedos."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo nos cubre por fuera y siente las caricias?",
+      "correcta": "La piel",
+      "incorrectas": [
+        "Los músculos",
+        "Las uñas",
+        "La columna"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La piel nos cubre por fuera y siente las caricias."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo se contraen para mover los huesos?",
+      "correcta": "Los músculos",
+      "incorrectas": [
+        "La piel",
+        "Las uñas",
+        "La columna"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Los músculos se contraen para mover los huesos."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo recorre la espalda con una fila de huesos?",
+      "correcta": "La columna",
+      "incorrectas": [
+        "Las uñas",
+        "La piel",
+        "Los músculos"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La columna recorre la espalda con una fila de huesos."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo es la zona de atrás del pie?",
+      "correcta": "El talón",
+      "incorrectas": [
+        "La planta",
+        "La palma",
+        "El hombro"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El talón es la zona de atrás del pie."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo toca el suelo bajo el pie descalzo?",
+      "correcta": "La planta",
+      "incorrectas": [
+        "El hombro",
+        "La palma",
+        "El talón"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La planta toca el suelo bajo el pie descalzo."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo es la cara de la mano que da palmadas?",
+      "correcta": "La palma",
+      "incorrectas": [
+        "El talón",
+        "La planta",
+        "El hombro"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "La palma es la cara de la mano que da palmadas."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo une el brazo con el tronco?",
+      "correcta": "El hombro",
+      "incorrectas": [
+        "El talón",
+        "La palma",
+        "La planta"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El hombro une el brazo con el tronco."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo trituran los alimentos al fondo de la boca?",
+      "correcta": "Las muelas",
+      "incorrectas": [
+        "Las encías",
+        "Los labios",
+        "El paladar"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Las muelas trituran los alimentos al fondo de la boca."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo se juntan para decir «mamá»?",
+      "correcta": "Los labios",
+      "incorrectas": [
+        "El paladar",
+        "Las muelas",
+        "Las encías"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Los labios se juntan para decir «mamá»."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo rodean la base de los dientes?",
+      "correcta": "Las encías",
+      "incorrectas": [
+        "Las muelas",
+        "Los labios",
+        "El paladar"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "Las encías rodean la base de los dientes."
+    },
+    {
+      "pregunta": "¿Qué parte del cuerpo forma el techo de la boca?",
+      "correcta": "El paladar",
+      "incorrectas": [
+        "Los labios",
+        "Las muelas",
+        "Las encías"
+      ],
+      "tema": "cuerpo",
+      "explicacion": "El paladar forma el techo de la boca."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el hielo que cae de las nubes como bolitas?",
+      "correcta": "El granizo",
+      "incorrectas": [
+        "El rocío",
+        "La niebla",
+        "El viento"
+      ],
+      "tema": "tiempo",
+      "explicacion": "El hielo que cae de las nubes como bolitas se llama granizo."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una nube baja que dificulta ver el camino?",
+      "correcta": "La niebla",
+      "incorrectas": [
+        "El granizo",
+        "El rocío",
+        "El viento"
+      ],
+      "tema": "tiempo",
+      "explicacion": "Una nube baja que dificulta ver el camino se llama niebla."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el agua que forma gotitas sobre la hierba al enfriarse de noche?",
+      "correcta": "El rocío",
+      "incorrectas": [
+        "La niebla",
+        "El viento",
+        "El granizo"
+      ],
+      "tema": "tiempo",
+      "explicacion": "El agua que forma gotitas sobre la hierba al enfriarse de noche se llama rocío."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el aire que se mueve?",
+      "correcta": "El viento",
+      "incorrectas": [
+        "El rocío",
+        "La niebla",
+        "El granizo"
+      ],
+      "tema": "tiempo",
+      "explicacion": "El aire que se mueve se llama viento."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una elevación del agua que avanza y rompe en la playa?",
+      "correcta": "Una ola",
+      "incorrectas": [
+        "Un iceberg",
+        "Un charco",
+        "Una cascada"
+      ],
+      "tema": "agua",
+      "explicacion": "Una elevación del agua que avanza y rompe en la playa se llama ola."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una caída de agua por un desnivel del río?",
+      "correcta": "Una cascada",
+      "incorrectas": [
+        "Un charco",
+        "Un iceberg",
+        "Una ola"
+      ],
+      "tema": "agua",
+      "explicacion": "Una caída de agua por un desnivel del río se llama cascada."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene un poco de agua acumulada en un bache tras la lluvia?",
+      "correcta": "Un charco",
+      "incorrectas": [
+        "Una ola",
+        "Un iceberg",
+        "Una cascada"
+      ],
+      "tema": "agua",
+      "explicacion": "Un poco de agua acumulada en un bache tras la lluvia se llama charco."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene un enorme bloque de hielo desprendido de un glaciar que flota en el mar?",
+      "correcta": "Un iceberg",
+      "incorrectas": [
+        "Un charco",
+        "Una cascada",
+        "Una ola"
+      ],
+      "tema": "agua",
+      "explicacion": "Un enorme bloque de hielo desprendido de un glaciar que flota en el mar se llama iceberg."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la construcción de ramitas donde un mirlo pone huevos?",
+      "correcta": "Un nido",
+      "incorrectas": [
+        "Un hormiguero",
+        "Un panal",
+        "Una telaraña"
+      ],
+      "tema": "animales",
+      "explicacion": "La construcción de ramitas donde un mirlo pone huevos se llama nido."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la casa con túneles de las hormigas?",
+      "correcta": "Un hormiguero",
+      "incorrectas": [
+        "Un panal",
+        "Una telaraña",
+        "Un nido"
+      ],
+      "tema": "animales",
+      "explicacion": "La casa con túneles de las hormigas se llama hormiguero."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el conjunto de celdillas de cera de las abejas?",
+      "correcta": "Un panal",
+      "incorrectas": [
+        "Un nido",
+        "Un hormiguero",
+        "Una telaraña"
+      ],
+      "tema": "animales",
+      "explicacion": "El conjunto de celdillas de cera de las abejas se llama panal."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la red de seda que teje una araña?",
+      "correcta": "Una telaraña",
+      "incorrectas": [
+        "Un panal",
+        "Un hormiguero",
+        "Un nido"
+      ],
+      "tema": "animales",
+      "explicacion": "La red de seda que teje una araña se llama telaraña."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la parte gruesa que sostiene las ramas de un árbol?",
+      "correcta": "El tronco",
+      "incorrectas": [
+        "La copa",
+        "El tocón",
+        "La corteza"
+      ],
+      "tema": "plantas",
+      "explicacion": "La parte gruesa que sostiene las ramas de un árbol se llama tronco."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la capa que cubre el tronco?",
+      "correcta": "La corteza",
+      "incorrectas": [
+        "La copa",
+        "El tronco",
+        "El tocón"
+      ],
+      "tema": "plantas",
+      "explicacion": "La capa que cubre el tronco se llama corteza."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el conjunto de ramas y hojas de la parte alta del árbol?",
+      "correcta": "La copa",
+      "incorrectas": [
+        "El tronco",
+        "La corteza",
+        "El tocón"
+      ],
+      "tema": "plantas",
+      "explicacion": "El conjunto de ramas y hojas de la parte alta del árbol se llama copa."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la base del tronco que queda al cortar un árbol?",
+      "correcta": "El tocón",
+      "incorrectas": [
+        "La corteza",
+        "El tronco",
+        "La copa"
+      ],
+      "tema": "plantas",
+      "explicacion": "La base del tronco que queda al cortar un árbol se llama tocón."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una punta dura que pincha en un cactus?",
+      "correcta": "La espina",
+      "incorrectas": [
+        "El pétalo",
+        "El tallo",
+        "El polen"
+      ],
+      "tema": "plantas",
+      "explicacion": "Una punta dura que pincha en un cactus se llama espina."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el polvillo que producen los estambres?",
+      "correcta": "El polen",
+      "incorrectas": [
+        "El pétalo",
+        "El tallo",
+        "La espina"
+      ],
+      "tema": "plantas",
+      "explicacion": "El polvillo que producen los estambres se llama polen."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene cada pieza de color de la corola de una rosa?",
+      "correcta": "El pétalo",
+      "incorrectas": [
+        "El tallo",
+        "La espina",
+        "El polen"
+      ],
+      "tema": "plantas",
+      "explicacion": "Cada pieza de color de la corola de una rosa se llama pétalo."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la parte que sostiene las hojas de una hierba?",
+      "correcta": "El tallo",
+      "incorrectas": [
+        "El polen",
+        "El pétalo",
+        "La espina"
+      ],
+      "tema": "plantas",
+      "explicacion": "La parte que sostiene las hojas de una hierba se llama tallo."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la pepita que puede dar otra planta?",
+      "correcta": "La semilla",
+      "incorrectas": [
+        "El fruto",
+        "El capullo",
+        "El brote"
+      ],
+      "tema": "plantas",
+      "explicacion": "La pepita que puede dar otra planta se llama semilla."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la parte nueva que empieza a salir de una rama?",
+      "correcta": "El brote",
+      "incorrectas": [
+        "El fruto",
+        "El capullo",
+        "La semilla"
+      ],
+      "tema": "plantas",
+      "explicacion": "La parte nueva que empieza a salir de una rama se llama brote."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la parte que suele envolver las semillas de una planta con flores?",
+      "correcta": "El fruto",
+      "incorrectas": [
+        "El brote",
+        "La semilla",
+        "El capullo"
+      ],
+      "tema": "plantas",
+      "explicacion": "La parte que suele envolver las semillas de una planta con flores se llama fruto."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una flor que aún no se ha abierto?",
+      "correcta": "El capullo",
+      "incorrectas": [
+        "El fruto",
+        "El brote",
+        "La semilla"
+      ],
+      "tema": "plantas",
+      "explicacion": "Una flor que aún no se ha abierto se llama capullo."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el cereal de espigas doradas para hacer harina de pan?",
+      "correcta": "El trigo",
+      "incorrectas": [
+        "El girasol",
+        "El pino",
+        "El olivo"
+      ],
+      "tema": "cultivos",
+      "explicacion": "El cereal de espigas doradas para hacer harina de pan se llama trigo."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la planta con una gran cabeza amarilla llena de pipas?",
+      "correcta": "El girasol",
+      "incorrectas": [
+        "El pino",
+        "El olivo",
+        "El trigo"
+      ],
+      "tema": "cultivos",
+      "explicacion": "La planta con una gran cabeza amarilla llena de pipas se llama girasol."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el árbol con hojas como agujas y piñas?",
+      "correcta": "El pino",
+      "incorrectas": [
+        "El olivo",
+        "El trigo",
+        "El girasol"
+      ],
+      "tema": "cultivos",
+      "explicacion": "El árbol con hojas como agujas y piñas se llama pino."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el árbol donde crecen las aceitunas?",
+      "correcta": "El olivo",
+      "incorrectas": [
+        "El pino",
+        "El girasol",
+        "El trigo"
+      ],
+      "tema": "cultivos",
+      "explicacion": "El árbol donde crecen las aceitunas se llama olivo."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene la planta que da rosas?",
+      "correcta": "El rosal",
+      "incorrectas": [
+        "El castaño",
+        "La palmera",
+        "La higuera"
+      ],
+      "tema": "plantas",
+      "explicacion": "La planta que da rosas se llama rosal."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el árbol de tronco alto con grandes hojas arriba que puede dar cocos?",
+      "correcta": "La palmera",
+      "incorrectas": [
+        "La higuera",
+        "El rosal",
+        "El castaño"
+      ],
+      "tema": "plantas",
+      "explicacion": "El árbol de tronco alto con grandes hojas arriba que puede dar cocos se llama palmera."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el árbol que da frutos dentro de erizos con pinchos?",
+      "correcta": "El castaño",
+      "incorrectas": [
+        "El rosal",
+        "La higuera",
+        "La palmera"
+      ],
+      "tema": "plantas",
+      "explicacion": "El árbol que da frutos dentro de erizos con pinchos se llama castaño."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el árbol que da higos?",
+      "correcta": "La higuera",
+      "incorrectas": [
+        "El rosal",
+        "La palmera",
+        "El castaño"
+      ],
+      "tema": "plantas",
+      "explicacion": "El árbol que da higos se llama higuera."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene un lugar con agua y vegetación en el desierto?",
+      "correcta": "Un oasis",
+      "incorrectas": [
+        "Una cueva",
+        "Una duna",
+        "Un valle"
+      ],
+      "tema": "paisaje",
+      "explicacion": "Un lugar con agua y vegetación en el desierto se llama oasis."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una montaña de arena que forma el viento?",
+      "correcta": "Una duna",
+      "incorrectas": [
+        "Un oasis",
+        "Un valle",
+        "Una cueva"
+      ],
+      "tema": "paisaje",
+      "explicacion": "Una montaña de arena que forma el viento se llama duna."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene un hueco grande dentro de la roca?",
+      "correcta": "Una cueva",
+      "incorrectas": [
+        "Un valle",
+        "Una duna",
+        "Un oasis"
+      ],
+      "tema": "paisaje",
+      "explicacion": "Un hueco grande dentro de la roca se llama cueva."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene el terreno bajo entre montañas?",
+      "correcta": "Un valle",
+      "incorrectas": [
+        "Una cueva",
+        "Una duna",
+        "Un oasis"
+      ],
+      "tema": "paisaje",
+      "explicacion": "El terreno bajo entre montañas se llama valle."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una extensión de terreno cubierta de árboles?",
+      "correcta": "Un bosque",
+      "incorrectas": [
+        "Un acantilado",
+        "Un lago",
+        "Un prado"
+      ],
+      "tema": "paisaje",
+      "explicacion": "Una extensión de terreno cubierta de árboles se llama bosque."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene un campo de hierba donde pastan las vacas?",
+      "correcta": "Un prado",
+      "incorrectas": [
+        "Un bosque",
+        "Un acantilado",
+        "Un lago"
+      ],
+      "tema": "paisaje",
+      "explicacion": "Un campo de hierba donde pastan las vacas se llama prado."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una pared alta de roca junto al mar?",
+      "correcta": "Un acantilado",
+      "incorrectas": [
+        "Un bosque",
+        "Un prado",
+        "Un lago"
+      ],
+      "tema": "paisaje",
+      "explicacion": "Una pared alta de roca junto al mar se llama acantilado."
+    },
+    {
+      "pregunta": "¿Qué nombre tiene una gran extensión de agua rodeada de tierra?",
+      "correcta": "Un lago",
+      "incorrectas": [
+        "Un bosque",
+        "Un prado",
+        "Un acantilado"
+      ],
+      "tema": "paisaje",
+      "explicacion": "Una gran extensión de agua rodeada de tierra se llama lago."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para una ventana transparente y rígida?",
+      "correcta": "Vidrio",
+      "incorrectas": [
+        "Arcilla",
+        "Lana",
+        "Hierro"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para una ventana transparente y rígida, usa vidrio."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para tejer una bufanda suave?",
+      "correcta": "Lana",
+      "incorrectas": [
+        "Vidrio",
+        "Hierro",
+        "Arcilla"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para tejer una bufanda suave, usa lana."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para modelar una vasija y cocerla?",
+      "correcta": "Arcilla",
+      "incorrectas": [
+        "Hierro",
+        "Lana",
+        "Vidrio"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para modelar una vasija y cocerla, usa arcilla."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para forjar una herradura?",
+      "correcta": "Hierro",
+      "incorrectas": [
+        "Arcilla",
+        "Vidrio",
+        "Lana"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para forjar una herradura, usa hierro."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para una banda que se estira y recupera su forma?",
+      "correcta": "Goma",
+      "incorrectas": [
+        "Cartón",
+        "Mármol",
+        "Arena"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para una banda que se estira y recupera su forma, usa goma."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para hacer una caja con papel grueso?",
+      "correcta": "Cartón",
+      "incorrectas": [
+        "Mármol",
+        "Goma",
+        "Arena"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para hacer una caja con papel grueso, usa cartón."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para construir un castillo con el cubo en la playa?",
+      "correcta": "Arena",
+      "incorrectas": [
+        "Mármol",
+        "Cartón",
+        "Goma"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para construir un castillo con el cubo en la playa, usa arena."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para tallar una estatua de piedra?",
+      "correcta": "Mármol",
+      "incorrectas": [
+        "Cartón",
+        "Arena",
+        "Goma"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para tallar una estatua de piedra, usa mármol."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para un tapón hecho con corteza de árbol?",
+      "correcta": "Corcho",
+      "incorrectas": [
+        "Acero",
+        "Algodón",
+        "Madera"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para un tapón hecho con corteza de árbol, usa corcho."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para una camiseta de fibra vegetal suave?",
+      "correcta": "Algodón",
+      "incorrectas": [
+        "Madera",
+        "Acero",
+        "Corcho"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para una camiseta de fibra vegetal suave, usa algodón."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para la hoja metálica de unas tijeras?",
+      "correcta": "Acero",
+      "incorrectas": [
+        "Algodón",
+        "Madera",
+        "Corcho"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para la hoja metálica de unas tijeras, usa acero."
+    },
+    {
+      "pregunta": "¿Qué material elegirías para fabricar una mesa con tablas de un tronco?",
+      "correcta": "Madera",
+      "incorrectas": [
+        "Acero",
+        "Algodón",
+        "Corcho"
+      ],
+      "tema": "materiales",
+      "explicacion": "Para fabricar una mesa con tablas de un tronco, usa madera."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para saber cuánto pesa una maleta?",
+      "correcta": "Báscula",
+      "incorrectas": [
+        "Jarra medidora",
+        "Cronómetro",
+        "Cinta métrica"
+      ],
+      "tema": "medidas",
+      "explicacion": "Para saber cuánto pesa una maleta puedes usar una báscula."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para medir el largo de una mesa?",
+      "correcta": "Cinta métrica",
+      "incorrectas": [
+        "Cronómetro",
+        "Báscula",
+        "Jarra medidora"
+      ],
+      "tema": "medidas",
+      "explicacion": "Para medir el largo de una mesa puedes usar una cinta métrica."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para medir cuánto dura una carrera?",
+      "correcta": "Cronómetro",
+      "incorrectas": [
+        "Báscula",
+        "Jarra medidora",
+        "Cinta métrica"
+      ],
+      "tema": "medidas",
+      "explicacion": "Para medir cuánto dura una carrera puedes usar un cronómetro."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para medir la cantidad de agua para una receta?",
+      "correcta": "Jarra medidora",
+      "incorrectas": [
+        "Báscula",
+        "Cronómetro",
+        "Cinta métrica"
+      ],
+      "tema": "medidas",
+      "explicacion": "Para medir la cantidad de agua para una receta puedes usar una jarra medidora."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para tender los calcetines en una cuerda?",
+      "correcta": "Pinzas",
+      "incorrectas": [
+        "Fregona",
+        "Plumero",
+        "Esponja"
+      ],
+      "tema": "casa",
+      "explicacion": "Para tender los calcetines en una cuerda puedes usar unas pinzas."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para enjabonar un plato con algo blando?",
+      "correcta": "Esponja",
+      "incorrectas": [
+        "Plumero",
+        "Pinzas",
+        "Fregona"
+      ],
+      "tema": "casa",
+      "explicacion": "Para enjabonar un plato con algo blando puedes usar una esponja."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para limpiar el suelo con agua sin agacharse?",
+      "correcta": "Fregona",
+      "incorrectas": [
+        "Plumero",
+        "Esponja",
+        "Pinzas"
+      ],
+      "tema": "casa",
+      "explicacion": "Para limpiar el suelo con agua sin agacharse puedes usar una fregona."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para quitar el polvo con plumas?",
+      "correcta": "Plumero",
+      "incorrectas": [
+        "Esponja",
+        "Fregona",
+        "Pinzas"
+      ],
+      "tema": "casa",
+      "explicacion": "Para quitar el polvo con plumas puedes usar un plumero."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para triturar frutas para un batido?",
+      "correcta": "Batidora",
+      "incorrectas": [
+        "Tostadora",
+        "Exprimidor",
+        "Molinillo"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para triturar frutas para un batido puedes usar una batidora."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para dorar rebanadas de pan?",
+      "correcta": "Tostadora",
+      "incorrectas": [
+        "Exprimidor",
+        "Molinillo",
+        "Batidora"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para dorar rebanadas de pan puedes usar una tostadora."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para sacar zumo de una naranja cortada por la mitad?",
+      "correcta": "Exprimidor",
+      "incorrectas": [
+        "Molinillo",
+        "Batidora",
+        "Tostadora"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para sacar zumo de una naranja cortada por la mitad puedes usar un exprimidor."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para moler granos de café?",
+      "correcta": "Molinillo",
+      "incorrectas": [
+        "Tostadora",
+        "Batidora",
+        "Exprimidor"
+      ],
+      "tema": "cocina",
+      "explicacion": "Para moler granos de café puedes usar un molinillo."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para orientarse con una aguja imantada?",
+      "correcta": "Brújula",
+      "incorrectas": [
+        "Veleta",
+        "Microscopio",
+        "Prismáticos"
+      ],
+      "tema": "exploración",
+      "explicacion": "Para orientarse con una aguja imantada puedes usar una brújula."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para observar aves lejanas con los dos ojos?",
+      "correcta": "Prismáticos",
+      "incorrectas": [
+        "Microscopio",
+        "Brújula",
+        "Veleta"
+      ],
+      "tema": "exploración",
+      "explicacion": "Para observar aves lejanas con los dos ojos puedes usar unos prismáticos."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para ver seres diminutos en una gota de agua?",
+      "correcta": "Microscopio",
+      "incorrectas": [
+        "Brújula",
+        "Prismáticos",
+        "Veleta"
+      ],
+      "tema": "exploración",
+      "explicacion": "Para ver seres diminutos en una gota de agua puedes usar un microscopio."
+    },
+    {
+      "pregunta": "¿Qué utensilio sirve para ver de dónde sopla el viento?",
+      "correcta": "Veleta",
+      "incorrectas": [
+        "Microscopio",
+        "Prismáticos",
+        "Brújula"
+      ],
+      "tema": "exploración",
+      "explicacion": "Para ver de dónde sopla el viento puedes usar una veleta."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para revisar tus muelas?",
+      "correcta": "Al dentista",
+      "incorrectas": [
+        "Al veterinario",
+        "Al óptico",
+        "Al peluquero"
+      ],
+      "tema": "oficios",
+      "explicacion": "Para revisar tus muelas, pide ayuda al dentista."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para cuidar la salud de tu mascota?",
+      "correcta": "Al veterinario",
+      "incorrectas": [
+        "Al óptico",
+        "Al dentista",
+        "Al peluquero"
+      ],
+      "tema": "oficios",
+      "explicacion": "Para cuidar la salud de tu mascota, pide ayuda al veterinario."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para cortarte el pelo?",
+      "correcta": "Al peluquero",
+      "incorrectas": [
+        "Al veterinario",
+        "Al óptico",
+        "Al dentista"
+      ],
+      "tema": "oficios",
+      "explicacion": "Para cortarte el pelo, pide ayuda al peluquero."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para ajustar tus gafas?",
+      "correcta": "Al óptico",
+      "incorrectas": [
+        "Al peluquero",
+        "Al veterinario",
+        "Al dentista"
+      ],
+      "tema": "oficios",
+      "explicacion": "Para ajustar tus gafas, pide ayuda al óptico."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para dirigir un avión?",
+      "correcta": "A una piloto",
+      "incorrectas": [
+        "A una capitana",
+        "A una maquinista",
+        "A una taxista"
+      ],
+      "tema": "viajes",
+      "explicacion": "Para dirigir un avión, pide ayuda a una piloto."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para conducir un tren?",
+      "correcta": "A una maquinista",
+      "incorrectas": [
+        "A una capitana",
+        "A una taxista",
+        "A una piloto"
+      ],
+      "tema": "viajes",
+      "explicacion": "Para conducir un tren, pide ayuda a una maquinista."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para mandar en un barco?",
+      "correcta": "A una capitana",
+      "incorrectas": [
+        "A una taxista",
+        "A una maquinista",
+        "A una piloto"
+      ],
+      "tema": "viajes",
+      "explicacion": "Para mandar en un barco, pide ayuda a una capitana."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para llevarte en taxi?",
+      "correcta": "A una taxista",
+      "incorrectas": [
+        "A una piloto",
+        "A una capitana",
+        "A una maquinista"
+      ],
+      "tema": "viajes",
+      "explicacion": "Para llevarte en taxi, pide ayuda a una taxista."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para podar un seto?",
+      "correcta": "Al jardinero",
+      "incorrectas": [
+        "Al pastelero",
+        "Al carpintero",
+        "Al mecánico"
+      ],
+      "tema": "oficios",
+      "explicacion": "Para podar un seto, pide ayuda al jardinero."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para hacer una silla de madera?",
+      "correcta": "Al carpintero",
+      "incorrectas": [
+        "Al jardinero",
+        "Al pastelero",
+        "Al mecánico"
+      ],
+      "tema": "oficios",
+      "explicacion": "Para hacer una silla de madera, pide ayuda al carpintero."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para arreglar el motor del coche?",
+      "correcta": "Al mecánico",
+      "incorrectas": [
+        "Al carpintero",
+        "Al pastelero",
+        "Al jardinero"
+      ],
+      "tema": "oficios",
+      "explicacion": "Para arreglar el motor del coche, pide ayuda al mecánico."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para preparar una tarta de cumpleaños?",
+      "correcta": "Al pastelero",
+      "incorrectas": [
+        "Al mecánico",
+        "Al carpintero",
+        "Al jardinero"
+      ],
+      "tema": "oficios",
+      "explicacion": "Para preparar una tarta de cumpleaños, pide ayuda al pastelero."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para hacer cumplir las reglas en un partido?",
+      "correcta": "A la árbitra",
+      "incorrectas": [
+        "A la entrenadora",
+        "A la fotógrafa",
+        "A la portera"
+      ],
+      "tema": "deporte",
+      "explicacion": "Para hacer cumplir las reglas en un partido, pide ayuda a la árbitra."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para prepararte para competir en un equipo?",
+      "correcta": "A la entrenadora",
+      "incorrectas": [
+        "A la portera",
+        "A la árbitra",
+        "A la fotógrafa"
+      ],
+      "tema": "deporte",
+      "explicacion": "Para prepararte para competir en un equipo, pide ayuda a la entrenadora."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para parar un penalti en un partido?",
+      "correcta": "A la portera",
+      "incorrectas": [
+        "A la entrenadora",
+        "A la árbitra",
+        "A la fotógrafa"
+      ],
+      "tema": "deporte",
+      "explicacion": "Para parar un penalti en un partido, pide ayuda a la portera."
+    },
+    {
+      "pregunta": "¿A quién pedirías ayuda para hacer un retrato del equipo con una cámara?",
+      "correcta": "A la fotógrafa",
+      "incorrectas": [
+        "A la portera",
+        "A la entrenadora",
+        "A la árbitra"
+      ],
+      "tema": "deporte",
+      "explicacion": "Para hacer un retrato del equipo con una cámara, pide ayuda a la fotógrafa."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el tacto del papel de lija?",
+      "correcta": "Áspero",
+      "incorrectas": [
+        "Suave",
+        "Puntiagudo",
+        "Pegajoso"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Decimos «áspero» para describir el tacto del papel de lija."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el tacto de la miel en los dedos?",
+      "correcta": "Pegajoso",
+      "incorrectas": [
+        "Puntiagudo",
+        "Áspero",
+        "Suave"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Decimos «pegajoso» para describir el tacto de la miel en los dedos."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el tacto de una pluma al acariciarte?",
+      "correcta": "Suave",
+      "incorrectas": [
+        "Pegajoso",
+        "Áspero",
+        "Puntiagudo"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Decimos «suave» para describir el tacto de una pluma al acariciarte."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el extremo de un lápiz recién afilado?",
+      "correcta": "Puntiagudo",
+      "incorrectas": [
+        "Áspero",
+        "Suave",
+        "Pegajoso"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Decimos «puntiagudo» para describir el extremo de un lápiz recién afilado."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el sabor de la sal?",
+      "correcta": "Salado",
+      "incorrectas": [
+        "Ácido",
+        "Amargo",
+        "Dulce"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Decimos «salado» para describir el sabor de la sal."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el sabor del azúcar?",
+      "correcta": "Dulce",
+      "incorrectas": [
+        "Salado",
+        "Ácido",
+        "Amargo"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Decimos «dulce» para describir el sabor del azúcar."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el sabor del vinagre?",
+      "correcta": "Ácido",
+      "incorrectas": [
+        "Salado",
+        "Amargo",
+        "Dulce"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Decimos «ácido» para describir el sabor del vinagre."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el sabor del cacao puro sin azúcar?",
+      "correcta": "Amargo",
+      "incorrectas": [
+        "Dulce",
+        "Ácido",
+        "Salado"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Decimos «amargo» para describir el sabor del cacao puro sin azúcar."
+    },
+    {
+      "pregunta": "¿Qué palabra describe un cristal que deja ver con claridad?",
+      "correcta": "Transparente",
+      "incorrectas": [
+        "Opaco",
+        "Elástico",
+        "Frágil"
+      ],
+      "tema": "materiales",
+      "explicacion": "Decimos «transparente» para describir un cristal que deja ver con claridad."
+    },
+    {
+      "pregunta": "¿Qué palabra describe un material que no deja pasar la luz?",
+      "correcta": "Opaco",
+      "incorrectas": [
+        "Frágil",
+        "Elástico",
+        "Transparente"
+      ],
+      "tema": "materiales",
+      "explicacion": "Decimos «opaco» para describir un material que no deja pasar la luz."
+    },
+    {
+      "pregunta": "¿Qué palabra describe algo que se estira y vuelve a su tamaño?",
+      "correcta": "Elástico",
+      "incorrectas": [
+        "Transparente",
+        "Frágil",
+        "Opaco"
+      ],
+      "tema": "materiales",
+      "explicacion": "Decimos «elástico» para describir algo que se estira y vuelve a su tamaño."
+    },
+    {
+      "pregunta": "¿Qué palabra describe algo que se rompe con facilidad?",
+      "correcta": "Frágil",
+      "incorrectas": [
+        "Opaco",
+        "Transparente",
+        "Elástico"
+      ],
+      "tema": "materiales",
+      "explicacion": "Decimos «frágil» para describir algo que se rompe con facilidad."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el estado de la leche al verterla?",
+      "correcta": "Líquido",
+      "incorrectas": [
+        "Gaseoso",
+        "Sólido"
+      ],
+      "tema": "materiales",
+      "explicacion": "Decimos «líquido» para describir el estado de la leche al verterla."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el estado de un cubito de hielo?",
+      "correcta": "Sólido",
+      "incorrectas": [
+        "Líquido",
+        "Gaseoso"
+      ],
+      "tema": "materiales",
+      "explicacion": "Decimos «sólido» para describir el estado de un cubito de hielo."
+    },
+    {
+      "pregunta": "¿Qué palabra describe el estado del aire de un balón?",
+      "correcta": "Gaseoso",
+      "incorrectas": [
+        "Sólido",
+        "Líquido"
+      ],
+      "tema": "materiales",
+      "explicacion": "Decimos «gaseoso» para describir el estado del aire de un balón."
+    },
+    {
+      "pregunta": "¿Cómo se llama el ruido que sigue al relámpago?",
+      "correcta": "El trueno",
+      "incorrectas": [
+        "El aplauso",
+        "El eco",
+        "El susurro"
+      ],
+      "tema": "sonido",
+      "explicacion": "El ruido que sigue al relámpago se llama trueno."
+    },
+    {
+      "pregunta": "¿Cómo se llama un sonido que vuelve al rebotar?",
+      "correcta": "El eco",
+      "incorrectas": [
+        "El trueno",
+        "El aplauso",
+        "El susurro"
+      ],
+      "tema": "sonido",
+      "explicacion": "Un sonido que vuelve al rebotar se llama eco."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz muy bajita de quien cuenta un secreto?",
+      "correcta": "El susurro",
+      "incorrectas": [
+        "El aplauso",
+        "El eco",
+        "El trueno"
+      ],
+      "tema": "sonido",
+      "explicacion": "La voz muy bajita de quien cuenta un secreto se llama susurro."
+    },
+    {
+      "pregunta": "¿Cómo se llama el sonido de muchas palmadas para felicitar?",
+      "correcta": "El aplauso",
+      "incorrectas": [
+        "El trueno",
+        "El susurro",
+        "El eco"
+      ],
+      "tema": "sonido",
+      "explicacion": "El sonido de muchas palmadas para felicitar se llama aplauso."
+    },
+    {
+      "pregunta": "¿Cómo se llama la zona oscura que deja un objeto al tapar la luz?",
+      "correcta": "Una sombra",
+      "incorrectas": [
+        "Un reflejo",
+        "Una huella",
+        "Una silueta"
+      ],
+      "tema": "luz",
+      "explicacion": "La zona oscura que deja un objeto al tapar la luz se llama sombra."
+    },
+    {
+      "pregunta": "¿Cómo se llama la imagen de tu cara que ves en el agua tranquila?",
+      "correcta": "Un reflejo",
+      "incorrectas": [
+        "Una silueta",
+        "Una huella",
+        "Una sombra"
+      ],
+      "tema": "luz",
+      "explicacion": "La imagen de tu cara que ves en el agua tranquila se llama reflejo."
+    },
+    {
+      "pregunta": "¿Cómo se llama la marca que deja una bota en el barro?",
+      "correcta": "Una huella",
+      "incorrectas": [
+        "Una silueta",
+        "Una sombra",
+        "Un reflejo"
+      ],
+      "tema": "luz",
+      "explicacion": "La marca que deja una bota en el barro se llama huella."
+    },
+    {
+      "pregunta": "¿Cómo se llama el contorno que permite reconocer una figura sin detalles interiores?",
+      "correcta": "Una silueta",
+      "incorrectas": [
+        "Un reflejo",
+        "Una huella",
+        "Una sombra"
+      ],
+      "tema": "luz",
+      "explicacion": "El contorno que permite reconocer una figura sin detalles interiores se llama silueta."
+    },
+    {
+      "pregunta": "¿Cómo se llama el momento en que empieza a clarear el día?",
+      "correcta": "El amanecer",
+      "incorrectas": [
+        "La medianoche",
+        "El atardecer",
+        "El mediodía"
+      ],
+      "tema": "tiempo",
+      "explicacion": "El momento en que empieza a clarear el día se llama amanecer."
+    },
+    {
+      "pregunta": "¿Cómo se llama la mitad del día entre la mañana y la tarde?",
+      "correcta": "El mediodía",
+      "incorrectas": [
+        "La medianoche",
+        "El amanecer",
+        "El atardecer"
+      ],
+      "tema": "tiempo",
+      "explicacion": "La mitad del día entre la mañana y la tarde se llama mediodía."
+    },
+    {
+      "pregunta": "¿Cómo se llama la parte final de la tarde al caer el sol?",
+      "correcta": "El atardecer",
+      "incorrectas": [
+        "La medianoche",
+        "El amanecer",
+        "El mediodía"
+      ],
+      "tema": "tiempo",
+      "explicacion": "La parte final de la tarde al caer el sol se llama atardecer."
+    },
+    {
+      "pregunta": "¿Cómo se llama el momento en que un reloj digital pasa de las 23.59 a las 00.00?",
+      "correcta": "La medianoche",
+      "incorrectas": [
+        "El atardecer",
+        "El amanecer",
+        "El mediodía"
+      ],
+      "tema": "tiempo",
+      "explicacion": "El momento en que un reloj digital pasa de las 23.59 a las 00.00 se llama medianoche."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cara de un libro que suele llevar el título?",
+      "correcta": "La portada",
+      "incorrectas": [
+        "La contraportada",
+        "El lomo",
+        "El capítulo"
+      ],
+      "tema": "libros",
+      "explicacion": "La cara de un libro que suele llevar el título se llama portada."
+    },
+    {
+      "pregunta": "¿Cómo se llama el lado del libro que se ve al colocarlo de canto en la estantería?",
+      "correcta": "El lomo",
+      "incorrectas": [
+        "La portada",
+        "El capítulo",
+        "La contraportada"
+      ],
+      "tema": "libros",
+      "explicacion": "El lado del libro que se ve al colocarlo de canto en la estantería se llama lomo."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cubierta de atrás de un libro?",
+      "correcta": "La contraportada",
+      "incorrectas": [
+        "La portada",
+        "El lomo",
+        "El capítulo"
+      ],
+      "tema": "libros",
+      "explicacion": "La cubierta de atrás de un libro se llama contraportada."
+    },
+    {
+      "pregunta": "¿Cómo se llama cada gran parte numerada de una novela?",
+      "correcta": "El capítulo",
+      "incorrectas": [
+        "El lomo",
+        "La contraportada",
+        "La portada"
+      ],
+      "tema": "libros",
+      "explicacion": "Cada gran parte numerada de una novela se llama capítulo."
+    },
+    {
+      "pregunta": "¿Cómo se llama cada recuadro con una escena de un cómic?",
+      "correcta": "Una viñeta",
+      "incorrectas": [
+        "Una invitación",
+        "Una receta",
+        "Un bocadillo"
+      ],
+      "tema": "libros",
+      "explicacion": "Cada recuadro con una escena de un cómic se llama viñeta."
+    },
+    {
+      "pregunta": "¿Cómo se llama el globo de un cómic que contiene lo que dice alguien?",
+      "correcta": "Un bocadillo",
+      "incorrectas": [
+        "Una viñeta",
+        "Una receta",
+        "Una invitación"
+      ],
+      "tema": "libros",
+      "explicacion": "El globo de un cómic que contiene lo que dice alguien se llama bocadillo."
+    },
+    {
+      "pregunta": "¿Cómo se llama un texto que explica cómo preparar un plato?",
+      "correcta": "Una receta",
+      "incorrectas": [
+        "Una invitación",
+        "Una viñeta",
+        "Un bocadillo"
+      ],
+      "tema": "libros",
+      "explicacion": "Un texto que explica cómo preparar un plato se llama receta."
+    },
+    {
+      "pregunta": "¿Cómo se llama una tarjeta que te propone ir a una fiesta?",
+      "correcta": "Una invitación",
+      "incorrectas": [
+        "Un bocadillo",
+        "Una viñeta",
+        "Una receta"
+      ],
+      "tema": "libros",
+      "explicacion": "Una tarjeta que te propone ir a una fiesta se llama invitación."
+    },
+    {
+      "pregunta": "¿Cómo se llama la parte del teatro donde actúan los artistas?",
+      "correcta": "El escenario",
+      "incorrectas": [
+        "El decorado",
+        "El público",
+        "El vestuario"
+      ],
+      "tema": "teatro",
+      "explicacion": "La parte del teatro donde actúan los artistas se llama escenario."
+    },
+    {
+      "pregunta": "¿Cómo se llama el grupo de personas que mira una función?",
+      "correcta": "El público",
+      "incorrectas": [
+        "El decorado",
+        "El escenario",
+        "El vestuario"
+      ],
+      "tema": "teatro",
+      "explicacion": "El grupo de personas que mira una función se llama público."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conjunto de prendas que usan los actores?",
+      "correcta": "El vestuario",
+      "incorrectas": [
+        "El decorado",
+        "El escenario",
+        "El público"
+      ],
+      "tema": "teatro",
+      "explicacion": "El conjunto de prendas que usan los actores se llama vestuario."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conjunto de elementos que representa el lugar de una obra?",
+      "correcta": "El decorado",
+      "incorrectas": [
+        "El escenario",
+        "El público",
+        "El vestuario"
+      ],
+      "tema": "teatro",
+      "explicacion": "El conjunto de elementos que representa el lugar de una obra se llama decorado."
+    },
+    {
+      "pregunta": "¿Cómo se llama el asiento de los suplentes de un equipo?",
+      "correcta": "El banquillo",
+      "incorrectas": [
+        "La grada",
+        "La meta",
+        "El marcador"
+      ],
+      "tema": "deporte",
+      "explicacion": "El asiento de los suplentes de un equipo se llama banquillo."
+    },
+    {
+      "pregunta": "¿Cómo se llaman los escalones donde se sienta el público en el estadio?",
+      "correcta": "La grada",
+      "incorrectas": [
+        "La meta",
+        "El banquillo",
+        "El marcador"
+      ],
+      "tema": "deporte",
+      "explicacion": "Los escalones donde se sienta el público en el estadio se llaman grada."
+    },
+    {
+      "pregunta": "¿Cómo se llama el panel que muestra el resultado del partido?",
+      "correcta": "El marcador",
+      "incorrectas": [
+        "La grada",
+        "El banquillo",
+        "La meta"
+      ],
+      "tema": "deporte",
+      "explicacion": "El panel que muestra el resultado del partido se llama marcador."
+    },
+    {
+      "pregunta": "¿Cómo se llama la línea final de una carrera?",
+      "correcta": "La meta",
+      "incorrectas": [
+        "La grada",
+        "El marcador",
+        "El banquillo"
+      ],
+      "tema": "deporte",
+      "explicacion": "La línea final de una carrera se llama meta."
     }
   ]
 }

@@ -500,7 +500,7 @@
       "tema": "objetos cotidianos"
     },
     {
-      "es": "muñeca",
+      "es": "muñeca de juguete",
       "palabra": "doll",
       "tema": "objetos cotidianos"
     },
@@ -510,7 +510,7 @@
       "tema": "objetos cotidianos"
     },
     {
-      "es": "cometa",
+      "es": "cometa de juguete",
       "palabra": "kite",
       "tema": "objetos cotidianos"
     },
@@ -859,6 +859,903 @@
       "es": "pijama",
       "palabra": "pyjamas",
       "tema": "ropa"
+    },
+    {
+      "es": "lobo",
+      "palabra": "wolf",
+      "tema": "animales",
+      "dibujo": "🐺"
+    },
+    {
+      "es": "erizo",
+      "palabra": "hedgehog",
+      "tema": "animales",
+      "dibujo": "🦔"
+    },
+    {
+      "es": "topo",
+      "palabra": "mole",
+      "tema": "animales"
+    },
+    {
+      "es": "murciélago",
+      "palabra": "bat",
+      "tema": "animales",
+      "dibujo": "🦇"
+    },
+    {
+      "es": "ciervo",
+      "palabra": "deer",
+      "tema": "animales",
+      "dibujo": "🦌"
+    },
+    {
+      "es": "jabalí",
+      "palabra": "wild boar",
+      "tema": "animales",
+      "dibujo": "🐗"
+    },
+    {
+      "es": "camello",
+      "palabra": "camel",
+      "tema": "animales",
+      "dibujo": "🐪"
+    },
+    {
+      "es": "rinoceronte",
+      "palabra": "rhino",
+      "tema": "animales",
+      "dibujo": "🦏"
+    },
+    {
+      "es": "serpiente",
+      "palabra": "snake",
+      "tema": "animales",
+      "dibujo": "🐍"
+    },
+    {
+      "es": "lagarto",
+      "palabra": "lizard",
+      "tema": "animales",
+      "dibujo": "🦎"
+    },
+    {
+      "es": "gusano",
+      "palabra": "worm",
+      "tema": "animales",
+      "dibujo": "🪱"
+    },
+    {
+      "es": "mosca",
+      "palabra": "fly",
+      "tema": "animales",
+      "dibujo": "🪰"
+    },
+    {
+      "es": "mosquito",
+      "palabra": "mosquito",
+      "tema": "animales",
+      "dibujo": "🦟"
+    },
+    {
+      "es": "mariquita",
+      "palabra": "ladybird",
+      "tema": "animales",
+      "dibujo": "🐞"
+    },
+    {
+      "es": "grillo",
+      "palabra": "cricket",
+      "tema": "animales",
+      "dibujo": "🦗"
+    },
+    {
+      "es": "saltamontes",
+      "palabra": "grasshopper",
+      "tema": "animales"
+    },
+    {
+      "es": "paloma",
+      "palabra": "pigeon",
+      "tema": "animales",
+      "dibujo": "🕊️"
+    },
+    {
+      "es": "águila",
+      "palabra": "eagle",
+      "tema": "animales",
+      "dibujo": "🦅"
+    },
+    {
+      "es": "gaviota",
+      "palabra": "seagull",
+      "tema": "animales"
+    },
+    {
+      "es": "loro",
+      "palabra": "parrot",
+      "tema": "animales",
+      "dibujo": "🦜"
+    },
+    {
+      "es": "cisne",
+      "palabra": "swan",
+      "tema": "animales",
+      "dibujo": "🦢"
+    },
+    {
+      "es": "pollito",
+      "palabra": "chick",
+      "tema": "animales",
+      "dibujo": "🐥"
+    },
+    {
+      "es": "pavo",
+      "palabra": "turkey",
+      "tema": "animales",
+      "dibujo": "🦃"
+    },
+    {
+      "es": "oca",
+      "palabra": "goose",
+      "tema": "animales"
+    },
+    {
+      "es": "foca",
+      "palabra": "seal",
+      "tema": "animales",
+      "dibujo": "🦭"
+    },
+    {
+      "es": "medusa",
+      "palabra": "jellyfish",
+      "tema": "animales"
+    },
+    {
+      "es": "estrella de mar",
+      "palabra": "starfish",
+      "tema": "animales"
+    },
+    {
+      "es": "nido",
+      "palabra": "nest",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "pluma de ave",
+      "palabra": "feather",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "pico de ave",
+      "palabra": "beak",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "ala",
+      "palabra": "wing",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "cola de animal",
+      "palabra": "tail",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "cuerno",
+      "palabra": "horn",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "lana",
+      "palabra": "wool",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "jaula",
+      "palabra": "cage",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "ceja",
+      "palabra": "eyebrow",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "pestaña",
+      "palabra": "eyelash",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "frente",
+      "palabra": "forehead",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "mejilla",
+      "palabra": "cheek",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "barbilla",
+      "palabra": "chin",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "labio",
+      "palabra": "lip",
+      "tema": "cuerpo",
+      "dibujo": "👄"
+    },
+    {
+      "es": "ombligo",
+      "palabra": "belly button",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "uña",
+      "palabra": "nail",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "dedo de la mano",
+      "palabra": "finger",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "pulgar",
+      "palabra": "thumb",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "cara",
+      "palabra": "face",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "talón",
+      "palabra": "heel",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "tobillo",
+      "palabra": "ankle",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "tío",
+      "palabra": "uncle",
+      "tema": "personas"
+    },
+    {
+      "es": "tía",
+      "palabra": "aunt",
+      "tema": "personas"
+    },
+    {
+      "es": "familia",
+      "palabra": "family",
+      "tema": "personas"
+    },
+    {
+      "es": "chico",
+      "palabra": "boy",
+      "tema": "personas"
+    },
+    {
+      "es": "chica",
+      "palabra": "girl",
+      "tema": "personas"
+    },
+    {
+      "es": "rey",
+      "palabra": "king",
+      "tema": "personas"
+    },
+    {
+      "es": "reina",
+      "palabra": "queen",
+      "tema": "personas"
+    },
+    {
+      "es": "princesa",
+      "palabra": "princess",
+      "tema": "personas",
+      "dibujo": "👸"
+    },
+    {
+      "es": "príncipe",
+      "palabra": "prince",
+      "tema": "personas",
+      "dibujo": "🤴"
+    },
+    {
+      "es": "pirata",
+      "palabra": "pirate",
+      "tema": "personas"
+    },
+    {
+      "es": "payaso",
+      "palabra": "clown",
+      "tema": "personas",
+      "dibujo": "🤡"
+    },
+    {
+      "es": "mago",
+      "palabra": "magician",
+      "tema": "personas"
+    },
+    {
+      "es": "gigante",
+      "palabra": "giant",
+      "tema": "personas"
+    },
+    {
+      "es": "dragón",
+      "palabra": "dragon",
+      "tema": "cuentos",
+      "dibujo": "🐉"
+    },
+    {
+      "es": "unicornio",
+      "palabra": "unicorn",
+      "tema": "cuentos",
+      "dibujo": "🦄"
+    },
+    {
+      "es": "robot",
+      "palabra": "robot",
+      "tema": "cuentos",
+      "dibujo": "🤖"
+    },
+    {
+      "es": "dinosaurio",
+      "palabra": "dinosaur",
+      "tema": "cuentos",
+      "dibujo": "🦕"
+    },
+    {
+      "es": "corona",
+      "palabra": "crown",
+      "tema": "cuentos",
+      "dibujo": "👑"
+    },
+    {
+      "es": "castillo",
+      "palabra": "castle",
+      "tema": "cuentos",
+      "dibujo": "🏰"
+    },
+    {
+      "es": "tesoro",
+      "palabra": "treasure",
+      "tema": "cuentos"
+    },
+    {
+      "es": "cuento",
+      "palabra": "story",
+      "tema": "cuentos"
+    },
+    {
+      "es": "avión",
+      "palabra": "plane",
+      "tema": "vehículos",
+      "dibujo": "✈️"
+    },
+    {
+      "es": "barco",
+      "palabra": "boat",
+      "tema": "vehículos",
+      "dibujo": "🚢"
+    },
+    {
+      "es": "camión",
+      "palabra": "lorry",
+      "tema": "vehículos",
+      "dibujo": "🚚"
+    },
+    {
+      "es": "moto",
+      "palabra": "motorbike",
+      "tema": "vehículos",
+      "dibujo": "🏍️"
+    },
+    {
+      "es": "tractor",
+      "palabra": "tractor",
+      "tema": "vehículos",
+      "dibujo": "🚜"
+    },
+    {
+      "es": "taxi",
+      "palabra": "taxi",
+      "tema": "vehículos",
+      "dibujo": "🚕"
+    },
+    {
+      "es": "helicóptero",
+      "palabra": "helicopter",
+      "tema": "vehículos",
+      "dibujo": "🚁"
+    },
+    {
+      "es": "cohete",
+      "palabra": "rocket",
+      "tema": "vehículos",
+      "dibujo": "🚀"
+    },
+    {
+      "es": "rueda",
+      "palabra": "wheel",
+      "tema": "vehículos"
+    },
+    {
+      "es": "volante",
+      "palabra": "steering wheel",
+      "tema": "vehículos"
+    },
+    {
+      "es": "patinete",
+      "palabra": "scooter",
+      "tema": "vehículos",
+      "dibujo": "🛴"
+    },
+    {
+      "es": "semáforo",
+      "palabra": "traffic light",
+      "tema": "vehículos",
+      "dibujo": "🚦"
+    },
+    {
+      "es": "autobús",
+      "palabra": "bus",
+      "tema": "vehículos",
+      "dibujo": "🚌"
+    },
+    {
+      "es": "casco de bici",
+      "palabra": "bike helmet",
+      "tema": "vehículos"
+    },
+    {
+      "es": "ambulancia",
+      "palabra": "ambulance",
+      "tema": "vehículos",
+      "dibujo": "🚑"
+    },
+    {
+      "es": "furgoneta",
+      "palabra": "van",
+      "tema": "vehículos",
+      "dibujo": "🚐"
+    },
+    {
+      "es": "almohada",
+      "palabra": "pillow",
+      "tema": "casa"
+    },
+    {
+      "es": "manta",
+      "palabra": "blanket",
+      "tema": "casa"
+    },
+    {
+      "es": "sábana",
+      "palabra": "sheet",
+      "tema": "casa"
+    },
+    {
+      "es": "alfombra",
+      "palabra": "rug",
+      "tema": "casa"
+    },
+    {
+      "es": "cortina",
+      "palabra": "curtain",
+      "tema": "casa"
+    },
+    {
+      "es": "armario",
+      "palabra": "wardrobe",
+      "tema": "casa"
+    },
+    {
+      "es": "cajón",
+      "palabra": "drawer",
+      "tema": "casa"
+    },
+    {
+      "es": "estante",
+      "palabra": "shelf",
+      "tema": "casa"
+    },
+    {
+      "es": "tejado",
+      "palabra": "roof",
+      "tema": "casa"
+    },
+    {
+      "es": "pared",
+      "palabra": "wall",
+      "tema": "casa"
+    },
+    {
+      "es": "escalera",
+      "palabra": "stairs",
+      "tema": "casa"
+    },
+    {
+      "es": "balcón",
+      "palabra": "balcony",
+      "tema": "casa"
+    },
+    {
+      "es": "escoba",
+      "palabra": "broom",
+      "tema": "casa",
+      "dibujo": "🧹"
+    },
+    {
+      "es": "cubo de agua",
+      "palabra": "bucket",
+      "tema": "casa"
+    },
+    {
+      "es": "bañera",
+      "palabra": "bath",
+      "tema": "casa",
+      "dibujo": "🛁"
+    },
+    {
+      "es": "ducha",
+      "palabra": "shower",
+      "tema": "casa",
+      "dibujo": "🚿"
+    },
+    {
+      "es": "cepillo de dientes",
+      "palabra": "toothbrush",
+      "tema": "casa"
+    },
+    {
+      "es": "jabón",
+      "palabra": "soap",
+      "tema": "casa",
+      "dibujo": "🧼"
+    },
+    {
+      "es": "peine",
+      "palabra": "comb",
+      "tema": "casa"
+    },
+    {
+      "es": "teléfono",
+      "palabra": "phone",
+      "tema": "casa",
+      "dibujo": "☎️"
+    },
+    {
+      "es": "reloj de pared",
+      "palabra": "clock",
+      "tema": "casa"
+    },
+    {
+      "es": "bombilla",
+      "palabra": "light bulb",
+      "tema": "casa",
+      "dibujo": "💡"
+    },
+    {
+      "es": "cuaderno",
+      "palabra": "notebook",
+      "tema": "clase"
+    },
+    {
+      "es": "pizarra",
+      "palabra": "board",
+      "tema": "clase"
+    },
+    {
+      "es": "pincel",
+      "palabra": "paintbrush",
+      "tema": "clase",
+      "dibujo": "🖌️"
+    },
+    {
+      "es": "pegamento",
+      "palabra": "glue",
+      "tema": "clase"
+    },
+    {
+      "es": "tijeras",
+      "palabra": "scissors",
+      "tema": "clase",
+      "dibujo": "✂️"
+    },
+    {
+      "es": "papel",
+      "palabra": "paper",
+      "tema": "clase"
+    },
+    {
+      "es": "libreta de dibujo",
+      "palabra": "sketchbook",
+      "tema": "clase"
+    },
+    {
+      "es": "tiza",
+      "palabra": "chalk",
+      "tema": "clase"
+    },
+    {
+      "es": "bote de pintura",
+      "palabra": "paint pot",
+      "tema": "clase"
+    },
+    {
+      "es": "pegatina",
+      "palabra": "sticker",
+      "tema": "clase"
+    },
+    {
+      "es": "mapa",
+      "palabra": "map",
+      "tema": "clase",
+      "dibujo": "🗺️"
+    },
+    {
+      "es": "foto",
+      "palabra": "photo",
+      "tema": "clase"
+    },
+    {
+      "es": "carta de correo",
+      "palabra": "letter",
+      "tema": "clase"
+    },
+    {
+      "es": "piano",
+      "palabra": "piano",
+      "tema": "música"
+    },
+    {
+      "es": "violín",
+      "palabra": "violin",
+      "tema": "música",
+      "dibujo": "🎻"
+    },
+    {
+      "es": "flauta",
+      "palabra": "flute",
+      "tema": "música"
+    },
+    {
+      "es": "trompeta",
+      "palabra": "trumpet",
+      "tema": "música",
+      "dibujo": "🎺"
+    },
+    {
+      "es": "campana",
+      "palabra": "bell",
+      "tema": "música",
+      "dibujo": "🔔"
+    },
+    {
+      "es": "canción",
+      "palabra": "song",
+      "tema": "música"
+    },
+    {
+      "es": "tobogán",
+      "palabra": "slide",
+      "tema": "juegos"
+    },
+    {
+      "es": "columpio",
+      "palabra": "swing",
+      "tema": "juegos"
+    },
+    {
+      "es": "cuerda",
+      "palabra": "rope",
+      "tema": "juegos"
+    },
+    {
+      "es": "dado de juego",
+      "palabra": "a die",
+      "tema": "juegos"
+    },
+    {
+      "es": "canica",
+      "palabra": "marble",
+      "tema": "juegos"
+    },
+    {
+      "es": "peonza",
+      "palabra": "spinning top",
+      "tema": "juegos"
+    },
+    {
+      "es": "peluche",
+      "palabra": "soft toy",
+      "tema": "juegos"
+    },
+    {
+      "es": "patines",
+      "palabra": "skates",
+      "tema": "juegos"
+    },
+    {
+      "es": "círculo",
+      "palabra": "circle",
+      "tema": "formas"
+    },
+    {
+      "es": "triángulo",
+      "palabra": "triangle",
+      "tema": "formas"
+    },
+    {
+      "es": "corazón",
+      "palabra": "heart",
+      "tema": "formas",
+      "dibujo": "❤️"
+    },
+    {
+      "es": "raya",
+      "palabra": "stripe",
+      "tema": "formas"
+    },
+    {
+      "es": "punto",
+      "palabra": "dot",
+      "tema": "formas"
+    },
+    {
+      "es": "cruz",
+      "palabra": "cross",
+      "tema": "formas"
+    },
+    {
+      "es": "flecha",
+      "palabra": "arrow",
+      "tema": "formas"
+    },
+    {
+      "es": "cero",
+      "palabra": "zero",
+      "tema": "números"
+    },
+    {
+      "es": "uno",
+      "palabra": "one",
+      "tema": "números"
+    },
+    {
+      "es": "dos",
+      "palabra": "two",
+      "tema": "números"
+    },
+    {
+      "es": "tres",
+      "palabra": "three",
+      "tema": "números"
+    },
+    {
+      "es": "cuatro",
+      "palabra": "four",
+      "tema": "números"
+    },
+    {
+      "es": "cinco",
+      "palabra": "five",
+      "tema": "números"
+    },
+    {
+      "es": "seis",
+      "palabra": "six",
+      "tema": "números"
+    },
+    {
+      "es": "siete",
+      "palabra": "seven",
+      "tema": "números"
+    },
+    {
+      "es": "ocho",
+      "palabra": "eight",
+      "tema": "números"
+    },
+    {
+      "es": "nueve",
+      "palabra": "nine",
+      "tema": "números"
+    },
+    {
+      "es": "diez",
+      "palabra": "ten",
+      "tema": "números"
+    },
+    {
+      "es": "once",
+      "palabra": "eleven",
+      "tema": "números"
+    },
+    {
+      "es": "doce",
+      "palabra": "twelve",
+      "tema": "números"
+    },
+    {
+      "es": "trece",
+      "palabra": "thirteen",
+      "tema": "números"
+    },
+    {
+      "es": "catorce",
+      "palabra": "fourteen",
+      "tema": "números"
+    },
+    {
+      "es": "quince",
+      "palabra": "fifteen",
+      "tema": "números"
+    },
+    {
+      "es": "dieciséis",
+      "palabra": "sixteen",
+      "tema": "números"
+    },
+    {
+      "es": "diecisiete",
+      "palabra": "seventeen",
+      "tema": "números"
+    },
+    {
+      "es": "dieciocho",
+      "palabra": "eighteen",
+      "tema": "números"
+    },
+    {
+      "es": "diecinueve",
+      "palabra": "nineteen",
+      "tema": "números"
+    },
+    {
+      "es": "veinte",
+      "palabra": "twenty",
+      "tema": "números"
+    },
+    {
+      "es": "gris",
+      "palabra": "grey",
+      "tema": "colores"
+    },
+    {
+      "es": "marrón",
+      "palabra": "brown",
+      "tema": "colores"
+    },
+    {
+      "es": "rosa",
+      "palabra": "pink",
+      "tema": "colores"
+    },
+    {
+      "es": "dorado",
+      "palabra": "golden",
+      "tema": "colores"
+    },
+    {
+      "es": "plateado",
+      "palabra": "silver",
+      "tema": "colores"
+    },
+    {
+      "es": "color",
+      "palabra": "colour",
+      "tema": "colores"
     }
   ]
 }

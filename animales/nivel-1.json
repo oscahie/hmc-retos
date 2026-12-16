@@ -104,7 +104,7 @@
       "dibujo": "🐾"
     },
     {
-      "pregunta": "¿Qué animal se cuelga de las ramas con los brazos y tiene los brazos muy largos?",
+      "pregunta": "¿Qué animal se balancea entre ramas con sus larguísimos brazos?",
       "correcta": "Gibón",
       "incorrectas": [
         "Cerdo",
@@ -244,7 +244,7 @@
       "dibujo": "🐾"
     },
     {
-      "pregunta": "¿Qué animal tiene escamas duras que cubren su cuerpo como tejas?",
+      "pregunta": "¿Qué mamífero se enrolla en una bola y tiene escamas duras como tejas?",
       "correcta": "Pangolín",
       "incorrectas": [
         "Conejo",
@@ -274,7 +274,7 @@
       "dibujo": "🐾"
     },
     {
-      "pregunta": "¿Qué animal tiene el labio superior partido en dos?",
+      "pregunta": "¿Qué animal tiene el labio superior partido y da saltos con sus patas traseras?",
       "correcta": "Conejo",
       "incorrectas": [
         "Gallina",
@@ -314,7 +314,7 @@
       "dibujo": "🐾"
     },
     {
-      "pregunta": "¿Qué animal tiene la cola con anillos blancos y negros?",
+      "pregunta": "¿Qué animal de Madagascar tiene anillos blancos y negros en la cola?",
       "correcta": "Lémur anillado",
       "incorrectas": [
         "Conejo",
@@ -401,6 +401,886 @@
       ],
       "explicacion": "Las dos piezas de la concha del mejillón protegen su cuerpo blando.",
       "dibujo": "🐾"
+    },
+    {
+      "pregunta": "¿Qué animal lleva una crin larga sobre el cuello?",
+      "correcta": "El caballo",
+      "incorrectas": [
+        "El gallo",
+        "La vaca",
+        "El conejo"
+      ],
+      "tema": "granja",
+      "explicacion": "El caballo lleva una crin larga sobre el cuello."
+    },
+    {
+      "pregunta": "¿Qué animal luce una cresta roja y canta al amanecer?",
+      "correcta": "El gallo",
+      "incorrectas": [
+        "La vaca",
+        "El conejo",
+        "El caballo"
+      ],
+      "tema": "granja",
+      "explicacion": "El gallo luce una cresta roja y canta al amanecer."
+    },
+    {
+      "pregunta": "¿Qué animal tiene dos orejas largas y un rabito como un pompón?",
+      "correcta": "El conejo",
+      "incorrectas": [
+        "La vaca",
+        "El gallo",
+        "El caballo"
+      ],
+      "tema": "granja",
+      "explicacion": "El conejo tiene dos orejas largas y un rabito como un pompón."
+    },
+    {
+      "pregunta": "¿Qué animal tiene una ubre grande y muge?",
+      "correcta": "La vaca",
+      "incorrectas": [
+        "El conejo",
+        "El gallo",
+        "El caballo"
+      ],
+      "tema": "granja",
+      "explicacion": "La vaca tiene una ubre grande y muge."
+    },
+    {
+      "pregunta": "¿Qué animal excava túneles con patas delanteras como palas?",
+      "correcta": "El topo",
+      "incorrectas": [
+        "La ardilla",
+        "El jabalí",
+        "El ciervo macho"
+      ],
+      "tema": "bosque",
+      "explicacion": "El topo excava túneles con patas delanteras como palas."
+    },
+    {
+      "pregunta": "¿Qué animal guarda nueces y trepa por los árboles con su cola peluda?",
+      "correcta": "La ardilla",
+      "incorrectas": [
+        "El jabalí",
+        "El topo",
+        "El ciervo macho"
+      ],
+      "tema": "bosque",
+      "explicacion": "La ardilla guarda nueces y trepa por los árboles con su cola peluda."
+    },
+    {
+      "pregunta": "¿Qué animal lleva astas que parecen ramas en la cabeza?",
+      "correcta": "El ciervo macho",
+      "incorrectas": [
+        "El jabalí",
+        "La ardilla",
+        "El topo"
+      ],
+      "tema": "bosque",
+      "explicacion": "El ciervo macho lleva astas que parecen ramas en la cabeza."
+    },
+    {
+      "pregunta": "¿Qué animal busca comida en el suelo del bosque con su hocico de cerdo?",
+      "correcta": "El jabalí",
+      "incorrectas": [
+        "El ciervo macho",
+        "La ardilla",
+        "El topo"
+      ],
+      "tema": "bosque",
+      "explicacion": "El jabalí busca comida en el suelo del bosque con su hocico de cerdo."
+    },
+    {
+      "pregunta": "¿Qué animal parece tener dos penachos como orejas y dice «uh, uh»?",
+      "correcta": "El búho",
+      "incorrectas": [
+        "El flamenco",
+        "La cigüeña blanca",
+        "El águila"
+      ],
+      "tema": "aves",
+      "explicacion": "El búho parece tener dos penachos como orejas y dice «uh, uh»."
+    },
+    {
+      "pregunta": "¿Qué animal tiene el pico curvo y planea muy alto con grandes alas?",
+      "correcta": "El águila",
+      "incorrectas": [
+        "El búho",
+        "La cigüeña blanca",
+        "El flamenco"
+      ],
+      "tema": "aves",
+      "explicacion": "El águila tiene el pico curvo y planea muy alto con grandes alas."
+    },
+    {
+      "pregunta": "¿Qué animal suele ser rosa y descansa sobre una pata?",
+      "correcta": "El flamenco",
+      "incorrectas": [
+        "La cigüeña blanca",
+        "El búho",
+        "El águila"
+      ],
+      "tema": "aves",
+      "explicacion": "El flamenco suele ser rosa y descansa sobre una pata."
+    },
+    {
+      "pregunta": "¿Qué animal lleva las puntas de las alas negras y hace grandes nidos en tejados?",
+      "correcta": "La cigüeña blanca",
+      "incorrectas": [
+        "El búho",
+        "El águila",
+        "El flamenco"
+      ],
+      "tema": "aves",
+      "explicacion": "La cigüeña blanca lleva las puntas de las alas negras y hace grandes nidos en tejados."
+    },
+    {
+      "pregunta": "¿Qué animal tiene dos jorobas en la espalda?",
+      "correcta": "El camello bactriano",
+      "incorrectas": [
+        "El avestruz",
+        "El ñu",
+        "La jirafa"
+      ],
+      "tema": "sabana",
+      "explicacion": "El camello bactriano tiene dos jorobas en la espalda."
+    },
+    {
+      "pregunta": "¿Qué animal tiene manchas como piezas de puzle en un cuello muy largo?",
+      "correcta": "La jirafa",
+      "incorrectas": [
+        "El camello bactriano",
+        "El avestruz",
+        "El ñu"
+      ],
+      "tema": "sabana",
+      "explicacion": "La jirafa tiene manchas como piezas de puzle en un cuello muy largo."
+    },
+    {
+      "pregunta": "¿Qué animal parece llevar barba y cuernos de vaca y viaja en grandes grupos por la sabana?",
+      "correcta": "El ñu",
+      "incorrectas": [
+        "La jirafa",
+        "El avestruz",
+        "El camello bactriano"
+      ],
+      "tema": "sabana",
+      "explicacion": "El ñu parece llevar barba y cuernos de vaca y viaja en grandes grupos por la sabana."
+    },
+    {
+      "pregunta": "¿Qué animal tiene plumas y solo dos dedos en cada pie?",
+      "correcta": "El avestruz",
+      "incorrectas": [
+        "El ñu",
+        "El camello bactriano",
+        "La jirafa"
+      ],
+      "tema": "sabana",
+      "explicacion": "El avestruz tiene plumas y solo dos dedos en cada pie."
+    },
+    {
+      "pregunta": "¿Qué animal suele llevar puntitos negros en un dorso rojo?",
+      "correcta": "La mariquita",
+      "incorrectas": [
+        "La abeja",
+        "El saltamontes",
+        "La hormiga"
+      ],
+      "tema": "insectos",
+      "explicacion": "La mariquita suele llevar puntitos negros en un dorso rojo."
+    },
+    {
+      "pregunta": "¿Qué animal camina en fila cargando miguitas?",
+      "correcta": "La hormiga",
+      "incorrectas": [
+        "La mariquita",
+        "La abeja",
+        "El saltamontes"
+      ],
+      "tema": "insectos",
+      "explicacion": "La hormiga camina en fila cargando miguitas."
+    },
+    {
+      "pregunta": "¿Qué animal tiene patas traseras largas para dar grandes saltos en la hierba?",
+      "correcta": "El saltamontes",
+      "incorrectas": [
+        "La abeja",
+        "La hormiga",
+        "La mariquita"
+      ],
+      "tema": "insectos",
+      "explicacion": "El saltamontes tiene patas traseras largas para dar grandes saltos en la hierba."
+    },
+    {
+      "pregunta": "¿Qué animal visita flores y recoge polen en sus patas?",
+      "correcta": "La abeja",
+      "incorrectas": [
+        "El saltamontes",
+        "La hormiga",
+        "La mariquita"
+      ],
+      "tema": "insectos",
+      "explicacion": "La abeja visita flores y recoge polen en sus patas."
+    },
+    {
+      "pregunta": "¿Qué animal suele tener rayas blancas sobre fondo naranja y vive entre anémonas?",
+      "correcta": "El pez payaso",
+      "incorrectas": [
+        "El tiburón martillo",
+        "El pez espada",
+        "La raya"
+      ],
+      "tema": "peces",
+      "explicacion": "El pez payaso suele tener rayas blancas sobre fondo naranja y vive entre anémonas."
+    },
+    {
+      "pregunta": "¿Qué animal tiene el hocico largo y plano como una espada?",
+      "correcta": "El pez espada",
+      "incorrectas": [
+        "La raya",
+        "El pez payaso",
+        "El tiburón martillo"
+      ],
+      "tema": "peces",
+      "explicacion": "El pez espada tiene el hocico largo y plano como una espada."
+    },
+    {
+      "pregunta": "¿Qué animal tiene los ojos a los lados de una cabeza con forma de martillo?",
+      "correcta": "El tiburón martillo",
+      "incorrectas": [
+        "La raya",
+        "El pez espada",
+        "El pez payaso"
+      ],
+      "tema": "peces",
+      "explicacion": "El tiburón martillo tiene los ojos a los lados de una cabeza con forma de martillo."
+    },
+    {
+      "pregunta": "¿Qué animal tiene cuerpo plano y nada como si volara con dos alas?",
+      "correcta": "La raya",
+      "incorrectas": [
+        "El pez payaso",
+        "El tiburón martillo",
+        "El pez espada"
+      ],
+      "tema": "peces",
+      "explicacion": "La raya tiene cuerpo plano y nada como si volara con dos alas."
+    },
+    {
+      "pregunta": "¿Qué animal se arrastra sobre la barriga en tierra y tiene bigotes y aletas?",
+      "correcta": "La foca",
+      "incorrectas": [
+        "El pingüino",
+        "La orca",
+        "El oso polar"
+      ],
+      "tema": "frío",
+      "explicacion": "La foca se arrastra sobre la barriga en tierra y tiene bigotes y aletas."
+    },
+    {
+      "pregunta": "¿Qué animal parece llevar un frac y camina erguido sobre dos patas?",
+      "correcta": "El pingüino",
+      "incorrectas": [
+        "La orca",
+        "El oso polar",
+        "La foca"
+      ],
+      "tema": "frío",
+      "explicacion": "El pingüino parece llevar un frac y camina erguido sobre dos patas."
+    },
+    {
+      "pregunta": "¿Qué animal tiene pelaje blanco y grandes zarpas para caminar sobre hielo?",
+      "correcta": "El oso polar",
+      "incorrectas": [
+        "La orca",
+        "La foca",
+        "El pingüino"
+      ],
+      "tema": "frío",
+      "explicacion": "El oso polar tiene pelaje blanco y grandes zarpas para caminar sobre hielo."
+    },
+    {
+      "pregunta": "¿Qué animal es blanca y negra y tiene una gran aleta en la espalda?",
+      "correcta": "La orca",
+      "incorrectas": [
+        "El pingüino",
+        "La foca",
+        "El oso polar"
+      ],
+      "tema": "frío",
+      "explicacion": "La orca es blanca y negra y tiene una gran aleta en la espalda."
+    },
+    {
+      "pregunta": "¿Qué animal puede imitar palabras y tiene un pico curvo?",
+      "correcta": "El loro",
+      "incorrectas": [
+        "El cisne",
+        "El canario",
+        "El kiwi"
+      ],
+      "tema": "aves",
+      "explicacion": "El loro puede imitar palabras y tiene un pico curvo."
+    },
+    {
+      "pregunta": "¿Qué animal es un pequeño pájaro cantor que puede ser amarillo como un limón?",
+      "correcta": "El canario",
+      "incorrectas": [
+        "El kiwi",
+        "El loro",
+        "El cisne"
+      ],
+      "tema": "aves",
+      "explicacion": "El canario es un pequeño pájaro cantor que puede ser amarillo como un limón."
+    },
+    {
+      "pregunta": "¿Qué animal nada con un largo cuello curvado como una ese?",
+      "correcta": "El cisne",
+      "incorrectas": [
+        "El loro",
+        "El kiwi",
+        "El canario"
+      ],
+      "tema": "aves",
+      "explicacion": "El cisne nada con un largo cuello curvado como una ese."
+    },
+    {
+      "pregunta": "¿Qué animal es un ave de Nueva Zelanda que comparte nombre con una fruta?",
+      "correcta": "El kiwi",
+      "incorrectas": [
+        "El canario",
+        "El loro",
+        "El cisne"
+      ],
+      "tema": "aves",
+      "explicacion": "El kiwi es un ave de Nueva Zelanda que comparte nombre con una fruta."
+    },
+    {
+      "pregunta": "¿Qué animal es un gran simio que camina apoyando los nudillos?",
+      "correcta": "El gorila",
+      "incorrectas": [
+        "El canguro",
+        "El koala",
+        "El orangután"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "El gorila es un gran simio que camina apoyando los nudillos."
+    },
+    {
+      "pregunta": "¿Qué animal tiene brazos largos y pelo rojizo y vive en los árboles de Asia?",
+      "correcta": "El orangután",
+      "incorrectas": [
+        "El canguro",
+        "El koala",
+        "El gorila"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "El orangután tiene brazos largos y pelo rojizo y vive en los árboles de Asia."
+    },
+    {
+      "pregunta": "¿Qué animal parece un osito gris de nariz negra que se abraza a los árboles?",
+      "correcta": "El koala",
+      "incorrectas": [
+        "El canguro",
+        "El gorila",
+        "El orangután"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "El koala parece un osito gris de nariz negra que se abraza a los árboles."
+    },
+    {
+      "pregunta": "¿Qué animal usa la cola como apoyo y salta con sus enormes pies?",
+      "correcta": "El canguro",
+      "incorrectas": [
+        "El koala",
+        "El orangután",
+        "El gorila"
+      ],
+      "tema": "mamíferos",
+      "explicacion": "El canguro usa la cola como apoyo y salta con sus enormes pies."
+    },
+    {
+      "pregunta": "¿Qué animal tiene un caparazón que cubre la espalda y la barriga?",
+      "correcta": "La tortuga",
+      "incorrectas": [
+        "El cocodrilo",
+        "La serpiente",
+        "La salamandra común"
+      ],
+      "tema": "reptiles",
+      "explicacion": "La tortuga tiene un caparazón que cubre la espalda y la barriga."
+    },
+    {
+      "pregunta": "¿Qué animal nada asomando por encima del agua los ojos y los orificios del hocico?",
+      "correcta": "El cocodrilo",
+      "incorrectas": [
+        "La salamandra común",
+        "La tortuga",
+        "La serpiente"
+      ],
+      "tema": "reptiles",
+      "explicacion": "El cocodrilo nada asomando por encima del agua los ojos y los orificios del hocico."
+    },
+    {
+      "pregunta": "¿Qué animal se arrastra sin patas y está cubierta de escamas?",
+      "correcta": "La serpiente",
+      "incorrectas": [
+        "El cocodrilo",
+        "La salamandra común",
+        "La tortuga"
+      ],
+      "tema": "reptiles",
+      "explicacion": "La serpiente se arrastra sin patas y está cubierta de escamas."
+    },
+    {
+      "pregunta": "¿Qué animal suele ser negra con manchas amarillas y tiene cuatro patas y la piel húmeda?",
+      "correcta": "La salamandra común",
+      "incorrectas": [
+        "La serpiente",
+        "La tortuga",
+        "El cocodrilo"
+      ],
+      "tema": "reptiles",
+      "explicacion": "La salamandra común suele ser negra con manchas amarillas y tiene cuatro patas y la piel húmeda."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría de la gallina?",
+      "correcta": "El pollito",
+      "incorrectas": [
+        "El patito",
+        "El osezno",
+        "El gatito"
+      ],
+      "tema": "crías",
+      "explicacion": "La cría de la gallina se llama pollito."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría del gato?",
+      "correcta": "El gatito",
+      "incorrectas": [
+        "El osezno",
+        "El pollito",
+        "El patito"
+      ],
+      "tema": "crías",
+      "explicacion": "La cría del gato se llama gatito."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría del pato?",
+      "correcta": "El patito",
+      "incorrectas": [
+        "El pollito",
+        "El osezno",
+        "El gatito"
+      ],
+      "tema": "crías",
+      "explicacion": "La cría del pato se llama patito."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría del oso?",
+      "correcta": "El osezno",
+      "incorrectas": [
+        "El pollito",
+        "El gatito",
+        "El patito"
+      ],
+      "tema": "crías",
+      "explicacion": "La cría del oso se llama osezno."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría del cerdo que aún toma leche?",
+      "correcta": "El lechón",
+      "incorrectas": [
+        "El lobezno",
+        "El cabrito",
+        "El cervatillo"
+      ],
+      "tema": "crías",
+      "explicacion": "La cría del cerdo que aún toma leche se llama lechón."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría de la cabra?",
+      "correcta": "El cabrito",
+      "incorrectas": [
+        "El cervatillo",
+        "El lechón",
+        "El lobezno"
+      ],
+      "tema": "crías",
+      "explicacion": "La cría de la cabra se llama cabrito."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría del lobo?",
+      "correcta": "El lobezno",
+      "incorrectas": [
+        "El cabrito",
+        "El lechón",
+        "El cervatillo"
+      ],
+      "tema": "crías",
+      "explicacion": "La cría del lobo se llama lobezno."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cría del ciervo?",
+      "correcta": "El cervatillo",
+      "incorrectas": [
+        "El lobezno",
+        "El lechón",
+        "El cabrito"
+      ],
+      "tema": "crías",
+      "explicacion": "La cría del ciervo se llama cervatillo."
+    },
+    {
+      "pregunta": "¿Cómo se llama la hembra del león?",
+      "correcta": "La leona",
+      "incorrectas": [
+        "La loba",
+        "La oveja",
+        "La gallina"
+      ],
+      "tema": "familias",
+      "explicacion": "La hembra del león se llama leona."
+    },
+    {
+      "pregunta": "¿Cómo se llama la hembra del lobo?",
+      "correcta": "La loba",
+      "incorrectas": [
+        "La oveja",
+        "La gallina",
+        "La leona"
+      ],
+      "tema": "familias",
+      "explicacion": "La hembra del lobo se llama loba."
+    },
+    {
+      "pregunta": "¿Cómo se llama la hembra del gallo?",
+      "correcta": "La gallina",
+      "incorrectas": [
+        "La loba",
+        "La leona",
+        "La oveja"
+      ],
+      "tema": "familias",
+      "explicacion": "La hembra del gallo se llama gallina."
+    },
+    {
+      "pregunta": "¿Cómo se llama la hembra del carnero?",
+      "correcta": "La oveja",
+      "incorrectas": [
+        "La leona",
+        "La loba",
+        "La gallina"
+      ],
+      "tema": "familias",
+      "explicacion": "La hembra del carnero se llama oveja."
+    },
+    {
+      "pregunta": "¿Cómo se llama el macho adulto de la vaca?",
+      "correcta": "El toro",
+      "incorrectas": [
+        "El pavo",
+        "El león",
+        "El carnero"
+      ],
+      "tema": "familias",
+      "explicacion": "El macho adulto de la vaca se llama toro."
+    },
+    {
+      "pregunta": "¿Cómo se llama el macho de la oveja?",
+      "correcta": "El carnero",
+      "incorrectas": [
+        "El león",
+        "El pavo",
+        "El toro"
+      ],
+      "tema": "familias",
+      "explicacion": "El macho de la oveja se llama carnero."
+    },
+    {
+      "pregunta": "¿Cómo se llama el macho de la leona?",
+      "correcta": "El león",
+      "incorrectas": [
+        "El toro",
+        "El carnero",
+        "El pavo"
+      ],
+      "tema": "familias",
+      "explicacion": "El macho de la leona se llama león."
+    },
+    {
+      "pregunta": "¿Cómo se llama el macho de la pava?",
+      "correcta": "El pavo",
+      "incorrectas": [
+        "El león",
+        "El toro",
+        "El carnero"
+      ],
+      "tema": "familias",
+      "explicacion": "El macho de la pava se llama pavo."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz del gato que pide comida con un «miau»?",
+      "correcta": "El maullido",
+      "incorrectas": [
+        "El rugido",
+        "El ladrido",
+        "El aullido"
+      ],
+      "tema": "voces",
+      "explicacion": "La voz del gato que pide comida con un «miau» se llama maullido."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz del perro que hace «guau»?",
+      "correcta": "El ladrido",
+      "incorrectas": [
+        "El aullido",
+        "El maullido",
+        "El rugido"
+      ],
+      "tema": "voces",
+      "explicacion": "La voz del perro que hace «guau» se llama ladrido."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz fuerte y grave del león?",
+      "correcta": "El rugido",
+      "incorrectas": [
+        "El aullido",
+        "El ladrido",
+        "El maullido"
+      ],
+      "tema": "voces",
+      "explicacion": "La voz fuerte y grave del león se llama rugido."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz larga de un lobo que hace «auuuu»?",
+      "correcta": "El aullido",
+      "incorrectas": [
+        "El maullido",
+        "El ladrido",
+        "El rugido"
+      ],
+      "tema": "voces",
+      "explicacion": "La voz larga de un lobo que hace «auuuu» se llama aullido."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz de una oveja?",
+      "correcta": "El balido",
+      "incorrectas": [
+        "El mugido",
+        "El piar",
+        "El croar"
+      ],
+      "tema": "voces",
+      "explicacion": "La voz de una oveja se llama balido."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz de una vaca?",
+      "correcta": "El mugido",
+      "incorrectas": [
+        "El piar",
+        "El croar",
+        "El balido"
+      ],
+      "tema": "voces",
+      "explicacion": "La voz de una vaca se llama mugido."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz de una rana?",
+      "correcta": "El croar",
+      "incorrectas": [
+        "El balido",
+        "El mugido",
+        "El piar"
+      ],
+      "tema": "voces",
+      "explicacion": "La voz de una rana se llama croar."
+    },
+    {
+      "pregunta": "¿Cómo se llama la voz de un pollito?",
+      "correcta": "El piar",
+      "incorrectas": [
+        "El balido",
+        "El croar",
+        "El mugido"
+      ],
+      "tema": "voces",
+      "explicacion": "La voz de un pollito se llama piar."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa una golondrina para volar?",
+      "correcta": "Las alas",
+      "incorrectas": [
+        "El pico",
+        "Las patas",
+        "La cola"
+      ],
+      "tema": "movimiento",
+      "explicacion": "Una golondrina usa las alas para volar."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa una gallina para recoger granos?",
+      "correcta": "El pico",
+      "incorrectas": [
+        "Las alas",
+        "Las patas",
+        "La cola"
+      ],
+      "tema": "movimiento",
+      "explicacion": "Una gallina usa el pico para recoger granos."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un pato para remar en el estanque?",
+      "correcta": "Las patas",
+      "incorrectas": [
+        "Las alas",
+        "La cola",
+        "El pico"
+      ],
+      "tema": "movimiento",
+      "explicacion": "Un pato usa las patas para remar en el estanque."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un pavo real para mostrar su abanico?",
+      "correcta": "La cola",
+      "incorrectas": [
+        "Las alas",
+        "Las patas",
+        "El pico"
+      ],
+      "tema": "movimiento",
+      "explicacion": "Un pavo real usa la cola para mostrar su abanico."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un elefante para llevarse un plátano a la boca?",
+      "correcta": "La trompa",
+      "incorrectas": [
+        "Los dientes",
+        "Las orejas",
+        "La lengua"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Un elefante usa la trompa para llevarse un plátano a la boca."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un conejo para captar sonidos?",
+      "correcta": "Las orejas",
+      "incorrectas": [
+        "La trompa",
+        "La lengua",
+        "Los dientes"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Un conejo usa las orejas para captar sonidos."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un perro para lamer agua?",
+      "correcta": "La lengua",
+      "incorrectas": [
+        "Los dientes",
+        "La trompa",
+        "Las orejas"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Al sacar la lengua puedes ver unos puntitos llamados papilas."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un castor para roer troncos?",
+      "correcta": "Los dientes",
+      "incorrectas": [
+        "La lengua",
+        "Las orejas",
+        "La trompa"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Un castor usa los dientes para roer troncos."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un camaleón para mirar?",
+      "correcta": "Los ojos",
+      "incorrectas": [
+        "Las aletas",
+        "Los bigotes",
+        "La nariz"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Un camaleón usa los ojos para mirar."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un perro para seguir un olor?",
+      "correcta": "La nariz",
+      "incorrectas": [
+        "Los ojos",
+        "Las aletas",
+        "Los bigotes"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Un perro usa la nariz para seguir un olor."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa un gato para notar roces a los lados del hocico?",
+      "correcta": "Los bigotes",
+      "incorrectas": [
+        "La nariz",
+        "Las aletas",
+        "Los ojos"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Un gato usa los bigotes para notar roces a los lados del hocico."
+    },
+    {
+      "pregunta": "¿Qué parte de su cuerpo usa una foca para impulsarse bajo el agua?",
+      "correcta": "Las aletas",
+      "incorrectas": [
+        "Los bigotes",
+        "La nariz",
+        "Los ojos"
+      ],
+      "tema": "sentidos",
+      "explicacion": "Una foca usa las aletas para impulsarse bajo el agua."
+    },
+    {
+      "pregunta": "¿Dónde buscarías ranas sobre hojas de nenúfar?",
+      "correcta": "En un estanque",
+      "incorrectas": [
+        "En un gallinero",
+        "En una colmena",
+        "En un arrecife"
+      ],
+      "tema": "hogares",
+      "explicacion": "En un estanque puedes encontrar ranas sobre hojas de nenúfar."
+    },
+    {
+      "pregunta": "¿Dónde buscarías peces nadando entre corales?",
+      "correcta": "En un arrecife",
+      "incorrectas": [
+        "En una colmena",
+        "En un gallinero",
+        "En un estanque"
+      ],
+      "tema": "hogares",
+      "explicacion": "En un arrecife puedes encontrar peces nadando entre corales."
+    },
+    {
+      "pregunta": "¿Dónde buscarías abejas entre panales de miel?",
+      "correcta": "En una colmena",
+      "incorrectas": [
+        "En un gallinero",
+        "En un arrecife",
+        "En un estanque"
+      ],
+      "tema": "hogares",
+      "explicacion": "En una colmena puedes encontrar abejas entre panales de miel."
+    },
+    {
+      "pregunta": "¿Dónde buscarías gallinas de granja en sus ponederos?",
+      "correcta": "En un gallinero",
+      "incorrectas": [
+        "En una colmena",
+        "En un estanque",
+        "En un arrecife"
+      ],
+      "tema": "hogares",
+      "explicacion": "En un gallinero puedes encontrar gallinas de granja en sus ponederos."
     }
   ]
 }

@@ -594,6 +594,812 @@
       "es": "botella",
       "palabra": "botila",
       "tema": "objetos cotidianos"
+    },
+    {
+      "es": "lobo",
+      "palabra": "otso",
+      "tema": "animales",
+      "dibujo": "🐺"
+    },
+    {
+      "es": "erizo",
+      "palabra": "triku",
+      "tema": "animales",
+      "dibujo": "🦔"
+    },
+    {
+      "es": "topo",
+      "palabra": "sator",
+      "tema": "animales"
+    },
+    {
+      "es": "murciélago",
+      "palabra": "saguzar",
+      "tema": "animales",
+      "dibujo": "🦇"
+    },
+    {
+      "es": "ciervo",
+      "palabra": "orein",
+      "tema": "animales",
+      "dibujo": "🦌"
+    },
+    {
+      "es": "jabalí",
+      "palabra": "basurde",
+      "tema": "animales",
+      "dibujo": "🐗"
+    },
+    {
+      "es": "camello",
+      "palabra": "gamelu",
+      "tema": "animales",
+      "dibujo": "🐪"
+    },
+    {
+      "es": "rinoceronte",
+      "palabra": "errinozero",
+      "tema": "animales",
+      "dibujo": "🦏"
+    },
+    {
+      "es": "serpiente",
+      "palabra": "suge",
+      "tema": "animales",
+      "dibujo": "🐍"
+    },
+    {
+      "es": "lagarto",
+      "palabra": "musker",
+      "tema": "animales",
+      "dibujo": "🦎"
+    },
+    {
+      "es": "gusano",
+      "palabra": "har",
+      "tema": "animales",
+      "dibujo": "🪱"
+    },
+    {
+      "es": "mosca",
+      "palabra": "euli",
+      "tema": "animales",
+      "dibujo": "🪰"
+    },
+    {
+      "es": "mosquito",
+      "palabra": "eltxo",
+      "tema": "animales",
+      "dibujo": "🦟"
+    },
+    {
+      "es": "mariquita",
+      "palabra": "marigorringo",
+      "tema": "animales",
+      "dibujo": "🐞"
+    },
+    {
+      "es": "grillo",
+      "palabra": "kilker",
+      "tema": "animales",
+      "dibujo": "🦗"
+    },
+    {
+      "es": "saltamontes",
+      "palabra": "matxinsalto",
+      "tema": "animales"
+    },
+    {
+      "es": "paloma",
+      "palabra": "uso",
+      "tema": "animales",
+      "dibujo": "🕊️"
+    },
+    {
+      "es": "águila",
+      "palabra": "arrano",
+      "tema": "animales",
+      "dibujo": "🦅"
+    },
+    {
+      "es": "gaviota",
+      "palabra": "kaio",
+      "tema": "animales"
+    },
+    {
+      "es": "loro",
+      "palabra": "loro",
+      "tema": "animales",
+      "dibujo": "🦜"
+    },
+    {
+      "es": "cisne",
+      "palabra": "beltxarga",
+      "tema": "animales",
+      "dibujo": "🦢"
+    },
+    {
+      "es": "pollito",
+      "palabra": "txita",
+      "tema": "animales",
+      "dibujo": "🐥"
+    },
+    {
+      "es": "pavo",
+      "palabra": "indioilar",
+      "tema": "animales",
+      "dibujo": "🦃"
+    },
+    {
+      "es": "oca",
+      "palabra": "antzara",
+      "tema": "animales"
+    },
+    {
+      "es": "foca",
+      "palabra": "foka",
+      "tema": "animales",
+      "dibujo": "🦭"
+    },
+    {
+      "es": "medusa",
+      "palabra": "marmoka",
+      "tema": "animales"
+    },
+    {
+      "es": "estrella de mar",
+      "palabra": "itsas izar",
+      "tema": "animales"
+    },
+    {
+      "es": "ballena",
+      "palabra": "balea",
+      "tema": "animales",
+      "dibujo": "🐳"
+    },
+    {
+      "es": "pulpo",
+      "palabra": "olagarro",
+      "tema": "animales",
+      "dibujo": "🐙"
+    },
+    {
+      "es": "delfín",
+      "palabra": "izurde",
+      "tema": "animales",
+      "dibujo": "🐬"
+    },
+    {
+      "es": "tiburón",
+      "palabra": "marrazo",
+      "tema": "animales",
+      "dibujo": "🦈"
+    },
+    {
+      "es": "cangrejo",
+      "palabra": "karramarro",
+      "tema": "animales",
+      "dibujo": "🦀"
+    },
+    {
+      "es": "caracol",
+      "palabra": "barraskilo",
+      "tema": "animales",
+      "dibujo": "🐌"
+    },
+    {
+      "es": "ardilla",
+      "palabra": "urtxintxa",
+      "tema": "animales",
+      "dibujo": "🐿️"
+    },
+    {
+      "es": "burro",
+      "palabra": "asto",
+      "tema": "animales"
+    },
+    {
+      "es": "cabra",
+      "palabra": "ahuntz",
+      "tema": "animales",
+      "dibujo": "🐐"
+    },
+    {
+      "es": "búho",
+      "palabra": "hontz",
+      "tema": "animales",
+      "dibujo": "🦉"
+    },
+    {
+      "es": "cocodrilo",
+      "palabra": "krokodilo",
+      "tema": "animales",
+      "dibujo": "🐊"
+    },
+    {
+      "es": "canguro",
+      "palabra": "kanguru",
+      "tema": "animales",
+      "dibujo": "🦘"
+    },
+    {
+      "es": "hipopótamo",
+      "palabra": "hipopotamo",
+      "tema": "animales",
+      "dibujo": "🦛"
+    },
+    {
+      "es": "nido",
+      "palabra": "habia",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "pluma de ave",
+      "palabra": "luma",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "pico de ave",
+      "palabra": "moko",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "ala",
+      "palabra": "hegal",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "cola de animal",
+      "palabra": "buztan",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "cuerno",
+      "palabra": "adar",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "lana",
+      "palabra": "artile",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "jaula",
+      "palabra": "kaiola",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "ceja",
+      "palabra": "bekain",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "pestaña",
+      "palabra": "betile",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "frente",
+      "palabra": "kopeta",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "mejilla",
+      "palabra": "masail",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "barbilla",
+      "palabra": "kokots",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "labio",
+      "palabra": "ezpain",
+      "tema": "cuerpo",
+      "dibujo": "👄"
+    },
+    {
+      "es": "ombligo",
+      "palabra": "zilbor",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "uña",
+      "palabra": "azazkal",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "codo",
+      "palabra": "ukondo",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "hombro",
+      "palabra": "sorbalda",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "pulgar",
+      "palabra": "erpuru",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "talón",
+      "palabra": "orpo",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "tobillo",
+      "palabra": "orkatila",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "tío",
+      "palabra": "osaba",
+      "tema": "personas"
+    },
+    {
+      "es": "tía",
+      "palabra": "izeba",
+      "tema": "personas"
+    },
+    {
+      "es": "bebé",
+      "palabra": "haurtxo",
+      "tema": "personas",
+      "dibujo": "👶"
+    },
+    {
+      "es": "amigo",
+      "palabra": "lagun",
+      "tema": "personas"
+    },
+    {
+      "es": "profe",
+      "palabra": "irakasle",
+      "tema": "personas"
+    },
+    {
+      "es": "rey",
+      "palabra": "errege",
+      "tema": "personas"
+    },
+    {
+      "es": "reina",
+      "palabra": "erregina",
+      "tema": "personas"
+    },
+    {
+      "es": "princesa",
+      "palabra": "printzesa",
+      "tema": "personas",
+      "dibujo": "👸"
+    },
+    {
+      "es": "príncipe",
+      "palabra": "printze",
+      "tema": "personas",
+      "dibujo": "🤴"
+    },
+    {
+      "es": "pirata",
+      "palabra": "pirata",
+      "tema": "personas"
+    },
+    {
+      "es": "payaso",
+      "palabra": "pailazo",
+      "tema": "personas",
+      "dibujo": "🤡"
+    },
+    {
+      "es": "mago",
+      "palabra": "mago",
+      "tema": "personas"
+    },
+    {
+      "es": "gigante",
+      "palabra": "erraldoi",
+      "tema": "personas"
+    },
+    {
+      "es": "dragón",
+      "palabra": "herensuge",
+      "tema": "cuentos",
+      "dibujo": "🐉"
+    },
+    {
+      "es": "unicornio",
+      "palabra": "adarbakar",
+      "tema": "cuentos",
+      "dibujo": "🦄"
+    },
+    {
+      "es": "robot",
+      "palabra": "robot",
+      "tema": "cuentos",
+      "dibujo": "🤖"
+    },
+    {
+      "es": "dinosaurio",
+      "palabra": "dinosauro",
+      "tema": "cuentos",
+      "dibujo": "🦕"
+    },
+    {
+      "es": "corona",
+      "palabra": "koroa",
+      "tema": "cuentos",
+      "dibujo": "👑"
+    },
+    {
+      "es": "castillo",
+      "palabra": "gaztelu",
+      "tema": "cuentos",
+      "dibujo": "🏰"
+    },
+    {
+      "es": "tesoro",
+      "palabra": "altxor",
+      "tema": "cuentos"
+    },
+    {
+      "es": "cuento",
+      "palabra": "ipuin",
+      "tema": "cuentos"
+    },
+    {
+      "es": "avión",
+      "palabra": "hegazkin",
+      "tema": "vehículos",
+      "dibujo": "✈️"
+    },
+    {
+      "es": "barco",
+      "palabra": "itsasontzi",
+      "tema": "vehículos",
+      "dibujo": "🚢"
+    },
+    {
+      "es": "camión",
+      "palabra": "kamioi",
+      "tema": "vehículos",
+      "dibujo": "🚚"
+    },
+    {
+      "es": "moto",
+      "palabra": "moto",
+      "tema": "vehículos",
+      "dibujo": "🏍️"
+    },
+    {
+      "es": "tractor",
+      "palabra": "traktore",
+      "tema": "vehículos",
+      "dibujo": "🚜"
+    },
+    {
+      "es": "taxi",
+      "palabra": "taxi",
+      "tema": "vehículos",
+      "dibujo": "🚕"
+    },
+    {
+      "es": "helicóptero",
+      "palabra": "helikoptero",
+      "tema": "vehículos",
+      "dibujo": "🚁"
+    },
+    {
+      "es": "cohete",
+      "palabra": "suziri",
+      "tema": "vehículos",
+      "dibujo": "🚀"
+    },
+    {
+      "es": "rueda",
+      "palabra": "gurpil",
+      "tema": "vehículos"
+    },
+    {
+      "es": "volante",
+      "palabra": "bolante",
+      "tema": "vehículos"
+    },
+    {
+      "es": "patinete",
+      "palabra": "patinete",
+      "tema": "vehículos",
+      "dibujo": "🛴"
+    },
+    {
+      "es": "semáforo",
+      "palabra": "semaforo",
+      "tema": "vehículos",
+      "dibujo": "🚦"
+    },
+    {
+      "es": "ambulancia",
+      "palabra": "anbulantzia",
+      "tema": "vehículos",
+      "dibujo": "🚑"
+    },
+    {
+      "es": "furgoneta",
+      "palabra": "furgoneta",
+      "tema": "vehículos",
+      "dibujo": "🚐"
+    },
+    {
+      "es": "almohada",
+      "palabra": "burko",
+      "tema": "casa"
+    },
+    {
+      "es": "manta",
+      "palabra": "manta",
+      "tema": "casa"
+    },
+    {
+      "es": "sábana",
+      "palabra": "izara",
+      "tema": "casa"
+    },
+    {
+      "es": "alfombra",
+      "palabra": "alfonbra",
+      "tema": "casa"
+    },
+    {
+      "es": "cortina",
+      "palabra": "gortina",
+      "tema": "casa"
+    },
+    {
+      "es": "armario",
+      "palabra": "armairu",
+      "tema": "casa"
+    },
+    {
+      "es": "cajón",
+      "palabra": "tiradera",
+      "tema": "casa"
+    },
+    {
+      "es": "estante",
+      "palabra": "apal",
+      "tema": "casa"
+    },
+    {
+      "es": "tejado",
+      "palabra": "teilatu",
+      "tema": "casa"
+    },
+    {
+      "es": "pared",
+      "palabra": "horma",
+      "tema": "casa"
+    },
+    {
+      "es": "escalera",
+      "palabra": "eskailera",
+      "tema": "casa"
+    },
+    {
+      "es": "balcón",
+      "palabra": "balkoi",
+      "tema": "casa"
+    },
+    {
+      "es": "escoba",
+      "palabra": "erratz",
+      "tema": "casa",
+      "dibujo": "🧹"
+    },
+    {
+      "es": "bañera",
+      "palabra": "bainuontzi",
+      "tema": "casa",
+      "dibujo": "🛁"
+    },
+    {
+      "es": "ducha",
+      "palabra": "dutxa",
+      "tema": "casa",
+      "dibujo": "🚿"
+    },
+    {
+      "es": "cepillo de dientes",
+      "palabra": "hortzetako eskuila",
+      "tema": "casa"
+    },
+    {
+      "es": "sofá",
+      "palabra": "sofa",
+      "tema": "casa",
+      "dibujo": "🛋️"
+    },
+    {
+      "es": "lámpara",
+      "palabra": "lanpara",
+      "tema": "casa"
+    },
+    {
+      "es": "bombilla",
+      "palabra": "bonbilla",
+      "tema": "casa",
+      "dibujo": "💡"
+    },
+    {
+      "es": "bolígrafo",
+      "palabra": "boligrafo",
+      "tema": "clase",
+      "dibujo": "🖊️"
+    },
+    {
+      "es": "regla de medir",
+      "palabra": "erregela",
+      "tema": "clase"
+    },
+    {
+      "es": "estuche",
+      "palabra": "estutxe",
+      "tema": "clase"
+    },
+    {
+      "es": "pizarra",
+      "palabra": "arbel",
+      "tema": "clase"
+    },
+    {
+      "es": "pincel",
+      "palabra": "pintzel",
+      "tema": "clase",
+      "dibujo": "🖌️"
+    },
+    {
+      "es": "pegamento",
+      "palabra": "kola",
+      "tema": "clase"
+    },
+    {
+      "es": "tijeras",
+      "palabra": "guraizeak",
+      "tema": "clase",
+      "dibujo": "✂️"
+    },
+    {
+      "es": "pegatina",
+      "palabra": "eranskailu",
+      "tema": "clase"
+    },
+    {
+      "es": "mapa",
+      "palabra": "mapa",
+      "tema": "clase",
+      "dibujo": "🗺️"
+    },
+    {
+      "es": "foto",
+      "palabra": "argazki",
+      "tema": "clase"
+    },
+    {
+      "es": "carta de correo",
+      "palabra": "gutun",
+      "tema": "clase"
+    },
+    {
+      "es": "piano",
+      "palabra": "piano",
+      "tema": "música"
+    },
+    {
+      "es": "violín",
+      "palabra": "biolin",
+      "tema": "música",
+      "dibujo": "🎻"
+    },
+    {
+      "es": "flauta",
+      "palabra": "txirula",
+      "tema": "música"
+    },
+    {
+      "es": "trompeta",
+      "palabra": "tronpeta",
+      "tema": "música",
+      "dibujo": "🎺"
+    },
+    {
+      "es": "campana",
+      "palabra": "kanpai",
+      "tema": "música",
+      "dibujo": "🔔"
+    },
+    {
+      "es": "canción",
+      "palabra": "abesti",
+      "tema": "música"
+    },
+    {
+      "es": "guitarra",
+      "palabra": "gitarra",
+      "tema": "música",
+      "dibujo": "🎸"
+    },
+    {
+      "es": "tambor",
+      "palabra": "danbor",
+      "tema": "música",
+      "dibujo": "🥁"
+    },
+    {
+      "es": "dado de juego",
+      "palabra": "dado",
+      "tema": "juegos"
+    },
+    {
+      "es": "canica",
+      "palabra": "kanika",
+      "tema": "juegos"
+    },
+    {
+      "es": "peluche",
+      "palabra": "pelutxe",
+      "tema": "juegos"
+    },
+    {
+      "es": "patines",
+      "palabra": "patinak",
+      "tema": "juegos"
+    },
+    {
+      "es": "círculo",
+      "palabra": "zirkulu",
+      "tema": "formas"
+    },
+    {
+      "es": "triángulo",
+      "palabra": "triangelu",
+      "tema": "formas"
+    },
+    {
+      "es": "corazón",
+      "palabra": "bihotz",
+      "tema": "formas",
+      "dibujo": "❤️"
+    },
+    {
+      "es": "raya",
+      "palabra": "marra",
+      "tema": "formas"
+    },
+    {
+      "es": "punto",
+      "palabra": "puntu",
+      "tema": "formas"
+    },
+    {
+      "es": "cruz",
+      "palabra": "gurutze",
+      "tema": "formas"
+    },
+    {
+      "es": "flecha",
+      "palabra": "gezi",
+      "tema": "formas"
+    },
+    {
+      "es": "cuadrado",
+      "palabra": "karratu",
+      "tema": "formas"
+    },
+    {
+      "es": "color",
+      "palabra": "kolore",
+      "tema": "colores"
     }
   ]
 }

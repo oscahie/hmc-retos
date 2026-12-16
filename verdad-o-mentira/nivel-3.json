@@ -940,7 +940,7 @@
       "dibujo": "🌿"
     },
     {
-      "pregunta": "Podar consiste en añadir ramas de plástico a un árbol.",
+      "pregunta": "Podar un árbol consiste en añadirle ramas nuevas.",
       "correcta": "❌ Mentira",
       "incorrectas": [
         "✅ Verdad"
@@ -974,6 +974,1382 @@
       ],
       "explicacion": "Las raíces se ramifican para sujetarlo y absorber agua.",
       "dibujo": "🌳"
+    },
+    {
+      "pregunta": "Mercurio tarda más que la Tierra en completar su órbita.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Su año dura solo unos 88 días terrestres."
+    },
+    {
+      "pregunta": "Venus es más caliente en su superficie que Mercurio.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su atmósfera retiene mucho calor."
+    },
+    {
+      "pregunta": "Marte debe su color a enormes océanos rojos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los óxidos de hierro dan ese color al polvo."
+    },
+    {
+      "pregunta": "Júpiter es más grande que la Tierra.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su diámetro supera diez veces el terrestre."
+    },
+    {
+      "pregunta": "Los anillos de Saturno forman un único disco sólido.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Hay muchísimos fragmentos separados de hielo y roca."
+    },
+    {
+      "pregunta": "Urano gira casi tumbado respecto al plano de su órbita.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su eje de giro está muy inclinado."
+    },
+    {
+      "pregunta": "Neptuno está entre la Tierra y Marte.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es el más lejano de los ocho planetas del Sol."
+    },
+    {
+      "pregunta": "Plutón se clasifica como planeta enano.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Comparte su región orbital con muchos objetos."
+    },
+    {
+      "pregunta": "Un cometa deja siempre su cola justo detrás de su camino.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La cola de gas apunta en sentido contrario al Sol."
+    },
+    {
+      "pregunta": "En el espacio hay una región con muchos asteroides entre Marte y Júpiter.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Es el cinturón principal de asteroides."
+    },
+    {
+      "pregunta": "El Sol es el centro de toda la galaxia.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También él viaja alrededor del centro galáctico."
+    },
+    {
+      "pregunta": "Vemos el Sol tal como era hace unos minutos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su luz tarda unos ocho minutos en llegar."
+    },
+    {
+      "pregunta": "Un año luz mide el tiempo que tarda la Tierra en girar.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Mide la distancia que recorre la luz en un año."
+    },
+    {
+      "pregunta": "La luz de algunas estrellas lleva años viajando hasta nosotros.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Incluso las estrellas cercanas están lejísimos."
+    },
+    {
+      "pregunta": "Una estrella fugaz es una estrella como el Sol que cruza nuestra atmósfera.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es el brillo producido por un fragmento que entra a gran velocidad."
+    },
+    {
+      "pregunta": "Hay montañas en la Luna.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su superficie también tiene valles y llanuras."
+    },
+    {
+      "pregunta": "La Luna está quieta y no gira sobre sí misma.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Gira una vez por cada vuelta que da alrededor de la Tierra."
+    },
+    {
+      "pregunta": "Durante un eclipse lunar la Tierra queda entre el Sol y la Luna.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La sombra terrestre alcanza la Luna."
+    },
+    {
+      "pregunta": "Un eclipse de Sol solo ocurre cuando la Luna está llena.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La Luna se interpone en fase de luna nueva."
+    },
+    {
+      "pregunta": "La gravedad mantiene a los satélites en órbita.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La atracción curva su trayectoria."
+    },
+    {
+      "pregunta": "Un astronauta en órbita flota porque ha desaparecido la gravedad.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La nave y sus ocupantes están cayendo juntos alrededor de la Tierra."
+    },
+    {
+      "pregunta": "Una nave puede avanzar en el espacio con los motores apagados.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Por inercia sigue moviéndose."
+    },
+    {
+      "pregunta": "El sonido de una campana atraviesa el vacío igual que el aire.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El sonido necesita materia que vibre."
+    },
+    {
+      "pregunta": "Las señales de radio pueden viajar por el vacío.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Son ondas electromagnéticas como la luz."
+    },
+    {
+      "pregunta": "Todas las estrellas tienen exactamente el mismo color.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Hay estrellas azuladas y otras rojizas."
+    },
+    {
+      "pregunta": "Las estrellas azules suelen tener superficies más calientes que las rojas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El color da pistas sobre su temperatura."
+    },
+    {
+      "pregunta": "Una constelación reúne necesariamente estrellas vecinas entre sí.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Pueden parecer juntas y estar a distancias muy diferentes."
+    },
+    {
+      "pregunta": "La Vía Láctea contiene gas y polvo además de estrellas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Ese material puede participar en la formación de nuevas estrellas."
+    },
+    {
+      "pregunta": "Los telescopios solo funcionan si se mira por ellos con un ojo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Algunos registran imágenes con sensores."
+    },
+    {
+      "pregunta": "Hay telescopios que observan desde fuera de la atmósfera.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los telescopios espaciales evitan las nubes."
+    },
+    {
+      "pregunta": "África está entera al sur del ecuador.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El ecuador cruza el continente."
+    },
+    {
+      "pregunta": "Brasil tiene costa en el océano Atlántico.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su larga costa mira hacia el este."
+    },
+    {
+      "pregunta": "El Mediterráneo y el Atlántico no se comunican.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se unen por el estrecho de Gibraltar."
+    },
+    {
+      "pregunta": "El océano Pacífico toca Asia y América.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Entre sus orillas hay miles de kilómetros."
+    },
+    {
+      "pregunta": "Portugal comparte frontera terrestre con Italia.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Su vecino terrestre es España."
+    },
+    {
+      "pregunta": "Los Pirineos se extienden entre España y Francia.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Andorra también se encuentra en esa cordillera."
+    },
+    {
+      "pregunta": "Las islas Canarias están en el Mediterráneo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Están en el Atlántico junto a África."
+    },
+    {
+      "pregunta": "Las islas Baleares forman un archipiélago.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Un archipiélago es un conjunto de islas."
+    },
+    {
+      "pregunta": "El Ebro desemboca en el Atlántico.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Desemboca en el Mediterráneo formando un delta."
+    },
+    {
+      "pregunta": "El Tajo pasa por España y Portugal.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Llega al Atlántico junto a Lisboa."
+    },
+    {
+      "pregunta": "Bilbao está a orillas del río Guadalquivir.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Bilbao está junto a la ría del Nervión."
+    },
+    {
+      "pregunta": "El río Sena atraviesa París.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Muchos puentes unen sus orillas."
+    },
+    {
+      "pregunta": "El Támesis pasa por Roma.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Pasa por Londres y el Tíber por Roma."
+    },
+    {
+      "pregunta": "Los Alpes atraviesan varios países.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Entre ellos están Suiza, Italia y Francia."
+    },
+    {
+      "pregunta": "El monte Everest está en los Andes.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Está en el Himalaya en Asia."
+    },
+    {
+      "pregunta": "Los Andes recorren parte del oeste de América del Sur.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La cordillera se extiende junto al Pacífico."
+    },
+    {
+      "pregunta": "El Sáhara cubre toda África.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es un gran desierto del norte del continente."
+    },
+    {
+      "pregunta": "La Antártida tiene regiones desérticas aunque esté cubierta de hielo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "En un desierto cae muy poca precipitación."
+    },
+    {
+      "pregunta": "Australia está al norte del ecuador.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se encuentra en el hemisferio sur."
+    },
+    {
+      "pregunta": "Japón está formado por islas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Varias islas grandes y muchas pequeñas forman el país."
+    },
+    {
+      "pregunta": "Islandia está en el océano Índico.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Está en el Atlántico norte."
+    },
+    {
+      "pregunta": "El mar Rojo separa parte de África de Asia.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Está entre África y la península arábiga."
+    },
+    {
+      "pregunta": "El canal de Panamá atraviesa Europa.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Está en América Central."
+    },
+    {
+      "pregunta": "El canal de Suez conecta el Mediterráneo y el mar Rojo.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los barcos pueden atravesarlo sin rodear África."
+    },
+    {
+      "pregunta": "Los océanos terminan en muros donde cambia su nombre.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las aguas de los océanos están conectadas."
+    },
+    {
+      "pregunta": "Un istmo puede unir dos grandes extensiones de tierra.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Es una franja estrecha con agua a los lados."
+    },
+    {
+      "pregunta": "Una península está completamente separada de cualquier otra tierra.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una parte la conecta con tierra firme."
+    },
+    {
+      "pregunta": "Una bahía es una entrada del mar en la costa.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La tierra rodea parte de esa agua."
+    },
+    {
+      "pregunta": "Un cabo es una parte del mar que entra en la tierra.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es tierra que se adentra en el mar."
+    },
+    {
+      "pregunta": "Un delta puede crecer por los materiales que deposita un río.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La corriente pierde velocidad y deja sedimentos."
+    },
+    {
+      "pregunta": "Los mapas siempre colocan el norte arriba por una ley de la naturaleza.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es una convención y se puede elegir otra orientación."
+    },
+    {
+      "pregunta": "La escala de un mapa relaciona distancias dibujadas y reales.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Un centímetro puede representar varios kilómetros."
+    },
+    {
+      "pregunta": "Dos ciudades con la misma latitud tienen que estar en el mismo continente.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Un paralelo puede atravesar varios continentes."
+    },
+    {
+      "pregunta": "En el mismo instante puede ser lunes en un país y martes en otro.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los husos horarios marcan horas distintas."
+    },
+    {
+      "pregunta": "Los polos terrestres tienen doce horas de luz todos los días del año.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Pueden pasar meses seguidos con el Sol sobre el horizonte."
+    },
+    {
+      "pregunta": "Un iceberg tiene parte de su hielo bajo el agua.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Solo una pequeña parte queda a la vista."
+    },
+    {
+      "pregunta": "Todos los glaciares están junto al mar.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También se forman en montañas altas."
+    },
+    {
+      "pregunta": "El agua congelada puede ensanchar una grieta en la roca.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al formar hielo aumenta de volumen."
+    },
+    {
+      "pregunta": "Las rocas se forman todas del mismo modo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Algunas proceden de lava y otras de sedimentos."
+    },
+    {
+      "pregunta": "Un fósil puede ser una pisada conservada en roca.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las huellas también dan pistas del pasado."
+    },
+    {
+      "pregunta": "Los primeros seres humanos convivieron con tiranosaurios.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los tiranosaurios desaparecieron mucho antes de que hubiera personas."
+    },
+    {
+      "pregunta": "Las aves son descendientes de dinosaurios.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Pertenecen a una rama de dinosaurios con plumas."
+    },
+    {
+      "pregunta": "Todos los dinosaurios eran mayores que un elefante.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Algunos tenían el tamaño de una gallina."
+    },
+    {
+      "pregunta": "Un paleontólogo puede estudiar restos de plantas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los fósiles incluyen hojas y troncos."
+    },
+    {
+      "pregunta": "El ámbar procede de arena fundida.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es resina antigua endurecida."
+    },
+    {
+      "pregunta": "El mármol puede formarse a partir de caliza.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La presión y el calor cambian la roca."
+    },
+    {
+      "pregunta": "El diamante está hecho de cristal de ventana.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Está formado por carbono."
+    },
+    {
+      "pregunta": "El grafito de los lápices contiene carbono.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Sus capas se deslizan y quedan en el papel."
+    },
+    {
+      "pregunta": "La sal común solo puede obtenerse directamente del mar.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "También hay minas de sal."
+    },
+    {
+      "pregunta": "El oro es un metal que se puede convertir en láminas muy finas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Esa propiedad se llama maleabilidad."
+    },
+    {
+      "pregunta": "El bronce es un tipo de madera oscura.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es una mezcla metálica de cobre y normalmente estaño."
+    },
+    {
+      "pregunta": "El latón contiene cobre y zinc.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Esa mezcla de metales se llama aleación."
+    },
+    {
+      "pregunta": "El mercurio metálico es sólido a temperatura ambiente normal.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "A esa temperatura es líquido."
+    },
+    {
+      "pregunta": "El aire contiene más nitrógeno que oxígeno.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Casi cuatro quintas partes son nitrógeno."
+    },
+    {
+      "pregunta": "El oxígeno es el único gas que respiramos al inspirar aire.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Entra una mezcla de gases en los pulmones."
+    },
+    {
+      "pregunta": "El vapor de agua puro es invisible.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La nube blanca visible contiene gotitas."
+    },
+    {
+      "pregunta": "Cuando el agua hierve sus burbujas son de jabón.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las grandes burbujas contienen vapor de agua."
+    },
+    {
+      "pregunta": "En una montaña alta el agua puede hervir a menos de cien grados.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La presión del aire es menor."
+    },
+    {
+      "pregunta": "El hielo flota en agua líquida porque es más denso.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Es menos denso que el agua líquida."
+    },
+    {
+      "pregunta": "El agua salada puede congelarse por debajo de cero grados.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La sal baja el punto de congelación."
+    },
+    {
+      "pregunta": "Un litro de aceite de oliva pesa más que un litro de agua.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El aceite de oliva es menos denso."
+    },
+    {
+      "pregunta": "Una disolución de sal puede dejar cristales cuando el agua se evapora.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La sal se queda y forma cristales."
+    },
+    {
+      "pregunta": "El oxígeno y el hidrógeno son dos nombres del mismo elemento.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Son elementos distintos que forman el agua."
+    },
+    {
+      "pregunta": "Una molécula de agua tiene tres átomos.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Tiene dos de hidrógeno y uno de oxígeno."
+    },
+    {
+      "pregunta": "Un átomo es más grande que una célula humana.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Una célula contiene una enorme cantidad de átomos."
+    },
+    {
+      "pregunta": "Una lupa y un microscopio óptico usan lentes.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las lentes permiten ampliar imágenes."
+    },
+    {
+      "pregunta": "El arcoíris solo contiene tres colores separados.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los tonos cambian poco a poco entre sí."
+    },
+    {
+      "pregunta": "Un prisma puede separar los colores de la luz solar.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cada color se desvía de forma diferente."
+    },
+    {
+      "pregunta": "Un objeto rojo tiene que verse rojo bajo cualquier iluminación.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El color que vemos depende también de la luz que recibe."
+    },
+    {
+      "pregunta": "Un lápiz medio sumergido puede parecer doblado.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La luz cambia de dirección al pasar del agua al aire."
+    },
+    {
+      "pregunta": "Los espejos solo reflejan luz cuando hay personas delante.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Reflejan la luz que reciben aunque nadie mire."
+    },
+    {
+      "pregunta": "Dos espejos enfrentados pueden mostrar muchas imágenes de una misma cosa.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La luz rebota de un espejo a otro."
+    },
+    {
+      "pregunta": "La luz viaja más despacio que el sonido en el aire.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Por eso vemos primero el relámpago y después oímos el trueno."
+    },
+    {
+      "pregunta": "Un sonido más agudo tiene mayor frecuencia.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se producen más vibraciones por segundo."
+    },
+    {
+      "pregunta": "Todos los animales oyen exactamente las mismas frecuencias.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los perros oyen sonidos demasiado agudos para nosotros."
+    },
+    {
+      "pregunta": "Un eco permite estimar la distancia a una pared lejana.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El tiempo de ida y vuelta da una pista de la distancia."
+    },
+    {
+      "pregunta": "La electricidad solo se puede generar con carbón.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El viento y el agua también pueden mover generadores."
+    },
+    {
+      "pregunta": "Un aerogenerador transforma movimiento en electricidad.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El viento hace girar sus palas."
+    },
+    {
+      "pregunta": "El plástico común conduce la corriente tan bien como el cobre.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Por eso se usa como cubierta aislante."
+    },
+    {
+      "pregunta": "Una pila almacena energía química.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las reacciones de su interior permiten producir corriente."
+    },
+    {
+      "pregunta": "Un circuito sencillo con una pila y bombilla en serie funciona igual si se abre el interruptor.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Al abrirse el circuito se interrumpe la corriente."
+    },
+    {
+      "pregunta": "Un motor eléctrico puede producir movimiento.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Transforma energía eléctrica en movimiento."
+    },
+    {
+      "pregunta": "Un kilómetro tiene cien metros.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Tiene mil metros."
+    },
+    {
+      "pregunta": "Un centímetro equivale a diez milímetros.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las rayas pequeñas de una regla suelen marcar milímetros."
+    },
+    {
+      "pregunta": "Un kilo y medio equivale a mil cincuenta gramos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Son mil quinientos gramos."
+    },
+    {
+      "pregunta": "Un metro cuadrado puede tener forma de rectángulo alargado.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Dos metros por medio metro dan esa superficie."
+    },
+    {
+      "pregunta": "Un litro y un centilitro son la misma cantidad.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Un litro tiene cien centilitros."
+    },
+    {
+      "pregunta": "Un cubo de diez centímetros de lado tiene un volumen de un litro.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Diez por diez por diez son mil centímetros cúbicos."
+    },
+    {
+      "pregunta": "Medio minuto son cincuenta segundos.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La mitad de sesenta es treinta."
+    },
+    {
+      "pregunta": "Un siglo abarca diez décadas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cada década dura diez años."
+    },
+    {
+      "pregunta": "El año 2000 no fue bisiesto por acabar en dos ceros.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Al ser divisible entre 400 sí fue bisiesto."
+    },
+    {
+      "pregunta": "El número cero es par.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Es el resultado de multiplicar dos por cero."
+    },
+    {
+      "pregunta": "Todos los números primos son impares.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El dos es primo y es par."
+    },
+    {
+      "pregunta": "Un número acabado en cinco es divisible por cinco.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al repartirlo en grupos de cinco no sobra nada."
+    },
+    {
+      "pregunta": "Una cuarta parte de una pizza es mayor que un tercio de esa misma pizza.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Al hacer más partes iguales cada parte es menor."
+    },
+    {
+      "pregunta": "Dos cuartos equivalen a la mitad.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Dos de cuatro partes iguales forman media unidad."
+    },
+    {
+      "pregunta": "El perímetro mide el espacio interior de una figura.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Mide la longitud del contorno."
+    },
+    {
+      "pregunta": "Dos rectángulos con el mismo perímetro pueden tener áreas distintas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Uno de 1 por 5 y otro de 2 por 4 suman 12 de contorno."
+    },
+    {
+      "pregunta": "Un cuadrado no puede ser rectángulo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Tiene cuatro ángulos rectos y por eso también es rectángulo."
+    },
+    {
+      "pregunta": "Un triángulo puede tener un ángulo recto.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se llama triángulo rectángulo."
+    },
+    {
+      "pregunta": "Todo polígono tiene al menos un lado curvo.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Los lados de los polígonos son segmentos rectos."
+    },
+    {
+      "pregunta": "Un hexágono tiene seis vértices.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cada vértice une dos de sus seis lados."
+    },
+    {
+      "pregunta": "Un cubo tiene seis vértices.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Tiene seis caras y ocho vértices."
+    },
+    {
+      "pregunta": "Una esfera no tiene esquinas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su superficie es curva y continua."
+    },
+    {
+      "pregunta": "La diagonal de un cuadrado es más corta que su lado.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Cruzar de una esquina a la opuesta requiere más longitud."
+    },
+    {
+      "pregunta": "El diámetro de un círculo mide dos radios.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Pasa por el centro de un lado al otro."
+    },
+    {
+      "pregunta": "Los números romanos se escriben solo con las letras A y B.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Entre sus símbolos están I, V y X."
+    },
+    {
+      "pregunta": "En números romanos IX representa nueve.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El uno delante del diez se resta."
+    },
+    {
+      "pregunta": "Un ángulo de media vuelta mide noventa grados.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Son ciento ochenta grados."
+    },
+    {
+      "pregunta": "Dos rectas paralelas distintas en un plano no se cruzan.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Mantienen siempre la misma distancia."
+    },
+    {
+      "pregunta": "En la prehistoria ya se imprimían diarios en papel.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "La prehistoria es anterior a la escritura."
+    },
+    {
+      "pregunta": "Los antiguos egipcios escribían sobre papiro.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se elaboraba con tallos de una planta."
+    },
+    {
+      "pregunta": "El Coliseo está en Atenas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Este anfiteatro se encuentra en Roma."
+    },
+    {
+      "pregunta": "Los romanos construyeron acueductos para llevar agua.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los canales aprovechaban una ligera pendiente."
+    },
+    {
+      "pregunta": "Las pirámides de Guiza se encuentran en México.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Están en Egipto junto a El Cairo."
+    },
+    {
+      "pregunta": "La escritura cuneiforme dejó marcas en tablillas de arcilla.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se presionaba una punta sobre la arcilla blanda."
+    },
+    {
+      "pregunta": "Las pinturas rupestres se hacían con cámaras digitales.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se usaban pigmentos sobre la roca."
+    },
+    {
+      "pregunta": "Los barcos de vela cruzaban océanos antes de existir motores de vapor.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El viento los impulsaba."
+    },
+    {
+      "pregunta": "La bicicleta se inventó antes que la rueda.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Las ruedas ya se usaban en la antigüedad."
+    },
+    {
+      "pregunta": "Los primeros viajes en globo con personas fueron anteriores a los vuelos en avión.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El aire caliente permitió elevar grandes globos."
+    },
+    {
+      "pregunta": "La fotografía se inventó después de los teléfonos móviles.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Ya había fotografías en el siglo XIX."
+    },
+    {
+      "pregunta": "Antes de grabar sonidos se podía conservar música por escrito.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Las partituras indican cómo tocarla."
+    },
+    {
+      "pregunta": "El violín es un instrumento de viento.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Pertenece a la familia de cuerda."
+    },
+    {
+      "pregunta": "El piano tiene cuerdas en su interior en su versión acústica.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Al tocar una tecla un martillo golpea las cuerdas."
+    },
+    {
+      "pregunta": "El contrabajo es más pequeño que el violín.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Su gran tamaño ayuda a producir sonidos graves."
+    },
+    {
+      "pregunta": "La ópera combina música y teatro.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los personajes cantan durante la representación."
+    },
+    {
+      "pregunta": "Un autorretrato tiene que mostrar a otra persona distinta del artista.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El artista se representa a sí mismo."
+    },
+    {
+      "pregunta": "Un mural puede ocupar una pared entera.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Es una obra realizada sobre un muro."
+    },
+    {
+      "pregunta": "La acuarela se mezcla principalmente con arena.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se usa agua para diluir los colores."
+    },
+    {
+      "pregunta": "La perspectiva permite sugerir profundidad en una superficie plana.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Los objetos lejanos pueden dibujarse más pequeños."
+    },
+    {
+      "pregunta": "En ajedrez el alfil solo se mueve en línea horizontal.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Se desplaza por diagonales."
+    },
+    {
+      "pregunta": "El caballo de ajedrez puede saltar sobre otras piezas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Su movimiento tiene forma de ele."
+    },
+    {
+      "pregunta": "Un tablero normal de ajedrez tiene cien casillas.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Ocho filas de ocho suman sesenta y cuatro."
+    },
+    {
+      "pregunta": "En baloncesto un tiro libre acertado vale un punto.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Se lanza desde la línea de tiros libres."
+    },
+    {
+      "pregunta": "En fútbol basta con que una parte del balón cruce la línea para marcar gol.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El balón tiene que cruzar por completo la línea entre los postes y bajo el larguero."
+    },
+    {
+      "pregunta": "Una pista de atletismo puede tener calles de salida escalonadas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Así se compensa la distancia extra de las curvas exteriores."
+    },
+    {
+      "pregunta": "La red de tenis divide la pista en cuatro partes iguales.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Divide la pista en dos mitades."
+    },
+    {
+      "pregunta": "En una carrera de relevos varios atletas se turnan.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "Cada uno completa un tramo del recorrido."
+    },
+    {
+      "pregunta": "La natación de espalda se practica mirando al fondo durante todo el recorrido.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "El nadador avanza principalmente boca arriba."
+    },
+    {
+      "pregunta": "En bádminton se golpea un volante con raquetas.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "El volante se frena mucho en el aire."
+    },
+    {
+      "pregunta": "Si nadas dos largos en una piscina de 50 metros recorres 200 metros.",
+      "correcta": "❌ Mentira",
+      "incorrectas": [
+        "✅ Verdad"
+      ],
+      "explicacion": "Dos largos de 50 metros suman 100 metros."
+    },
+    {
+      "pregunta": "Una maratón supera los cuarenta kilómetros.",
+      "correcta": "✅ Verdad",
+      "incorrectas": [
+        "❌ Mentira"
+      ],
+      "explicacion": "La distancia oficial es de 42 kilómetros y 195 metros."
     }
   ]
 }

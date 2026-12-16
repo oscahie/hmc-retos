@@ -162,7 +162,7 @@
       "tema": "acciones"
     },
     {
-      "es": "contar",
+      "es": "contar números",
       "palabra": "count",
       "nota": "al contar objetos",
       "tema": "acciones"
@@ -374,7 +374,7 @@
       "nota": "para hablar del peso"
     },
     {
-      "es": "fuerte",
+      "es": "fuerte (sonido)",
       "palabra": "loud",
       "tema": "cómo son las cosas"
     },
@@ -537,7 +537,7 @@
       "tema": "naturaleza"
     },
     {
-      "es": "hoja",
+      "es": "hoja de árbol",
       "palabra": "leaf",
       "tema": "naturaleza"
     },
@@ -592,7 +592,7 @@
       "tema": "lugares"
     },
     {
-      "es": "estación",
+      "es": "estación de tren",
       "palabra": "station",
       "tema": "lugares"
     },
@@ -605,6 +605,736 @@
       "es": "zona de juegos",
       "palabra": "playground",
       "tema": "lugares"
+    },
+    {
+      "es": "cebolla",
+      "palabra": "onion",
+      "tema": "comida"
+    },
+    {
+      "es": "lechuga",
+      "palabra": "lettuce",
+      "tema": "comida"
+    },
+    {
+      "es": "pepino",
+      "palabra": "cucumber",
+      "tema": "comida"
+    },
+    {
+      "es": "chocolate",
+      "palabra": "chocolate",
+      "tema": "comida"
+    },
+    {
+      "es": "mantequilla",
+      "palabra": "butter",
+      "tema": "comida"
+    },
+    {
+      "es": "miel",
+      "palabra": "honey",
+      "tema": "comida"
+    },
+    {
+      "es": "nuez",
+      "palabra": "walnut",
+      "tema": "comida"
+    },
+    {
+      "es": "avellana",
+      "palabra": "hazelnut",
+      "tema": "comida"
+    },
+    {
+      "es": "castaña",
+      "palabra": "chestnut",
+      "tema": "comida"
+    },
+    {
+      "es": "almendra",
+      "palabra": "almond",
+      "tema": "comida"
+    },
+    {
+      "es": "aceite",
+      "palabra": "oil",
+      "tema": "comida"
+    },
+    {
+      "es": "harina",
+      "palabra": "flour",
+      "tema": "comida"
+    },
+    {
+      "es": "mermelada",
+      "palabra": "jam",
+      "tema": "comida"
+    },
+    {
+      "es": "galleta",
+      "palabra": "biscuit",
+      "tema": "comida"
+    },
+    {
+      "es": "calabaza",
+      "palabra": "pumpkin",
+      "tema": "comida"
+    },
+    {
+      "es": "maíz",
+      "palabra": "corn",
+      "tema": "comida"
+    },
+    {
+      "es": "ajo",
+      "palabra": "garlic",
+      "tema": "comida"
+    },
+    {
+      "es": "pimiento",
+      "palabra": "pepper",
+      "tema": "comida"
+    },
+    {
+      "es": "espinacas",
+      "palabra": "spinach",
+      "tema": "comida"
+    },
+    {
+      "es": "lentejas",
+      "palabra": "lentils",
+      "tema": "comida"
+    },
+    {
+      "es": "garbanzos",
+      "palabra": "chickpeas",
+      "tema": "comida"
+    },
+    {
+      "es": "champiñón",
+      "palabra": "button mushroom",
+      "tema": "comida"
+    },
+    {
+      "es": "melón",
+      "palabra": "melon",
+      "tema": "comida"
+    },
+    {
+      "es": "ciruela",
+      "palabra": "plum",
+      "tema": "comida"
+    },
+    {
+      "es": "kiwi",
+      "palabra": "kiwi",
+      "tema": "comida"
+    },
+    {
+      "es": "fruta",
+      "palabra": "fruit",
+      "tema": "comida"
+    },
+    {
+      "es": "sándwich",
+      "palabra": "sandwich",
+      "tema": "comida"
+    },
+    {
+      "es": "tortilla francesa",
+      "palabra": "omelette",
+      "tema": "comida"
+    },
+    {
+      "es": "carne",
+      "palabra": "meat",
+      "tema": "comida"
+    },
+    {
+      "es": "jamón",
+      "palabra": "ham",
+      "tema": "comida"
+    },
+    {
+      "es": "panadería",
+      "palabra": "bakery",
+      "tema": "lugares"
+    },
+    {
+      "es": "museo",
+      "palabra": "museum",
+      "tema": "lugares"
+    },
+    {
+      "es": "aeropuerto",
+      "palabra": "airport",
+      "tema": "lugares"
+    },
+    {
+      "es": "puerto",
+      "palabra": "harbour",
+      "tema": "lugares"
+    },
+    {
+      "es": "mercado",
+      "palabra": "market",
+      "tema": "lugares"
+    },
+    {
+      "es": "teatro",
+      "palabra": "theatre",
+      "tema": "lugares"
+    },
+    {
+      "es": "pueblo",
+      "palabra": "village",
+      "tema": "lugares"
+    },
+    {
+      "es": "ciudad",
+      "palabra": "city",
+      "tema": "lugares"
+    },
+    {
+      "es": "plaza",
+      "palabra": "town square",
+      "tema": "lugares"
+    },
+    {
+      "es": "calle",
+      "palabra": "street",
+      "tema": "lugares"
+    },
+    {
+      "es": "camino",
+      "palabra": "path",
+      "tema": "lugares"
+    },
+    {
+      "es": "puente",
+      "palabra": "bridge",
+      "tema": "lugares"
+    },
+    {
+      "es": "piscina",
+      "palabra": "swimming pool",
+      "tema": "lugares"
+    },
+    {
+      "es": "jardín",
+      "palabra": "garden",
+      "tema": "lugares"
+    },
+    {
+      "es": "isla",
+      "palabra": "island",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "lago",
+      "palabra": "lake",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "ola",
+      "palabra": "wave",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "arena",
+      "palabra": "sand",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "cueva",
+      "palabra": "cave",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "valle",
+      "palabra": "valley",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "volcán",
+      "palabra": "volcano",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "cascada",
+      "palabra": "waterfall",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "nube de tormenta",
+      "palabra": "storm cloud",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "tormenta",
+      "palabra": "storm",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "niebla",
+      "palabra": "fog",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "hielo",
+      "palabra": "ice",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "arcoíris",
+      "palabra": "rainbow",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "trueno",
+      "palabra": "thunder",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "rayo",
+      "palabra": "lightning",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "semilla",
+      "palabra": "seed",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "raíz",
+      "palabra": "root",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "tronco de árbol",
+      "palabra": "tree trunk",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "pino",
+      "palabra": "pine tree",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "roble",
+      "palabra": "oak",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "girasol",
+      "palabra": "sunflower",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "bosque de pinos",
+      "palabra": "pine forest",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "jardinería",
+      "palabra": "gardening",
+      "tema": "naturaleza"
+    },
+    {
+      "es": "comprar",
+      "palabra": "buy",
+      "tema": "acciones"
+    },
+    {
+      "es": "vender",
+      "palabra": "sell",
+      "tema": "acciones"
+    },
+    {
+      "es": "pagar",
+      "palabra": "pay",
+      "tema": "acciones"
+    },
+    {
+      "es": "traer",
+      "palabra": "bring",
+      "tema": "acciones"
+    },
+    {
+      "es": "llevar",
+      "palabra": "carry",
+      "tema": "acciones"
+    },
+    {
+      "es": "poner",
+      "palabra": "put",
+      "tema": "acciones"
+    },
+    {
+      "es": "quitar",
+      "palabra": "remove",
+      "tema": "acciones"
+    },
+    {
+      "es": "guardar",
+      "palabra": "put away",
+      "tema": "acciones"
+    },
+    {
+      "es": "caer",
+      "palabra": "fall",
+      "tema": "acciones"
+    },
+    {
+      "es": "empujar",
+      "palabra": "push",
+      "tema": "acciones"
+    },
+    {
+      "es": "subir",
+      "palabra": "go up",
+      "tema": "acciones"
+    },
+    {
+      "es": "bajar",
+      "palabra": "go down",
+      "tema": "acciones"
+    },
+    {
+      "es": "girar",
+      "palabra": "turn",
+      "tema": "acciones"
+    },
+    {
+      "es": "parar",
+      "palabra": "stop",
+      "tema": "acciones"
+    },
+    {
+      "es": "esconder",
+      "palabra": "hide",
+      "tema": "acciones"
+    },
+    {
+      "es": "preguntar",
+      "palabra": "ask",
+      "tema": "acciones"
+    },
+    {
+      "es": "responder",
+      "palabra": "answer",
+      "tema": "acciones"
+    },
+    {
+      "es": "mirar",
+      "palabra": "look",
+      "tema": "acciones"
+    },
+    {
+      "es": "tocar con la mano",
+      "palabra": "touch",
+      "tema": "acciones"
+    },
+    {
+      "es": "oler",
+      "palabra": "smell",
+      "tema": "acciones"
+    },
+    {
+      "es": "probar comida",
+      "palabra": "taste",
+      "tema": "acciones"
+    },
+    {
+      "es": "llorar",
+      "palabra": "cry",
+      "tema": "acciones"
+    },
+    {
+      "es": "aplaudir",
+      "palabra": "clap",
+      "tema": "acciones"
+    },
+    {
+      "es": "saludar",
+      "palabra": "greet",
+      "tema": "acciones"
+    },
+    {
+      "es": "abrazar",
+      "palabra": "hug",
+      "tema": "acciones"
+    },
+    {
+      "es": "besar",
+      "palabra": "kiss",
+      "tema": "acciones"
+    },
+    {
+      "es": "invitar",
+      "palabra": "invite",
+      "tema": "acciones"
+    },
+    {
+      "es": "visitar",
+      "palabra": "visit",
+      "tema": "acciones"
+    },
+    {
+      "es": "esperar a alguien",
+      "palabra": "wait",
+      "tema": "acciones"
+    },
+    {
+      "es": "empezar",
+      "palabra": "start",
+      "tema": "acciones"
+    },
+    {
+      "es": "terminar",
+      "palabra": "finish",
+      "tema": "acciones"
+    },
+    {
+      "es": "bonito",
+      "palabra": "pretty",
+      "tema": "cualidades"
+    },
+    {
+      "es": "feo",
+      "palabra": "ugly",
+      "tema": "cualidades"
+    },
+    {
+      "es": "ancho",
+      "palabra": "wide",
+      "tema": "cualidades"
+    },
+    {
+      "es": "estrecho",
+      "palabra": "narrow",
+      "tema": "cualidades"
+    },
+    {
+      "es": "dulce",
+      "palabra": "sweet",
+      "tema": "cualidades"
+    },
+    {
+      "es": "salado",
+      "palabra": "salty",
+      "tema": "cualidades"
+    },
+    {
+      "es": "amargo",
+      "palabra": "bitter",
+      "tema": "cualidades"
+    },
+    {
+      "es": "ácido de sabor",
+      "palabra": "sour",
+      "tema": "cualidades"
+    },
+    {
+      "es": "oscuro",
+      "palabra": "dark",
+      "tema": "cualidades"
+    },
+    {
+      "es": "pálido",
+      "palabra": "pale",
+      "tema": "cualidades"
+    },
+    {
+      "es": "valiente",
+      "palabra": "brave",
+      "tema": "cualidades"
+    },
+    {
+      "es": "amable",
+      "palabra": "kind",
+      "tema": "cualidades"
+    },
+    {
+      "es": "divertido",
+      "palabra": "fun",
+      "tema": "cualidades"
+    },
+    {
+      "es": "curioso",
+      "palabra": "curious",
+      "tema": "cualidades"
+    },
+    {
+      "es": "tímido",
+      "palabra": "shy",
+      "tema": "cualidades"
+    },
+    {
+      "es": "tranquilo",
+      "palabra": "calm",
+      "tema": "cualidades"
+    },
+    {
+      "es": "lunes",
+      "palabra": "Monday",
+      "tema": "calendario"
+    },
+    {
+      "es": "martes",
+      "palabra": "Tuesday",
+      "tema": "calendario"
+    },
+    {
+      "es": "miércoles",
+      "palabra": "Wednesday",
+      "tema": "calendario"
+    },
+    {
+      "es": "jueves",
+      "palabra": "Thursday",
+      "tema": "calendario"
+    },
+    {
+      "es": "viernes",
+      "palabra": "Friday",
+      "tema": "calendario"
+    },
+    {
+      "es": "sábado",
+      "palabra": "Saturday",
+      "tema": "calendario"
+    },
+    {
+      "es": "domingo",
+      "palabra": "Sunday",
+      "tema": "calendario"
+    },
+    {
+      "es": "fin de semana",
+      "palabra": "weekend",
+      "tema": "calendario"
+    },
+    {
+      "es": "enero",
+      "palabra": "January",
+      "tema": "calendario"
+    },
+    {
+      "es": "febrero",
+      "palabra": "February",
+      "tema": "calendario"
+    },
+    {
+      "es": "marzo",
+      "palabra": "March",
+      "tema": "calendario"
+    },
+    {
+      "es": "abril",
+      "palabra": "April",
+      "tema": "calendario"
+    },
+    {
+      "es": "mayo",
+      "palabra": "May",
+      "tema": "calendario"
+    },
+    {
+      "es": "junio",
+      "palabra": "June",
+      "tema": "calendario"
+    },
+    {
+      "es": "julio",
+      "palabra": "July",
+      "tema": "calendario"
+    },
+    {
+      "es": "agosto",
+      "palabra": "August",
+      "tema": "calendario"
+    },
+    {
+      "es": "septiembre",
+      "palabra": "September",
+      "tema": "calendario"
+    },
+    {
+      "es": "octubre",
+      "palabra": "October",
+      "tema": "calendario"
+    },
+    {
+      "es": "noviembre",
+      "palabra": "November",
+      "tema": "calendario"
+    },
+    {
+      "es": "diciembre",
+      "palabra": "December",
+      "tema": "calendario"
+    },
+    {
+      "es": "primavera",
+      "palabra": "spring",
+      "tema": "calendario"
+    },
+    {
+      "es": "verano",
+      "palabra": "summer",
+      "tema": "calendario"
+    },
+    {
+      "es": "otoño",
+      "palabra": "autumn",
+      "tema": "calendario"
+    },
+    {
+      "es": "invierno",
+      "palabra": "winter",
+      "tema": "calendario"
+    },
+    {
+      "es": "día",
+      "palabra": "day",
+      "tema": "calendario"
+    },
+    {
+      "es": "noche",
+      "palabra": "night",
+      "tema": "calendario"
+    },
+    {
+      "es": "semana",
+      "palabra": "week",
+      "tema": "calendario"
+    },
+    {
+      "es": "mes",
+      "palabra": "month",
+      "tema": "calendario"
+    },
+    {
+      "es": "año",
+      "palabra": "year",
+      "tema": "calendario"
+    },
+    {
+      "es": "ayer",
+      "palabra": "yesterday",
+      "tema": "calendario"
+    },
+    {
+      "es": "hoy",
+      "palabra": "today",
+      "tema": "calendario"
+    },
+    {
+      "es": "mañana (día siguiente)",
+      "palabra": "tomorrow",
+      "tema": "calendario"
     }
   ]
 }

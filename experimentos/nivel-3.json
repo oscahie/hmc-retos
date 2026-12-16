@@ -1,0 +1,151 @@
+{
+  "nivel": 3,
+  "nombre": "Piensa como un científico",
+  "edad": "8-10",
+  "preguntas": [
+    {
+      "pregunta": "Quieres saber si una semilla germina antes con calor. ¿Qué debes cambiar entre dos grupos de semillas iguales?",
+      "correcta": "La temperatura",
+      "incorrectas": [
+        "El agua y la luz",
+        "El tipo de semilla"
+      ],
+      "explicacion": "Si solo cambias la temperatura podrás comparar su efecto."
+    },
+    {
+      "pregunta": "Un barquito de plastilina flota. Si aplastas la misma plastilina hasta hacer una bola maciza, ¿por qué puede hundirse?",
+      "correcta": "Desplaza menos agua",
+      "incorrectas": [
+        "Pesa mucho más",
+        "Pierde su masa"
+      ],
+      "explicacion": "La forma hueca permite apartar más agua antes de quedar sumergido."
+    },
+    {
+      "pregunta": "¿Qué pasaría con el sonido de una campanilla si entre ella y tú solo hubiera vacío, sin nada que transmita la vibración?",
+      "correcta": "No llegaría",
+      "incorrectas": [
+        "Llegaría más fuerte",
+        "Sería más agudo"
+      ],
+      "explicacion": "El sonido necesita materia que transmita la vibración."
+    },
+    {
+      "pregunta": "Dos espejos planos se miran de frente con un objeto entre ellos. ¿Por qué ves muchas copias?",
+      "correcta": "Reflejan otros reflejos",
+      "incorrectas": [
+        "El objeto se divide",
+        "La luz se detiene"
+      ],
+      "explicacion": "Cada espejo devuelve también la imagen que le llega del otro."
+    },
+    {
+      "pregunta": "Si desapareciera la atmósfera de la Tierra, ¿de qué color se vería el cielo de día lejos del Sol?",
+      "correcta": "Negro",
+      "incorrectas": [
+        "Verde",
+        "Azul más intenso"
+      ],
+      "explicacion": "Sin aire no habría moléculas que repartieran la luz azul por el cielo."
+    },
+    {
+      "pregunta": "Una botella cerrada tiene aire y un globo flexible ajustado a su boca. Si el aire interior se calienta bastante, ¿qué tiende a hacer el globo?",
+      "correcta": "Hincharse",
+      "incorrectas": [
+        "Encogerse",
+        "Llenarse de agua"
+      ],
+      "explicacion": "Al calentarse, el aire puede expandirse y ocupar parte del globo."
+    },
+    {
+      "pregunta": "Dos macetas iguales reciben la misma agua. Una planta solo recibe luz de un lado. ¿Hacia dónde suele crecer el tallo?",
+      "correcta": "Hacia la luz",
+      "incorrectas": [
+        "Siempre al norte",
+        "Hacia la raíz"
+      ],
+      "explicacion": "Muchos tallos se curvan para captar más luz."
+    },
+    {
+      "pregunta": "Si una bici recorriera la misma distancia en la mitad de tiempo, ¿cómo sería su velocidad media?",
+      "correcta": "El doble",
+      "incorrectas": [
+        "La mitad",
+        "La misma"
+      ],
+      "explicacion": "Al dividir la misma distancia entre la mitad de tiempo, el resultado se duplica."
+    },
+    {
+      "pregunta": "Pones hielo flotando en agua dulce hasta el borde de un vaso. Al fundirse todo sin cambiar la temperatura del agua, ¿qué pasa con el nivel?",
+      "correcta": "Se mantiene",
+      "incorrectas": [
+        "Sube mucho",
+        "Baja a la mitad"
+      ],
+      "explicacion": "El hielo flotante ya apartaba el volumen de agua que dará al fundirse."
+    },
+    {
+      "pregunta": "Si dejas un plato de agua salada hasta que toda el agua se evapore, ¿qué quedará?",
+      "correcta": "Cristales de sal",
+      "incorrectas": [
+        "Solo agua dulce",
+        "Nada en el plato"
+      ],
+      "explicacion": "La sal no se evapora con el agua en estas condiciones."
+    },
+    {
+      "pregunta": "Una rueda da una vuelta completa sin resbalar. Si duplicas su diámetro, ¿qué distancia avanzará en una vuelta?",
+      "correcta": "El doble",
+      "incorrectas": [
+        "La mitad",
+        "La misma"
+      ],
+      "explicacion": "El contorno de la rueda también se duplica."
+    },
+    {
+      "pregunta": "Si mezclas dos líquidos que no se disuelven entre sí, como aceite y agua, y dejas reposar, ¿por qué queda arriba el aceite de cocina?",
+      "correcta": "Es menos denso",
+      "incorrectas": [
+        "Es más frío",
+        "Tiene más color"
+      ],
+      "explicacion": "Un mismo volumen de aceite de cocina pesa menos que el de agua."
+    },
+    {
+      "pregunta": "Si hicieras sonar un tambor con más fuerza sin cambiar la tensión de la piel, ¿qué notarías principalmente?",
+      "correcta": "Mayor volumen",
+      "incorrectas": [
+        "Una nota mucho más grave",
+        "Una nota mucho más aguda"
+      ],
+      "explicacion": "La piel vibra con más amplitud y el sonido se oye más fuerte."
+    },
+    {
+      "pregunta": "Dos vasos tienen igual cantidad de agua. Uno es ancho y otro estrecho, ambos con paredes rectas. ¿Dónde llega más arriba el agua?",
+      "correcta": "En el estrecho",
+      "incorrectas": [
+        "En el ancho",
+        "A la misma altura"
+      ],
+      "explicacion": "Con menos espacio en la base, la misma cantidad necesita más altura."
+    },
+    {
+      "pregunta": "Si un patinador que gira junta los brazos, ¿cómo suele cambiar su giro?",
+      "correcta": "Se acelera",
+      "incorrectas": [
+        "Se para",
+        "Cambia de sentido"
+      ],
+      "explicacion": "Al acercar la masa al eje de giro aumenta la velocidad de rotación."
+    },
+    {
+      "pregunta": "Has probado un avión de papel una sola vez. ¿Cómo averiguas si de verdad vuela más lejos que otro modelo?",
+      "correcta": "Repetir lanzamientos iguales",
+      "incorrectas": [
+        "Cambiar también el viento",
+        "Usar otro tipo de papel"
+      ],
+      "explicacion": "Repetir en las mismas condiciones ayuda a separar el efecto del diseño del azar."
+    }
+  ]
+}

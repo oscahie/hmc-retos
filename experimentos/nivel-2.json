@@ -1,0 +1,151 @@
+{
+  "nivel": 2,
+  "nombre": "Cambia una cosa",
+  "edad": "6-8",
+  "preguntas": [
+    {
+      "pregunta": "Tienes dos cubitos iguales en platos. Uno está al sol y otro a la sombra en un día cálido. ¿Cuál suele fundirse antes?",
+      "correcta": "El del sol",
+      "incorrectas": [
+        "El de sombra",
+        "Ninguno"
+      ],
+      "explicacion": "El que recibe luz directa suele calentarse más."
+    },
+    {
+      "pregunta": "¿Qué pasaría si remueves una cucharadita de azúcar en un vaso grande de agua hasta que no se vea?",
+      "correcta": "Sigue disuelta",
+      "incorrectas": [
+        "Se vuelve aire",
+        "Se vuelve sal"
+      ],
+      "explicacion": "Aunque no veas los granos, el azúcar sigue en el agua."
+    },
+    {
+      "pregunta": "Si pones un coche de juguete a rodar igual de rápido sobre baldosa y alfombra gruesa, ¿dónde suele avanzar más?",
+      "correcta": "En baldosa",
+      "incorrectas": [
+        "En alfombra",
+        "Igual en ambas"
+      ],
+      "explicacion": "La alfombra frena más las ruedas."
+    },
+    {
+      "pregunta": "Con la linterna y la pared quietas, acercas un muñeco a la linterna. ¿Cómo cambia su sombra en la pared?",
+      "correcta": "Se agranda",
+      "incorrectas": [
+        "Se encoge",
+        "Se ilumina"
+      ],
+      "explicacion": "Cerca de la luz el muñeco bloquea un abanico más amplio de rayos."
+    },
+    {
+      "pregunta": "Si colocas una cuchara de metal en una taza de leche templada, ¿qué le pasa al mango al cabo de un rato si estaba frío?",
+      "correcta": "Se calienta",
+      "incorrectas": [
+        "Se congela",
+        "Se derrite"
+      ],
+      "explicacion": "El metal conduce el calor hasta el mango."
+    },
+    {
+      "pregunta": "Si sueltas a la vez dos hojas iguales desde una ventana imaginaria, una hecha bola y otra plana, ¿cuál suele llegar antes al suelo?",
+      "correcta": "La bola",
+      "incorrectas": [
+        "La plana",
+        "Se quedan arriba"
+      ],
+      "explicacion": "El aire frena más la hoja extendida."
+    },
+    {
+      "pregunta": "Si tapas los agujeros de un colador con una bolsa impermeable, ¿qué pasará con el agua que echas dentro?",
+      "correcta": "Se quedará dentro",
+      "incorrectas": [
+        "Pasará igual",
+        "Se hará hielo"
+      ],
+      "explicacion": "La bolsa cierra los caminos por donde escapaba el agua."
+    },
+    {
+      "pregunta": "Si conectaras una bombilla a una pila con un circuito que tiene un cable interrumpido, ¿qué verías?",
+      "correcta": "Bombilla apagada",
+      "incorrectas": [
+        "Más brillo",
+        "Luz de colores"
+      ],
+      "explicacion": "Para que circule la corriente el camino debe estar cerrado."
+    },
+    {
+      "pregunta": "Si mezclas arena y agua y esperas sin agitar, ¿dónde acaba la mayor parte de la arena?",
+      "correcta": "En el fondo",
+      "incorrectas": [
+        "En el aire",
+        "Arriba del todo"
+      ],
+      "explicacion": "Los granos de arena se hunden y se acumulan abajo."
+    },
+    {
+      "pregunta": "Un vaso está boca abajo con aire dentro. Lo hundes recto en agua. ¿Qué impide que se llene por completo?",
+      "correcta": "El aire atrapado",
+      "incorrectas": [
+        "El color",
+        "La luz"
+      ],
+      "explicacion": "El aire ocupa espacio aunque no lo veas."
+    },
+    {
+      "pregunta": "Si colocas una gota de tinta azul en agua sin remover, ¿qué ocurre poco a poco?",
+      "correcta": "Se extiende",
+      "incorrectas": [
+        "Se vuelve sólida",
+        "Se convierte en luz"
+      ],
+      "explicacion": "Las partículas de tinta se van mezclando con el agua."
+    },
+    {
+      "pregunta": "¿Qué pasa si separas más y más un imán de un clip de hierro que está atrayendo?",
+      "correcta": "Atrae menos",
+      "incorrectas": [
+        "Atrae más",
+        "Nada cambia"
+      ],
+      "explicacion": "La atracción del imán se debilita con la distancia."
+    },
+    {
+      "pregunta": "Si apagas la única lámpara de una habitación sin ventanas, ¿qué pasa con los colores de los juguetes?",
+      "correcta": "No los ves",
+      "incorrectas": [
+        "Cambian a rojo",
+        "Brillan más"
+      ],
+      "explicacion": "Necesitas luz que llegue de los juguetes a tus ojos."
+    },
+    {
+      "pregunta": "Si estiras más la misma cuerda de una guitarra al afinarla, ¿cómo cambia su sonido al tocarla?",
+      "correcta": "Más agudo",
+      "incorrectas": [
+        "Más grave",
+        "Sin sonido"
+      ],
+      "explicacion": "Con más tensión la cuerda vibra más deprisa."
+    },
+    {
+      "pregunta": "Si pintas con acuarela y añades más agua limpia a la misma cantidad de pintura, ¿cómo queda la pincelada sobre papel blanco?",
+      "correcta": "Más clara",
+      "incorrectas": [
+        "Más oscura",
+        "Más espesa"
+      ],
+      "explicacion": "En cada gota hay menos pigmento."
+    },
+    {
+      "pregunta": "Dos toallas iguales están igual de mojadas. Cuelgas una extendida y dejas otra doblada al lado. ¿Cuál suele secarse antes?",
+      "correcta": "La extendida",
+      "incorrectas": [
+        "La doblada",
+        "Ninguna"
+      ],
+      "explicacion": "Más superficie en contacto con el aire facilita que el agua se evapore."
+    }
+  ]
+}
