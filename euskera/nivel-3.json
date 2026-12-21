@@ -1,1271 +1,929 @@
 {
   "nivel": 3,
-  "nombre": "Frases y rutinas",
+  "nombre": "Acciones y cómo son las cosas",
   "edad": "6-8",
   "palabras": [
     {
-      "es": "lunes",
-      "palabra": "astelehena",
-      "tema": "calendario"
+      "es": "bosque",
+      "palabra": "baso",
+      "tema": "naturaleza"
     },
     {
-      "es": "martes",
-      "palabra": "asteartea",
-      "tema": "calendario"
+      "es": "sol",
+      "palabra": "eguzki",
+      "tema": "naturaleza"
     },
     {
-      "es": "miércoles",
-      "palabra": "asteazkena",
-      "tema": "calendario"
+      "es": "luna",
+      "palabra": "ilargi",
+      "tema": "naturaleza"
     },
     {
-      "es": "jueves",
-      "palabra": "osteguna",
-      "tema": "calendario"
+      "es": "estrella",
+      "palabra": "izar",
+      "tema": "naturaleza"
     },
     {
-      "es": "viernes",
-      "palabra": "ostirala",
-      "tema": "calendario"
+      "es": "nube",
+      "palabra": "hodei",
+      "tema": "naturaleza"
     },
     {
-      "es": "sábado",
-      "palabra": "larunbata",
-      "tema": "calendario"
+      "es": "nieve",
+      "palabra": "elur",
+      "tema": "naturaleza"
     },
     {
-      "es": "domingo",
-      "palabra": "igandea",
-      "tema": "calendario"
+      "es": "viento",
+      "palabra": "haize",
+      "tema": "naturaleza"
     },
     {
-      "es": "fin de semana",
-      "palabra": "asteburua",
-      "tema": "calendario"
+      "es": "flor",
+      "palabra": "lore",
+      "tema": "naturaleza"
     },
     {
-      "es": "enero",
-      "palabra": "urtarrila",
-      "tema": "calendario"
+      "es": "árbol",
+      "palabra": "zuhaitz",
+      "tema": "naturaleza"
     },
     {
-      "es": "febrero",
-      "palabra": "otsaila",
-      "tema": "calendario"
+      "es": "hoja de árbol",
+      "palabra": "hosto",
+      "tema": "naturaleza",
+      "nota": "partes de un árbol"
     },
     {
-      "es": "marzo",
-      "palabra": "martxoa",
-      "tema": "calendario"
+      "es": "piedra",
+      "palabra": "harri",
+      "tema": "naturaleza"
     },
     {
-      "es": "abril",
-      "palabra": "apirila",
-      "tema": "calendario"
+      "es": "isla",
+      "palabra": "uharte",
+      "tema": "naturaleza"
     },
     {
-      "es": "mayo",
-      "palabra": "maiatza",
-      "tema": "calendario"
+      "es": "lago",
+      "palabra": "laku",
+      "tema": "naturaleza"
     },
     {
-      "es": "junio",
-      "palabra": "ekaina",
-      "tema": "calendario"
+      "es": "ola",
+      "palabra": "olatu",
+      "tema": "naturaleza"
     },
     {
-      "es": "julio",
-      "palabra": "uztaila",
-      "tema": "calendario"
+      "es": "arena",
+      "palabra": "harea",
+      "tema": "naturaleza"
     },
     {
-      "es": "agosto",
-      "palabra": "abuztua",
-      "tema": "calendario"
+      "es": "cueva",
+      "palabra": "koba",
+      "tema": "naturaleza"
     },
     {
-      "es": "septiembre",
-      "palabra": "iraila",
-      "tema": "calendario"
+      "es": "valle",
+      "palabra": "haran",
+      "tema": "naturaleza"
     },
     {
-      "es": "octubre",
-      "palabra": "urria",
-      "tema": "calendario"
+      "es": "volcán",
+      "palabra": "sumendi",
+      "tema": "naturaleza"
     },
     {
-      "es": "noviembre",
-      "palabra": "azaroa",
-      "tema": "calendario"
+      "es": "cascada",
+      "palabra": "ur-jauzi",
+      "tema": "naturaleza"
     },
     {
-      "es": "diciembre",
-      "palabra": "abendua",
-      "tema": "calendario"
+      "es": "cielo",
+      "palabra": "zeru",
+      "tema": "naturaleza"
     },
     {
-      "es": "primavera",
-      "palabra": "udaberria",
-      "tema": "calendario"
+      "es": "hierba",
+      "palabra": "belar",
+      "tema": "naturaleza"
     },
     {
-      "es": "verano",
-      "palabra": "uda",
-      "tema": "calendario"
+      "es": "tormenta",
+      "palabra": "ekaitz",
+      "tema": "naturaleza"
     },
     {
-      "es": "otoño",
-      "palabra": "udazkena",
-      "tema": "calendario"
+      "es": "niebla",
+      "palabra": "laino",
+      "tema": "naturaleza"
     },
     {
-      "es": "invierno",
-      "palabra": "negua",
-      "tema": "calendario"
+      "es": "hielo",
+      "palabra": "izotz",
+      "tema": "naturaleza"
     },
     {
-      "es": "aquí",
-      "palabra": "hemen",
-      "tema": "dónde está algo"
+      "es": "arcoíris",
+      "palabra": "ostadar",
+      "tema": "naturaleza"
     },
     {
-      "es": "allí",
-      "palabra": "han",
-      "tema": "dónde está algo"
+      "es": "trueno",
+      "palabra": "trumoi",
+      "tema": "naturaleza"
     },
     {
-      "es": "arriba",
-      "palabra": "goian",
-      "tema": "dónde está algo"
+      "es": "rayo",
+      "palabra": "tximista",
+      "tema": "naturaleza"
     },
     {
-      "es": "abajo",
-      "palabra": "behean",
-      "tema": "dónde está algo"
+      "es": "semilla",
+      "palabra": "hazi",
+      "tema": "naturaleza"
     },
     {
-      "es": "dentro",
-      "palabra": "barruan",
-      "tema": "dónde está algo"
+      "es": "raíz",
+      "palabra": "sustrai",
+      "tema": "naturaleza"
     },
     {
-      "es": "fuera",
-      "palabra": "kanpoan",
-      "tema": "dónde está algo"
+      "es": "tronco de árbol",
+      "palabra": "enbor",
+      "tema": "naturaleza"
     },
     {
-      "es": "delante",
-      "palabra": "aurrean",
-      "tema": "dónde está algo"
+      "es": "pino",
+      "palabra": "pinu",
+      "tema": "naturaleza"
     },
     {
-      "es": "detrás",
-      "palabra": "atzean",
-      "tema": "dónde está algo"
+      "es": "roble",
+      "palabra": "haritz",
+      "tema": "naturaleza"
     },
     {
-      "es": "a la derecha",
-      "palabra": "eskuinean",
-      "tema": "dónde está algo"
+      "es": "girasol",
+      "palabra": "ekilore",
+      "tema": "naturaleza"
     },
     {
-      "es": "a la izquierda",
-      "palabra": "ezkerrean",
-      "tema": "dónde está algo"
+      "es": "bosque de pinos",
+      "palabra": "pinudi",
+      "tema": "naturaleza"
     },
     {
-      "es": "contento",
-      "palabra": "pozik",
-      "tema": "cómo nos sentimos"
+      "es": "jardinería",
+      "palabra": "lorezaintza",
+      "tema": "naturaleza"
     },
     {
-      "es": "triste",
-      "palabra": "triste",
-      "tema": "cómo nos sentimos"
+      "es": "escuela",
+      "palabra": "eskola",
+      "tema": "lugares"
     },
     {
-      "es": "cansado",
-      "palabra": "nekatuta",
-      "tema": "cómo nos sentimos"
+      "es": "parque",
+      "palabra": "parke",
+      "tema": "lugares"
     },
     {
-      "es": "hambre",
-      "palabra": "gose",
-      "tema": "cómo nos sentimos"
+      "es": "tienda",
+      "palabra": "denda",
+      "tema": "lugares"
     },
     {
-      "es": "sed",
-      "palabra": "egarri",
-      "tema": "cómo nos sentimos"
+      "es": "calle",
+      "palabra": "kale",
+      "tema": "lugares"
     },
     {
-      "es": "tímido",
-      "palabra": "lotsati",
-      "tema": "cómo nos sentimos"
+      "es": "plaza",
+      "palabra": "plaza",
+      "tema": "lugares"
     },
     {
-      "es": "ganar",
-      "palabra": "irabazi",
-      "tema": "acciones"
+      "es": "playa",
+      "palabra": "hondartza",
+      "tema": "lugares"
     },
     {
-      "es": "perder",
-      "palabra": "galdu",
-      "tema": "acciones"
+      "es": "montaña",
+      "palabra": "mendi",
+      "tema": "lugares"
     },
     {
-      "es": "elegir",
-      "palabra": "hautatu",
-      "tema": "acciones"
+      "es": "río",
+      "palabra": "ibai",
+      "tema": "lugares"
     },
     {
-      "es": "abrir",
-      "palabra": "ireki",
-      "tema": "acciones"
+      "es": "mar",
+      "palabra": "itsaso",
+      "tema": "lugares"
     },
     {
-      "es": "cerrar",
-      "palabra": "itxi",
-      "tema": "acciones"
+      "es": "panadería",
+      "palabra": "okindegi",
+      "tema": "lugares"
     },
     {
-      "es": "coger",
-      "palabra": "hartu",
-      "tema": "acciones"
+      "es": "museo",
+      "palabra": "museo",
+      "tema": "lugares"
     },
     {
-      "es": "dar",
-      "palabra": "eman",
-      "tema": "acciones"
+      "es": "aeropuerto",
+      "palabra": "aireportu",
+      "tema": "lugares"
     },
     {
-      "es": "limpiar",
-      "palabra": "garbitu",
-      "tema": "acciones"
+      "es": "puerto",
+      "palabra": "portu",
+      "tema": "lugares"
     },
     {
-      "es": "preparar",
-      "palabra": "prestatu",
-      "tema": "acciones"
+      "es": "mercado",
+      "palabra": "azoka",
+      "tema": "lugares"
     },
     {
-      "es": "aprender",
-      "palabra": "ikasi",
-      "tema": "acciones"
+      "es": "teatro",
+      "palabra": "antzoki",
+      "tema": "lugares"
     },
     {
-      "es": "baño",
-      "palabra": "komun",
-      "tema": "lugares y transportes",
-      "nota": "una habitación de casa"
+      "es": "pueblo",
+      "palabra": "herri",
+      "tema": "lugares"
     },
     {
-      "es": "cocina",
-      "palabra": "sukalde",
-      "tema": "lugares y transportes"
+      "es": "ciudad",
+      "palabra": "hiri",
+      "tema": "lugares"
     },
     {
-      "es": "dormitorio",
-      "palabra": "logela",
-      "tema": "lugares y transportes"
+      "es": "granja",
+      "palabra": "baserri",
+      "tema": "lugares"
     },
     {
-      "es": "salón",
-      "palabra": "egongela",
-      "tema": "lugares y transportes"
+      "es": "hospital",
+      "palabra": "ospitale",
+      "tema": "lugares"
     },
     {
-      "es": "jardín",
-      "palabra": "lorategi",
-      "tema": "lugares y transportes"
+      "es": "cine",
+      "palabra": "zinema",
+      "tema": "lugares"
     },
     {
-      "es": "camino",
-      "palabra": "bide",
-      "tema": "lugares y transportes"
+      "es": "zoológico",
+      "palabra": "zoo",
+      "tema": "lugares"
     },
     {
-      "es": "puente",
-      "palabra": "zubi",
-      "tema": "lugares y transportes"
+      "es": "helado",
+      "palabra": "izozki",
+      "tema": "comida"
     },
     {
-      "es": "piscina",
-      "palabra": "igerileku",
-      "tema": "lugares y transportes"
+      "es": "sopa",
+      "palabra": "zopa",
+      "tema": "comida"
     },
     {
-      "es": "biblioteca",
-      "palabra": "liburutegi",
-      "tema": "lugares y transportes"
+      "es": "zumo",
+      "palabra": "zuku",
+      "tema": "comida"
     },
     {
-      "es": "autobús",
-      "palabra": "autobus",
-      "tema": "lugares y transportes"
+      "es": "guisante",
+      "palabra": "ilar",
+      "tema": "comida"
     },
     {
-      "es": "¡Hola!",
-      "palabra": "Kaixo!",
-      "tema": "saludos y cortesía"
+      "es": "nuez",
+      "palabra": "intxaur",
+      "tema": "comida"
     },
     {
-      "es": "¡Adiós!",
-      "palabra": "Agur!",
-      "tema": "saludos y cortesía"
+      "es": "avellana",
+      "palabra": "hur",
+      "tema": "comida"
     },
     {
-      "es": "¡Buenos días!",
-      "palabra": "Egun on!",
-      "tema": "saludos y cortesía"
+      "es": "castaña",
+      "palabra": "gaztaina",
+      "tema": "comida"
     },
     {
-      "es": "¡Buenas tardes!",
-      "palabra": "Arratsalde on!",
-      "tema": "saludos y cortesía"
+      "es": "almendra",
+      "palabra": "almendra",
+      "tema": "comida"
     },
     {
-      "es": "¡Buenas noches!",
-      "palabra": "Gabon!",
-      "tema": "saludos y cortesía"
+      "es": "aceite",
+      "palabra": "olio",
+      "tema": "comida"
     },
     {
-      "es": "¡Hasta luego!",
-      "palabra": "Gero arte!",
-      "tema": "saludos y cortesía"
+      "es": "harina",
+      "palabra": "irin",
+      "tema": "comida"
     },
     {
-      "es": "¡Hasta mañana!",
-      "palabra": "Bihar arte!",
-      "tema": "saludos y cortesía"
+      "es": "mermelada",
+      "palabra": "marmelada",
+      "tema": "comida"
     },
     {
-      "es": "¡Muchas gracias!",
-      "palabra": "Eskerrik asko!",
-      "tema": "saludos y cortesía"
+      "es": "galleta",
+      "palabra": "gaileta",
+      "tema": "comida"
     },
     {
-      "es": "De nada.",
-      "palabra": "Ez horregatik.",
-      "tema": "saludos y cortesía"
+      "es": "calabaza",
+      "palabra": "kalabaza",
+      "tema": "comida"
     },
     {
-      "es": "Por favor.",
-      "palabra": "Mesedez.",
-      "tema": "saludos y cortesía"
+      "es": "maíz",
+      "palabra": "arto",
+      "tema": "comida"
     },
     {
-      "es": "Perdona.",
-      "palabra": "Barkatu.",
-      "tema": "saludos y cortesía"
+      "es": "ajo",
+      "palabra": "baratxuri",
+      "tema": "comida"
     },
     {
-      "es": "Sí.",
-      "palabra": "Bai.",
-      "tema": "saludos y cortesía"
+      "es": "pimiento",
+      "palabra": "piper",
+      "tema": "comida"
     },
     {
-      "es": "No.",
-      "palabra": "Ez.",
-      "tema": "saludos y cortesía"
+      "es": "lentejas",
+      "palabra": "dilistak",
+      "tema": "comida"
     },
     {
-      "es": "¿Qué tal?",
-      "palabra": "Zer moduz?",
-      "tema": "saludos y cortesía"
+      "es": "garbanzos",
+      "palabra": "txitxirioak",
+      "tema": "comida"
     },
     {
-      "es": "Bien.",
-      "palabra": "Ondo.",
-      "tema": "saludos y cortesía"
+      "es": "champiñón",
+      "palabra": "txanpinoi",
+      "tema": "comida"
     },
     {
-      "es": "¿Cómo te llamas?",
-      "palabra": "Nola duzu izena?",
-      "tema": "preguntas y presentaciones"
+      "es": "melón",
+      "palabra": "meloi",
+      "tema": "comida"
     },
     {
-      "es": "Mi nombre es Ana.",
-      "palabra": "Nire izena Ana da.",
-      "tema": "preguntas y presentaciones"
+      "es": "ciruela",
+      "palabra": "aran",
+      "tema": "comida"
     },
     {
-      "es": "¿Cuántos años tienes?",
-      "palabra": "Zenbat urte dituzu?",
-      "tema": "preguntas y presentaciones"
+      "es": "kiwi",
+      "palabra": "kiwi",
+      "tema": "comida"
     },
     {
-      "es": "Tengo siete años.",
-      "palabra": "Zazpi urte ditut.",
-      "tema": "preguntas y presentaciones"
+      "es": "fruta",
+      "palabra": "fruta",
+      "tema": "comida"
     },
     {
-      "es": "¿Dónde vives?",
-      "palabra": "Non bizi zara?",
-      "tema": "preguntas y presentaciones"
+      "es": "carne",
+      "palabra": "haragi",
+      "tema": "comida"
     },
     {
-      "es": "Vivo en Bilbao.",
-      "palabra": "Bilbon bizi naiz.",
-      "tema": "preguntas y presentaciones"
+      "es": "jamón",
+      "palabra": "urdaiazpiko",
+      "tema": "comida"
     },
     {
-      "es": "No entiendo.",
-      "palabra": "Ez dut ulertzen.",
-      "tema": "comunicación y peticiones"
+      "es": "día",
+      "palabra": "egun",
+      "tema": "tiempo"
     },
     {
-      "es": "Otra vez, por favor.",
-      "palabra": "Berriro, mesedez.",
-      "tema": "comunicación y peticiones"
+      "es": "noche",
+      "palabra": "gau",
+      "tema": "tiempo"
     },
     {
-      "es": "Despacio, por favor.",
-      "palabra": "Poliki, mesedez.",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "Ayuda, por favor.",
-      "palabra": "Lagundu, mesedez.",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "¿Dónde está el baño?",
-      "palabra": "Non dago komuna?",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "¿Qué es esto?",
-      "palabra": "Zer da hau?",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "Esto es un libro.",
-      "palabra": "Hau liburu bat da.",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "¿Quién eres tú?",
-      "palabra": "Nor zara zu?",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "¿Qué quieres?",
-      "palabra": "Zer nahi duzu?",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "Quiero agua.",
-      "palabra": "Ura nahi dut.",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "Me gusta.",
-      "palabra": "Gustatzen zait.",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "No me gusta.",
-      "palabra": "Ez zait gustatzen.",
-      "tema": "comunicación y peticiones"
-    },
-    {
-      "es": "Estoy en casa.",
-      "palabra": "Etxean nago.",
-      "tema": "indicaciones y despedidas"
-    },
-    {
-      "es": "¡Vamos!",
-      "palabra": "Goazen!",
-      "tema": "indicaciones y despedidas"
-    },
-    {
-      "es": "¡Ven!",
-      "palabra": "Zatoz!",
-      "tema": "indicaciones y despedidas"
-    },
-    {
-      "es": "¡Espera!",
-      "palabra": "Itxaron!",
-      "tema": "indicaciones y despedidas"
-    },
-    {
-      "es": "¡Toma!",
-      "palabra": "Tori!",
-      "tema": "indicaciones y despedidas"
-    },
-    {
-      "es": "¡Felicidades!",
-      "palabra": "Zorionak!",
-      "tema": "indicaciones y despedidas"
-    },
-    {
-      "es": "¡Pásalo bien!",
-      "palabra": "Ondo pasa!",
-      "tema": "indicaciones y despedidas"
-    },
-    {
-      "es": "yo",
-      "palabra": "ni",
-      "tema": "personas y preguntas"
-    },
-    {
-      "es": "tú",
-      "palabra": "zu",
-      "tema": "personas y preguntas"
-    },
-    {
-      "es": "él o ella",
-      "palabra": "hura",
-      "tema": "personas y preguntas",
-      "nota": "para hablar de personas"
-    },
-    {
-      "es": "nosotros",
-      "palabra": "gu",
-      "tema": "personas y preguntas"
-    },
-    {
-      "es": "vosotros",
-      "palabra": "zuek",
-      "tema": "personas y preguntas"
-    },
-    {
-      "es": "ellos o ellas",
-      "palabra": "haiek",
-      "tema": "personas y preguntas",
-      "nota": "para hablar de personas"
-    },
-    {
-      "es": "quién",
-      "palabra": "nor",
-      "tema": "personas y preguntas"
-    },
-    {
-      "es": "qué",
-      "palabra": "zer",
-      "tema": "personas y preguntas"
-    },
-    {
-      "es": "mañana (día siguiente)",
-      "palabra": "bihar",
+      "es": "mañana (parte del día)",
+      "palabra": "goiz",
       "tema": "tiempo",
-      "nota": "el día siguiente a hoy"
+      "nota": "primera parte del día"
     },
     {
-      "es": "ahora",
-      "palabra": "orain",
+      "es": "tarde (parte del día)",
+      "palabra": "arratsalde",
       "tema": "tiempo"
     },
     {
-      "es": "luego",
-      "palabra": "gero",
+      "es": "semana",
+      "palabra": "aste",
       "tema": "tiempo"
     },
     {
-      "es": "siempre",
-      "palabra": "beti",
+      "es": "mes",
+      "palabra": "hilabete",
       "tema": "tiempo"
     },
     {
-      "es": "nunca",
-      "palabra": "inoiz ez",
+      "es": "año",
+      "palabra": "urte",
       "tema": "tiempo"
     },
     {
-      "es": "mucho",
-      "palabra": "asko",
-      "tema": "cantidades"
+      "es": "hoy",
+      "palabra": "gaur",
+      "tema": "tiempo"
     },
     {
-      "es": "poco",
-      "palabra": "gutxi",
-      "tema": "cantidades"
+      "es": "ayer",
+      "palabra": "atzo",
+      "tema": "tiempo"
     },
     {
-      "es": "demasiado",
-      "palabra": "gehiegi",
-      "tema": "cantidades"
+      "es": "lluvia",
+      "palabra": "euri",
+      "tema": "tiempo"
     },
     {
-      "es": "¿Puedo salir?",
-      "palabra": "Atera naiteke?",
-      "tema": "en clase"
+      "es": "grande",
+      "palabra": "handi",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "¿Puedo entrar?",
-      "palabra": "Sar naiteke?",
-      "tema": "en clase"
+      "es": "pequeño",
+      "palabra": "txiki",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "¿Puedo sentarme aquí?",
-      "palabra": "Hemen eser naiteke?",
-      "tema": "en clase"
+      "es": "largo",
+      "palabra": "luze",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "¡Escucha la canción!",
-      "palabra": "Entzun abestia!",
-      "tema": "en clase"
+      "es": "corto",
+      "palabra": "labur",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "¡Mira!",
-      "palabra": "Begira!",
-      "tema": "en clase"
+      "es": "caliente",
+      "palabra": "bero",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "¿Has terminado?",
-      "palabra": "Amaitu duzu?",
-      "tema": "en clase"
+      "es": "frío",
+      "palabra": "hotz",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "Todavía no.",
-      "palabra": "Oraindik ez.",
-      "tema": "en clase"
+      "es": "nuevo",
+      "palabra": "berri",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "No lo sé.",
-      "palabra": "Ez dakit.",
-      "tema": "en clase"
+      "es": "viejo",
+      "palabra": "zahar",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "¿Dónde está mi mochila?",
-      "palabra": "Non dago nire motxila?",
-      "tema": "en clase"
+      "es": "limpio",
+      "palabra": "garbi",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "No tengo lápiz.",
-      "palabra": "Ez dut arkatzik.",
-      "tema": "en clase"
+      "es": "sucio",
+      "palabra": "zikin",
+      "tema": "cómo son las cosas"
     },
     {
-      "es": "Este es mi cuaderno.",
-      "palabra": "Hau nire koadernoa da.",
-      "tema": "en clase"
+      "es": "bonito",
+      "palabra": "polit",
+      "tema": "cualidades"
     },
     {
-      "es": "Tengo dos libros.",
-      "palabra": "Bi liburu ditut.",
-      "tema": "en clase"
+      "es": "feo",
+      "palabra": "itsusi",
+      "tema": "cualidades"
     },
     {
-      "es": "¿Qué pone aquí?",
-      "palabra": "Zer jartzen du hemen?",
-      "tema": "en clase"
+      "es": "ancho",
+      "palabra": "zabal",
+      "tema": "cualidades"
     },
     {
-      "es": "Escribe tu nombre.",
-      "palabra": "Idatzi zure izena.",
-      "tema": "en clase"
+      "es": "estrecho",
+      "palabra": "estu",
+      "tema": "cualidades"
     },
     {
-      "es": "¡Muy bien!",
-      "palabra": "Oso ondo!",
-      "tema": "en clase"
+      "es": "rápido",
+      "palabra": "azkar",
+      "tema": "cualidades"
     },
     {
-      "es": "Es mi turno.",
-      "palabra": "Nire txanda da.",
-      "tema": "en clase"
+      "es": "lento",
+      "palabra": "motel",
+      "tema": "cualidades"
     },
     {
-      "es": "¿Quieres jugar conmigo?",
-      "palabra": "Nirekin jolastu nahi duzu?",
-      "tema": "amigos"
+      "es": "difícil",
+      "palabra": "zail",
+      "tema": "cualidades"
     },
     {
-      "es": "¿Dónde están los demás?",
-      "palabra": "Non daude besteak?",
-      "tema": "amigos"
+      "es": "fácil",
+      "palabra": "erraz",
+      "tema": "cualidades"
     },
     {
-      "es": "¡Te toca!",
-      "palabra": "Zure txanda!",
-      "tema": "amigos"
+      "es": "duro",
+      "palabra": "gogor",
+      "tema": "cualidades"
     },
     {
-      "es": "¡He ganado!",
-      "palabra": "Irabazi dut!",
-      "tema": "amigos"
+      "es": "blando",
+      "palabra": "bigun",
+      "tema": "cualidades"
     },
     {
-      "es": "¿Quién empieza?",
-      "palabra": "Nor hasiko da?",
-      "tema": "amigos"
+      "es": "pesado",
+      "palabra": "astun",
+      "tema": "cualidades"
     },
     {
-      "es": "¡Qué divertido!",
-      "palabra": "Zein dibertigarria!",
-      "tema": "amigos"
+      "es": "ligero",
+      "palabra": "arin",
+      "tema": "cualidades"
     },
     {
-      "es": "¡Más rápido!",
-      "palabra": "Azkarrago!",
-      "tema": "amigos"
+      "es": "dulce",
+      "palabra": "gozo",
+      "tema": "cualidades"
     },
     {
-      "es": "¿Jugamos otra vez?",
-      "palabra": "Berriro jolastuko gara?",
-      "tema": "amigos"
+      "es": "salado",
+      "palabra": "gazi",
+      "tema": "cualidades"
     },
     {
-      "es": "Somos amigos.",
-      "palabra": "Lagunak gara.",
-      "tema": "amigos"
+      "es": "amargo",
+      "palabra": "mikatz",
+      "tema": "cualidades"
     },
     {
-      "es": "Te quiero.",
-      "palabra": "Maite zaitut.",
-      "tema": "amigos"
+      "es": "ácido de sabor",
+      "palabra": "garratz",
+      "tema": "cualidades"
     },
     {
-      "es": "¿Estás bien?",
-      "palabra": "Ondo zaude?",
-      "tema": "amigos"
+      "es": "oscuro",
+      "palabra": "ilun",
+      "tema": "cualidades"
     },
     {
-      "es": "Estoy muy contento.",
-      "palabra": "Oso pozik nago.",
-      "tema": "amigos"
+      "es": "valiente",
+      "palabra": "ausart",
+      "tema": "cualidades"
     },
     {
-      "es": "Estoy cansado.",
-      "palabra": "Nekatuta nago.",
-      "tema": "amigos"
+      "es": "amable",
+      "palabra": "atsegin",
+      "tema": "cualidades"
     },
     {
-      "es": "Tengo sueño.",
-      "palabra": "Logura dut.",
-      "tema": "amigos"
+      "es": "divertido",
+      "palabra": "dibertigarri",
+      "tema": "cualidades"
     },
     {
-      "es": "Necesito ayuda.",
-      "palabra": "Laguntza behar dut.",
-      "tema": "amigos"
+      "es": "tranquilo",
+      "palabra": "lasai",
+      "tema": "cualidades"
     },
     {
-      "es": "¡Qué sorpresa!",
-      "palabra": "A zer sorpresa!",
-      "tema": "amigos"
+      "es": "comer",
+      "palabra": "jan",
+      "tema": "acciones"
     },
     {
-      "es": "¡Que aproveche!",
-      "palabra": "On egin!",
-      "tema": "en la mesa"
+      "es": "beber",
+      "palabra": "edan",
+      "tema": "acciones"
     },
     {
-      "es": "Tengo sed.",
-      "palabra": "Egarri naiz.",
-      "tema": "en la mesa"
+      "es": "dormir",
+      "palabra": "lo egin",
+      "tema": "acciones"
     },
     {
-      "es": "Tengo hambre.",
-      "palabra": "Gose naiz.",
-      "tema": "en la mesa"
+      "es": "andar",
+      "palabra": "ibili",
+      "tema": "acciones"
     },
     {
-      "es": "¿Quieres más?",
-      "palabra": "Gehiago nahi duzu?",
-      "tema": "en la mesa"
+      "es": "correr",
+      "palabra": "korrika egin",
+      "tema": "acciones"
     },
     {
-      "es": "No, gracias.",
-      "palabra": "Ez, eskerrik asko.",
-      "tema": "en la mesa"
+      "es": "estar",
+      "palabra": "egon",
+      "tema": "acciones"
     },
     {
-      "es": "Un poco más, por favor.",
-      "palabra": "Pixka bat gehiago, mesedez.",
-      "tema": "en la mesa"
+      "es": "ser",
+      "palabra": "izan",
+      "tema": "acciones"
     },
     {
-      "es": "¡Qué rico!",
-      "palabra": "Zein goxoa!",
-      "tema": "en la mesa"
+      "es": "ir",
+      "palabra": "joan",
+      "tema": "acciones"
     },
     {
-      "es": "La sopa está caliente.",
-      "palabra": "Zopa bero dago.",
-      "tema": "en la mesa"
+      "es": "venir",
+      "palabra": "etorri",
+      "tema": "acciones"
     },
     {
-      "es": "¿Hay pan?",
-      "palabra": "Badago ogirik?",
-      "tema": "en la mesa"
+      "es": "ver",
+      "palabra": "ikusi",
+      "tema": "acciones"
     },
     {
-      "es": "No hay leche.",
-      "palabra": "Ez dago esnerik.",
-      "tema": "en la mesa"
+      "es": "oír",
+      "palabra": "entzun",
+      "tema": "acciones"
     },
     {
-      "es": "Me gusta la fruta.",
-      "palabra": "Fruta gustatzen zait.",
-      "tema": "en la mesa"
+      "es": "leer",
+      "palabra": "irakurri",
+      "tema": "acciones"
     },
     {
-      "es": "No me gusta el queso.",
-      "palabra": "Ez zait gazta gustatzen.",
-      "tema": "en la mesa"
+      "es": "escribir",
+      "palabra": "idatzi",
+      "tema": "acciones"
     },
     {
-      "es": "Quiero una manzana.",
-      "palabra": "Sagar bat nahi dut.",
-      "tema": "en la mesa"
+      "es": "dibujar",
+      "palabra": "marraztu",
+      "tema": "acciones"
     },
     {
-      "es": "¿Qué vamos a comer?",
-      "palabra": "Zer jango dugu?",
-      "tema": "en la mesa"
+      "es": "cantar",
+      "palabra": "abestu",
+      "tema": "acciones"
     },
     {
-      "es": "Estoy comiendo.",
-      "palabra": "Jaten ari naiz.",
-      "tema": "en la mesa"
+      "es": "nadar",
+      "palabra": "igeri egin",
+      "tema": "acciones"
     },
     {
-      "es": "Es hora de cenar.",
-      "palabra": "Afaltzeko ordua da.",
-      "tema": "en la mesa"
+      "es": "bailar",
+      "palabra": "dantza egin",
+      "tema": "acciones"
     },
     {
-      "es": "Estoy en la cocina.",
-      "palabra": "Sukaldean nago.",
-      "tema": "en casa"
+      "es": "saltar",
+      "palabra": "salto egin",
+      "tema": "acciones"
     },
     {
-      "es": "¿Quién está en casa?",
-      "palabra": "Nor dago etxean?",
-      "tema": "en casa"
+      "es": "jugar",
+      "palabra": "jolastu",
+      "tema": "acciones"
     },
     {
-      "es": "Mamá está aquí.",
-      "palabra": "Ama hemen dago.",
-      "tema": "en casa"
+      "es": "reír",
+      "palabra": "barre egin",
+      "tema": "acciones"
     },
     {
-      "es": "Papá está trabajando.",
-      "palabra": "Aita lanean ari da.",
-      "tema": "en casa"
+      "es": "sonreír",
+      "palabra": "irribarre egin",
+      "tema": "acciones"
     },
     {
-      "es": "El bebé duerme.",
-      "palabra": "Haurtxoa lo dago.",
-      "tema": "en casa"
+      "es": "contar números",
+      "palabra": "zenbatu",
+      "tema": "acciones"
     },
     {
-      "es": "Vivimos juntos.",
-      "palabra": "Elkarrekin bizi gara.",
-      "tema": "en casa"
+      "es": "ayudar",
+      "palabra": "lagundu",
+      "tema": "acciones"
     },
     {
-      "es": "Mi casa es pequeña.",
-      "palabra": "Nire etxea txikia da.",
-      "tema": "en casa"
+      "es": "hablar",
+      "palabra": "hitz egin",
+      "tema": "acciones"
     },
     {
-      "es": "¿Dónde están las llaves?",
-      "palabra": "Non daude giltzak?",
-      "tema": "en casa"
+      "es": "pintar",
+      "palabra": "margotu",
+      "tema": "acciones"
     },
     {
-      "es": "Abre la ventana.",
-      "palabra": "Ireki leihoa.",
-      "tema": "en casa"
+      "es": "pensar",
+      "palabra": "pentsatu",
+      "tema": "acciones"
     },
     {
-      "es": "Cierra la puerta.",
-      "palabra": "Itxi atea.",
-      "tema": "en casa"
+      "es": "buscar",
+      "palabra": "bilatu",
+      "tema": "acciones"
     },
     {
-      "es": "Enciende la luz.",
-      "palabra": "Piztu argia.",
-      "tema": "en casa"
+      "es": "encontrar",
+      "palabra": "aurkitu",
+      "tema": "acciones"
     },
     {
-      "es": "Apaga la tele.",
-      "palabra": "Itzali telebista.",
-      "tema": "en casa"
+      "es": "cortar",
+      "palabra": "moztu",
+      "tema": "acciones"
     },
     {
-      "es": "Lávate las manos.",
-      "palabra": "Garbitu eskuak.",
-      "tema": "en casa"
+      "es": "cocinar",
+      "palabra": "kozinatu",
+      "tema": "acciones"
     },
     {
-      "es": "Ponte los zapatos.",
-      "palabra": "Jantzi zapatak.",
-      "tema": "en casa"
+      "es": "compartir",
+      "palabra": "partekatu",
+      "tema": "acciones"
     },
     {
-      "es": "Quítate el abrigo.",
-      "palabra": "Kendu berokia.",
-      "tema": "en casa"
+      "es": "comprar",
+      "palabra": "erosi",
+      "tema": "acciones"
     },
     {
-      "es": "¡A dormir!",
-      "palabra": "Lotara!",
-      "tema": "en casa"
+      "es": "vender",
+      "palabra": "saldu",
+      "tema": "acciones"
     },
     {
-      "es": "¿Adónde vas?",
-      "palabra": "Nora zoaz?",
-      "tema": "de paseo"
+      "es": "pagar",
+      "palabra": "ordaindu",
+      "tema": "acciones"
     },
     {
-      "es": "Voy al parque.",
-      "palabra": "Parkera noa.",
-      "tema": "de paseo"
+      "es": "traer",
+      "palabra": "ekarri",
+      "tema": "acciones"
     },
     {
-      "es": "¿Vienes conmigo?",
-      "palabra": "Nirekin zatoz?",
-      "tema": "de paseo"
+      "es": "llevar",
+      "palabra": "eraman",
+      "tema": "acciones"
     },
     {
-      "es": "Vamos a casa.",
-      "palabra": "Goazen etxera.",
-      "tema": "de paseo"
+      "es": "poner",
+      "palabra": "jarri",
+      "tema": "acciones"
     },
     {
-      "es": "¡Espera un momento!",
-      "palabra": "Itxaron pixka bat!",
-      "tema": "de paseo"
+      "es": "quitar",
+      "palabra": "kendu",
+      "tema": "acciones"
     },
     {
-      "es": "Está cerca.",
-      "palabra": "Hurbil dago.",
-      "tema": "de paseo"
+      "es": "guardar",
+      "palabra": "gorde",
+      "tema": "acciones"
     },
     {
-      "es": "Está muy lejos.",
-      "palabra": "Oso urrun dago.",
-      "tema": "de paseo"
+      "es": "volar",
+      "palabra": "hegan egin",
+      "tema": "acciones"
     },
     {
-      "es": "Vamos a pie.",
-      "palabra": "Oinez goaz.",
-      "tema": "de paseo"
+      "es": "caer",
+      "palabra": "erori",
+      "tema": "acciones"
     },
     {
-      "es": "El autobús ya está aquí.",
-      "palabra": "Autobusa hemen dago jada.",
-      "tema": "de paseo"
+      "es": "empujar",
+      "palabra": "bultzatu",
+      "tema": "acciones"
     },
     {
-      "es": "¿Dónde está la estación?",
-      "palabra": "Non dago geltokia?",
-      "tema": "de paseo"
+      "es": "subir",
+      "palabra": "igo",
+      "tema": "acciones"
     },
     {
-      "es": "Veo un barco.",
-      "palabra": "Itsasontzi bat ikusten dut.",
-      "tema": "de paseo"
+      "es": "bajar",
+      "palabra": "jaitsi",
+      "tema": "acciones"
     },
     {
-      "es": "¡Mira el mar!",
-      "palabra": "Begiratu itsasoari!",
-      "tema": "de paseo"
+      "es": "girar",
+      "palabra": "biratu",
+      "tema": "acciones"
     },
     {
-      "es": "Me gusta andar en bici.",
-      "palabra": "Bizikletan ibiltzea gustatzen zait.",
-      "tema": "de paseo"
+      "es": "parar",
+      "palabra": "gelditu",
+      "tema": "acciones"
     },
     {
-      "es": "Sé nadar.",
-      "palabra": "Igeri egiten badakit.",
-      "tema": "de paseo"
+      "es": "esconder",
+      "palabra": "ezkutatu",
+      "tema": "acciones"
     },
     {
-      "es": "Estamos en la playa.",
-      "palabra": "Hondartzan gaude.",
-      "tema": "de paseo"
+      "es": "preguntar",
+      "palabra": "galdetu",
+      "tema": "acciones"
     },
     {
-      "es": "La arena está mojada.",
-      "palabra": "Harea bustita dago.",
-      "tema": "de paseo"
+      "es": "responder",
+      "palabra": "erantzun",
+      "tema": "acciones"
     },
     {
-      "es": "¿Qué tiempo hace?",
-      "palabra": "Zer eguraldi egiten du?",
-      "tema": "el tiempo"
+      "es": "mirar",
+      "palabra": "begiratu",
+      "tema": "acciones"
     },
     {
-      "es": "Está lloviendo.",
-      "palabra": "Euria ari du.",
-      "tema": "el tiempo"
+      "es": "tocar con la mano",
+      "palabra": "ukitu",
+      "tema": "acciones"
     },
     {
-      "es": "Está nevando.",
-      "palabra": "Elurra ari du.",
-      "tema": "el tiempo"
+      "es": "oler",
+      "palabra": "usaindu",
+      "tema": "acciones"
     },
     {
-      "es": "Hace frío.",
-      "palabra": "Hotz egiten du.",
-      "tema": "el tiempo"
+      "es": "probar comida",
+      "palabra": "dastatu",
+      "tema": "acciones"
     },
     {
-      "es": "Hoy hace calor.",
-      "palabra": "Gaur bero egiten du.",
-      "tema": "el tiempo"
+      "es": "llorar",
+      "palabra": "negar egin",
+      "tema": "acciones"
     },
     {
-      "es": "Hace buen tiempo.",
-      "palabra": "Eguraldi ona egiten du.",
-      "tema": "el tiempo"
+      "es": "aplaudir",
+      "palabra": "txalo egin",
+      "tema": "acciones"
     },
     {
-      "es": "El cielo está azul.",
-      "palabra": "Zerua urdin dago.",
-      "tema": "el tiempo"
+      "es": "saludar",
+      "palabra": "agurtu",
+      "tema": "acciones"
     },
     {
-      "es": "Necesito un paraguas.",
-      "palabra": "Aterki bat behar dut.",
-      "tema": "el tiempo"
+      "es": "abrazar",
+      "palabra": "besarkatu",
+      "tema": "acciones"
     },
     {
-      "es": "¿Qué hora es?",
-      "palabra": "Zer ordu da?",
-      "tema": "el tiempo"
+      "es": "besar",
+      "palabra": "muxu eman",
+      "tema": "acciones"
     },
     {
-      "es": "Son las cinco.",
-      "palabra": "Bostak dira.",
-      "tema": "el tiempo"
+      "es": "invitar",
+      "palabra": "gonbidatu",
+      "tema": "acciones"
     },
     {
-      "es": "Es tarde.",
-      "palabra": "Berandu da.",
-      "tema": "el tiempo"
+      "es": "visitar",
+      "palabra": "bisitatu",
+      "tema": "acciones"
     },
     {
-      "es": "Es muy temprano.",
-      "palabra": "Oso goiz da.",
-      "tema": "el tiempo"
+      "es": "empezar",
+      "palabra": "hasi",
+      "tema": "acciones"
     },
     {
-      "es": "Hoy es viernes.",
-      "palabra": "Gaur ostirala da.",
-      "tema": "el tiempo"
-    },
-    {
-      "es": "Mañana es sábado.",
-      "palabra": "Bihar larunbata da.",
-      "tema": "el tiempo"
-    },
-    {
-      "es": "Ayer era jueves.",
-      "palabra": "Atzo osteguna zen.",
-      "tema": "el tiempo"
-    },
-    {
-      "es": "¡Hasta el lunes!",
-      "palabra": "Astelehenera arte!",
-      "tema": "el tiempo"
-    },
-    {
-      "es": "Tengo un perro.",
-      "palabra": "Txakur bat dut.",
-      "tema": "animales"
-    },
-    {
-      "es": "¿De qué color es el gato?",
-      "palabra": "Zer koloretakoa da katua?",
-      "tema": "animales"
-    },
-    {
-      "es": "El conejo es blanco.",
-      "palabra": "Untxia zuria da.",
-      "tema": "animales"
-    },
-    {
-      "es": "Hay tres peces.",
-      "palabra": "Hiru arrain daude.",
-      "tema": "animales"
-    },
-    {
-      "es": "¿Cuántas patas tiene?",
-      "palabra": "Zenbat hanka ditu?",
-      "tema": "animales"
-    },
-    {
-      "es": "El pájaro canta.",
-      "palabra": "Txoria kantatzen ari da.",
-      "tema": "animales"
-    },
-    {
-      "es": "Me gustan los caballos.",
-      "palabra": "Zaldiak gustatzen zaizkit.",
-      "tema": "animales"
-    },
-    {
-      "es": "La rana está en el agua.",
-      "palabra": "Igela uretan dago.",
-      "tema": "animales"
-    },
-    {
-      "es": "Hoy es mi cumpleaños.",
-      "palabra": "Gaur nire urtebetetzea da.",
-      "tema": "de fiesta"
-    },
-    {
-      "es": "¡Feliz año nuevo!",
-      "palabra": "Urte berri on!",
-      "tema": "de fiesta"
-    },
-    {
-      "es": "¿Qué hay en la caja?",
-      "palabra": "Zer dago kutxan?",
-      "tema": "de fiesta"
-    },
-    {
-      "es": "Es un regalo.",
-      "palabra": "Opari bat da.",
-      "tema": "de fiesta"
-    },
-    {
-      "es": "Esto es para ti.",
-      "palabra": "Hau zuretzat da.",
-      "tema": "de fiesta"
-    },
-    {
-      "es": "¿Te gusta la música?",
-      "palabra": "Musika gustatzen zaizu?",
-      "tema": "de fiesta"
-    },
-    {
-      "es": "Vamos a bailar.",
-      "palabra": "Egin dezagun dantza.",
-      "tema": "de fiesta"
-    },
-    {
-      "es": "¡Qué bonito!",
-      "palabra": "Zein polita!",
-      "tema": "de fiesta"
-    },
-    {
-      "es": "¿Dónde estás?",
-      "palabra": "Non zaude?",
-      "tema": "preguntas"
-    },
-    {
-      "es": "¿Quién ha venido?",
-      "palabra": "Nor etorri da?",
-      "tema": "preguntas"
-    },
-    {
-      "es": "¿Qué haces?",
-      "palabra": "Zer egiten ari zara?",
-      "tema": "preguntas"
-    },
-    {
-      "es": "¿Por qué?",
-      "palabra": "Zergatik?",
-      "tema": "preguntas"
-    },
-    {
-      "es": "¿Cuándo vamos a ir?",
-      "palabra": "Noiz joango gara?",
-      "tema": "preguntas"
-    },
-    {
-      "es": "¿Cuánto cuesta?",
-      "palabra": "Zenbat balio du?",
-      "tema": "preguntas"
-    },
-    {
-      "es": "¿Es tuyo?",
-      "palabra": "Zurea da?",
-      "tema": "preguntas"
-    },
-    {
-      "es": "¿De quién es esto?",
-      "palabra": "Norena da hau?",
-      "tema": "preguntas"
-    },
-    {
-      "es": "Estoy leyendo un cuento.",
-      "palabra": "Ipuin bat irakurtzen ari naiz.",
-      "tema": "lo que hago"
-    },
-    {
-      "es": "Me gusta dibujar.",
-      "palabra": "Marraztea gustatzen zait.",
-      "tema": "lo que hago"
-    },
-    {
-      "es": "Estoy aprendiendo euskera.",
-      "palabra": "Euskara ikasten ari naiz.",
-      "tema": "lo que hago"
-    },
-    {
-      "es": "Sé contar hasta veinte.",
-      "palabra": "Hogeira arte zenbatzen badakit.",
-      "tema": "lo que hago"
-    },
-    {
-      "es": "Quiero cantar.",
-      "palabra": "Abestu nahi dut.",
-      "tema": "lo que hago"
-    },
-    {
-      "es": "No puedo ir.",
-      "palabra": "Ezin naiz joan.",
-      "tema": "lo que hago"
-    },
-    {
-      "es": "Mañana voy al monte.",
-      "palabra": "Bihar mendira noa.",
-      "tema": "lo que hago"
-    },
-    {
-      "es": "He perdido la pelota.",
-      "palabra": "Pilota galdu dut.",
-      "tema": "lo que hago"
-    },
-    {
-      "es": "¿Puedo probarme esto?",
-      "palabra": "Hau probatu dezaket?",
-      "tema": "de compras"
-    },
-    {
-      "es": "Es demasiado grande.",
-      "palabra": "Handiegia da.",
-      "tema": "de compras"
-    },
-    {
-      "es": "Quiero el azul.",
-      "palabra": "Urdina nahi dut.",
-      "tema": "de compras"
-    },
-    {
-      "es": "¿Cuánto dinero tienes?",
-      "palabra": "Zenbat diru duzu?",
-      "tema": "de compras"
-    },
-    {
-      "es": "Tengo tres euros.",
-      "palabra": "Hiru euro ditut.",
-      "tema": "de compras"
-    },
-    {
-      "es": "La tienda está cerrada.",
-      "palabra": "Denda itxita dago.",
-      "tema": "de compras"
-    },
-    {
-      "es": "No necesito bolsa.",
-      "palabra": "Ez dut poltsarik behar.",
-      "tema": "de compras"
-    },
-    {
-      "es": "Hemos comprado pan.",
-      "palabra": "Ogia erosi dugu.",
-      "tema": "de compras"
+      "es": "terminar",
+      "palabra": "amaitu",
+      "tema": "acciones"
     }
   ]
 }

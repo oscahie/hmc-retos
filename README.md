@@ -17,7 +17,7 @@ Cada día salen 6 retos por niño, turnándose entre todos los temas. Cada niño
 
 ## Idiomas
 
-`ingles/` contiene **391 palabras y frases** (159, 116 y 116 por nivel) y `euskera/` contiene **348** (116 por nivel). Estos bancos llevan `"tipo": "vocabulario"` en `retos.json`; la app genera las preguntas en ambos sentidos y gestiona los repasos.
+`ingles/` contiene **641 palabras y frases** (163, 131, 118, 112 y 117 por nivel) y `euskera/` contiene **760** (151, 188, 184, 109 y 128). Estos bancos llevan `"tipo": "vocabulario"` en `retos.json`; la app genera las preguntas en ambos sentidos y gestiona los repasos.
 
 Cada fichero `nivel-N.json` conserva `nivel`, `nombre` y `edad`, y tiene una lista `palabras`:
 
@@ -32,17 +32,17 @@ Cada fichero `nivel-N.json` conserva `nivel`, `nombre` y `edad`, y tiene una lis
 
 `es` y `palabra` son obligatorios. `tema` agrupa entradas parecidas para que la app elija las respuestas incorrectas; mantenlas juntas y pon primero las más útiles. `dibujo` es opcional: úsalo solo si el emoji representa la palabra con claridad. `nota` permite aclarar un sentido o una variante del idioma. No repitas una palabra en otros niveles del mismo idioma. Las frases cortas también van en `palabras`, sin preguntas ni respuestas incorrectas escritas a mano.
 
-| Nivel | Inglés: palabras y frases | Euskera |
+Los niveles van **por dificultad**: la app saca las palabras nuevas, los repasos y las respuestas incorrectas del nivel del niño (y de vez en cuando un repaso del nivel anterior), así que cada nivel debe ser homogéneo y, dentro de él, ir de lo más fácil a lo más difícil.
+
+| Nivel | Inglés | Euskera |
 |---|---|---|
-| 1 | Vocabulario cotidiano: animales, cuerpo, familia, ropa, comida y objetos. | Primeras palabras: colores, números del 0 al 20, animales, cuerpo, familia y objetos. |
-| 2 | Acciones, adjetivos, posiciones, naturaleza y lugares. | Alimentos, ropa, lugares, acciones y vocabulario del entorno. |
-| 3 | Frases del cole y de la vida diaria, preguntas, peticiones y algunas estructuras más complejas. | Calendario, posiciones, estados, acciones, pronombres y cantidades, más 40 expresiones cortas para saludar, presentarse y pedir cosas. |
+| 1 | Vocabulario variado, sin lo más básico (nada de dog, red o hello): animales, comida, ropa, cuerpo, casa, cole, oficios, tiempo, paisajes y herramientas. | Primeras palabras: colores, números, animales, cuerpo, familia, objetos y saludos. |
+| 2 | Verbos (movimiento, cocina, casa, cole, juego, comunicar, pensar), adjetivos de carácter, sentimientos y cosas, preposiciones, frecuencia y expresiones cortas. | Más palabras: más animales, cuerpo, vehículos, casa, clase, música, alimentos, ropa y objetos. |
+| 3 | Frases en presente simple y continuo: rutina, gustos, saber hacer, pedir y ofrecer, hay, preguntas, órdenes, compras y direcciones. Sin saludos. | Naturaleza, lugares, comida, el tiempo, cualidades y acciones. |
+| 4 | Pasado simple (regular e irregular), going to y will, comparativos y superlativos, obligación y consejo, cantidades, frecuencia y conectores. | Calendario, posiciones, estados, pronombres, cantidades y frases cortas para pedir, preguntar y presentarse. |
+| 5 | Present perfect (ever, already, yet, for, since), past continuous, used to, condicionales primero y segundo, phrasal verbs, question tags, modales, pasiva, estilo indirecto, past perfect y expresiones hechas. | Frases del día a día: en casa, en la mesa, con amigos, en clase, de paseo, el tiempo, de fiesta y de compras. |
 
-La progresión de euskera se mantiene en principiante; las edades son orientativas y conviene elegir el nivel por conocimiento del idioma. Ambos niños empiezan los idiomas en el nivel 1. Los bancos de vocabulario llevan `voz_hasta: 0`; la app gestiona el aprendizaje por grupos de ocho palabras y los repasos espaciados descritos en `AGENTS.md`.
-
-Cuando una variante o un sentido puede causar dudas, se aclara en la entrada. En euskera se usan formas de diccionario, normalmente sin artículo; en las frases aparecen las formas que necesita cada oración.
-
-Referencias para revisar el vocabulario y los usos: [British Council: juegos de vocabulario infantil](https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games), [Cambridge: rubber](https://dictionary.cambridge.org/us/dictionary/english-spanish/rubber), [Elhuyar: goiz](https://hiztegiak.elhuyar.eus/eu_es/goiz), [Elhuyar: gose](https://hiztegiak.elhuyar.eus/eu_es/gose), [Elhuyar: klarion](https://hiztegiak.elhuyar.eus/eu_es/klarion), [HABE: preguntas para conocer datos personales](https://www.ikasbil.eus/documents/20928/15491399/4-%20Bai%2C%20esan-%20-%20Ikaslearena.pdf), [Ayuntamiento de Aretxabaleta: ropa y expresiones habituales](https://www.aretxabaleta.eus/eu/merkatare/hiztegiak/jantzi-dendak?set_language=eu) [Elhuyar: orrazi](https://hiztegiak.elhuyar.eus/eu_es/orrazi), [Elhuyar: mertxika](https://hiztegiak.elhuyar.eus/eu_es/mertxika), [Instituto Etxepare: diccionario visual básico](https://www.etxepare.eus/media/uploads/euskera/relacionados/irudi_bidezko_hiztegia1.pdf) y [Ayuntamiento de Oñati: Gure Katona, columna de euskera batua](https://www.xn--oati-gqa.eus/eu/udala/argitalpenak/gure-katona_herrikoa-batua-gaztelania-bat-eginda.pdf).
+La progresión de euskera se mantiene en principiante; las edades son orientativas y conviene elegir el nivel por conocimiento del idioma. Los bancos de vocabulario llevan `voz_hasta: 0`; la app gestiona el aprendizaje por grupos de cinco palabras y los repasos espaciados descritos en `AGENTS.md`.
 
 ## Añadir preguntas
 

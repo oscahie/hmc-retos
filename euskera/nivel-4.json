@@ -1,0 +1,556 @@
+{
+  "nivel": 4,
+  "nombre": "Palabras para hablar y frases cortas",
+  "edad": "7-8",
+  "palabras": [
+    {
+      "es": "lunes",
+      "palabra": "astelehena",
+      "tema": "calendario"
+    },
+    {
+      "es": "martes",
+      "palabra": "asteartea",
+      "tema": "calendario"
+    },
+    {
+      "es": "miércoles",
+      "palabra": "asteazkena",
+      "tema": "calendario"
+    },
+    {
+      "es": "jueves",
+      "palabra": "osteguna",
+      "tema": "calendario"
+    },
+    {
+      "es": "viernes",
+      "palabra": "ostirala",
+      "tema": "calendario"
+    },
+    {
+      "es": "sábado",
+      "palabra": "larunbata",
+      "tema": "calendario"
+    },
+    {
+      "es": "domingo",
+      "palabra": "igandea",
+      "tema": "calendario"
+    },
+    {
+      "es": "fin de semana",
+      "palabra": "asteburua",
+      "tema": "calendario"
+    },
+    {
+      "es": "enero",
+      "palabra": "urtarrila",
+      "tema": "calendario"
+    },
+    {
+      "es": "febrero",
+      "palabra": "otsaila",
+      "tema": "calendario"
+    },
+    {
+      "es": "marzo",
+      "palabra": "martxoa",
+      "tema": "calendario"
+    },
+    {
+      "es": "abril",
+      "palabra": "apirila",
+      "tema": "calendario"
+    },
+    {
+      "es": "mayo",
+      "palabra": "maiatza",
+      "tema": "calendario"
+    },
+    {
+      "es": "junio",
+      "palabra": "ekaina",
+      "tema": "calendario"
+    },
+    {
+      "es": "julio",
+      "palabra": "uztaila",
+      "tema": "calendario"
+    },
+    {
+      "es": "agosto",
+      "palabra": "abuztua",
+      "tema": "calendario"
+    },
+    {
+      "es": "septiembre",
+      "palabra": "iraila",
+      "tema": "calendario"
+    },
+    {
+      "es": "octubre",
+      "palabra": "urria",
+      "tema": "calendario"
+    },
+    {
+      "es": "noviembre",
+      "palabra": "azaroa",
+      "tema": "calendario"
+    },
+    {
+      "es": "diciembre",
+      "palabra": "abendua",
+      "tema": "calendario"
+    },
+    {
+      "es": "primavera",
+      "palabra": "udaberria",
+      "tema": "calendario"
+    },
+    {
+      "es": "verano",
+      "palabra": "uda",
+      "tema": "calendario"
+    },
+    {
+      "es": "otoño",
+      "palabra": "udazkena",
+      "tema": "calendario"
+    },
+    {
+      "es": "invierno",
+      "palabra": "negua",
+      "tema": "calendario"
+    },
+    {
+      "es": "aquí",
+      "palabra": "hemen",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "allí",
+      "palabra": "han",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "arriba",
+      "palabra": "goian",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "abajo",
+      "palabra": "behean",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "dentro",
+      "palabra": "barruan",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "fuera",
+      "palabra": "kanpoan",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "delante",
+      "palabra": "aurrean",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "detrás",
+      "palabra": "atzean",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "a la derecha",
+      "palabra": "eskuinean",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "a la izquierda",
+      "palabra": "ezkerrean",
+      "tema": "dónde está algo"
+    },
+    {
+      "es": "contento",
+      "palabra": "pozik",
+      "tema": "cómo nos sentimos"
+    },
+    {
+      "es": "triste",
+      "palabra": "triste",
+      "tema": "cómo nos sentimos"
+    },
+    {
+      "es": "cansado",
+      "palabra": "nekatuta",
+      "tema": "cómo nos sentimos"
+    },
+    {
+      "es": "hambre",
+      "palabra": "gose",
+      "tema": "cómo nos sentimos"
+    },
+    {
+      "es": "sed",
+      "palabra": "egarri",
+      "tema": "cómo nos sentimos"
+    },
+    {
+      "es": "tímido",
+      "palabra": "lotsati",
+      "tema": "cómo nos sentimos"
+    },
+    {
+      "es": "ganar",
+      "palabra": "irabazi",
+      "tema": "acciones"
+    },
+    {
+      "es": "perder",
+      "palabra": "galdu",
+      "tema": "acciones"
+    },
+    {
+      "es": "elegir",
+      "palabra": "hautatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "abrir",
+      "palabra": "ireki",
+      "tema": "acciones"
+    },
+    {
+      "es": "cerrar",
+      "palabra": "itxi",
+      "tema": "acciones"
+    },
+    {
+      "es": "coger",
+      "palabra": "hartu",
+      "tema": "acciones"
+    },
+    {
+      "es": "dar",
+      "palabra": "eman",
+      "tema": "acciones"
+    },
+    {
+      "es": "limpiar",
+      "palabra": "garbitu",
+      "tema": "acciones"
+    },
+    {
+      "es": "preparar",
+      "palabra": "prestatu",
+      "tema": "acciones"
+    },
+    {
+      "es": "aprender",
+      "palabra": "ikasi",
+      "tema": "acciones"
+    },
+    {
+      "es": "baño",
+      "palabra": "komun",
+      "tema": "lugares y transportes",
+      "nota": "una habitación de casa"
+    },
+    {
+      "es": "cocina",
+      "palabra": "sukalde",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "dormitorio",
+      "palabra": "logela",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "salón",
+      "palabra": "egongela",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "jardín",
+      "palabra": "lorategi",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "camino",
+      "palabra": "bide",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "puente",
+      "palabra": "zubi",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "piscina",
+      "palabra": "igerileku",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "biblioteca",
+      "palabra": "liburutegi",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "autobús",
+      "palabra": "autobus",
+      "tema": "lugares y transportes"
+    },
+    {
+      "es": "yo",
+      "palabra": "ni",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "tú",
+      "palabra": "zu",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "él o ella",
+      "palabra": "hura",
+      "tema": "personas y preguntas",
+      "nota": "para hablar de personas"
+    },
+    {
+      "es": "nosotros",
+      "palabra": "gu",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "vosotros",
+      "palabra": "zuek",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "ellos o ellas",
+      "palabra": "haiek",
+      "tema": "personas y preguntas",
+      "nota": "para hablar de personas"
+    },
+    {
+      "es": "quién",
+      "palabra": "nor",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "qué",
+      "palabra": "zer",
+      "tema": "personas y preguntas"
+    },
+    {
+      "es": "mañana (día siguiente)",
+      "palabra": "bihar",
+      "tema": "tiempo y cantidades",
+      "nota": "el día siguiente a hoy"
+    },
+    {
+      "es": "ahora",
+      "palabra": "orain",
+      "tema": "tiempo y cantidades"
+    },
+    {
+      "es": "luego",
+      "palabra": "gero",
+      "tema": "tiempo y cantidades"
+    },
+    {
+      "es": "siempre",
+      "palabra": "beti",
+      "tema": "tiempo y cantidades"
+    },
+    {
+      "es": "nunca",
+      "palabra": "inoiz ez",
+      "tema": "tiempo y cantidades"
+    },
+    {
+      "es": "mucho",
+      "palabra": "asko",
+      "tema": "tiempo y cantidades"
+    },
+    {
+      "es": "poco",
+      "palabra": "gutxi",
+      "tema": "tiempo y cantidades"
+    },
+    {
+      "es": "demasiado",
+      "palabra": "gehiegi",
+      "tema": "tiempo y cantidades"
+    },
+    {
+      "es": "Estoy en casa.",
+      "palabra": "Etxean nago.",
+      "tema": "indicaciones y despedidas"
+    },
+    {
+      "es": "¡Vamos!",
+      "palabra": "Goazen!",
+      "tema": "indicaciones y despedidas"
+    },
+    {
+      "es": "¡Ven!",
+      "palabra": "Zatoz!",
+      "tema": "indicaciones y despedidas"
+    },
+    {
+      "es": "¡Espera!",
+      "palabra": "Itxaron!",
+      "tema": "indicaciones y despedidas"
+    },
+    {
+      "es": "¡Toma!",
+      "palabra": "Tori!",
+      "tema": "indicaciones y despedidas"
+    },
+    {
+      "es": "¡Felicidades!",
+      "palabra": "Zorionak!",
+      "tema": "indicaciones y despedidas"
+    },
+    {
+      "es": "¡Pásalo bien!",
+      "palabra": "Ondo pasa!",
+      "tema": "indicaciones y despedidas"
+    },
+    {
+      "es": "No entiendo.",
+      "palabra": "Ez dut ulertzen.",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "Otra vez, por favor.",
+      "palabra": "Berriro, mesedez.",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "Despacio, por favor.",
+      "palabra": "Poliki, mesedez.",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "Ayuda, por favor.",
+      "palabra": "Lagundu, mesedez.",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "¿Dónde está el baño?",
+      "palabra": "Non dago komuna?",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "¿Qué es esto?",
+      "palabra": "Zer da hau?",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "Esto es un libro.",
+      "palabra": "Hau liburu bat da.",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "¿Quién eres tú?",
+      "palabra": "Nor zara zu?",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "¿Qué quieres?",
+      "palabra": "Zer nahi duzu?",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "Quiero agua.",
+      "palabra": "Ura nahi dut.",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "Me gusta.",
+      "palabra": "Gustatzen zait.",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "No me gusta.",
+      "palabra": "Ez zait gustatzen.",
+      "tema": "comunicación y peticiones"
+    },
+    {
+      "es": "¿Cómo te llamas?",
+      "palabra": "Nola duzu izena?",
+      "tema": "preguntas y presentaciones"
+    },
+    {
+      "es": "Mi nombre es Ana.",
+      "palabra": "Nire izena Ana da.",
+      "tema": "preguntas y presentaciones"
+    },
+    {
+      "es": "¿Cuántos años tienes?",
+      "palabra": "Zenbat urte dituzu?",
+      "tema": "preguntas y presentaciones"
+    },
+    {
+      "es": "Tengo siete años.",
+      "palabra": "Zazpi urte ditut.",
+      "tema": "preguntas y presentaciones"
+    },
+    {
+      "es": "¿Dónde vives?",
+      "palabra": "Non bizi zara?",
+      "tema": "preguntas y presentaciones"
+    },
+    {
+      "es": "Vivo en Bilbao.",
+      "palabra": "Bilbon bizi naiz.",
+      "tema": "preguntas y presentaciones"
+    },
+    {
+      "es": "¿Dónde estás?",
+      "palabra": "Non zaude?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Quién ha venido?",
+      "palabra": "Nor etorri da?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Qué haces?",
+      "palabra": "Zer egiten ari zara?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Por qué?",
+      "palabra": "Zergatik?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Cuándo vamos a ir?",
+      "palabra": "Noiz joango gara?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Cuánto cuesta?",
+      "palabra": "Zenbat balio du?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿Es tuyo?",
+      "palabra": "Zurea da?",
+      "tema": "preguntas"
+    },
+    {
+      "es": "¿De quién es esto?",
+      "palabra": "Norena da hau?",
+      "tema": "preguntas"
+    }
+  ]
+}

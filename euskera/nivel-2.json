@@ -1,8 +1,705 @@
 {
   "nivel": 2,
-  "nombre": "Palabras del día a día",
+  "nombre": "Más palabras",
   "edad": "6-8",
   "palabras": [
+    {
+      "es": "camello",
+      "palabra": "gamelu",
+      "tema": "más animales",
+      "dibujo": "🐪"
+    },
+    {
+      "es": "rinoceronte",
+      "palabra": "errinozero",
+      "tema": "más animales",
+      "dibujo": "🦏"
+    },
+    {
+      "es": "serpiente",
+      "palabra": "suge",
+      "tema": "más animales",
+      "dibujo": "🐍"
+    },
+    {
+      "es": "lagarto",
+      "palabra": "musker",
+      "tema": "más animales",
+      "dibujo": "🦎"
+    },
+    {
+      "es": "gusano",
+      "palabra": "har",
+      "tema": "más animales",
+      "dibujo": "🪱"
+    },
+    {
+      "es": "mosca",
+      "palabra": "euli",
+      "tema": "más animales",
+      "dibujo": "🪰"
+    },
+    {
+      "es": "mosquito",
+      "palabra": "eltxo",
+      "tema": "más animales",
+      "dibujo": "🦟"
+    },
+    {
+      "es": "mariquita",
+      "palabra": "marigorringo",
+      "tema": "más animales",
+      "dibujo": "🐞"
+    },
+    {
+      "es": "grillo",
+      "palabra": "kilker",
+      "tema": "más animales",
+      "dibujo": "🦗"
+    },
+    {
+      "es": "saltamontes",
+      "palabra": "matxinsalto",
+      "tema": "más animales"
+    },
+    {
+      "es": "paloma",
+      "palabra": "uso",
+      "tema": "más animales",
+      "dibujo": "🕊️"
+    },
+    {
+      "es": "águila",
+      "palabra": "arrano",
+      "tema": "más animales",
+      "dibujo": "🦅"
+    },
+    {
+      "es": "gaviota",
+      "palabra": "kaio",
+      "tema": "más animales"
+    },
+    {
+      "es": "loro",
+      "palabra": "loro",
+      "tema": "más animales",
+      "dibujo": "🦜"
+    },
+    {
+      "es": "cisne",
+      "palabra": "beltxarga",
+      "tema": "más animales",
+      "dibujo": "🦢"
+    },
+    {
+      "es": "pollito",
+      "palabra": "txita",
+      "tema": "más animales",
+      "dibujo": "🐥"
+    },
+    {
+      "es": "pavo",
+      "palabra": "indioilar",
+      "tema": "más animales",
+      "dibujo": "🦃"
+    },
+    {
+      "es": "oca",
+      "palabra": "antzara",
+      "tema": "más animales"
+    },
+    {
+      "es": "foca",
+      "palabra": "foka",
+      "tema": "más animales",
+      "dibujo": "🦭"
+    },
+    {
+      "es": "medusa",
+      "palabra": "marmoka",
+      "tema": "más animales"
+    },
+    {
+      "es": "estrella de mar",
+      "palabra": "itsas izar",
+      "tema": "más animales"
+    },
+    {
+      "es": "ballena",
+      "palabra": "balea",
+      "tema": "más animales",
+      "dibujo": "🐳"
+    },
+    {
+      "es": "pulpo",
+      "palabra": "olagarro",
+      "tema": "más animales",
+      "dibujo": "🐙"
+    },
+    {
+      "es": "delfín",
+      "palabra": "izurde",
+      "tema": "más animales",
+      "dibujo": "🐬"
+    },
+    {
+      "es": "tiburón",
+      "palabra": "marrazo",
+      "tema": "más animales",
+      "dibujo": "🦈"
+    },
+    {
+      "es": "cangrejo",
+      "palabra": "karramarro",
+      "tema": "más animales",
+      "dibujo": "🦀"
+    },
+    {
+      "es": "caracol",
+      "palabra": "barraskilo",
+      "tema": "más animales",
+      "dibujo": "🐌"
+    },
+    {
+      "es": "ardilla",
+      "palabra": "urtxintxa",
+      "tema": "más animales",
+      "dibujo": "🐿️"
+    },
+    {
+      "es": "burro",
+      "palabra": "asto",
+      "tema": "más animales"
+    },
+    {
+      "es": "cabra",
+      "palabra": "ahuntz",
+      "tema": "más animales",
+      "dibujo": "🐐"
+    },
+    {
+      "es": "búho",
+      "palabra": "hontz",
+      "tema": "más animales",
+      "dibujo": "🦉"
+    },
+    {
+      "es": "cocodrilo",
+      "palabra": "krokodilo",
+      "tema": "más animales",
+      "dibujo": "🐊"
+    },
+    {
+      "es": "canguro",
+      "palabra": "kanguru",
+      "tema": "más animales",
+      "dibujo": "🦘"
+    },
+    {
+      "es": "hipopótamo",
+      "palabra": "hipopotamo",
+      "tema": "más animales",
+      "dibujo": "🦛"
+    },
+    {
+      "es": "nido",
+      "palabra": "habia",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "pluma de ave",
+      "palabra": "luma",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "pico de ave",
+      "palabra": "moko",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "ala",
+      "palabra": "hegal",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "cola de animal",
+      "palabra": "buztan",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "cuerno",
+      "palabra": "adar",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "lana",
+      "palabra": "artile",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "jaula",
+      "palabra": "kaiola",
+      "tema": "animales y sus casas"
+    },
+    {
+      "es": "ceja",
+      "palabra": "bekain",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "pestaña",
+      "palabra": "betile",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "frente",
+      "palabra": "kopeta",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "mejilla",
+      "palabra": "masail",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "barbilla",
+      "palabra": "kokots",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "labio",
+      "palabra": "ezpain",
+      "tema": "cuerpo",
+      "dibujo": "👄"
+    },
+    {
+      "es": "ombligo",
+      "palabra": "zilbor",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "uña",
+      "palabra": "azazkal",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "codo",
+      "palabra": "ukondo",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "hombro",
+      "palabra": "sorbalda",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "pulgar",
+      "palabra": "erpuru",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "talón",
+      "palabra": "orpo",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "tobillo",
+      "palabra": "orkatila",
+      "tema": "cuerpo"
+    },
+    {
+      "es": "avión",
+      "palabra": "hegazkin",
+      "tema": "vehículos",
+      "dibujo": "✈️"
+    },
+    {
+      "es": "barco",
+      "palabra": "itsasontzi",
+      "tema": "vehículos",
+      "dibujo": "🚢"
+    },
+    {
+      "es": "camión",
+      "palabra": "kamioi",
+      "tema": "vehículos",
+      "dibujo": "🚚"
+    },
+    {
+      "es": "moto",
+      "palabra": "moto",
+      "tema": "vehículos",
+      "dibujo": "🏍️"
+    },
+    {
+      "es": "tractor",
+      "palabra": "traktore",
+      "tema": "vehículos",
+      "dibujo": "🚜"
+    },
+    {
+      "es": "taxi",
+      "palabra": "taxi",
+      "tema": "vehículos",
+      "dibujo": "🚕"
+    },
+    {
+      "es": "helicóptero",
+      "palabra": "helikoptero",
+      "tema": "vehículos",
+      "dibujo": "🚁"
+    },
+    {
+      "es": "cohete",
+      "palabra": "suziri",
+      "tema": "vehículos",
+      "dibujo": "🚀"
+    },
+    {
+      "es": "rueda",
+      "palabra": "gurpil",
+      "tema": "vehículos"
+    },
+    {
+      "es": "volante",
+      "palabra": "bolante",
+      "tema": "vehículos"
+    },
+    {
+      "es": "patinete",
+      "palabra": "patinete",
+      "tema": "vehículos",
+      "dibujo": "🛴"
+    },
+    {
+      "es": "semáforo",
+      "palabra": "semaforo",
+      "tema": "vehículos",
+      "dibujo": "🚦"
+    },
+    {
+      "es": "ambulancia",
+      "palabra": "anbulantzia",
+      "tema": "vehículos",
+      "dibujo": "🚑"
+    },
+    {
+      "es": "furgoneta",
+      "palabra": "furgoneta",
+      "tema": "vehículos",
+      "dibujo": "🚐"
+    },
+    {
+      "es": "almohada",
+      "palabra": "burko",
+      "tema": "casa"
+    },
+    {
+      "es": "manta",
+      "palabra": "manta",
+      "tema": "casa"
+    },
+    {
+      "es": "sábana",
+      "palabra": "izara",
+      "tema": "casa"
+    },
+    {
+      "es": "alfombra",
+      "palabra": "alfonbra",
+      "tema": "casa"
+    },
+    {
+      "es": "cortina",
+      "palabra": "gortina",
+      "tema": "casa"
+    },
+    {
+      "es": "armario",
+      "palabra": "armairu",
+      "tema": "casa"
+    },
+    {
+      "es": "cajón",
+      "palabra": "tiradera",
+      "tema": "casa"
+    },
+    {
+      "es": "estante",
+      "palabra": "apal",
+      "tema": "casa"
+    },
+    {
+      "es": "tejado",
+      "palabra": "teilatu",
+      "tema": "casa"
+    },
+    {
+      "es": "pared",
+      "palabra": "horma",
+      "tema": "casa"
+    },
+    {
+      "es": "escalera",
+      "palabra": "eskailera",
+      "tema": "casa"
+    },
+    {
+      "es": "balcón",
+      "palabra": "balkoi",
+      "tema": "casa"
+    },
+    {
+      "es": "escoba",
+      "palabra": "erratz",
+      "tema": "casa",
+      "dibujo": "🧹"
+    },
+    {
+      "es": "bañera",
+      "palabra": "bainuontzi",
+      "tema": "casa",
+      "dibujo": "🛁"
+    },
+    {
+      "es": "ducha",
+      "palabra": "dutxa",
+      "tema": "casa",
+      "dibujo": "🚿"
+    },
+    {
+      "es": "cepillo de dientes",
+      "palabra": "hortzetako eskuila",
+      "tema": "casa"
+    },
+    {
+      "es": "sofá",
+      "palabra": "sofa",
+      "tema": "casa",
+      "dibujo": "🛋️"
+    },
+    {
+      "es": "lámpara",
+      "palabra": "lanpara",
+      "tema": "casa"
+    },
+    {
+      "es": "bombilla",
+      "palabra": "bonbilla",
+      "tema": "casa",
+      "dibujo": "💡"
+    },
+    {
+      "es": "bolígrafo",
+      "palabra": "boligrafo",
+      "tema": "clase",
+      "dibujo": "🖊️"
+    },
+    {
+      "es": "regla de medir",
+      "palabra": "erregela",
+      "tema": "clase"
+    },
+    {
+      "es": "estuche",
+      "palabra": "estutxe",
+      "tema": "clase"
+    },
+    {
+      "es": "pizarra",
+      "palabra": "arbel",
+      "tema": "clase"
+    },
+    {
+      "es": "pincel",
+      "palabra": "pintzel",
+      "tema": "clase",
+      "dibujo": "🖌️"
+    },
+    {
+      "es": "pegamento",
+      "palabra": "kola",
+      "tema": "clase"
+    },
+    {
+      "es": "tijeras",
+      "palabra": "guraizeak",
+      "tema": "clase",
+      "dibujo": "✂️"
+    },
+    {
+      "es": "pegatina",
+      "palabra": "eranskailu",
+      "tema": "clase"
+    },
+    {
+      "es": "mapa",
+      "palabra": "mapa",
+      "tema": "clase",
+      "dibujo": "🗺️"
+    },
+    {
+      "es": "foto",
+      "palabra": "argazki",
+      "tema": "clase"
+    },
+    {
+      "es": "carta de correo",
+      "palabra": "gutun",
+      "tema": "clase"
+    },
+    {
+      "es": "piano",
+      "palabra": "piano",
+      "tema": "música"
+    },
+    {
+      "es": "violín",
+      "palabra": "biolin",
+      "tema": "música",
+      "dibujo": "🎻"
+    },
+    {
+      "es": "flauta",
+      "palabra": "txirula",
+      "tema": "música"
+    },
+    {
+      "es": "trompeta",
+      "palabra": "tronpeta",
+      "tema": "música",
+      "dibujo": "🎺"
+    },
+    {
+      "es": "campana",
+      "palabra": "kanpai",
+      "tema": "música",
+      "dibujo": "🔔"
+    },
+    {
+      "es": "canción",
+      "palabra": "abesti",
+      "tema": "música"
+    },
+    {
+      "es": "guitarra",
+      "palabra": "gitarra",
+      "tema": "música",
+      "dibujo": "🎸"
+    },
+    {
+      "es": "tambor",
+      "palabra": "danbor",
+      "tema": "música",
+      "dibujo": "🥁"
+    },
+    {
+      "es": "círculo",
+      "palabra": "zirkulu",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "triángulo",
+      "palabra": "triangelu",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "corazón",
+      "palabra": "bihotz",
+      "tema": "formas y juegos",
+      "dibujo": "❤️"
+    },
+    {
+      "es": "raya",
+      "palabra": "marra",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "punto",
+      "palabra": "puntu",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "cruz",
+      "palabra": "gurutze",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "flecha",
+      "palabra": "gezi",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "cuadrado",
+      "palabra": "karratu",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "dado de juego",
+      "palabra": "dado",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "canica",
+      "palabra": "kanika",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "peluche",
+      "palabra": "pelutxe",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "patines",
+      "palabra": "patinak",
+      "tema": "formas y juegos"
+    },
+    {
+      "es": "dragón",
+      "palabra": "herensuge",
+      "tema": "cuentos",
+      "dibujo": "🐉"
+    },
+    {
+      "es": "unicornio",
+      "palabra": "adarbakar",
+      "tema": "cuentos",
+      "dibujo": "🦄"
+    },
+    {
+      "es": "robot",
+      "palabra": "robot",
+      "tema": "cuentos",
+      "dibujo": "🤖"
+    },
+    {
+      "es": "dinosaurio",
+      "palabra": "dinosauro",
+      "tema": "cuentos",
+      "dibujo": "🦕"
+    },
+    {
+      "es": "corona",
+      "palabra": "koroa",
+      "tema": "cuentos",
+      "dibujo": "👑"
+    },
+    {
+      "es": "castillo",
+      "palabra": "gaztelu",
+      "tema": "cuentos",
+      "dibujo": "🏰"
+    },
+    {
+      "es": "tesoro",
+      "palabra": "altxor",
+      "tema": "cuentos"
+    },
+    {
+      "es": "cuento",
+      "palabra": "ipuin",
+      "tema": "cuentos"
+    },
     {
       "es": "pan",
       "palabra": "ogi",
@@ -244,283 +941,6 @@
       "tema": "ropa"
     },
     {
-      "es": "escuela",
-      "palabra": "eskola",
-      "tema": "lugares"
-    },
-    {
-      "es": "parque",
-      "palabra": "parke",
-      "tema": "lugares"
-    },
-    {
-      "es": "tienda",
-      "palabra": "denda",
-      "tema": "lugares"
-    },
-    {
-      "es": "calle",
-      "palabra": "kale",
-      "tema": "lugares"
-    },
-    {
-      "es": "plaza",
-      "palabra": "plaza",
-      "tema": "lugares"
-    },
-    {
-      "es": "playa",
-      "palabra": "hondartza",
-      "tema": "lugares"
-    },
-    {
-      "es": "montaña",
-      "palabra": "mendi",
-      "tema": "lugares"
-    },
-    {
-      "es": "río",
-      "palabra": "ibai",
-      "tema": "lugares"
-    },
-    {
-      "es": "mar",
-      "palabra": "itsaso",
-      "tema": "lugares"
-    },
-    {
-      "es": "bosque",
-      "palabra": "baso",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "sol",
-      "palabra": "eguzki",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "luna",
-      "palabra": "ilargi",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "estrella",
-      "palabra": "izar",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nube",
-      "palabra": "hodei",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nieve",
-      "palabra": "elur",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "viento",
-      "palabra": "haize",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "flor",
-      "palabra": "lore",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "árbol",
-      "palabra": "zuhaitz",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "hoja de árbol",
-      "palabra": "hosto",
-      "tema": "naturaleza",
-      "nota": "partes de un árbol"
-    },
-    {
-      "es": "piedra",
-      "palabra": "harri",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "grande",
-      "palabra": "handi",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "pequeño",
-      "palabra": "txiki",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "largo",
-      "palabra": "luze",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "corto",
-      "palabra": "labur",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "caliente",
-      "palabra": "bero",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "frío",
-      "palabra": "hotz",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "nuevo",
-      "palabra": "berri",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "viejo",
-      "palabra": "zahar",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "limpio",
-      "palabra": "garbi",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "sucio",
-      "palabra": "zikin",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "comer",
-      "palabra": "jan",
-      "tema": "acciones"
-    },
-    {
-      "es": "beber",
-      "palabra": "edan",
-      "tema": "acciones"
-    },
-    {
-      "es": "dormir",
-      "palabra": "lo egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "andar",
-      "palabra": "ibili",
-      "tema": "acciones"
-    },
-    {
-      "es": "correr",
-      "palabra": "korrika egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "estar",
-      "palabra": "egon",
-      "tema": "acciones"
-    },
-    {
-      "es": "ser",
-      "palabra": "izan",
-      "tema": "acciones"
-    },
-    {
-      "es": "ir",
-      "palabra": "joan",
-      "tema": "acciones"
-    },
-    {
-      "es": "venir",
-      "palabra": "etorri",
-      "tema": "acciones"
-    },
-    {
-      "es": "ver",
-      "palabra": "ikusi",
-      "tema": "acciones"
-    },
-    {
-      "es": "oír",
-      "palabra": "entzun",
-      "tema": "acciones"
-    },
-    {
-      "es": "leer",
-      "palabra": "irakurri",
-      "tema": "acciones"
-    },
-    {
-      "es": "escribir",
-      "palabra": "idatzi",
-      "tema": "acciones"
-    },
-    {
-      "es": "dibujar",
-      "palabra": "marraztu",
-      "tema": "acciones"
-    },
-    {
-      "es": "cantar",
-      "palabra": "abestu",
-      "tema": "acciones"
-    },
-    {
-      "es": "día",
-      "palabra": "egun",
-      "tema": "tiempo"
-    },
-    {
-      "es": "noche",
-      "palabra": "gau",
-      "tema": "tiempo"
-    },
-    {
-      "es": "mañana (parte del día)",
-      "palabra": "goiz",
-      "tema": "tiempo",
-      "nota": "primera parte del día"
-    },
-    {
-      "es": "tarde (parte del día)",
-      "palabra": "arratsalde",
-      "tema": "tiempo"
-    },
-    {
-      "es": "semana",
-      "palabra": "aste",
-      "tema": "tiempo"
-    },
-    {
-      "es": "mes",
-      "palabra": "hilabete",
-      "tema": "tiempo"
-    },
-    {
-      "es": "año",
-      "palabra": "urte",
-      "tema": "tiempo"
-    },
-    {
-      "es": "hoy",
-      "palabra": "gaur",
-      "tema": "tiempo"
-    },
-    {
-      "es": "ayer",
-      "palabra": "atzo",
-      "tema": "tiempo"
-    },
-    {
-      "es": "lluvia",
-      "palabra": "euri",
-      "tema": "tiempo"
-    },
-    {
       "es": "cuchara",
       "palabra": "koilara",
       "tema": "objetos"
@@ -595,651 +1015,6 @@
       "es": "tren",
       "palabra": "tren",
       "tema": "objetos"
-    },
-    {
-      "es": "helado",
-      "palabra": "izozki",
-      "tema": "comida"
-    },
-    {
-      "es": "sopa",
-      "palabra": "zopa",
-      "tema": "comida"
-    },
-    {
-      "es": "zumo",
-      "palabra": "zuku",
-      "tema": "comida"
-    },
-    {
-      "es": "guisante",
-      "palabra": "ilar",
-      "tema": "comida"
-    },
-    {
-      "es": "nuez",
-      "palabra": "intxaur",
-      "tema": "comida"
-    },
-    {
-      "es": "avellana",
-      "palabra": "hur",
-      "tema": "comida"
-    },
-    {
-      "es": "castaña",
-      "palabra": "gaztaina",
-      "tema": "comida"
-    },
-    {
-      "es": "almendra",
-      "palabra": "almendra",
-      "tema": "comida"
-    },
-    {
-      "es": "aceite",
-      "palabra": "olio",
-      "tema": "comida"
-    },
-    {
-      "es": "harina",
-      "palabra": "irin",
-      "tema": "comida"
-    },
-    {
-      "es": "mermelada",
-      "palabra": "marmelada",
-      "tema": "comida"
-    },
-    {
-      "es": "galleta",
-      "palabra": "gaileta",
-      "tema": "comida"
-    },
-    {
-      "es": "calabaza",
-      "palabra": "kalabaza",
-      "tema": "comida"
-    },
-    {
-      "es": "maíz",
-      "palabra": "arto",
-      "tema": "comida"
-    },
-    {
-      "es": "ajo",
-      "palabra": "baratxuri",
-      "tema": "comida"
-    },
-    {
-      "es": "pimiento",
-      "palabra": "piper",
-      "tema": "comida"
-    },
-    {
-      "es": "lentejas",
-      "palabra": "dilistak",
-      "tema": "comida"
-    },
-    {
-      "es": "garbanzos",
-      "palabra": "txitxirioak",
-      "tema": "comida"
-    },
-    {
-      "es": "champiñón",
-      "palabra": "txanpinoi",
-      "tema": "comida"
-    },
-    {
-      "es": "melón",
-      "palabra": "meloi",
-      "tema": "comida"
-    },
-    {
-      "es": "ciruela",
-      "palabra": "aran",
-      "tema": "comida"
-    },
-    {
-      "es": "kiwi",
-      "palabra": "kiwi",
-      "tema": "comida"
-    },
-    {
-      "es": "fruta",
-      "palabra": "fruta",
-      "tema": "comida"
-    },
-    {
-      "es": "carne",
-      "palabra": "haragi",
-      "tema": "comida"
-    },
-    {
-      "es": "jamón",
-      "palabra": "urdaiazpiko",
-      "tema": "comida"
-    },
-    {
-      "es": "panadería",
-      "palabra": "okindegi",
-      "tema": "lugares"
-    },
-    {
-      "es": "museo",
-      "palabra": "museo",
-      "tema": "lugares"
-    },
-    {
-      "es": "aeropuerto",
-      "palabra": "aireportu",
-      "tema": "lugares"
-    },
-    {
-      "es": "puerto",
-      "palabra": "portu",
-      "tema": "lugares"
-    },
-    {
-      "es": "mercado",
-      "palabra": "azoka",
-      "tema": "lugares"
-    },
-    {
-      "es": "teatro",
-      "palabra": "antzoki",
-      "tema": "lugares"
-    },
-    {
-      "es": "pueblo",
-      "palabra": "herri",
-      "tema": "lugares"
-    },
-    {
-      "es": "ciudad",
-      "palabra": "hiri",
-      "tema": "lugares"
-    },
-    {
-      "es": "granja",
-      "palabra": "baserri",
-      "tema": "lugares"
-    },
-    {
-      "es": "hospital",
-      "palabra": "ospitale",
-      "tema": "lugares"
-    },
-    {
-      "es": "cine",
-      "palabra": "zinema",
-      "tema": "lugares"
-    },
-    {
-      "es": "zoológico",
-      "palabra": "zoo",
-      "tema": "lugares"
-    },
-    {
-      "es": "isla",
-      "palabra": "uharte",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "lago",
-      "palabra": "laku",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "ola",
-      "palabra": "olatu",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "arena",
-      "palabra": "harea",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "cueva",
-      "palabra": "koba",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "valle",
-      "palabra": "haran",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "volcán",
-      "palabra": "sumendi",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "cascada",
-      "palabra": "ur-jauzi",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "cielo",
-      "palabra": "zeru",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "hierba",
-      "palabra": "belar",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "tormenta",
-      "palabra": "ekaitz",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "niebla",
-      "palabra": "laino",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "hielo",
-      "palabra": "izotz",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "arcoíris",
-      "palabra": "ostadar",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "trueno",
-      "palabra": "trumoi",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "rayo",
-      "palabra": "tximista",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "semilla",
-      "palabra": "hazi",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "raíz",
-      "palabra": "sustrai",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "tronco de árbol",
-      "palabra": "enbor",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "pino",
-      "palabra": "pinu",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "roble",
-      "palabra": "haritz",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "girasol",
-      "palabra": "ekilore",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "bosque de pinos",
-      "palabra": "pinudi",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "jardinería",
-      "palabra": "lorezaintza",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nadar",
-      "palabra": "igeri egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "bailar",
-      "palabra": "dantza egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "saltar",
-      "palabra": "salto egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "jugar",
-      "palabra": "jolastu",
-      "tema": "acciones"
-    },
-    {
-      "es": "reír",
-      "palabra": "barre egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "sonreír",
-      "palabra": "irribarre egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "contar números",
-      "palabra": "zenbatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "ayudar",
-      "palabra": "lagundu",
-      "tema": "acciones"
-    },
-    {
-      "es": "hablar",
-      "palabra": "hitz egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "pintar",
-      "palabra": "margotu",
-      "tema": "acciones"
-    },
-    {
-      "es": "pensar",
-      "palabra": "pentsatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "buscar",
-      "palabra": "bilatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "encontrar",
-      "palabra": "aurkitu",
-      "tema": "acciones"
-    },
-    {
-      "es": "cortar",
-      "palabra": "moztu",
-      "tema": "acciones"
-    },
-    {
-      "es": "cocinar",
-      "palabra": "kozinatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "compartir",
-      "palabra": "partekatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "comprar",
-      "palabra": "erosi",
-      "tema": "acciones"
-    },
-    {
-      "es": "vender",
-      "palabra": "saldu",
-      "tema": "acciones"
-    },
-    {
-      "es": "pagar",
-      "palabra": "ordaindu",
-      "tema": "acciones"
-    },
-    {
-      "es": "traer",
-      "palabra": "ekarri",
-      "tema": "acciones"
-    },
-    {
-      "es": "llevar",
-      "palabra": "eraman",
-      "tema": "acciones"
-    },
-    {
-      "es": "poner",
-      "palabra": "jarri",
-      "tema": "acciones"
-    },
-    {
-      "es": "quitar",
-      "palabra": "kendu",
-      "tema": "acciones"
-    },
-    {
-      "es": "guardar",
-      "palabra": "gorde",
-      "tema": "acciones"
-    },
-    {
-      "es": "volar",
-      "palabra": "hegan egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "caer",
-      "palabra": "erori",
-      "tema": "acciones"
-    },
-    {
-      "es": "empujar",
-      "palabra": "bultzatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "subir",
-      "palabra": "igo",
-      "tema": "acciones"
-    },
-    {
-      "es": "bajar",
-      "palabra": "jaitsi",
-      "tema": "acciones"
-    },
-    {
-      "es": "girar",
-      "palabra": "biratu",
-      "tema": "acciones"
-    },
-    {
-      "es": "parar",
-      "palabra": "gelditu",
-      "tema": "acciones"
-    },
-    {
-      "es": "esconder",
-      "palabra": "ezkutatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "preguntar",
-      "palabra": "galdetu",
-      "tema": "acciones"
-    },
-    {
-      "es": "responder",
-      "palabra": "erantzun",
-      "tema": "acciones"
-    },
-    {
-      "es": "mirar",
-      "palabra": "begiratu",
-      "tema": "acciones"
-    },
-    {
-      "es": "tocar con la mano",
-      "palabra": "ukitu",
-      "tema": "acciones"
-    },
-    {
-      "es": "oler",
-      "palabra": "usaindu",
-      "tema": "acciones"
-    },
-    {
-      "es": "probar comida",
-      "palabra": "dastatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "llorar",
-      "palabra": "negar egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "aplaudir",
-      "palabra": "txalo egin",
-      "tema": "acciones"
-    },
-    {
-      "es": "saludar",
-      "palabra": "agurtu",
-      "tema": "acciones"
-    },
-    {
-      "es": "abrazar",
-      "palabra": "besarkatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "besar",
-      "palabra": "muxu eman",
-      "tema": "acciones"
-    },
-    {
-      "es": "invitar",
-      "palabra": "gonbidatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "visitar",
-      "palabra": "bisitatu",
-      "tema": "acciones"
-    },
-    {
-      "es": "empezar",
-      "palabra": "hasi",
-      "tema": "acciones"
-    },
-    {
-      "es": "terminar",
-      "palabra": "amaitu",
-      "tema": "acciones"
-    },
-    {
-      "es": "bonito",
-      "palabra": "polit",
-      "tema": "cualidades"
-    },
-    {
-      "es": "feo",
-      "palabra": "itsusi",
-      "tema": "cualidades"
-    },
-    {
-      "es": "ancho",
-      "palabra": "zabal",
-      "tema": "cualidades"
-    },
-    {
-      "es": "estrecho",
-      "palabra": "estu",
-      "tema": "cualidades"
-    },
-    {
-      "es": "rápido",
-      "palabra": "azkar",
-      "tema": "cualidades"
-    },
-    {
-      "es": "lento",
-      "palabra": "motel",
-      "tema": "cualidades"
-    },
-    {
-      "es": "difícil",
-      "palabra": "zail",
-      "tema": "cualidades"
-    },
-    {
-      "es": "fácil",
-      "palabra": "erraz",
-      "tema": "cualidades"
-    },
-    {
-      "es": "duro",
-      "palabra": "gogor",
-      "tema": "cualidades"
-    },
-    {
-      "es": "blando",
-      "palabra": "bigun",
-      "tema": "cualidades"
-    },
-    {
-      "es": "pesado",
-      "palabra": "astun",
-      "tema": "cualidades"
-    },
-    {
-      "es": "ligero",
-      "palabra": "arin",
-      "tema": "cualidades"
-    },
-    {
-      "es": "dulce",
-      "palabra": "gozo",
-      "tema": "cualidades"
-    },
-    {
-      "es": "salado",
-      "palabra": "gazi",
-      "tema": "cualidades"
-    },
-    {
-      "es": "amargo",
-      "palabra": "mikatz",
-      "tema": "cualidades"
-    },
-    {
-      "es": "ácido de sabor",
-      "palabra": "garratz",
-      "tema": "cualidades"
-    },
-    {
-      "es": "oscuro",
-      "palabra": "ilun",
-      "tema": "cualidades"
-    },
-    {
-      "es": "valiente",
-      "palabra": "ausart",
-      "tema": "cualidades"
-    },
-    {
-      "es": "amable",
-      "palabra": "atsegin",
-      "tema": "cualidades"
-    },
-    {
-      "es": "divertido",
-      "palabra": "dibertigarri",
-      "tema": "cualidades"
-    },
-    {
-      "es": "tranquilo",
-      "palabra": "lasai",
-      "tema": "cualidades"
     }
   ]
 }

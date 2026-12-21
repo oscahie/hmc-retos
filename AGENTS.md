@@ -16,17 +16,19 @@ Retos diarios para niños de unos 5 a 8 años (uno empieza a leer, otro ya lee b
 
 ## Idiomas (inglés, euskera…)
 
-Los bancos con `"tipo": "vocabulario"` en `retos.json` **no llevan preguntas, sino listas de palabras**. La app hace las preguntas (en los dos sentidos) y los repasos: cada niño aprende un grupo de 8 palabras, y las que acierta a la primera en dos días distintos pasan a repaso a la semana, a las dos semanas y al mes.
+Los bancos con `"tipo": "vocabulario"` en `retos.json` **no llevan preguntas, sino listas de palabras**. La app hace las preguntas (en los dos sentidos) y los repasos: cada niño aprende un grupo de 5 palabras, y las que acierta a la primera en dos días distintos pasan a repaso a la semana, a las dos semanas y al mes.
 
 ```json
 { "es": "perro", "palabra": "dog", "dibujo": "🐶", "tema": "animales" }
 ```
 
-- `es` y `palabra` son obligatorios; `dibujo`, `tema` y `nota` (por ejemplo «como acción») son opcionales.
-- **El orden importa:** las palabras entran al grupo en el orden del fichero. Pon juntas las del mismo tema y primero las más útiles.
-- Usa el mismo `tema` para palabras parecidas: la app usa ese tema para elegir las respuestas incorrectas.
+- `es`, `palabra` y `tema` son obligatorios; `dibujo` y `nota` (por ejemplo «como acción») son opcionales.
+- **Los niveles van por dificultad, no por tipo:** todo (palabras nuevas, repasos y respuestas incorrectas) sale del nivel del niño, con algún repaso suelto del nivel anterior. Mira la tabla del README antes de decidir dónde va algo.
+- **El orden importa:** las palabras entran al grupo en el orden del fichero. Pon juntas las del mismo tema y, dentro del nivel, de lo más fácil a lo más difícil.
+- Usa el mismo `tema` para entradas parecidas y del mismo tipo (palabras con palabras, frases con frases): la app usa ese tema para elegir las respuestas incorrectas. Cada tema necesita al menos 6 entradas en el nivel.
+- Dentro de un nivel no puede haber dos entradas con el mismo `es`.
 - Una palabra no puede repetirse en ningún nivel del mismo idioma.
-- Frases cortas también valen (nivel 3): `{ "es": "Buenos días.", "palabra": "Good morning." }`.
+- Las frases también van en `palabras`: `{ "es": "Se nos ha acabado la leche.", "palabra": "We've run out of milk.", "tema": "phrasal verbs en casa" }`.
 - Para un idioma nuevo, crea la carpeta y añade a `retos.json` un banco con `"tipo": "vocabulario"`, `"idioma"` (por ejemplo `"francés"`) y `"voz_hasta": 0`.
 
 ## Al terminar
