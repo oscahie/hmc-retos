@@ -1,0 +1,595 @@
+{
+  "nivel": 5,
+  "nombre": "Tiempos verbales y phrasal verbs",
+  "edad": "9-10",
+  "palabras": [
+    {
+      "es": "¿Has estado alguna vez en Londres?",
+      "palabra": "Have you ever been to London?",
+      "tema": "alguna vez"
+    },
+    {
+      "es": "Nunca he visto la nieve.",
+      "palabra": "I've never seen snow.",
+      "tema": "alguna vez"
+    },
+    {
+      "es": "Hemos ido a ese museo dos veces.",
+      "palabra": "We've been to that museum twice.",
+      "tema": "alguna vez"
+    },
+    {
+      "es": "¿Has comido sushi alguna vez?",
+      "palabra": "Have you ever eaten sushi?",
+      "tema": "alguna vez"
+    },
+    {
+      "es": "Nunca ha volado en avión.",
+      "palabra": "She's never flown in a plane.",
+      "tema": "alguna vez"
+    },
+    {
+      "es": "Me he leído este libro tres veces.",
+      "palabra": "I've read this book three times.",
+      "tema": "alguna vez"
+    },
+    {
+      "es": "Ya he terminado los deberes.",
+      "palabra": "I've already finished my homework.",
+      "tema": "ya y todavía"
+    },
+    {
+      "es": "¿Ya has recogido tu cuarto?",
+      "palabra": "Have you tidied your room yet?",
+      "tema": "ya y todavía"
+    },
+    {
+      "es": "La película acaba de empezar.",
+      "palabra": "The film has just started.",
+      "tema": "ya y todavía"
+    },
+    {
+      "es": "Todavía no hemos cenado.",
+      "palabra": "We haven't had dinner yet.",
+      "tema": "ya y todavía"
+    },
+    {
+      "es": "¡Me acabo de acordar de una cosa!",
+      "palabra": "I've just remembered something!",
+      "tema": "ya y todavía"
+    },
+    {
+      "es": "¿Ha llegado ya el correo?",
+      "palabra": "Has the post arrived yet?",
+      "tema": "ya y todavía"
+    },
+    {
+      "es": "Ya se ha ido.",
+      "palabra": "She has already left.",
+      "tema": "ya y todavía"
+    },
+    {
+      "es": "La conozco desde que tenía tres años.",
+      "palabra": "I've known her since I was three.",
+      "tema": "desde hace"
+    },
+    {
+      "es": "Vivimos aquí desde hace cinco años.",
+      "palabra": "We've lived here for five years.",
+      "tema": "desde hace"
+    },
+    {
+      "es": "¿Cuánto tiempo hace que tienes el hámster?",
+      "palabra": "How long have you had your hamster?",
+      "tema": "desde hace"
+    },
+    {
+      "es": "Lleva lloviendo desde esta mañana.",
+      "palabra": "It has been raining since this morning.",
+      "tema": "desde hace"
+    },
+    {
+      "es": "¡Llevo siglos esperando!",
+      "palabra": "I've been waiting for ages!",
+      "tema": "desde hace"
+    },
+    {
+      "es": "¿Cuánto tiempo llevas aprendiendo inglés?",
+      "palabra": "How long have you been learning English?",
+      "tema": "desde hace"
+    },
+    {
+      "es": "Me estaba bañando cuando sonó el teléfono.",
+      "palabra": "I was having a bath when the phone rang.",
+      "tema": "estaba pasando"
+    },
+    {
+      "es": "¿Qué estabas haciendo a las ocho?",
+      "palabra": "What were you doing at eight o'clock?",
+      "tema": "estaba pasando"
+    },
+    {
+      "es": "Estaba nevando cuando nos despertamos.",
+      "palabra": "It was snowing when we woke up.",
+      "tema": "estaba pasando"
+    },
+    {
+      "es": "Mientras volvíamos a casa, empezó a llover.",
+      "palabra": "While we were walking home, it started to rain.",
+      "tema": "estaba pasando"
+    },
+    {
+      "es": "No estaban escuchando a la profe.",
+      "palabra": "They weren't listening to the teacher.",
+      "tema": "estaba pasando"
+    },
+    {
+      "es": "Brillaba el sol y cantaban los pájaros.",
+      "palabra": "The sun was shining and the birds were singing.",
+      "tema": "estaba pasando"
+    },
+    {
+      "es": "Antes me daba miedo la oscuridad.",
+      "palabra": "I used to be afraid of the dark.",
+      "tema": "antes solía"
+    },
+    {
+      "es": "Mi abuelo iba andando al cole.",
+      "palabra": "My grandpa used to walk to school.",
+      "tema": "antes solía"
+    },
+    {
+      "es": "¿Antes tenías el pelo largo?",
+      "palabra": "Did you use to have long hair?",
+      "tema": "antes solía"
+    },
+    {
+      "es": "Antes no teníamos coche.",
+      "palabra": "We didn't use to have a car.",
+      "tema": "antes solía"
+    },
+    {
+      "es": "Aquí antes había un cine.",
+      "palabra": "There used to be a cinema here.",
+      "tema": "antes solía"
+    },
+    {
+      "es": "De bebé lloraba mucho.",
+      "palabra": "She used to cry a lot when she was a baby.",
+      "tema": "antes solía"
+    },
+    {
+      "es": "Si llueve, nos quedaremos en casa.",
+      "palabra": "If it rains, we'll stay at home.",
+      "tema": "si pasa"
+    },
+    {
+      "es": "Si te terminas la verdura, puedes tomar postre.",
+      "palabra": "If you finish your vegetables, you can have dessert.",
+      "tema": "si pasa"
+    },
+    {
+      "es": "Si llego tarde, te llamo.",
+      "palabra": "If I'm late, I'll call you.",
+      "tema": "si pasa"
+    },
+    {
+      "es": "¿Qué harás si pierdes el autobús?",
+      "palabra": "What will you do if you miss the bus?",
+      "tema": "si pasa"
+    },
+    {
+      "es": "Si nos damos prisa, cogeremos el tren.",
+      "palabra": "If we hurry, we'll catch the train.",
+      "tema": "si pasa"
+    },
+    {
+      "es": "Como no te des prisa, llegarás tarde.",
+      "palabra": "Unless you hurry, you'll be late.",
+      "tema": "si pasa"
+    },
+    {
+      "es": "Si fuera un pájaro, volaría sobre el mar.",
+      "palabra": "If I were a bird, I would fly over the sea.",
+      "tema": "si pasara"
+    },
+    {
+      "es": "Si tuviera un millón de euros, me compraría una granja.",
+      "palabra": "If I had a million euros, I'd buy a farm.",
+      "tema": "si pasara"
+    },
+    {
+      "es": "¿Qué harías si fueras invisible?",
+      "palabra": "What would you do if you were invisible?",
+      "tema": "si pasara"
+    },
+    {
+      "es": "Si pudiera hablar con los animales, hablaría con mi gato.",
+      "palabra": "If I could talk to animals, I'd talk to my cat.",
+      "tema": "si pasara"
+    },
+    {
+      "es": "Yo que tú no lo haría.",
+      "palabra": "I wouldn't do that if I were you.",
+      "tema": "si pasara"
+    },
+    {
+      "es": "Si viviéramos junto al mar, nadaríamos todos los días.",
+      "palabra": "If we lived by the sea, we'd swim every day.",
+      "tema": "si pasara"
+    },
+    {
+      "es": "Guarda tus juguetes.",
+      "palabra": "Put your toys away.",
+      "tema": "phrasal verbs en casa"
+    },
+    {
+      "es": "Baja la tele, por favor.",
+      "palabra": "Turn the TV down, please.",
+      "tema": "phrasal verbs en casa"
+    },
+    {
+      "es": "Se nos ha acabado la leche.",
+      "palabra": "We've run out of milk.",
+      "tema": "phrasal verbs en casa"
+    },
+    {
+      "es": "Recoge tu ropa del suelo.",
+      "palabra": "Pick up your clothes from the floor.",
+      "tema": "phrasal verbs en casa"
+    },
+    {
+      "es": "Yo cuidaré de tu hámster.",
+      "palabra": "I'll look after your hamster.",
+      "tema": "phrasal verbs en casa"
+    },
+    {
+      "es": "Quítate los zapatos antes de entrar.",
+      "palabra": "Take your shoes off before you come in.",
+      "tema": "phrasal verbs en casa"
+    },
+    {
+      "es": "Cuelga el abrigo.",
+      "palabra": "Hang up your coat.",
+      "tema": "phrasal verbs en casa"
+    },
+    {
+      "es": "¿Puedes limpiar este desastre?",
+      "palabra": "Can you clean up this mess?",
+      "tema": "phrasal verbs en casa"
+    },
+    {
+      "es": "Tengo muchas ganas de que lleguen las vacaciones.",
+      "palabra": "I'm looking forward to the holidays.",
+      "tema": "phrasal verbs para hacer cosas"
+    },
+    {
+      "es": "¿Puedes averiguar a qué hora empieza?",
+      "palabra": "Can you find out what time it starts?",
+      "tema": "phrasal verbs para hacer cosas"
+    },
+    {
+      "es": "Dejemos la excursión para la semana que viene.",
+      "palabra": "Let's put off the trip until next week.",
+      "tema": "phrasal verbs para hacer cosas"
+    },
+    {
+      "es": "El coche se averió en la autopista.",
+      "palabra": "The car broke down on the motorway.",
+      "tema": "phrasal verbs para hacer cosas"
+    },
+    {
+      "es": "Salimos muy temprano.",
+      "palabra": "We set off very early.",
+      "tema": "phrasal verbs para hacer cosas",
+      "nota": "de viaje"
+    },
+    {
+      "es": "Me encontré una foto antigua.",
+      "palabra": "I came across an old photo.",
+      "tema": "phrasal verbs para hacer cosas",
+      "nota": "por casualidad"
+    },
+    {
+      "es": "Búscalo en el diccionario.",
+      "palabra": "Look it up in the dictionary.",
+      "tema": "phrasal verbs para hacer cosas"
+    },
+    {
+      "es": "El avión despegó a su hora.",
+      "palabra": "The plane took off on time.",
+      "tema": "phrasal verbs para hacer cosas"
+    },
+    {
+      "es": "Date prisa, o nos perderemos el principio.",
+      "palabra": "Hurry up, or we'll miss the start.",
+      "tema": "phrasal verbs para hacer cosas"
+    },
+    {
+      "es": "¡No te rindas!",
+      "palabra": "Don't give up!",
+      "tema": "phrasal verbs con personas"
+    },
+    {
+      "es": "Me llevo bien con mi hermana.",
+      "palabra": "I get on well with my sister.",
+      "tema": "phrasal verbs con personas"
+    },
+    {
+      "es": "Se parece a su madre.",
+      "palabra": "She takes after her mum.",
+      "tema": "phrasal verbs con personas",
+      "nota": "en cómo es"
+    },
+    {
+      "es": "Nos enfadamos, pero ya volvemos a ser amigos.",
+      "palabra": "We fell out, but now we're friends again.",
+      "tema": "phrasal verbs con personas"
+    },
+    {
+      "es": "Presumió de bici nueva.",
+      "palabra": "He showed off his new bike.",
+      "tema": "phrasal verbs con personas"
+    },
+    {
+      "es": "Admiro a mi hermano mayor.",
+      "palabra": "I look up to my big brother.",
+      "tema": "phrasal verbs con personas"
+    },
+    {
+      "es": "Tranquilízate, solo es un juego.",
+      "palabra": "Calm down, it's only a game.",
+      "tema": "phrasal verbs con personas"
+    },
+    {
+      "es": "Hagamos las paces.",
+      "palabra": "Let's make up.",
+      "tema": "phrasal verbs con personas"
+    },
+    {
+      "es": "Hoy hace frío, ¿verdad?",
+      "palabra": "It's cold today, isn't it?",
+      "tema": "¿verdad?"
+    },
+    {
+      "es": "Te gusta el chocolate, ¿a que sí?",
+      "palabra": "You like chocolate, don't you?",
+      "tema": "¿verdad?"
+    },
+    {
+      "es": "Ya nos conocemos, ¿no?",
+      "palabra": "We've met before, haven't we?",
+      "tema": "¿verdad?"
+    },
+    {
+      "es": "Sabe nadar, ¿no?",
+      "palabra": "She can swim, can't she?",
+      "tema": "¿verdad?"
+    },
+    {
+      "es": "Eso no ha estado muy bien, ¿verdad?",
+      "palabra": "That wasn't very nice, was it?",
+      "tema": "¿verdad?"
+    },
+    {
+      "es": "Vendrás, ¿verdad?",
+      "palabra": "You'll come, won't you?",
+      "tema": "¿verdad?"
+    },
+    {
+      "es": "Disfruto leyendo antes de dormir.",
+      "palabra": "I enjoy reading before bed.",
+      "tema": "gustos y ganas"
+    },
+    {
+      "es": "Prefiero ir andando que coger el autobús.",
+      "palabra": "I'd rather walk than take the bus.",
+      "tema": "gustos y ganas"
+    },
+    {
+      "es": "¡Estoy deseando verte!",
+      "palabra": "I can't wait to see you!",
+      "tema": "gustos y ganas"
+    },
+    {
+      "es": "¿Te apetece salir?",
+      "palabra": "Do you feel like going out?",
+      "tema": "gustos y ganas"
+    },
+    {
+      "es": "¡Deja de hacer ese ruido!",
+      "palabra": "Stop making that noise!",
+      "tema": "gustos y ganas"
+    },
+    {
+      "es": "Estoy acostumbrado a madrugar.",
+      "palabra": "I'm used to getting up early.",
+      "tema": "gustos y ganas"
+    },
+    {
+      "es": "¿Te importaría cerrar la puerta?",
+      "palabra": "Would you mind closing the door?",
+      "tema": "gustos y ganas"
+    },
+    {
+      "es": "Puede que mañana nieve.",
+      "palabra": "It might snow tomorrow.",
+      "tema": "puede ser"
+    },
+    {
+      "es": "¡Me lo podrías haber dicho!",
+      "palabra": "You could have told me!",
+      "tema": "puede ser"
+    },
+    {
+      "es": "Debería haber escuchado.",
+      "palabra": "I should have listened.",
+      "tema": "puede ser"
+    },
+    {
+      "es": "Seguro que está en casa.",
+      "palabra": "She must be at home.",
+      "tema": "puede ser"
+    },
+    {
+      "es": "¡No puede ser verdad!",
+      "palabra": "That can't be true!",
+      "tema": "puede ser"
+    },
+    {
+      "es": "Puede que lleguemos un poco tarde.",
+      "palabra": "We may be a bit late.",
+      "tema": "puede ser"
+    },
+    {
+      "es": "Este castillo se construyó hace 800 años.",
+      "palabra": "This castle was built 800 years ago.",
+      "tema": "se hace"
+    },
+    {
+      "es": "El perro se comió la tarta.",
+      "palabra": "The cake was eaten by the dog.",
+      "tema": "se hace"
+    },
+    {
+      "es": "El inglés se habla en todo el mundo.",
+      "palabra": "English is spoken all over the world.",
+      "tema": "se hace"
+    },
+    {
+      "es": "La ventana se rompió durante la tormenta.",
+      "palabra": "The window was broken during the storm.",
+      "tema": "se hace"
+    },
+    {
+      "es": "El papel se hace con árboles.",
+      "palabra": "Paper is made from trees.",
+      "tema": "se hace"
+    },
+    {
+      "es": "Han suspendido el partido.",
+      "palabra": "The match has been cancelled.",
+      "tema": "se hace"
+    },
+    {
+      "es": "Dijo que estaba cansada.",
+      "palabra": "She said she was tired.",
+      "tema": "lo que dijo"
+    },
+    {
+      "es": "Me dijo que esperara fuera.",
+      "palabra": "He told me to wait outside.",
+      "tema": "lo que dijo"
+    },
+    {
+      "es": "La profe nos pidió que nos calláramos.",
+      "palabra": "The teacher asked us to be quiet.",
+      "tema": "lo que dijo"
+    },
+    {
+      "es": "Mamá me preguntó dónde había estado.",
+      "palabra": "Mum asked me where I had been.",
+      "tema": "lo que dijo"
+    },
+    {
+      "es": "Dijo que llamaría luego.",
+      "palabra": "He said he'd call later.",
+      "tema": "lo que dijo"
+    },
+    {
+      "es": "Sabía que te gustaría.",
+      "palabra": "I knew you would like it.",
+      "tema": "lo que dijo"
+    },
+    {
+      "es": "Cuando llegamos, la película ya había empezado.",
+      "palabra": "When we arrived, the film had already started.",
+      "tema": "había pasado"
+    },
+    {
+      "es": "Nunca había visto un perro tan grande.",
+      "palabra": "I had never seen such a big dog.",
+      "tema": "había pasado"
+    },
+    {
+      "es": "Estaba triste porque había perdido las llaves.",
+      "palabra": "She was sad because she had lost her keys.",
+      "tema": "había pasado"
+    },
+    {
+      "es": "Cuando llegamos, ya se habían ido todos.",
+      "palabra": "By the time we got there, everyone had left.",
+      "tema": "había pasado"
+    },
+    {
+      "es": "Se dio cuenta de que se había olvidado la entrada.",
+      "palabra": "He realised he had forgotten his ticket.",
+      "tema": "había pasado"
+    },
+    {
+      "es": "¿Lo conocías de antes?",
+      "palabra": "Had you met him before?",
+      "tema": "había pasado"
+    },
+    {
+      "es": "Llueve a cántaros.",
+      "palabra": "It's raining cats and dogs.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "Está chupado.",
+      "palabra": "It's a piece of cake.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "Soy todo oídos.",
+      "palabra": "I'm all ears.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "Cruza los dedos.",
+      "palabra": "Keep your fingers crossed.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "No es lo mío.",
+      "palabra": "It's not my cup of tea.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "¡Para el carro!",
+      "palabra": "Hold your horses!",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "No me encuentro muy bien.",
+      "palabra": "I'm feeling a bit under the weather.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "Lo dejamos por hoy.",
+      "palabra": "Let's call it a day.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "El tiempo vuela cuando te lo pasas bien.",
+      "palabra": "Time flies when you're having fun.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "Más vale tarde que nunca.",
+      "palabra": "Better late than never.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "La práctica hace al maestro.",
+      "palabra": "Practice makes perfect.",
+      "tema": "expresiones hechas"
+    },
+    {
+      "es": "No hay mal que por bien no venga.",
+      "palabra": "Every cloud has a silver lining.",
+      "tema": "expresiones hechas"
+    }
+  ]
+}

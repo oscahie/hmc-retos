@@ -1,0 +1,568 @@
+{
+  "nivel": 4,
+  "nombre": "Pasado, futuro y comparaciones",
+  "edad": "8-9",
+  "palabras": [
+    {
+      "es": "Estaba muy cansado después del viaje.",
+      "palabra": "I was very tired after the trip.",
+      "tema": "el pasado de be"
+    },
+    {
+      "es": "¿Estuviste en la fiesta?",
+      "palabra": "Were you at the party?",
+      "tema": "el pasado de be"
+    },
+    {
+      "es": "El museo estaba cerrado.",
+      "palabra": "The museum was closed.",
+      "tema": "el pasado de be"
+    },
+    {
+      "es": "Nos alegramos mucho de verte.",
+      "palabra": "We were so happy to see you.",
+      "tema": "el pasado de be"
+    },
+    {
+      "es": "Había mucha gente en la playa.",
+      "palabra": "There were lots of people at the beach.",
+      "tema": "el pasado de be"
+    },
+    {
+      "es": "No fue culpa mía.",
+      "palabra": "It wasn't my fault.",
+      "tema": "el pasado de be"
+    },
+    {
+      "es": "Visitamos a mis abuelos el fin de semana pasado.",
+      "palabra": "We visited my grandparents last weekend.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Jugué con mis primos toda la tarde.",
+      "palabra": "I played with my cousins all afternoon.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Abrió el regalo con mucho cuidado.",
+      "palabra": "She opened the present very carefully.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Ayer llovió todo el día.",
+      "palabra": "It rained all day yesterday.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Subimos andando hasta lo alto de la colina.",
+      "palabra": "We walked to the top of the hill.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Ayudé a mi padre a lavar el coche.",
+      "palabra": "I helped my dad wash the car.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Miraron las estrellas desde el jardín.",
+      "palabra": "They watched the stars from the garden.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Nos quedamos en un hotel cerca del mar.",
+      "palabra": "We stayed at a hotel near the sea.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Mi abuela hizo paella.",
+      "palabra": "My grandma cooked paella.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "El bebé lloró toda la noche.",
+      "palabra": "The baby cried all night.",
+      "tema": "pasado regular"
+    },
+    {
+      "es": "Perdí la bufanda en el cole.",
+      "palabra": "I lost my scarf at school.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "El domingo fuimos al zoo.",
+      "palabra": "We went to the zoo on Sunday.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Mi hermana rompió sus gafas.",
+      "palabra": "My sister broke her glasses.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Encontré una moneda debajo del sofá.",
+      "palabra": "I found a coin under the sofa.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Cenamos pizza.",
+      "palabra": "We ate pizza for dinner.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Se dejó los deberes en casa.",
+      "palabra": "He forgot his homework at home.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Vi una ardilla en el parque.",
+      "palabra": "I saw a squirrel in the park.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "La profe nos contó un cuento.",
+      "palabra": "The teacher told us a story.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Nadamos en el mar.",
+      "palabra": "We swam in the sea.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Hicimos un castillo de arena.",
+      "palabra": "We built a sandcastle.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Mi madre me compró unas zapatillas nuevas.",
+      "palabra": "My mum bought me new trainers.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Me quedé dormido en el sofá.",
+      "palabra": "I fell asleep on the sofa.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Dibujó un caballo precioso.",
+      "palabra": "She drew a beautiful horse.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Saqué buena nota en el examen.",
+      "palabra": "I got a good mark in the test.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Cogimos el último autobús.",
+      "palabra": "We caught the last bus.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "Escribí una carta a mi abuela.",
+      "palabra": "I wrote a letter to my grandma.",
+      "tema": "pasado irregular"
+    },
+    {
+      "es": "¿Te lo pasaste bien?",
+      "palabra": "Did you have a good time?",
+      "tema": "preguntas en pasado"
+    },
+    {
+      "es": "¿Adónde fuiste de vacaciones?",
+      "palabra": "Where did you go on holiday?",
+      "tema": "preguntas en pasado"
+    },
+    {
+      "es": "¿Qué comiste?",
+      "palabra": "What did you have for lunch?",
+      "tema": "preguntas en pasado"
+    },
+    {
+      "es": "¿Con quién jugaste?",
+      "palabra": "Who did you play with?",
+      "tema": "preguntas en pasado"
+    },
+    {
+      "es": "¿Dormiste bien?",
+      "palabra": "Did you sleep well?",
+      "tema": "preguntas en pasado"
+    },
+    {
+      "es": "¿Por qué no me llamaste?",
+      "palabra": "Why didn't you call me?",
+      "tema": "preguntas en pasado"
+    },
+    {
+      "es": "¿Cómo hiciste eso?",
+      "palabra": "How did you do that?",
+      "tema": "preguntas en pasado"
+    },
+    {
+      "es": "¿Cuándo llegaste a casa?",
+      "palabra": "When did you get home?",
+      "tema": "preguntas en pasado"
+    },
+    {
+      "es": "Érase una vez un dragón.",
+      "palabra": "Once upon a time, there was a dragon.",
+      "tema": "contar una historia"
+    },
+    {
+      "es": "De repente, se fue la luz.",
+      "palabra": "Suddenly, the lights went out.",
+      "tema": "contar una historia"
+    },
+    {
+      "es": "Al rato, el pájaro se fue volando.",
+      "palabra": "After a while, the bird flew away.",
+      "tema": "contar una historia"
+    },
+    {
+      "es": "A la mañana siguiente hacía sol.",
+      "palabra": "The next morning, it was sunny.",
+      "tema": "contar una historia"
+    },
+    {
+      "es": "Hace mucho tiempo, la gente no tenía teléfono.",
+      "palabra": "A long time ago, people didn't have phones.",
+      "tema": "contar una historia"
+    },
+    {
+      "es": "Al final, todos fueron felices.",
+      "palabra": "In the end, everybody was happy.",
+      "tema": "contar una historia"
+    },
+    {
+      "es": "Me quedé en casa porque estaba malo.",
+      "palabra": "I stayed at home because I was ill.",
+      "tema": "unir ideas"
+    },
+    {
+      "es": "Hacía frío, así que me puse el abrigo.",
+      "palabra": "It was cold, so I put on my coat.",
+      "tema": "unir ideas"
+    },
+    {
+      "es": "Quería jugar, pero estaba lloviendo.",
+      "palabra": "I wanted to play, but it was raining.",
+      "tema": "unir ideas"
+    },
+    {
+      "es": "Cuando llegué a casa, merendé.",
+      "palabra": "When I got home, I had a snack.",
+      "tema": "unir ideas"
+    },
+    {
+      "es": "Primero comimos y luego salimos.",
+      "palabra": "First we had lunch, then we went out.",
+      "tema": "unir ideas"
+    },
+    {
+      "es": "Podemos ir al parque o quedarnos aquí.",
+      "palabra": "We can go to the park or stay here.",
+      "tema": "unir ideas"
+    },
+    {
+      "es": "Mañana vamos a visitar el castillo.",
+      "palabra": "We're going to visit the castle tomorrow.",
+      "tema": "planes"
+    },
+    {
+      "es": "De mayor voy a ser veterinaria.",
+      "palabra": "I'm going to be a vet when I grow up.",
+      "tema": "planes"
+    },
+    {
+      "es": "¿Qué vas a hacer este fin de semana?",
+      "palabra": "What are you going to do this weekend?",
+      "tema": "planes"
+    },
+    {
+      "es": "Va a llover, mira esas nubes.",
+      "palabra": "It's going to rain, look at those clouds.",
+      "tema": "planes"
+    },
+    {
+      "es": "¿Vas a invitar a Lucas?",
+      "palabra": "Are you going to invite Lucas?",
+      "tema": "planes"
+    },
+    {
+      "es": "¿Qué haces el sábado?",
+      "palabra": "What are you doing on Saturday?",
+      "tema": "planes"
+    },
+    {
+      "es": "Nos vamos el viernes por la mañana.",
+      "palabra": "We're leaving on Friday morning.",
+      "tema": "planes"
+    },
+    {
+      "es": "Te ayudaré con los deberes.",
+      "palabra": "I'll help you with your homework.",
+      "tema": "will"
+    },
+    {
+      "es": "Tranquilo, no se lo diré a nadie.",
+      "palabra": "Don't worry, I won't tell anyone.",
+      "tema": "will"
+    },
+    {
+      "es": "Creo que esta noche nevará.",
+      "palabra": "I think it will snow tonight.",
+      "tema": "will"
+    },
+    {
+      "es": "¿Quieres ser mi pareja?",
+      "palabra": "Will you be my partner?",
+      "tema": "will",
+      "nota": "en un juego"
+    },
+    {
+      "es": "Te va a encantar este libro.",
+      "palabra": "You'll love this book.",
+      "tema": "will"
+    },
+    {
+      "es": "Vuelvo en cinco minutos.",
+      "palabra": "I'll be back in five minutes.",
+      "tema": "will"
+    },
+    {
+      "es": "Te prometo que tendré cuidado.",
+      "palabra": "I promise I'll be careful.",
+      "tema": "will"
+    },
+    {
+      "es": "Mi bici es más rápida que la tuya.",
+      "palabra": "My bike is faster than yours.",
+      "tema": "comparar"
+    },
+    {
+      "es": "Hoy hace más frío que ayer.",
+      "palabra": "Today is colder than yesterday.",
+      "tema": "comparar"
+    },
+    {
+      "es": "Los elefantes pesan más que los caballos.",
+      "palabra": "Elephants are heavier than horses.",
+      "tema": "comparar"
+    },
+    {
+      "es": "Este libro es más interesante que ese.",
+      "palabra": "This book is more interesting than that one.",
+      "tema": "comparar"
+    },
+    {
+      "es": "Tengo peor letra que mi hermano.",
+      "palabra": "My handwriting is worse than my brother's.",
+      "tema": "comparar"
+    },
+    {
+      "es": "¿Una ballena es más grande que un tiburón?",
+      "palabra": "Is a whale bigger than a shark?",
+      "tema": "comparar"
+    },
+    {
+      "es": "Mi hermana es tan alta como yo.",
+      "palabra": "My sister is as tall as me.",
+      "tema": "comparar"
+    },
+    {
+      "es": "¡Es el mejor día de mi vida!",
+      "palabra": "This is the best day of my life!",
+      "tema": "el más"
+    },
+    {
+      "es": "¿Quién es el más alto de tu clase?",
+      "palabra": "Who is the tallest in your class?",
+      "tema": "el más"
+    },
+    {
+      "es": "El guepardo es el animal más rápido.",
+      "palabra": "The cheetah is the fastest animal.",
+      "tema": "el más"
+    },
+    {
+      "es": "Fue la peor película del mundo.",
+      "palabra": "It was the worst film ever.",
+      "tema": "el más"
+    },
+    {
+      "es": "Es la pequeña de la familia.",
+      "palabra": "She's the youngest in the family.",
+      "tema": "el más"
+    },
+    {
+      "es": "¿Cuál es el sitio más bonito que conoces?",
+      "palabra": "What's the most beautiful place you know?",
+      "tema": "el más"
+    },
+    {
+      "es": "Tienes que llevar casco.",
+      "palabra": "You have to wear a helmet.",
+      "tema": "obligación y consejo"
+    },
+    {
+      "es": "En la biblioteca hay que estar en silencio.",
+      "palabra": "We must be quiet in the library.",
+      "tema": "obligación y consejo"
+    },
+    {
+      "es": "Deberías beber más agua.",
+      "palabra": "You should drink more water.",
+      "tema": "obligación y consejo"
+    },
+    {
+      "es": "No deberías comer tantas chuches.",
+      "palabra": "You shouldn't eat so many sweets.",
+      "tema": "obligación y consejo"
+    },
+    {
+      "es": "¿Me lo tengo que terminar todo?",
+      "palabra": "Do I have to finish it all?",
+      "tema": "obligación y consejo"
+    },
+    {
+      "es": "No hace falta que vengas si no quieres.",
+      "palabra": "You don't have to come if you don't want to.",
+      "tema": "obligación y consejo"
+    },
+    {
+      "es": "No debes tocar el horno.",
+      "palabra": "You mustn't touch the oven.",
+      "tema": "obligación y consejo"
+    },
+    {
+      "es": "Tuvimos que esperar una hora.",
+      "palabra": "We had to wait for an hour.",
+      "tema": "obligación y consejo"
+    },
+    {
+      "es": "No queda pan.",
+      "palabra": "There isn't any bread left.",
+      "tema": "cuánto"
+    },
+    {
+      "es": "¿Quieres más sopa?",
+      "palabra": "Would you like some more soup?",
+      "tema": "cuánto"
+    },
+    {
+      "es": "¿Tenemos huevos?",
+      "palabra": "Have we got any eggs?",
+      "tema": "cuánto"
+    },
+    {
+      "es": "Aquí hay demasiada gente.",
+      "palabra": "There are too many people here.",
+      "tema": "cuánto"
+    },
+    {
+      "es": "No tengo suficiente dinero.",
+      "palabra": "I haven't got enough money.",
+      "tema": "cuánto"
+    },
+    {
+      "es": "¿Cuánto azúcar necesitas?",
+      "palabra": "How much sugar do you need?",
+      "tema": "cuánto"
+    },
+    {
+      "es": "Solo un poco, por favor.",
+      "palabra": "Just a little, please.",
+      "tema": "cuánto"
+    },
+    {
+      "es": "Casi nunca veo la tele.",
+      "palabra": "I hardly ever watch TV.",
+      "tema": "cada cuánto"
+    },
+    {
+      "es": "A veces desayunamos tortitas.",
+      "palabra": "We sometimes have pancakes for breakfast.",
+      "tema": "cada cuánto"
+    },
+    {
+      "es": "Siempre llega tarde.",
+      "palabra": "He's always late.",
+      "tema": "cada cuánto"
+    },
+    {
+      "es": "Nunca como setas.",
+      "palabra": "I never eat mushrooms.",
+      "tema": "cada cuánto"
+    },
+    {
+      "es": "¿Cada cuánto vas a nadar?",
+      "palabra": "How often do you go swimming?",
+      "tema": "cada cuánto"
+    },
+    {
+      "es": "Vamos al cine una vez al mes.",
+      "palabra": "We go to the cinema once a month.",
+      "tema": "cada cuánto"
+    },
+    {
+      "es": "Canta de maravilla.",
+      "palabra": "She sings beautifully.",
+      "tema": "cómo se hace"
+    },
+    {
+      "es": "Anda sin hacer ruido, que el bebé está dormido.",
+      "palabra": "Walk quietly, the baby is asleep.",
+      "tema": "cómo se hace"
+    },
+    {
+      "es": "Terminó el puzle enseguida.",
+      "palabra": "He finished the puzzle quickly.",
+      "tema": "cómo se hace"
+    },
+    {
+      "es": "Sujétalo con cuidado.",
+      "palabra": "Hold it carefully.",
+      "tema": "cómo se hace"
+    },
+    {
+      "es": "Jugaron contentos toda la mañana.",
+      "palabra": "They played happily all morning.",
+      "tema": "cómo se hace"
+    },
+    {
+      "es": "No te oigo muy bien.",
+      "palabra": "I can't hear you very well.",
+      "tema": "cómo se hace"
+    },
+    {
+      "es": "Mi cumpleaños es el cinco de marzo.",
+      "palabra": "My birthday is on the fifth of March.",
+      "tema": "fechas"
+    },
+    {
+      "es": "Las vacaciones empiezan la semana que viene.",
+      "palabra": "The school holidays start next week.",
+      "tema": "fechas"
+    },
+    {
+      "es": "Nos vemos pasado mañana.",
+      "palabra": "See you the day after tomorrow.",
+      "tema": "fechas"
+    },
+    {
+      "es": "Hace dos semanas nos mudamos de casa.",
+      "palabra": "Two weeks ago we moved house.",
+      "tema": "fechas"
+    },
+    {
+      "es": "Nacimos el mismo año.",
+      "palabra": "We were born in the same year.",
+      "tema": "fechas"
+    },
+    {
+      "es": "Pasó anteayer.",
+      "palabra": "It happened the day before yesterday.",
+      "tema": "fechas"
+    }
+  ]
+}

@@ -1,1340 +1,682 @@
 {
   "nivel": 2,
-  "nombre": "Acciones y palabras",
-  "edad": "6-8",
+  "nombre": "Verbos, adjetivos y expresiones",
+  "edad": "7",
   "palabras": [
-    {
-      "es": "correr",
-      "palabra": "run",
-      "tema": "acciones"
-    },
-    {
-      "es": "caminar",
-      "palabra": "walk",
-      "tema": "acciones"
-    },
-    {
-      "es": "saltar",
-      "palabra": "jump",
-      "tema": "acciones"
-    },
-    {
-      "es": "nadar",
-      "palabra": "swim",
-      "tema": "acciones"
-    },
-    {
-      "es": "cantar",
-      "palabra": "sing",
-      "tema": "acciones"
-    },
-    {
-      "es": "bailar",
-      "palabra": "dance",
-      "tema": "acciones"
-    },
-    {
-      "es": "leer",
-      "palabra": "read",
-      "tema": "acciones"
-    },
-    {
-      "es": "escribir",
-      "palabra": "write",
-      "tema": "acciones"
-    },
-    {
-      "es": "dibujar",
-      "palabra": "draw",
-      "tema": "acciones"
-    },
-    {
-      "es": "pintar",
-      "palabra": "paint",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "escuchar",
-      "palabra": "listen",
-      "tema": "acciones"
-    },
-    {
-      "es": "hablar",
-      "palabra": "speak",
-      "tema": "acciones"
-    },
-    {
-      "es": "comer",
-      "palabra": "eat",
-      "tema": "acciones"
-    },
-    {
-      "es": "beber",
-      "palabra": "drink",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "dormir",
-      "palabra": "sleep",
-      "tema": "acciones"
-    },
-    {
-      "es": "despertarse",
-      "palabra": "wake up",
-      "tema": "acciones"
-    },
-    {
-      "es": "sentarse",
-      "palabra": "sit down",
-      "tema": "acciones"
-    },
-    {
-      "es": "levantarse",
-      "palabra": "stand up",
-      "tema": "acciones"
-    },
-    {
-      "es": "abrir",
-      "palabra": "open",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "cerrar",
-      "palabra": "close",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "dar",
-      "palabra": "give",
-      "tema": "acciones"
-    },
-    {
-      "es": "coger",
-      "palabra": "take",
-      "tema": "acciones",
-      "nota": "coger algo, como en «take a card»"
-    },
-    {
-      "es": "encontrar",
-      "palabra": "find",
-      "tema": "acciones"
-    },
-    {
-      "es": "buscar",
-      "palabra": "look for",
-      "tema": "acciones"
-    },
-    {
-      "es": "jugar",
-      "palabra": "play",
-      "tema": "acciones"
-    },
-    {
-      "es": "ayudar",
-      "palabra": "help",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "lavar",
-      "palabra": "wash",
-      "tema": "acciones"
-    },
-    {
-      "es": "ordenar",
-      "palabra": "tidy",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "cocinar",
-      "palabra": "cook",
-      "tema": "acciones"
-    },
-    {
-      "es": "cortar",
-      "palabra": "cut",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "contar números",
-      "palabra": "count",
-      "nota": "al contar objetos",
-      "tema": "acciones"
-    },
     {
       "es": "trepar",
       "palabra": "climb",
-      "tema": "acciones"
+      "dibujo": "🧗",
+      "tema": "verbos de movimiento"
+    },
+    {
+      "es": "gatear",
+      "palabra": "crawl",
+      "tema": "verbos de movimiento"
+    },
+    {
+      "es": "saltar a la pata coja",
+      "palabra": "hop",
+      "tema": "verbos de movimiento"
     },
     {
       "es": "lanzar",
       "palabra": "throw",
-      "tema": "acciones"
+      "tema": "verbos de movimiento"
     },
     {
       "es": "atrapar",
       "palabra": "catch",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "chutar",
-      "palabra": "kick",
-      "tema": "acciones"
-    },
-    {
-      "es": "sonreír",
-      "palabra": "smile",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "reír",
-      "palabra": "laugh",
-      "tema": "acciones"
-    },
-    {
-      "es": "pensar",
-      "palabra": "think",
-      "tema": "acciones"
-    },
-    {
-      "es": "aprender",
-      "palabra": "learn",
-      "tema": "acciones"
-    },
-    {
-      "es": "compartir",
-      "palabra": "share",
-      "nota": "como acción",
-      "tema": "acciones"
-    },
-    {
-      "es": "construir",
-      "palabra": "build",
-      "tema": "acciones"
-    },
-    {
-      "es": "romper",
-      "palabra": "break",
-      "tema": "acciones",
-      "nota": "como acción"
-    },
-    {
-      "es": "arreglar",
-      "palabra": "fix",
-      "tema": "acciones",
-      "nota": "reparar algo"
-    },
-    {
-      "es": "recordar",
-      "palabra": "remember",
-      "tema": "acciones"
-    },
-    {
-      "es": "olvidar",
-      "palabra": "forget",
-      "tema": "acciones"
-    },
-    {
-      "es": "elegir",
-      "palabra": "choose",
-      "tema": "acciones"
-    },
-    {
-      "es": "necesitar",
-      "palabra": "need",
-      "tema": "acciones"
-    },
-    {
-      "es": "querer",
-      "palabra": "want",
-      "tema": "acciones"
-    },
-    {
-      "es": "grande",
-      "palabra": "big",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "pequeño",
-      "palabra": "small",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "alto",
-      "palabra": "tall",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "corto",
-      "palabra": "short",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "largo",
-      "palabra": "long",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "rápido",
-      "palabra": "fast",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "lento",
-      "palabra": "slow",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "contento",
-      "palabra": "happy",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "triste",
-      "palabra": "sad",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "cansado",
-      "palabra": "tired",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "con hambre",
-      "palabra": "hungry",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "con sed",
-      "palabra": "thirsty",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "caliente",
-      "palabra": "hot",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "frío",
-      "palabra": "cold",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "templado",
-      "palabra": "warm",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "limpio",
-      "palabra": "clean",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "sucio",
-      "palabra": "dirty",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "mojado",
-      "palabra": "wet",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "seco",
-      "palabra": "dry",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "suave",
-      "palabra": "soft",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "duro",
-      "palabra": "hard",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "pesado",
-      "palabra": "heavy",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "ligero",
-      "palabra": "light",
-      "tema": "cómo son las cosas",
-      "nota": "para hablar del peso"
-    },
-    {
-      "es": "fuerte (sonido)",
-      "palabra": "loud",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "silencioso",
-      "palabra": "quiet",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "vacío",
-      "palabra": "empty",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "lleno",
-      "palabra": "full",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "mismo",
-      "palabra": "same",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "distinto",
-      "palabra": "different",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "fácil",
-      "palabra": "easy",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "difícil",
-      "palabra": "difficult",
-      "tema": "cómo son las cosas"
-    },
-    {
-      "es": "redondo",
-      "palabra": "round",
-      "tema": "cómo son las cosas",
-      "nota": "como forma"
-    },
-    {
-      "es": "cuadrado",
-      "palabra": "square",
-      "tema": "cómo son las cosas",
-      "nota": "como forma"
-    },
-    {
-      "es": "dentro de",
-      "palabra": "in",
-      "nota": "para indicar una posición",
-      "tema": "posiciones"
-    },
-    {
-      "es": "encima de",
-      "palabra": "on",
-      "tema": "posiciones"
-    },
-    {
-      "es": "debajo de",
-      "palabra": "under",
-      "nota": "para indicar una posición",
-      "tema": "posiciones"
-    },
-    {
-      "es": "detrás de",
-      "palabra": "behind",
-      "nota": "para indicar una posición",
-      "tema": "posiciones"
-    },
-    {
-      "es": "delante de",
-      "palabra": "in front of",
-      "nota": "para indicar una posición",
-      "tema": "posiciones"
-    },
-    {
-      "es": "al lado de",
-      "palabra": "next to",
-      "nota": "para indicar una posición",
-      "tema": "posiciones"
-    },
-    {
-      "es": "entre",
-      "palabra": "between",
-      "nota": "para indicar una posición",
-      "tema": "posiciones"
-    },
-    {
-      "es": "cerca de",
-      "palabra": "near",
-      "tema": "posiciones"
-    },
-    {
-      "es": "lejos",
-      "palabra": "far",
-      "tema": "posiciones"
-    },
-    {
-      "es": "aquí",
-      "palabra": "here",
-      "tema": "posiciones"
-    },
-    {
-      "es": "lluvia",
-      "palabra": "rain",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nieve",
-      "palabra": "snow",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "viento",
-      "palabra": "wind",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nube",
-      "palabra": "cloud",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "cielo",
-      "palabra": "sky",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "mar",
-      "palabra": "sea",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "río",
-      "palabra": "river",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "montaña",
-      "palabra": "mountain",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "playa",
-      "palabra": "beach",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "bosque",
-      "palabra": "forest",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "hierba",
-      "palabra": "grass",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "hoja de árbol",
-      "palabra": "leaf",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "piedra",
-      "palabra": "stone",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "soleado",
-      "palabra": "sunny",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nublado",
-      "palabra": "cloudy",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "colegio",
-      "palabra": "school",
-      "tema": "lugares"
-    },
-    {
-      "es": "parque",
-      "palabra": "park",
-      "tema": "lugares"
-    },
-    {
-      "es": "tienda",
-      "palabra": "shop",
-      "tema": "lugares"
-    },
-    {
-      "es": "biblioteca",
-      "palabra": "library",
-      "tema": "lugares"
-    },
-    {
-      "es": "hospital",
-      "palabra": "hospital",
-      "tema": "lugares"
-    },
-    {
-      "es": "granja",
-      "palabra": "farm",
-      "tema": "lugares"
-    },
-    {
-      "es": "zoológico",
-      "palabra": "zoo",
-      "tema": "lugares"
-    },
-    {
-      "es": "estación de tren",
-      "palabra": "station",
-      "tema": "lugares"
-    },
-    {
-      "es": "cine",
-      "palabra": "cinema",
-      "tema": "lugares"
-    },
-    {
-      "es": "zona de juegos",
-      "palabra": "playground",
-      "tema": "lugares"
-    },
-    {
-      "es": "cebolla",
-      "palabra": "onion",
-      "tema": "comida"
-    },
-    {
-      "es": "lechuga",
-      "palabra": "lettuce",
-      "tema": "comida"
-    },
-    {
-      "es": "pepino",
-      "palabra": "cucumber",
-      "tema": "comida"
-    },
-    {
-      "es": "chocolate",
-      "palabra": "chocolate",
-      "tema": "comida"
-    },
-    {
-      "es": "mantequilla",
-      "palabra": "butter",
-      "tema": "comida"
-    },
-    {
-      "es": "miel",
-      "palabra": "honey",
-      "tema": "comida"
-    },
-    {
-      "es": "nuez",
-      "palabra": "walnut",
-      "tema": "comida"
-    },
-    {
-      "es": "avellana",
-      "palabra": "hazelnut",
-      "tema": "comida"
-    },
-    {
-      "es": "castaña",
-      "palabra": "chestnut",
-      "tema": "comida"
-    },
-    {
-      "es": "almendra",
-      "palabra": "almond",
-      "tema": "comida"
-    },
-    {
-      "es": "aceite",
-      "palabra": "oil",
-      "tema": "comida"
-    },
-    {
-      "es": "harina",
-      "palabra": "flour",
-      "tema": "comida"
-    },
-    {
-      "es": "mermelada",
-      "palabra": "jam",
-      "tema": "comida"
-    },
-    {
-      "es": "galleta",
-      "palabra": "biscuit",
-      "tema": "comida"
-    },
-    {
-      "es": "calabaza",
-      "palabra": "pumpkin",
-      "tema": "comida"
-    },
-    {
-      "es": "maíz",
-      "palabra": "corn",
-      "tema": "comida"
-    },
-    {
-      "es": "ajo",
-      "palabra": "garlic",
-      "tema": "comida"
-    },
-    {
-      "es": "pimiento",
-      "palabra": "pepper",
-      "tema": "comida"
-    },
-    {
-      "es": "espinacas",
-      "palabra": "spinach",
-      "tema": "comida"
-    },
-    {
-      "es": "lentejas",
-      "palabra": "lentils",
-      "tema": "comida"
-    },
-    {
-      "es": "garbanzos",
-      "palabra": "chickpeas",
-      "tema": "comida"
-    },
-    {
-      "es": "champiñón",
-      "palabra": "button mushroom",
-      "tema": "comida"
-    },
-    {
-      "es": "melón",
-      "palabra": "melon",
-      "tema": "comida"
-    },
-    {
-      "es": "ciruela",
-      "palabra": "plum",
-      "tema": "comida"
-    },
-    {
-      "es": "kiwi",
-      "palabra": "kiwi",
-      "tema": "comida"
-    },
-    {
-      "es": "fruta",
-      "palabra": "fruit",
-      "tema": "comida"
-    },
-    {
-      "es": "sándwich",
-      "palabra": "sandwich",
-      "tema": "comida"
-    },
-    {
-      "es": "tortilla francesa",
-      "palabra": "omelette",
-      "tema": "comida"
-    },
-    {
-      "es": "carne",
-      "palabra": "meat",
-      "tema": "comida"
-    },
-    {
-      "es": "jamón",
-      "palabra": "ham",
-      "tema": "comida"
-    },
-    {
-      "es": "panadería",
-      "palabra": "bakery",
-      "tema": "lugares"
-    },
-    {
-      "es": "museo",
-      "palabra": "museum",
-      "tema": "lugares"
-    },
-    {
-      "es": "aeropuerto",
-      "palabra": "airport",
-      "tema": "lugares"
-    },
-    {
-      "es": "puerto",
-      "palabra": "harbour",
-      "tema": "lugares"
-    },
-    {
-      "es": "mercado",
-      "palabra": "market",
-      "tema": "lugares"
-    },
-    {
-      "es": "teatro",
-      "palabra": "theatre",
-      "tema": "lugares"
-    },
-    {
-      "es": "pueblo",
-      "palabra": "village",
-      "tema": "lugares"
-    },
-    {
-      "es": "ciudad",
-      "palabra": "city",
-      "tema": "lugares"
-    },
-    {
-      "es": "plaza",
-      "palabra": "town square",
-      "tema": "lugares"
-    },
-    {
-      "es": "calle",
-      "palabra": "street",
-      "tema": "lugares"
-    },
-    {
-      "es": "camino",
-      "palabra": "path",
-      "tema": "lugares"
-    },
-    {
-      "es": "puente",
-      "palabra": "bridge",
-      "tema": "lugares"
-    },
-    {
-      "es": "piscina",
-      "palabra": "swimming pool",
-      "tema": "lugares"
-    },
-    {
-      "es": "jardín",
-      "palabra": "garden",
-      "tema": "lugares"
-    },
-    {
-      "es": "isla",
-      "palabra": "island",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "lago",
-      "palabra": "lake",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "ola",
-      "palabra": "wave",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "arena",
-      "palabra": "sand",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "cueva",
-      "palabra": "cave",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "valle",
-      "palabra": "valley",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "volcán",
-      "palabra": "volcano",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "cascada",
-      "palabra": "waterfall",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "nube de tormenta",
-      "palabra": "storm cloud",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "tormenta",
-      "palabra": "storm",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "niebla",
-      "palabra": "fog",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "hielo",
-      "palabra": "ice",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "arcoíris",
-      "palabra": "rainbow",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "trueno",
-      "palabra": "thunder",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "rayo",
-      "palabra": "lightning",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "semilla",
-      "palabra": "seed",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "raíz",
-      "palabra": "root",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "tronco de árbol",
-      "palabra": "tree trunk",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "pino",
-      "palabra": "pine tree",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "roble",
-      "palabra": "oak",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "girasol",
-      "palabra": "sunflower",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "bosque de pinos",
-      "palabra": "pine forest",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "jardinería",
-      "palabra": "gardening",
-      "tema": "naturaleza"
-    },
-    {
-      "es": "comprar",
-      "palabra": "buy",
-      "tema": "acciones"
-    },
-    {
-      "es": "vender",
-      "palabra": "sell",
-      "tema": "acciones"
-    },
-    {
-      "es": "pagar",
-      "palabra": "pay",
-      "tema": "acciones"
-    },
-    {
-      "es": "traer",
-      "palabra": "bring",
-      "tema": "acciones"
-    },
-    {
-      "es": "llevar",
-      "palabra": "carry",
-      "tema": "acciones"
-    },
-    {
-      "es": "poner",
-      "palabra": "put",
-      "tema": "acciones"
-    },
-    {
-      "es": "quitar",
-      "palabra": "remove",
-      "tema": "acciones"
-    },
-    {
-      "es": "guardar",
-      "palabra": "put away",
-      "tema": "acciones"
-    },
-    {
-      "es": "caer",
-      "palabra": "fall",
-      "tema": "acciones"
+      "tema": "verbos de movimiento"
     },
     {
       "es": "empujar",
       "palabra": "push",
-      "tema": "acciones"
+      "tema": "verbos de movimiento"
     },
     {
-      "es": "subir",
-      "palabra": "go up",
-      "tema": "acciones"
+      "es": "tirar de",
+      "palabra": "pull",
+      "tema": "verbos de movimiento"
     },
     {
-      "es": "bajar",
-      "palabra": "go down",
-      "tema": "acciones"
+      "es": "dar una patada",
+      "palabra": "kick",
+      "tema": "verbos de movimiento"
     },
     {
-      "es": "girar",
-      "palabra": "turn",
-      "tema": "acciones"
+      "es": "botar",
+      "palabra": "bounce",
+      "tema": "verbos de movimiento",
+      "nota": "como una pelota"
     },
     {
-      "es": "parar",
-      "palabra": "stop",
-      "tema": "acciones"
+      "es": "perseguir",
+      "palabra": "chase",
+      "tema": "verbos de movimiento"
     },
     {
-      "es": "esconder",
+      "es": "esconderse",
       "palabra": "hide",
-      "tema": "acciones"
+      "tema": "verbos de movimiento"
     },
     {
-      "es": "preguntar",
-      "palabra": "ask",
-      "tema": "acciones"
+      "es": "remover",
+      "palabra": "stir",
+      "tema": "verbos de cocina"
     },
     {
-      "es": "responder",
-      "palabra": "answer",
-      "tema": "acciones"
+      "es": "echar",
+      "palabra": "pour",
+      "tema": "verbos de cocina",
+      "nota": "un líquido"
     },
     {
-      "es": "mirar",
-      "palabra": "look",
-      "tema": "acciones"
+      "es": "pelar",
+      "palabra": "peel",
+      "tema": "verbos de cocina"
     },
     {
-      "es": "tocar con la mano",
-      "palabra": "touch",
-      "tema": "acciones"
+      "es": "trocear",
+      "palabra": "chop",
+      "tema": "verbos de cocina"
     },
     {
-      "es": "oler",
-      "palabra": "smell",
-      "tema": "acciones"
+      "es": "mezclar",
+      "palabra": "mix",
+      "tema": "verbos de cocina"
     },
     {
-      "es": "probar comida",
-      "palabra": "taste",
-      "tema": "acciones"
+      "es": "hornear",
+      "palabra": "bake",
+      "tema": "verbos de cocina"
     },
     {
-      "es": "llorar",
-      "palabra": "cry",
-      "tema": "acciones"
+      "es": "hervir",
+      "palabra": "boil",
+      "tema": "verbos de cocina"
     },
     {
-      "es": "aplaudir",
-      "palabra": "clap",
-      "tema": "acciones"
+      "es": "freír",
+      "palabra": "fry",
+      "tema": "verbos de cocina"
     },
     {
-      "es": "saludar",
-      "palabra": "greet",
-      "tema": "acciones"
+      "es": "untar",
+      "palabra": "spread",
+      "tema": "verbos de cocina"
     },
     {
-      "es": "abrazar",
-      "palabra": "hug",
-      "tema": "acciones"
+      "es": "barrer",
+      "palabra": "sweep",
+      "tema": "tareas de casa"
     },
     {
-      "es": "besar",
-      "palabra": "kiss",
-      "tema": "acciones"
+      "es": "doblar",
+      "palabra": "fold",
+      "tema": "tareas de casa",
+      "nota": "la ropa"
+    },
+    {
+      "es": "fregar los platos",
+      "palabra": "wash up",
+      "tema": "tareas de casa"
+    },
+    {
+      "es": "recoger",
+      "palabra": "tidy up",
+      "tema": "tareas de casa",
+      "nota": "ordenar"
+    },
+    {
+      "es": "pasar la aspiradora",
+      "palabra": "hoover",
+      "tema": "tareas de casa",
+      "nota": "inglés británico"
+    },
+    {
+      "es": "planchar",
+      "palabra": "iron",
+      "tema": "tareas de casa"
+    },
+    {
+      "es": "fregar el suelo",
+      "palabra": "mop",
+      "tema": "tareas de casa"
+    },
+    {
+      "es": "quitar el polvo",
+      "palabra": "dust",
+      "tema": "tareas de casa"
+    },
+    {
+      "es": "deletrear",
+      "palabra": "spell",
+      "tema": "verbos del cole"
+    },
+    {
+      "es": "borrar",
+      "palabra": "rub out",
+      "tema": "verbos del cole",
+      "nota": "con la goma"
+    },
+    {
+      "es": "subrayar",
+      "palabra": "underline",
+      "tema": "verbos del cole"
+    },
+    {
+      "es": "colorear",
+      "palabra": "colour in",
+      "tema": "verbos del cole"
+    },
+    {
+      "es": "recortar",
+      "palabra": "cut out",
+      "tema": "verbos del cole"
+    },
+    {
+      "es": "pegar",
+      "palabra": "stick",
+      "tema": "verbos del cole",
+      "nota": "con pegamento"
+    },
+    {
+      "es": "copiar",
+      "palabra": "copy",
+      "tema": "verbos del cole"
+    },
+    {
+      "es": "adivinar",
+      "palabra": "guess",
+      "tema": "verbos del cole"
+    },
+    {
+      "es": "practicar",
+      "palabra": "practise",
+      "tema": "verbos del cole",
+      "nota": "inglés británico"
+    },
+    {
+      "es": "ganar",
+      "palabra": "win",
+      "tema": "deporte y juego"
+    },
+    {
+      "es": "perder",
+      "palabra": "lose",
+      "tema": "deporte y juego",
+      "nota": "un partido"
+    },
+    {
+      "es": "marcar",
+      "palabra": "score",
+      "tema": "deporte y juego",
+      "nota": "un gol"
+    },
+    {
+      "es": "hacer trampa",
+      "palabra": "cheat",
+      "tema": "deporte y juego"
+    },
+    {
+      "es": "tirarse de cabeza",
+      "palabra": "dive",
+      "tema": "deporte y juego"
+    },
+    {
+      "es": "patinar",
+      "palabra": "skate",
+      "tema": "deporte y juego"
+    },
+    {
+      "es": "echar una carrera",
+      "palabra": "race",
+      "tema": "deporte y juego"
+    },
+    {
+      "es": "animar",
+      "palabra": "cheer",
+      "tema": "deporte y juego",
+      "nota": "a un equipo"
+    },
+    {
+      "es": "susurrar",
+      "palabra": "whisper",
+      "tema": "comunicar"
+    },
+    {
+      "es": "gritar",
+      "palabra": "shout",
+      "tema": "comunicar"
+    },
+    {
+      "es": "contar",
+      "palabra": "tell",
+      "tema": "comunicar",
+      "nota": "una historia"
+    },
+    {
+      "es": "quejarse",
+      "palabra": "complain",
+      "tema": "comunicar"
+    },
+    {
+      "es": "pedir perdón",
+      "palabra": "apologise",
+      "tema": "comunicar"
+    },
+    {
+      "es": "estar de acuerdo",
+      "palabra": "agree",
+      "tema": "comunicar"
+    },
+    {
+      "es": "discutir",
+      "palabra": "argue",
+      "tema": "comunicar"
+    },
+    {
+      "es": "prometer",
+      "palabra": "promise",
+      "tema": "comunicar"
     },
     {
       "es": "invitar",
       "palabra": "invite",
-      "tema": "acciones"
+      "tema": "comunicar"
     },
     {
-      "es": "visitar",
-      "palabra": "visit",
-      "tema": "acciones"
+      "es": "avisar",
+      "palabra": "warn",
+      "tema": "comunicar",
+      "nota": "de un peligro"
     },
     {
-      "es": "esperar a alguien",
-      "palabra": "wait",
-      "tema": "acciones"
+      "es": "acordarse",
+      "palabra": "remember",
+      "tema": "pensar y sentir"
     },
     {
-      "es": "empezar",
-      "palabra": "start",
-      "tema": "acciones"
+      "es": "olvidar",
+      "palabra": "forget",
+      "tema": "pensar y sentir"
     },
     {
-      "es": "terminar",
-      "palabra": "finish",
-      "tema": "acciones"
+      "es": "preocuparse",
+      "palabra": "worry",
+      "tema": "pensar y sentir"
     },
     {
-      "es": "bonito",
-      "palabra": "pretty",
-      "tema": "cualidades"
+      "es": "esperar",
+      "palabra": "hope",
+      "tema": "pensar y sentir",
+      "nota": "desear que pase algo"
     },
     {
-      "es": "feo",
-      "palabra": "ugly",
-      "tema": "cualidades"
+      "es": "creer",
+      "palabra": "believe",
+      "tema": "pensar y sentir"
     },
     {
-      "es": "ancho",
-      "palabra": "wide",
-      "tema": "cualidades"
+      "es": "decidir",
+      "palabra": "decide",
+      "tema": "pensar y sentir"
     },
     {
-      "es": "estrecho",
-      "palabra": "narrow",
-      "tema": "cualidades"
+      "es": "elegir",
+      "palabra": "choose",
+      "tema": "pensar y sentir"
     },
     {
-      "es": "dulce",
-      "palabra": "sweet",
-      "tema": "cualidades"
+      "es": "imaginar",
+      "palabra": "imagine",
+      "tema": "pensar y sentir"
     },
     {
-      "es": "salado",
-      "palabra": "salty",
-      "tema": "cualidades"
-    },
-    {
-      "es": "amargo",
-      "palabra": "bitter",
-      "tema": "cualidades"
-    },
-    {
-      "es": "ácido de sabor",
-      "palabra": "sour",
-      "tema": "cualidades"
-    },
-    {
-      "es": "oscuro",
-      "palabra": "dark",
-      "tema": "cualidades"
-    },
-    {
-      "es": "pálido",
-      "palabra": "pale",
-      "tema": "cualidades"
+      "es": "darse cuenta",
+      "palabra": "notice",
+      "tema": "pensar y sentir"
     },
     {
       "es": "valiente",
       "palabra": "brave",
-      "tema": "cualidades"
-    },
-    {
-      "es": "amable",
-      "palabra": "kind",
-      "tema": "cualidades"
-    },
-    {
-      "es": "divertido",
-      "palabra": "fun",
-      "tema": "cualidades"
-    },
-    {
-      "es": "curioso",
-      "palabra": "curious",
-      "tema": "cualidades"
+      "tema": "cómo es alguien"
     },
     {
       "es": "tímido",
       "palabra": "shy",
-      "tema": "cualidades"
+      "tema": "cómo es alguien"
     },
     {
-      "es": "tranquilo",
-      "palabra": "calm",
-      "tema": "cualidades"
+      "es": "amable",
+      "palabra": "kind",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "lunes",
-      "palabra": "Monday",
-      "tema": "calendario"
+      "es": "vago",
+      "palabra": "lazy",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "martes",
-      "palabra": "Tuesday",
-      "tema": "calendario"
+      "es": "listo",
+      "palabra": "clever",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "miércoles",
-      "palabra": "Wednesday",
-      "tema": "calendario"
+      "es": "mandón",
+      "palabra": "bossy",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "jueves",
-      "palabra": "Thursday",
-      "tema": "calendario"
+      "es": "travieso",
+      "palabra": "naughty",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "viernes",
-      "palabra": "Friday",
-      "tema": "calendario"
+      "es": "educado",
+      "palabra": "polite",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "sábado",
-      "palabra": "Saturday",
-      "tema": "calendario"
+      "es": "maleducado",
+      "palabra": "rude",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "domingo",
-      "palabra": "Sunday",
-      "tema": "calendario"
+      "es": "paciente",
+      "palabra": "patient",
+      "tema": "cómo es alguien",
+      "nota": "que sabe esperar"
     },
     {
-      "es": "fin de semana",
-      "palabra": "weekend",
-      "tema": "calendario"
+      "es": "generoso",
+      "palabra": "generous",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "enero",
-      "palabra": "January",
-      "tema": "calendario"
+      "es": "sincero",
+      "palabra": "honest",
+      "tema": "cómo es alguien"
     },
     {
-      "es": "febrero",
-      "palabra": "February",
-      "tema": "calendario"
+      "es": "asustado",
+      "palabra": "scared",
+      "tema": "cómo se siente"
     },
     {
-      "es": "marzo",
-      "palabra": "March",
-      "tema": "calendario"
+      "es": "emocionado",
+      "palabra": "excited",
+      "tema": "cómo se siente"
     },
     {
-      "es": "abril",
-      "palabra": "April",
-      "tema": "calendario"
+      "es": "aburrido",
+      "palabra": "bored",
+      "tema": "cómo se siente"
     },
     {
-      "es": "mayo",
-      "palabra": "May",
-      "tema": "calendario"
+      "es": "preocupado",
+      "palabra": "worried",
+      "tema": "cómo se siente"
     },
     {
-      "es": "junio",
-      "palabra": "June",
-      "tema": "calendario"
+      "es": "orgulloso",
+      "palabra": "proud",
+      "tema": "cómo se siente"
     },
     {
-      "es": "julio",
-      "palabra": "July",
-      "tema": "calendario"
+      "es": "sorprendido",
+      "palabra": "surprised",
+      "tema": "cómo se siente"
     },
     {
-      "es": "agosto",
-      "palabra": "August",
-      "tema": "calendario"
+      "es": "avergonzado",
+      "palabra": "embarrassed",
+      "tema": "cómo se siente"
     },
     {
-      "es": "septiembre",
-      "palabra": "September",
-      "tema": "calendario"
+      "es": "celoso",
+      "palabra": "jealous",
+      "tema": "cómo se siente"
     },
     {
-      "es": "octubre",
-      "palabra": "October",
-      "tema": "calendario"
+      "es": "solo",
+      "palabra": "lonely",
+      "tema": "cómo se siente",
+      "nota": "que se siente solo"
     },
     {
-      "es": "noviembre",
-      "palabra": "November",
-      "tema": "calendario"
+      "es": "gruñón",
+      "palabra": "grumpy",
+      "tema": "cómo se siente"
     },
     {
-      "es": "diciembre",
-      "palabra": "December",
-      "tema": "calendario"
+      "es": "pesado",
+      "palabra": "heavy",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "primavera",
-      "palabra": "spring",
-      "tema": "calendario"
+      "es": "liso",
+      "palabra": "smooth",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "verano",
-      "palabra": "summer",
-      "tema": "calendario"
+      "es": "áspero",
+      "palabra": "rough",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "otoño",
-      "palabra": "autumn",
-      "tema": "calendario"
+      "es": "pegajoso",
+      "palabra": "sticky",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "invierno",
-      "palabra": "winter",
-      "tema": "calendario"
+      "es": "resbaladizo",
+      "palabra": "slippery",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "día",
-      "palabra": "day",
-      "tema": "calendario"
+      "es": "crujiente",
+      "palabra": "crunchy",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "noche",
-      "palabra": "night",
-      "tema": "calendario"
+      "es": "brillante",
+      "palabra": "shiny",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "semana",
-      "palabra": "week",
-      "tema": "calendario"
+      "es": "vacío",
+      "palabra": "empty",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "mes",
-      "palabra": "month",
-      "tema": "calendario"
+      "es": "apretado",
+      "palabra": "tight",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "año",
-      "palabra": "year",
-      "tema": "calendario"
+      "es": "flojo",
+      "palabra": "loose",
+      "tema": "cómo es una cosa",
+      "nota": "suelto, no apretado"
     },
     {
-      "es": "ayer",
-      "palabra": "yesterday",
-      "tema": "calendario"
+      "es": "afilado",
+      "palabra": "sharp",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "hoy",
-      "palabra": "today",
-      "tema": "calendario"
+      "es": "ruidoso",
+      "palabra": "noisy",
+      "tema": "cómo es una cosa"
     },
     {
-      "es": "mañana (día siguiente)",
-      "palabra": "tomorrow",
-      "tema": "calendario"
+      "es": "por encima de",
+      "palabra": "above",
+      "tema": "dónde está"
+    },
+    {
+      "es": "por debajo de",
+      "palabra": "below",
+      "tema": "dónde está"
+    },
+    {
+      "es": "entre",
+      "palabra": "between",
+      "tema": "dónde está"
+    },
+    {
+      "es": "detrás de",
+      "palabra": "behind",
+      "tema": "dónde está"
+    },
+    {
+      "es": "enfrente de",
+      "palabra": "opposite",
+      "tema": "dónde está"
+    },
+    {
+      "es": "al lado de",
+      "palabra": "next to",
+      "tema": "dónde está"
+    },
+    {
+      "es": "dentro de",
+      "palabra": "inside",
+      "tema": "dónde está"
+    },
+    {
+      "es": "fuera de",
+      "palabra": "outside",
+      "tema": "dónde está"
+    },
+    {
+      "es": "a través de",
+      "palabra": "through",
+      "tema": "dónde está"
+    },
+    {
+      "es": "al otro lado de",
+      "palabra": "across",
+      "tema": "dónde está"
+    },
+    {
+      "es": "alrededor de",
+      "palabra": "around",
+      "tema": "dónde está"
+    },
+    {
+      "es": "siempre",
+      "palabra": "always",
+      "tema": "cuándo"
+    },
+    {
+      "es": "nunca",
+      "palabra": "never",
+      "tema": "cuándo"
+    },
+    {
+      "es": "a veces",
+      "palabra": "sometimes",
+      "tema": "cuándo"
+    },
+    {
+      "es": "a menudo",
+      "palabra": "often",
+      "tema": "cuándo"
+    },
+    {
+      "es": "normalmente",
+      "palabra": "usually",
+      "tema": "cuándo"
+    },
+    {
+      "es": "temprano",
+      "palabra": "early",
+      "tema": "cuándo"
+    },
+    {
+      "es": "tarde",
+      "palabra": "late",
+      "tema": "cuándo",
+      "nota": "no a tiempo"
+    },
+    {
+      "es": "pronto",
+      "palabra": "soon",
+      "tema": "cuándo"
+    },
+    {
+      "es": "esta noche",
+      "palabra": "tonight",
+      "tema": "cuándo"
+    },
+    {
+      "es": "luego",
+      "palabra": "later",
+      "tema": "cuándo"
+    },
+    {
+      "es": "¡Me muero de hambre!",
+      "palabra": "I'm starving!",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "¡Date prisa!",
+      "palabra": "Hurry up!",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "¡Cuidado!",
+      "palabra": "Watch out!",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "No importa.",
+      "palabra": "Never mind.",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "¡Ni hablar!",
+      "palabra": "No way!",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "Yo también.",
+      "palabra": "Me too.",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "¡Suerte!",
+      "palabra": "Good luck!",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "¡Anímate!",
+      "palabra": "Cheer up!",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "¡Espera un momento!",
+      "palabra": "Hold on!",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "¡Jesús!",
+      "palabra": "Bless you!",
+      "tema": "expresiones cortas",
+      "nota": "cuando alguien estornuda"
+    },
+    {
+      "es": "¡Otra vez no!",
+      "palabra": "Not again!",
+      "tema": "expresiones cortas"
+    },
+    {
+      "es": "Me toca a mí.",
+      "palabra": "It's my turn.",
+      "tema": "expresiones cortas"
     }
   ]
 }
