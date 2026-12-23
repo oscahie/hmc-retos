@@ -13,6 +13,7 @@ Retos diarios para niños de unos 5 a 8 años (uno empieza a leer, otro ya lee b
 - `explicacion`: una frase que enseñe algo, en tono amable.
 - `dibujo`: un emoji que exista y se vea en Android.
 - En `curiosidades.json`, `edad: 5` solo si un niño de 5-6 años la entiende sin ayuda; si no, `edad: 7`.
+- Una curiosidad tiene que sorprender. Si un niño puede contestar «ya lo sé» o «¿y qué?», no vale: nada de observaciones obvias («la ropa se seca a la sombra»), cuentas («cinco monedas de 2 céntimos valen 10») ni definiciones sueltas. Para los de 5 años, mejor un dato asombroso dicho fácil que algo fácil sin asombro. No rellenes para llegar a un número.
 
 ## Idiomas (inglés, euskera…)
 

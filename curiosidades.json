@@ -51,7 +51,7 @@
       "edad": 7
     },
     {
-      "dibujo": "☄️",
+      "dibujo": "🌟",
       "texto": "Venus tarda más en dar una vuelta sobre sí mismo que en dar una vuelta al Sol.",
       "edad": 7
     },
@@ -106,11 +106,6 @@
       "edad": 7
     },
     {
-      "dibujo": "🐰",
-      "texto": "Los conejos pueden dar saltos con giros en el aire cuando juegan.",
-      "edad": 5
-    },
-    {
       "dibujo": "🐌",
       "texto": "En la boca, los caracoles tienen una especie de cinta con muchos dientecillos.",
       "edad": 7
@@ -124,11 +119,6 @@
       "dibujo": "🐟",
       "texto": "Los peces payaso viven entre los tentáculos de unos animales llamados anémonas.",
       "edad": 7
-    },
-    {
-      "dibujo": "🦜",
-      "texto": "Algunos loros pueden aprender a decir palabras.",
-      "edad": 5
     },
     {
       "dibujo": "🐿️",
@@ -236,11 +226,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🐣",
-      "texto": "Los pollitos rompen el cascarón con el pico para salir del huevo.",
-      "edad": 5
-    },
-    {
       "dibujo": "🦇",
       "texto": "Los murciélagos duermen colgados boca abajo.",
       "edad": 5
@@ -268,11 +253,6 @@
     {
       "dibujo": "🐘",
       "texto": "Los elefantes son tan pesados que no pueden saltar.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🦁",
-      "texto": "Los leones pasan gran parte del día descansando y durmiendo.",
       "edad": 5
     },
     {
@@ -347,7 +327,7 @@
     },
     {
       "dibujo": "🪐",
-      "texto": "Saturno tiene la densidad media más baja de los ocho planetas. Incluso es menor que la del agua.",
+      "texto": "Saturno es enorme, pero para su tamaño pesa tan poco que, si existiera una bañera gigantesca donde cupiera, flotaría.",
       "edad": 7
     },
     {
@@ -397,7 +377,7 @@
     },
     {
       "dibujo": "🍍",
-      "texto": "Desde que se planta la corona de hojas de una piña hasta que da otra piña pueden pasar más de dos años.",
+      "texto": "Desde que se planta la corona de hojas de una piña hasta que da otra piña pueden pasar unos dos años.",
       "edad": 7
     },
     {
@@ -526,11 +506,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🚀",
-      "texto": "Un cohete puede despegar aunque no tenga alas.",
-      "edad": 5
-    },
-    {
       "dibujo": "🌌",
       "texto": "En una noche sin farolas se ven muchas más estrellas que en la ciudad.",
       "edad": 5
@@ -556,11 +531,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🌟",
-      "texto": "Desde la cima de una montaña sigues viendo las estrellas como puntitos, de lo lejos que están.",
-      "edad": 5
-    },
-    {
       "dibujo": "🧑‍🚀",
       "texto": "En la estación espacial, los astronautas duermen en sacos sujetos a la pared.",
       "edad": 5
@@ -568,11 +538,6 @@
     {
       "dibujo": "💧",
       "texto": "En la estación espacial, las gotas de agua flotan como bolitas.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌎",
-      "texto": "Desde la Luna se puede ver cómo giran los continentes de la Tierra.",
       "edad": 5
     },
     {
@@ -596,23 +561,8 @@
       "edad": 5
     },
     {
-      "dibujo": "🌗",
-      "texto": "La Luna sigue siendo redonda aunque veamos solo un trocito iluminado.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌐",
-      "texto": "En un globo terráqueo puedes pasar de Asia a América cruzando el océano Pacífico.",
-      "edad": 5
-    },
-    {
       "dibujo": "🪐",
       "texto": "Hay planetas que tienen muchas lunas y otros que no tienen ninguna.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌅",
-      "texto": "La luz del amanecer llega al cielo antes de que asome el Sol.",
       "edad": 5
     },
     {
@@ -626,21 +576,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🌧️",
-      "texto": "A veces llueve en una acera y en la de enfrente todavía no.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌫️",
-      "texto": "En la niebla pueden quedar gotitas de agua pegadas a tus pestañas.",
-      "edad": 5
-    },
-    {
-      "dibujo": "❄️",
-      "texto": "La nieve recién caída hace que los pasos suenen más suaves.",
-      "edad": 5
-    },
-    {
       "dibujo": "🌬️",
       "texto": "El viento puede llevar arena de África hasta España.",
       "edad": 5
@@ -651,53 +586,13 @@
       "edad": 5
     },
     {
-      "dibujo": "🧊",
-      "texto": "Los cubitos de hielo pueden pegarse unos a otros dentro del congelador.",
-      "edad": 5
-    },
-    {
-      "dibujo": "☁️",
-      "texto": "Una nube puede parecer quieta y aun así cambiar de forma por dentro.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌦️",
-      "texto": "A veces se ve un arcoíris en las gotitas de una fuente.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌲",
-      "texto": "En la montaña puede nevar mientras en el pueblo de abajo llueve.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌡️",
-      "texto": "En la misma playa, la arena seca suele calentarse al sol antes que el agua.",
-      "edad": 5
-    },
-    {
       "dibujo": "🎏",
       "texto": "Una manga de viento se hincha como un calcetín y señala hacia dónde sopla el aire.",
       "edad": 5
     },
     {
-      "dibujo": "🌊",
-      "texto": "El viento puede hacer olas hasta en un charco.",
-      "edad": 5
-    },
-    {
       "dibujo": "💦",
       "texto": "Las gotitas de fuera de un vaso frío vienen del agua que hay en el aire.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌂",
-      "texto": "Bajo un árbol puede seguir goteando cuando ya ha dejado de llover.",
-      "edad": 5
-    },
-    {
-      "dibujo": "👕",
-      "texto": "La ropa mojada también se seca a la sombra.",
       "edad": 5
     },
     {
@@ -708,36 +603,6 @@
     {
       "dibujo": "🌱",
       "texto": "En las mañanas frescas, la hierba puede amanecer mojada aunque no haya llovido.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌤️",
-      "texto": "Las nubes hacen sombras que viajan por el suelo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌅",
-      "texto": "Al ponerse el Sol, tu sombra puede ser mucho más larga que tú.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🏔️",
-      "texto": "En algunas montañas hay nieve incluso en verano.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌪️",
-      "texto": "A veces el viento hace girar las hojas secas en pequeños remolinos.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌧️",
-      "texto": "Al caer en un charco, una gota puede hacer saltar otra gotita hacia arriba.",
-      "edad": 5
-    },
-    {
-      "dibujo": "☀️",
-      "texto": "Una piedra al sol puede estar mucho más caliente que el aire de alrededor.",
       "edad": 5
     },
     {
@@ -768,11 +633,6 @@
     {
       "dibujo": "🐚",
       "texto": "Hay playas con arena hecha de trocitos de conchas.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🏞️",
-      "texto": "Dos arroyos pequeños pueden juntarse y formar un río más grande.",
       "edad": 5
     },
     {
@@ -811,28 +671,13 @@
       "edad": 5
     },
     {
-      "dibujo": "🗺️",
-      "texto": "En los mapas, la isla de Sicilia parece una pelota junto a la punta de la bota de Italia.",
-      "edad": 5
-    },
-    {
       "dibujo": "🌋",
       "texto": "En Lanzarote hay viñas que crecen en hoyos de tierra volcánica.",
       "edad": 5
     },
     {
-      "dibujo": "🌊",
-      "texto": "El agua de un río puede ser dulce aunque no lleve azúcar. Tiene muy poca sal.",
-      "edad": 5
-    },
-    {
       "dibujo": "🧂",
       "texto": "En las salinas se deja secar el agua del mar para recoger la sal.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🪨",
-      "texto": "Las piedras que ruedan por el río se van quedando lisas y redondas.",
       "edad": 5
     },
     {
@@ -851,31 +696,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🌳",
-      "texto": "Un bosque puede crecer en una isla en medio de un lago.",
-      "edad": 5
-    },
-    {
-      "dibujo": "⛰️",
-      "texto": "Una cascada puede quedar escondida dentro de una cueva.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌉",
-      "texto": "En Bilbao, el agua de la ría sube y baja con el mar.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧭",
-      "texto": "La punta de una brújula puede seguir señalando el norte aunque gires la caja.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌐",
-      "texto": "Para volver al punto de partida en el ecuador podrías viajar siempre hacia el este.",
-      "edad": 5
-    },
-    {
       "dibujo": "🌻",
       "texto": "El centro de un girasol está lleno de flores pequeñitas.",
       "edad": 5
@@ -891,18 +711,8 @@
       "edad": 5
     },
     {
-      "dibujo": "🌱",
-      "texto": "De una lenteja húmeda puede salir una raíz antes de que asome ninguna hoja.",
-      "edad": 5
-    },
-    {
       "dibujo": "🍂",
       "texto": "Bajo las hojas secas del bosque hay bichitos que las van deshaciendo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌲",
-      "texto": "En muchos pinos, las hojas salen juntas en grupitos de dos o más.",
       "edad": 5
     },
     {
@@ -926,21 +736,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🌺",
-      "texto": "Hay flores que se abren al caer la noche.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌳",
-      "texto": "Un árbol puede volver a echar ramas de un tocón, el trozo que queda al cortarlo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🪷",
-      "texto": "Las hojas de algunos nenúfares flotan y sus raíces llegan al fondo del estanque.",
-      "edad": 5
-    },
-    {
       "dibujo": "🌾",
       "texto": "El bambú es pariente de la hierba del jardín.",
       "edad": 5
@@ -948,16 +743,6 @@
     {
       "dibujo": "🌱",
       "texto": "La planta llamada mimosa sensitiva pliega las hojas cuando algo las toca.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌹",
-      "texto": "Las rosas silvestres pueden dar unos frutos rojos llamados escaramujos.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🌰",
-      "texto": "Una castaña crece dentro de una bola verde con pinchos.",
       "edad": 5
     },
     {
@@ -981,11 +766,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🌱",
-      "texto": "Al brotar, una judía puede levantar del suelo las dos mitades de la semilla.",
-      "edad": 5
-    },
-    {
       "dibujo": "🌳",
       "texto": "El alcornoque vuelve a fabricar corcho después de que se lo quiten con cuidado.",
       "edad": 5
@@ -998,11 +778,6 @@
     {
       "dibujo": "🌲",
       "texto": "Cuando se mojan, muchas piñas de pino se cierran.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🥕",
-      "texto": "Si cortas una zanahoria en rodajas, verás un círculo de otro tono en el centro.",
       "edad": 5
     },
     {
@@ -1046,28 +821,13 @@
       "edad": 5
     },
     {
-      "dibujo": "🥥",
-      "texto": "El agua de coco ya está dentro del coco cuando lo abres.",
-      "edad": 5
-    },
-    {
       "dibujo": "🍎",
       "texto": "Al cortar una manzana por la mitad de lado a lado, aparece una estrella en el centro.",
       "edad": 5
     },
     {
-      "dibujo": "🧀",
-      "texto": "Se puede hacer queso con leche de oveja, de cabra o de vaca.",
-      "edad": 5
-    },
-    {
       "dibujo": "🍊",
       "texto": "La piel de la naranja guarda aceite que huele a naranja.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🍚",
-      "texto": "El arroz se hincha al cocerse porque recoge agua.",
       "edad": 5
     },
     {
@@ -1091,16 +851,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🥬",
-      "texto": "Un repollo es un montón de hojas muy juntas, unas dentro de otras.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🍐",
-      "texto": "Algunas peras se recogen duras y se ablandan fuera del árbol.",
-      "edad": 5
-    },
-    {
       "dibujo": "🫛",
       "texto": "Al secarse, algunas vainas se abren de golpe y lanzan sus semillas lejos.",
       "edad": 5
@@ -1111,28 +861,13 @@
       "edad": 5
     },
     {
-      "dibujo": "🥞",
-      "texto": "También se puede hacer harina con garbanzos o con arroz.",
-      "edad": 5
-    },
-    {
       "dibujo": "🍋",
       "texto": "Hay limones que están maduros aunque tengan la piel verde.",
       "edad": 5
     },
     {
-      "dibujo": "🍞",
-      "texto": "Al tostar el pan cambia de color y aparecen olores nuevos.",
-      "edad": 5
-    },
-    {
       "dibujo": "🐧",
       "texto": "Muchos pingüinos se tumban de barriga para deslizarse por la nieve.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🦆",
-      "texto": "Los patos abren los dedos al nadar. La piel que los une les sirve de remo.",
       "edad": 5
     },
     {
@@ -1161,11 +896,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🐦",
-      "texto": "Los mirlos pueden cantar antes de que salga el Sol.",
-      "edad": 5
-    },
-    {
       "dibujo": "🪺",
       "texto": "El pájaro sastre junta los bordes de las hojas con fibras de plantas para hacer su nido.",
       "edad": 5
@@ -1186,11 +916,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🦢",
-      "texto": "Los cisnes pueden meter el cuello en el agua para buscar plantas en el fondo.",
-      "edad": 5
-    },
-    {
       "dibujo": "🦅",
       "texto": "Los buitres aprovechan el aire caliente que sube para volar sin mover las alas.",
       "edad": 5
@@ -1206,7 +931,7 @@
       "edad": 5
     },
     {
-      "dibujo": "🦤",
+      "dibujo": "🐦",
       "texto": "El kiwi es un ave con plumas que parecen pelos y vive en Nueva Zelanda.",
       "edad": 5
     },
@@ -1231,16 +956,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🐔",
-      "texto": "Las gallinas escarban con las patas para encontrar comida bajo las hojas.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🦆",
-      "texto": "Un pato puede descansar a flote con el pico escondido entre las plumas.",
-      "edad": 5
-    },
-    {
       "dibujo": "🐦",
       "texto": "Los cuervos pueden aprender a abrir cajas para sacar comida.",
       "edad": 5
@@ -1258,11 +973,6 @@
     {
       "dibujo": "🐠",
       "texto": "Algunos peces se esconden en la arena y dejan solo los ojos fuera.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🐳",
-      "texto": "Las ballenas sacan la parte de arriba de la cabeza del agua para respirar.",
       "edad": 5
     },
     {
@@ -1298,11 +1008,6 @@
     {
       "dibujo": "🪸",
       "texto": "Los corales pueden construir arrecifes tan grandes que se ven desde el espacio.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🐢",
-      "texto": "Una tortuga marina deja en la arena huellas que parecen de tractor.",
       "edad": 5
     },
     {
@@ -1348,11 +1053,6 @@
     {
       "dibujo": "🪼",
       "texto": "Las medusas avanzan al encoger y abrir su cuerpo como un paraguas.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🐟",
-      "texto": "Las rayas parecen volar bajo el agua con sus grandes aletas.",
       "edad": 5
     },
     {
@@ -1426,11 +1126,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🐜",
-      "texto": "En un hormiguero hay túneles y salas para cuidar a las crías.",
-      "edad": 5
-    },
-    {
       "dibujo": "🦋",
       "texto": "Algunas mariposas beben agua con sales de los charcos de barro.",
       "edad": 5
@@ -1466,18 +1161,8 @@
       "edad": 5
     },
     {
-      "dibujo": "🕸️",
-      "texto": "Las gotitas de rocío hacen que se vean mejor los hilos de una telaraña.",
-      "edad": 5
-    },
-    {
       "dibujo": "🦗",
       "texto": "En muchos saltamontes, los oídos están a los lados de la barriga.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🐞",
-      "texto": "También hay mariquitas amarillas con puntos negros.",
       "edad": 5
     },
     {
@@ -1506,23 +1191,8 @@
       "edad": 5
     },
     {
-      "dibujo": "👀",
-      "texto": "Las pestañas de arriba suelen ser más largas que las de abajo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "👂",
-      "texto": "Las orejas tienen curvas que ayudan a recoger los sonidos.",
-      "edad": 5
-    },
-    {
       "dibujo": "🦷",
       "texto": "Debajo de muchos dientes de leche ya se están formando los siguientes.",
-      "edad": 5
-    },
-    {
-      "dibujo": "👅",
-      "texto": "La lengua empuja la comida entre las muelas para que puedas masticarla.",
       "edad": 5
     },
     {
@@ -1531,23 +1201,8 @@
       "edad": 5
     },
     {
-      "dibujo": "🦶",
-      "texto": "Al dar un paso, los dedos de los pies ayudan a empujarte hacia delante.",
-      "edad": 5
-    },
-    {
       "dibujo": "🧠",
       "texto": "Al soñar, a veces mueves los ojos muy deprisa bajo los párpados cerrados.",
-      "edad": 5
-    },
-    {
-      "dibujo": "❤️",
-      "texto": "El corazón se encuentra en el centro del pecho, un poco hacia la izquierda.",
-      "edad": 5
-    },
-    {
-      "dibujo": "💪",
-      "texto": "Al doblar el brazo para levantar algo, un músculo se acorta y se pone más gordito.",
       "edad": 5
     },
     {
@@ -1561,36 +1216,6 @@
       "edad": 5
     },
     {
-      "dibujo": "💇",
-      "texto": "El pelo crece desde la raíz, que está escondida bajo la piel.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🦴",
-      "texto": "Al coger aire, las costillas se levantan un poquito.",
-      "edad": 5
-    },
-    {
-      "dibujo": "👄",
-      "texto": "Para decir la efe, los dientes de arriba rozan el labio de abajo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "👣",
-      "texto": "La piel de la planta del pie es mucho más gruesa que la que cubre los ojos al cerrarlos.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🤲",
-      "texto": "Las puntas de los dedos notan detalles pequeños que cuesta sentir con el codo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "👀",
-      "texto": "Al pestañear cerramos los ojos tan poco tiempo que casi nunca lo notamos.",
-      "edad": 5
-    },
-    {
       "dibujo": "🥱",
       "texto": "A veces basta con ver a otra persona bostezar para que te entren ganas de bostezar.",
       "edad": 5
@@ -1598,21 +1223,6 @@
     {
       "dibujo": "🗣️",
       "texto": "Al hablar, algo vibra en tu garganta. Se nota con la mano al decir «aaaa».",
-      "edad": 5
-    },
-    {
-      "dibujo": "🦷",
-      "texto": "Al sonreír en un espejo puedes ver que los colmillos acaban en punta.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🫁",
-      "texto": "Cuando coges aire, el pecho se ensancha para que los pulmones se llenen.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🦵",
-      "texto": "La rodilla tiene un hueso por delante que se mueve al doblar la pierna.",
       "edad": 5
     },
     {
@@ -1631,16 +1241,6 @@
       "edad": 5
     },
     {
-      "dibujo": "🎸",
-      "texto": "Puedes tocar una guitarra con los dedos o con una pieza pequeña llamada púa.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🎹",
-      "texto": "Las teclas negras de un piano forman grupos de dos y de tres.",
-      "edad": 5
-    },
-    {
       "dibujo": "🎺",
       "texto": "En una trompeta, el aire recorre un tubo largo y doblado.",
       "edad": 5
@@ -1648,21 +1248,6 @@
     {
       "dibujo": "🎻",
       "texto": "El arco de un violín suele llevar pelos de la cola de un caballo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🎵",
-      "texto": "Puedes hacer música con tu cuerpo dando palmas, chasqueando los dedos y marcando el ritmo con los pies.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🪇",
-      "texto": "Dentro de unas maracas puede haber semillas que suenan al chocar.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🎼",
-      "texto": "En un pentagrama, las notas se dibujan en cinco líneas y en los huecos que hay entre ellas.",
       "edad": 5
     },
     {
@@ -1678,16 +1263,6 @@
     {
       "dibujo": "🪈",
       "texto": "En una flauta de pan, los tubos cortos dan sonidos más agudos que los largos.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🎨",
-      "texto": "Con pintura roja y blanca puedes hacer un montón de rosas distintos.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🖌️",
-      "texto": "En una acuarela, el blanco del papel se ve a través de la pintura.",
       "edad": 5
     },
     {
@@ -1711,26 +1286,6 @@
       "edad": 5
     },
     {
-      "dibujo": "📚",
-      "texto": "La parte de un libro que ves cuando está de pie en la estantería se llama lomo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧶",
-      "texto": "Se puede hacer hilo con la lana de las ovejas y también con el pelo de las alpacas.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🏺",
-      "texto": "Una vasija de barro se vuelve dura al cocerla en un horno especial.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🖐️",
-      "texto": "Las dos manos pueden dejar huellas que parecen mirarse en un espejo.",
-      "edad": 5
-    },
-    {
       "dibujo": "🎨",
       "texto": "Con puntitos de muchos colores se puede pintar un paisaje que se ve mejor desde lejos.",
       "edad": 5
@@ -1746,84 +1301,9 @@
       "edad": 5
     },
     {
-      "dibujo": "🎪",
-      "texto": "Un mimo puede contar un cuento sin decir ni una palabra, solo con gestos.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🎳",
-      "texto": "Los diez bolos se colocan en cuatro filas. Primero va uno, detrás dos, luego tres y al final cuatro.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🎲",
-      "texto": "En un dado corriente, las caras con un número impar de puntos llevan un punto en el centro.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🟦",
-      "texto": "Un cuadrado sigue siendo un cuadrado aunque lo apoyes sobre una esquina.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🍕",
-      "texto": "Con tres cortes rectos que pasen por el centro de una pizza puedes hacer seis porciones.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🔺",
-      "texto": "Con tres palitos iguales solo puedes hacer un tipo de triángulo. Sus tres esquinas son iguales.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧊",
-      "texto": "En un cubo hay ocho esquinas. Cuatro miran hacia arriba y cuatro hacia abajo si lo apoyas en una cara.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧱",
-      "texto": "Puedes tapar todo un suelo con baldosas cuadradas sin dejar huecos.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🛞",
-      "texto": "La parte de la rueda de la bici por donde entra el aire se llama válvula.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧩",
-      "texto": "En un puzle rectangular, las piezas de las esquinas tienen dos bordes rectos que se tocan.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧦",
-      "texto": "Con tres calcetines de solo dos colores, seguro que tienes dos del mismo color.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🕛",
-      "texto": "En un reloj de agujas, el seis está justo enfrente del doce y el tres enfrente del nueve.",
-      "edad": 5
-    },
-    {
-      "dibujo": "📅",
-      "texto": "Si hoy es lunes, dentro de catorce días también será lunes.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🪙",
-      "texto": "Cinco monedas de dos céntimos valen tanto como una sola de diez.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧮",
-      "texto": "Puedes contar de dos en dos mirando los zapatos de una fila de personas.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🖐️",
-      "texto": "Si doblas un dedo de cada mano, quedan ocho dedos estirados.",
-      "edad": 5
+      "dibujo": "🐝",
+      "texto": "Con baldosas iguales de tres, de cuatro o de seis lados puedes cubrir un suelo sin dejar huecos. Con baldosas de cinco lados iguales es imposible: siempre quedan rendijas.",
+      "edad": 7
     },
     {
       "dibujo": "🔤",
@@ -1856,33 +1336,8 @@
       "edad": 5
     },
     {
-      "dibujo": "🍐",
-      "texto": "Si quitas la primera letra de «pera», queda «era».",
-      "edad": 5
-    },
-    {
       "dibujo": "🔠",
       "texto": "En «murciélago» aparecen las cinco vocales, una vez cada una.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🐾",
-      "texto": "A un grupo de lobos lo llamamos manada y a uno de peces lo podemos llamar banco.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🐈",
-      "texto": "Si cambias la primera letra de «gato» por una pe, el gato se convierte en pato.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🚲",
-      "texto": "Muchas bicis hacen un ruidito de clics cuando las ruedas giran y dejas de pedalear.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🛴",
-      "texto": "Un patinete sigue avanzando un rato aunque dejes de empujar con el pie.",
       "edad": 5
     },
     {
@@ -1893,16 +1348,6 @@
     {
       "dibujo": "🚢",
       "texto": "Un barco de acero puede flotar porque su casco deja mucho espacio para el aire.",
-      "edad": 5
-    },
-    {
-      "dibujo": "✈️",
-      "texto": "Desde la ventanilla de un avión puedes ver las nubes por debajo de ti.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🚁",
-      "texto": "Un helicóptero puede quedarse en el mismo sitio en el aire con las aspas girando.",
       "edad": 5
     },
     {
@@ -1921,28 +1366,8 @@
       "edad": 5
     },
     {
-      "dibujo": "🧲",
-      "texto": "Un imán puede mover un clip de hierro a través de una hoja de papel.",
-      "edad": 5
-    },
-    {
-      "dibujo": "👟",
-      "texto": "Los cordones de los zapatos llevan puntas duras para que sea más fácil pasarlos por los agujeros.",
-      "edad": 5
-    },
-    {
       "dibujo": "✏️",
       "texto": "Dentro de un lápiz de escribir hay una barrita hecha con grafito y arcilla.",
-      "edad": 5
-    },
-    {
-      "dibujo": "📎",
-      "texto": "Un clip de los de metal está hecho con un solo trocito de alambre doblado varias veces.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧽",
-      "texto": "Una esponja mojada suelta agua al apretarla porque se hacen pequeños los huecos donde la guarda.",
       "edad": 5
     },
     {
@@ -1956,58 +1381,8 @@
       "edad": 5
     },
     {
-      "dibujo": "🔦",
-      "texto": "Cuando enciendes una linterna bajo una manta fina, parte de la luz puede atravesar la tela.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🪟",
-      "texto": "En una ventana de noche puedes ver tu cara si hay más luz dentro que fuera.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🏠",
-      "texto": "Las tejas de un tejado se montan unas sobre otras para que la lluvia resbale hacia abajo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧻",
-      "texto": "Las gotas de agua se extienden por el papel de cocina y pueden subir por él.",
-      "edad": 5
-    },
-    {
-      "dibujo": "📦",
-      "texto": "Para guardar una caja de cartón se puede dejar plana deshaciendo los dobleces.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧹",
-      "texto": "Las cerdas de una escoba se doblan para llegar a los huecos del suelo.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🕶️",
-      "texto": "Las gafas de sol dejan pasar solo una parte de la luz que llega a ellas.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧤",
-      "texto": "Un guante de lana guarda aire entre sus hilos y ayuda a mantener la mano caliente.",
-      "edad": 5
-    },
-    {
-      "dibujo": "📱",
-      "texto": "La pantalla de muchos móviles gira el dibujo al poner el móvil de lado.",
-      "edad": 5
-    },
-    {
       "dibujo": "⚽",
       "texto": "Un balón de fútbol clásico tiene piezas negras de cinco lados y blancas de seis.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🏀",
-      "texto": "Un balón de baloncesto se aplasta un poquito al tocar el suelo y recupera su forma al botar.",
       "edad": 5
     },
     {
@@ -2016,78 +1391,13 @@
       "edad": 5
     },
     {
-      "dibujo": "🏊",
-      "texto": "En la piscina el cuerpo se siente más ligero porque el agua empuja hacia arriba.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🚴",
-      "texto": "En una bici para dos llamada tándem, dos personas pueden pedalear a la vez.",
-      "edad": 5
-    },
-    {
       "dibujo": "⛸️",
       "texto": "Los patines de hielo de baile tienen dientecitos en la punta para ayudar a saltar.",
       "edad": 5
     },
     {
-      "dibujo": "🛝",
-      "texto": "En un tobogán, una tela que resbala mucho te deja bajar más deprisa.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🪁",
-      "texto": "Una cometa puede quedarse en el aire sin que corras si sopla suficiente viento.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🤸",
-      "texto": "En una rueda lateral, las manos tocan el suelo primero una y luego la otra.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🏓",
-      "texto": "Una pelota de pimpón está hueca por dentro.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🎳",
-      "texto": "Al tirar un bolo, ese bolo puede tirar otros como si fueran fichas de dominó.",
-      "edad": 5
-    },
-    {
       "dibujo": "♟️",
       "texto": "Al empezar una partida de ajedrez, cada reina está en una casilla de su mismo color.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🪀",
-      "texto": "El hilo de un yoyó se enrolla al subir y se desenrolla al bajar.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🟦",
-      "texto": "En la rayuela, la piedra marca una casilla que hay que saltarse.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🛶",
-      "texto": "Un remo empuja el agua hacia atrás y la barca avanza.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🏟️",
-      "texto": "En una pista de carreras, la calle de fuera da una vuelta más larga que la de dentro.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🥅",
-      "texto": "La red de una portería se mueve y se estira al frenar el balón.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🥏",
-      "texto": "Un disco de juguete suele volar mejor si va girando.",
       "edad": 5
     },
     {
@@ -2108,21 +1418,6 @@
     {
       "dibujo": "🤹",
       "texto": "En los malabares con tres pelotas, a veces hay dos pelotas en el aire y solo una en la mano.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🩰",
-      "texto": "Las zapatillas de punta de ballet tienen una parte dura que sujeta los dedos.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🧩",
-      "texto": "Un dominó del cero al seis tiene una ficha con las dos mitades en blanco.",
-      "edad": 5
-    },
-    {
-      "dibujo": "🛹",
-      "texto": "Al inclinar la tabla de un monopatín hacia un lado, sus ruedas giran para tomar la curva.",
       "edad": 5
     },
     {
@@ -2356,11 +1651,6 @@
       "edad": 7
     },
     {
-      "dibujo": "🧭",
-      "texto": "Los vientos reciben el nombre del lugar de donde vienen. Un viento del norte viaja hacia el sur.",
-      "edad": 7
-    },
-    {
       "dibujo": "🎈",
       "texto": "Los globos meteorológicos llevan instrumentos que miden el aire a distintas alturas y envían los datos por radio.",
       "edad": 7
@@ -2397,7 +1687,7 @@
     },
     {
       "dibujo": "🪨",
-      "texto": "En el granito se pueden distinguir a simple vista varios minerales. Los granitos transparentes o grises suelen ser de cuarzo.",
+      "texto": "En el granito se pueden distinguir a simple vista varios minerales. Los granos transparentes o grises suelen ser de cuarzo.",
       "edad": 7
     },
     {
@@ -2906,16 +2196,6 @@
       "edad": 7
     },
     {
-      "dibujo": "📐",
-      "texto": "Las dos diagonales de un cuadrado se cruzan justo por la mitad y forman cuatro triángulos iguales.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🧊",
-      "texto": "Un cubo tiene doce aristas. Son los bordes donde se juntan sus seis caras, y cada borde pertenece a dos caras.",
-      "edad": 7
-    },
-    {
       "dibujo": "🍕",
       "texto": "Un tercio de pizza es más que un cuarto de esa misma pizza. Al repartir entre menos personas, a cada una le toca más.",
       "edad": 7
@@ -2968,11 +2248,6 @@
     {
       "dibujo": "🖐️",
       "texto": "Cinco personas que se saludan una vez por pareja se dan diez apretones de manos. Cada saludo cuenta para dos personas.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🧭",
-      "texto": "En un plano a escala uno a cien, un centímetro en el dibujo representa un metro en la realidad.",
       "edad": 7
     },
     {
@@ -3031,18 +2306,8 @@
       "edad": 7
     },
     {
-      "dibujo": "🚪",
-      "texto": "Una puerta se abre con menos esfuerzo si empujas cerca del pomo que si lo haces junto a las bisagras.",
-      "edad": 7
-    },
-    {
       "dibujo": "🛠️",
       "texto": "Un tornillo se parece a una rampa enrollada alrededor de un cilindro. Cada vuelta lo hace avanzar un poco.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🛗",
-      "texto": "Una polea fija permite levantar una carga tirando de una cuerda hacia abajo. Cambia la dirección del tirón.",
       "edad": 7
     },
     {
@@ -3063,11 +2328,6 @@
     {
       "dibujo": "💡",
       "texto": "En una bombilla de filamento, un hilo muy fino se calienta tanto con el paso de la corriente que emite luz.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🔋",
-      "texto": "Una pila transforma energía química en energía eléctrica cuando se conecta a un circuito cerrado.",
       "edad": 7
     },
     {
@@ -3098,11 +2358,6 @@
     {
       "dibujo": "🏊",
       "texto": "El fondo de una piscina parece más cerca de la superficie de lo que está. La luz se desvía al salir del agua hacia el aire.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🪞",
-      "texto": "Si un rayo de luz llega a un espejo con cierta inclinación, sale reflejado con la misma inclinación hacia el otro lado.",
       "edad": 7
     },
     {
@@ -3216,23 +2471,8 @@
       "edad": 7
     },
     {
-      "dibujo": "🧑‍💻",
-      "texto": "Un bucle permite que un programa repita una instrucción. Así puede dibujar cien círculos sin escribir cien veces la misma orden.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🎞️",
-      "texto": "Un vídeo de diez segundos grabado a treinta imágenes por segundo contiene trescientas imágenes.",
-      "edad": 7
-    },
-    {
       "dibujo": "🕹️",
       "texto": "En un videojuego, el ordenador puede comprobar si dos personajes se tocan usando cajas invisibles que rodean sus cuerpos.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🌐",
-      "texto": "Un navegador puede montar una página con piezas que llegan por separado, como el texto, las imágenes y las reglas de diseño.",
       "edad": 7
     },
     {
@@ -3282,7 +2522,7 @@
     },
     {
       "dibujo": "🕰️",
-      "texto": "Un reloj de sol puede marcar una hora distinta a la de casa. En Galicia y Cataluña usamos la misma hora, aunque en Cataluña el Sol sale antes.",
+      "texto": "En Galicia y en Cataluña los relojes marcan la misma hora, pero en Cataluña el Sol sale unos tres cuartos de hora antes.",
       "edad": 7
     },
     {
@@ -3377,7 +2617,7 @@
     },
     {
       "dibujo": "🔤",
-      "texto": "El abecedario español tiene 27 letras. La che y la elle se escriben con dos letras cada una y se llaman dígrafos.",
+      "texto": "El abecedario español tiene 27 letras. La che y la elle no cuentan como letras: son parejas de letras llamadas dígrafos.",
       "edad": 7
     },
     {
@@ -3388,11 +2628,6 @@
     {
       "dibujo": "📖",
       "texto": "La palabra «ojalá» viene de una expresión árabe. Hoy la usamos para decir que deseamos que algo ocurra.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🌧️",
-      "texto": "En euskera, «euria» significa «la lluvia». En «euritakoa», que significa «el paraguas», puedes reconocer «euri».",
       "edad": 7
     },
     {
@@ -3416,16 +2651,6 @@
       "edad": 7
     },
     {
-      "dibujo": "🎵",
-      "texto": "«Canto», «cantó» y «cantor» pertenecen a la misma familia de palabras. Una tilde o una letra cambia quién canta o cuándo.",
-      "edad": 7
-    },
-    {
-      "dibujo": "📚",
-      "texto": "«Sacapuntas» se escribe igual para uno que para varios. El artículo nos da la pista en «el sacapuntas» y «los sacapuntas».",
-      "edad": 7
-    },
-    {
       "dibujo": "🐱",
       "texto": "En español, el gato hace «miau». En inglés se suele escribir «meow». Cada idioma imita los sonidos a su manera.",
       "edad": 7
@@ -3441,11 +2666,6 @@
       "edad": 7
     },
     {
-      "dibujo": "🖋️",
-      "texto": "Una coma cambia el sentido de una frase. «No, espera» pide que alguien espere. «No espera» cuenta que alguien sigue adelante.",
-      "edad": 7
-    },
-    {
       "dibujo": "🎭",
       "texto": "Cuando decimos que alguien tiene un corazón de oro, usamos una metáfora. Imaginamos algo valioso para hablar de su bondad.",
       "edad": 7
@@ -3458,11 +2678,6 @@
     {
       "dibujo": "🖼️",
       "texto": "En un fresco se pinta sobre una capa de cal todavía húmeda. Al endurecerse, el color queda unido a la pared.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🗿",
-      "texto": "Una escultura se puede hacer quitando material al tallar piedra o añadiéndolo al modelar barro.",
       "edad": 7
     },
     {
@@ -3513,11 +2728,6 @@
     {
       "dibujo": "🎙️",
       "texto": "En el cine, el sonido de unos pasos puede grabarse después de rodar, usando zapatos y un suelo parecido al de la escena.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🎭",
-      "texto": "En un teatro, los bastidores son estructuras que sostienen decorados. Entre ellos pueden esperar los actores sin que el público los vea.",
       "edad": 7
     },
     {
@@ -3602,12 +2812,7 @@
     },
     {
       "dibujo": "🏃",
-      "texto": "Una maratón mide 42 kilómetros y 195 metros. Dos medias maratones suman justo esa distancia.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🏊",
-      "texto": "En las carreras de espalda de natación, los participantes toman la salida dentro del agua, agarrados al borde de la piscina.",
+      "texto": "Una maratón mide 42 kilómetros y 195 metros. Se cuenta que esos 195 metros se añadieron en 1908 para que la carrera terminara delante del palco de la familia real en Londres.",
       "edad": 7
     },
     {
@@ -3643,11 +2848,6 @@
     {
       "dibujo": "🚴",
       "texto": "En una carrera de bicis, ir detrás de otro ciclista suele ahorrar energía porque llega menos aire de frente.",
-      "edad": 7
-    },
-    {
-      "dibujo": "🏃",
-      "texto": "En el salto de longitud se mide desde la línea de batida hasta la marca más cercana que deja el cuerpo en la arena al caer.",
       "edad": 7
     }
   ]
